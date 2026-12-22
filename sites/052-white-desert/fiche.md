@@ -1,7 +1,7 @@
 # White Desert
 
 - Site : [https://white-desert.com/](https://white-desert.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/052-white-desert.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,49 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : hôtellerie/voyage — secteur : expéditions de luxe
+- Style : photographique, luxe/raffiné, éditorial
+- Note d'inspiration : 5/5 — transposable sur un site client : 4/5
+
+## En bref
+Voyages de luxe en Antarctique : un récit photographique qui alterne grandes images polaires, textes en serif et transitions de glace, jusqu'aux dates, tarifs et formulaire de projet.
+
+**Ambiance :** Blancs et bleus glacier, roche brune, un orange vif réservé à l'onglet de contact, capitales condensées, serif italique et fins filets verticaux en fond.
+
+**Hero :** Photo plein cadre d'un manchot empereur, nom du continent en capitales condensées géantes en bas, accroche en serif italique et lien vers le film.
+
+## Ce qui vaut la peine d'être repris
+- Onglet orange vertical fixé à droite pour demander un devis à tout moment
+- Titre qui émerge d'une brume au scroll
+- Transition par bandes verticales de glace entre deux photos
+- Voyages en cartes qui s'élargissent en accordéon
+- Dates et tarifs par saison, formulaire de projet en étapes
+
+## Comment c'est fait
+- Next.js et React avec Sanity
+- GSAP ScrollTrigger et DrawSVG pour les tracés manuscrits
+- Framer Motion
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Voyagiste ou hôtel haut de gamme
+- Destination ou expérience à forte charge émotionnelle
+- Offre premium où le devis est l'objectif
+
+## Limites
+- Poids des images élevé
+- Long scroll avant d'accéder aux tarifs
+
+## Blocs remarquables
+- **hero** — Photo animalière plein cadre et nom de lieu en capitales géantes qui sort du bas de l'écran. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Titre qui apparaît en se dégageant d'une nappe de brume. ([capture](captures/desktop-02.jpg))
+- **CTA final** — Onglet de demande vertical orange collé au bord droit, visible pendant tout le récit. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Voyages en accordéon horizontal : la carte active s'ouvre, les autres restent en lamelles. ([capture](captures/desktop-06.jpg))
+- **transition de page** — Passage d'une photo à l'autre par lamelles verticales de glace. ([capture](captures/desktop-10.jpg))
+- **carte/géographie** — Fiche du camp avec coordonnées GPS posée sur une vue aérienne de banquise. ([capture](captures/desktop-11.jpg))
+- **tarifs** — Dates et prix filtrés par saison avec onglets, sous une photo de montagne. ([capture](captures/page1-01.jpg))
+- **formulaire/contact** — Formulaire de projet qui commence par le choix de la saison en gros boutons. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Sanity, DrawSVG/MorphSVG, Framer Motion, GSAP, Lenis, Next.js, React, ScrollTrigger, Virtual scroll

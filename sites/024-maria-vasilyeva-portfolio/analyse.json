@@ -1,0 +1,67 @@
+{
+ "type": "portfolio",
+ "secteur": "designer interactive",
+ "style": [
+  "ludique/expérimental",
+  "éditorial",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Portfolio où tous les projets tiennent sur une bande horizontale de vignettes ; celle qui passe au centre explose en collage de captures. Notes manuscrites et bascules son et annotations encadrent la page.",
+ "ambiance": "Blanc cassé, filets noirs verticaux sur les bords, serif fine et mono pour les légendes, flèches et ovales dessinés à la main, chargements en noir.",
+ "hero": "Bande de minuscules vignettes au milieu de l'écran, un projet déployé en collage à gauche, ovale manuscrit en haut et note manuscrite vers le projet en bas.",
+ "points_forts": [
+  "Bande horizontale qui sert à la fois de sommaire et de galerie",
+  "Collage de captures qui grandit autour du projet actif",
+  "Annotations manuscrites activables pour guider la lecture",
+  "Bascules son et annotations affichées en permanence dans le cadre"
+ ],
+ "techniques": [
+  "Défilement horizontal piloté par la molette avec un repère central",
+  "Collage d'images positionnées qui s'étendent depuis la vignette active",
+  "Écran de chargement en texte serif qui se recompose ligne à ligne",
+  "Aucune librairie connue détectée : code sur mesure"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de designer ou de studio avec beaucoup de projets",
+  "Page d'archives ou de références à feuilleter"
+ ],
+ "limites": [
+  "Lecture difficile sans comprendre le geste de défilement",
+  "Textes minuscules sur les rails et dans les légendes",
+  "Pages projet capturées sur leur chargement ou vides"
+ ],
+ "blocs": [
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Tous les projets en vignettes sur une ligne : on voit d'un coup l'étendue du travail et on avance à la molette."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Le projet au repère central se déploie en collage d'écrans et de visuels autour de sa vignette, sans changer de page."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-01.jpg",
+   "idee": "Ovale et flèche dessinés à la main pour indiquer quoi faire : un mode d'emploi qui garde un ton personnel."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "mobile-06.jpg",
+   "idee": "Barre basse avec bascules annotations et son, nom et menu en bandeau noir : les réglages de l'expérience restent visibles."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Chargement en phrases serif qui se recomposent en escalier, comme une liste de lecture qui s'écrit."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Section terrain de jeu en collage plus dense et plus coloré, pour séparer les essais des projets clients."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "type": "studio/agence",
+ "secteur": "production vidéo",
+ "style": [
+  "vidéo plein cadre",
+  "minimaliste",
+  "photographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Bureau de production vidéo parisien dont l'accueil est un enchaînement de films plein écran, chacun légendé par le nom du client à gauche et le titre du projet à droite. Le site s'efface derrière les images.",
+ "ambiance": "Images de films saturées bord à bord, fin cadre blanc inséré dans l'écran, petites capitales grotesques Diatype, une serif Migra en appoint.",
+ "hero": "Vidéo plein écran encadrée d'un filet fin, client à gauche et titre du film à droite sur la ligne médiane, logo coupé en deux coins opposés.",
+ "points_forts": [
+  "Légende client/projet alignée sur l'axe horizontal de chaque plan, toujours au même endroit",
+  "Filet blanc inséré dans l'écran qui transforme chaque vidéo en cadre de projection",
+  "Logo scindé en deux mots aux deux coins supérieurs",
+  "Page à propos sur fond lilas en grandes capitales, rupture nette avec le noir des films"
+ ],
+ "techniques": [
+  "Nuxt/Vue avec contenu Prismic",
+  "Lenis et GSAP ScrollTrigger pour passer d'un film à l'autre au scroll",
+  "Vidéos en lecture automatique en fond"
+ ],
+ "a_reprendre_pour": [
+  "Société de production, réalisateur, photographe",
+  "Page de showreel d'une agence créative"
+ ],
+ "limites": [
+  "Bandeau de cookies massif qui masque le bas de chaque écran",
+  "Aucun texte de service ni contact visible sur l'accueil",
+  "Poids des vidéos en arrivée"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Vidéo plein cadre avec un filet blanc intérieur et la légende client/projet calée sur l'axe médian."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Chaque projet occupe tout l'écran et se remplace au scroll, la mise en page reste fixe et seule l'image change."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Page à propos sur aplat pastel avec une phrase de positionnement en grandes capitales et une seule image verticale."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page3-01.jpg",
+   "idee": "Index des projets en colonne de cartes vidéo centrée, sobre, qui contraste avec l'accueil plein cadre."
+  }
+ ]
+}

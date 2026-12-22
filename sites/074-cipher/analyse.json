@@ -1,0 +1,62 @@
+{
+ "type": "studio/agence",
+ "secteur": "production, agence de talents",
+ "style": [
+  "photographique",
+  "3D/WebGL",
+  "monochrome"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Société de production et agence de talents dont l'accueil est un anneau d'images de campagnes qui tourne autour du logo. Les pages internes passent sur un fond clair très typographique.",
+ "ambiance": "Noir pur pour l'accueil, gris clair pour l'intérieur, logotype arrondi, serif en capitales pour les noms et textes.",
+ "hero": "Anneau d'une trentaine d'images de mode et de beauté qui tourne autour d'un petit logo central, menu minimal en haut.",
+ "points_forts": [
+  "Un seul geste visuel montre tout le catalogue",
+  "L'anneau tourne au défilement et se recompose",
+  "Pages talents réduites au nom en grand et une photo",
+  "Page à propos en répétition typographique d'acronymes"
+ ],
+ "techniques": [
+  "Three.js r183 pour l'anneau d'images",
+  "Nuxt / Vue, Prismic comme CMS",
+  "Lenis et défilement virtuel, GSAP, ScrollTrigger, SplitText"
+ ],
+ "a_reprendre_pour": [
+  "Agence de production ou de talents",
+  "Photographe ou réalisateur avec beaucoup de visuels",
+  "Marque de mode qui veut montrer une collection d'un coup"
+ ],
+ "limites": [
+  "Aucune information lisible sur l'accueil",
+  "Images trop petites pour être reconnues",
+  "Contact et offre absents du premier écran"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Anneau d'images autour du logo : le portfolio entier devient une seule forme."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Au défilement l'anneau tourne et redistribue les images, ce qui remplace la grille de projets."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Fiche talent en serif capitale centrée, rôle en petit, une seule photo noir et blanc en bas."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "page3-01.jpg",
+   "idee": "Variantes de l'acronyme de la marque empilées en serif, en miroir au-dessus et au-dessous du nom répété."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile l'anneau déborde de l'écran et devient une mosaïque dense autour du logo."
+  }
+ ]
+}

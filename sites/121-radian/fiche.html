@@ -1,0 +1,245 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Radian</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Radian</h1>
+<li>Site : [<a href="https://www.rideradian.com/](https://www.rideradian.com/" target="_blank" rel="noopener">https://www.rideradian.com/](https://www.rideradian.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-07 — statut : ok</li>
+<li>Type : auto/mobilité — secteur : moto électrique</li>
+<li>Style : photographique, vidéo plein cadre, minimaliste</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 5/5</li>
+<h2>En bref</h2>
+<p>Lancement d&#x27;une moto d&#x27;enduro électrique en précommande : produit en studio, terrain en forêt et un parcours clair jusqu&#x27;à la réservation.</p>
+<p><b>Ambiance :</b> Gris studio et vert forêt, jaune moto en seul accent, Instrument Sans, détails en IBM Plex Mono.</p>
+<p><b>Hero :</b> Face avant de la moto en gros plan, titre à gauche, deux boutons (découvrir, configurer) et vignette vidéo de lancement à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Liste d&#x27;atouts qui s&#x27;éclaire au scroll avec photo associée</li>
+<li>Tracé GPS qui relie les photos de terrain</li>
+<li>Prix et acompte affichés clairement avec deux CTA</li>
+<li>Page modèle avec fiche technique posée sur la photo</li>
+<li>FAQ avec recherche et catégories</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>GSAP avec ScrollTrigger, Flip, SplitText et DrawSVG pour le tracé</li>
+<li>Barba.js et Lenis</li>
+<li>Swiper pour les galeries, Lottie pour les icônes</li>
+<h2>À réutiliser pour</h2>
+<li>précommande de produit physique</li>
+<li>landing véhicule ou matériel sportif</li>
+<li>marque hardware avec configurateur</li>
+<h2>Limites</h2>
+<li>Bannière de confidentialité qui masque le bas des pages internes</li>
+<li>Blocs de texte clair sur vidéo parfois peu lisibles</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Produit en gros plan, titre et double CTA à gauche, vignette vidéo de lancement à droite. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Un seul avantage par écran en titre simple, à côté du produit détouré. ([capture](captures/desktop-03.jpg))</li>
+<li><b>section épinglée</b> — Liste d&#x27;avantages en grand dont la ligne active passe en noir, photo qui change à droite. ([capture](captures/desktop-04.jpg))</li>
+<li><b>texte animé</b> — Ligne de tracé GPS qui serpente et relie des photos de terrain. ([capture](captures/desktop-07.jpg))</li>
+<li><b>tarifs</b> — Prix, montant de réservation et deux boutons centrés sur fond de forêt. ([capture](captures/desktop-10.jpg))</li>
+<li><b>fiche produit</b> — Fiche du modèle en tableau compact posé sur la photo en situation. ([capture](captures/page1-01.jpg))</li>
+<li><b>FAQ</b> — Support avec contacts en colonnes et FAQ par catégories avec champ de recherche. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/121-radian.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Barba.js, DrawSVG/MorphSVG, Flip (GSAP), GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Webflow, jQuery</p>
+<p>Versions : GSAP 3.15.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#121714"></i>#121714</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#808080"></i>#808080</code> · <code><i class="dot" style="background:#212623"></i>#212623</code> · <code><i class="dot" style="background:#fdeb07"></i>#fdeb07</code> · <code><i class="dot" style="background:#f5f3ef"></i>#f5f3ef</code> · <code><i class="dot" style="background:#646464"></i>#646464</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#f5f3ef"></i>#f5f3ef</code> · <code><i class="dot" style="background:#121714"></i>#121714</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#fdeb07"></i>#fdeb07</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Instrumentsans · Ibmplexmono · IBM Plex Mono</p>
+<h3>Fichiers de police chargés</h3>
+<li>69fde0cdae13f7cd5cd02599_InstrumentSans-Regular.ttf</li>
+<li>69fde0cdcbe6d89d3dbeb278_InstrumentSans-Bold.ttf</li>
+<li>69fde0cd9ba97bfde8c747fd_InstrumentSans-Medium.ttf</li>
+<li>69fde0129e7ac4761bbe6a91_IBMPlexMono-Medium.ttf</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Instrumentsans, Arial, sans-serif</td><td>60px</td><td>500</td><td>60px</td><td>-1.5px</td><td>none</td></tr>
+<tr><td>h2</td><td>Instrumentsans, Arial, sans-serif</td><td>48px</td><td>500</td><td>52.8px</td><td>-1.2px</td><td>none</td></tr>
+<tr><td>h3</td><td>Instrumentsans, Arial, sans-serif</td><td>36px</td><td>500</td><td>37.8px</td><td>-0.9px</td><td>none</td></tr>
+<tr><td>p</td><td>Instrumentsans, Arial, sans-serif</td><td>13.5px</td><td>500</td><td>16.8px</td><td>-0.12px</td><td>none</td></tr>
+<tr><td>a</td><td>Instrumentsans, Arial, sans-serif</td><td>12px</td><td>400</td><td>16.8px</td><td>-0.12px</td><td>none</td></tr>
+<tr><td>li</td><td>Instrumentsans, Arial, sans-serif</td><td>12px</td><td>400</td><td>16.8px</td><td>-0.12px</td><td>none</td></tr>
+<tr><td>body</td><td>Instrumentsans, Arial, sans-serif</td><td>12px</td><td>400</td><td>16.8px</td><td>-0.12px</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>13.5px (58) · 12px (17) · 48px (11) · 11.25px (9) · 18px (4) · 10.5px (3) · 36px (2) · 9px (2) · 96px (2) · 60px (1) · 24px (1)</p>
+<h3>Arrondis</h3>
+<p>720px · 6px · 12px · 3px · 50% · 18px · 3.9375px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.77 0.3s ×75</li>
+<li>ease 0.15s ×50</li>
+<li>cubic-bezier(0.625 0.45s ×23</li>
+<li>ease 0.2s ×16</li>
+<li>ease 0.4s ×7</li>
+<li>linear 0.15s ×4</li>
+<li>linear 0.3s ×3</li>
+<li>cubic-bezier(0.87 1s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>991px · 767px · 479px · 768px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--_theme---background: var(--_colors---swatch--off-white);
+--_paragraphs---paragraph-regular--font: var(--_fonts---fonts--paragraph);
+--_theme---body-text: var(--_colors---swatch--black);
+--_paragraphs---paragraph-regular--line-height: 1.4em;
+--_paragraphs---paragraph-regular--font-weight: var(--_fonts---font-weight--normal);
+--_paragraphs---paragraph-regular--letter-spacing: -.01em;
+--_fonts---fonts--heading: Instrumentsans,Arial,sans-serif;
+--_headings---heading-xxl--font-size: var(--_sizes---size--128px);
+--_headings---heading-xxl--line-height: 1.1em;
+--_headings---heading-xxl--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-xxl--letter-spacing: -.03em;
+--_headings---heading-xl--font: var(--_fonts---fonts--heading);
+--_headings---heading-xl--font-size: var(--_sizes---size--80px);
+--_headings---heading-xl--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-xl--letter-spacing: -.025em;
+--_headings---heading-l--font: var(--_fonts---fonts--heading);
+--_headings---heading-l--font-size: var(--_sizes---size--64px);
+--_headings---heading-xl--line-height: 1em;
+--_headings---heading-l--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-l--letter-spacing: -.025em;
+--_headings---heading-m--font: var(--_fonts---fonts--heading);
+--_headings---heading-m--font-size: var(--_sizes---size--48px);
+--_headings---heading-m--line-height: .95em;
+--_headings---heading-m--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-m--letter-spacing: -.025em;
+--_headings---heading-s--font: var(--_fonts---fonts--heading);
+--_headings---heading-s--font-size: var(--_sizes---size--32px);
+--_headings---heading-s--line-height: 1em;
+--_headings---heading-s--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-s--letter-spacing: -.02em;
+--_headings---heading-xs--font: var(--_fonts---fonts--heading);
+--_headings---heading-xs--font-size: var(--_sizes---size--24px);
+--_headings---heading-xs--line-height: 1.5em;
+--_headings---heading-xs--font-weight: var(--_fonts---font-weight--medium);
+--_headings---heading-xs--letter-spacing: -.02em;
+--color-mode-default--body-text&lt;deleted|variable-cb61a870-d154-a6fe-c8a0-f25e0e5af2eb&gt;: var(--swatch--gunmetal\&lt;deleted\|variable-7aae26b0-9412-ed86-55f6-0d55abbd998f\&gt;);
+--_layout---padding-global--page-padding: 1.25em;
+--_layout---padding-global--tablet&lt;deleted|variable-a729b81a-e434-9b17-3dd4-232b48219fba&gt;: 1.5em;
+--_layout---padding-global--mobile&lt;deleted|variable-c1796e7f-e37f-9814-266d-d39e03ff04a2&gt;: 1rem;
+--_sizes---size--96px: 3.5em;
+--_sizes---size--128px: 4.75em;
+--_sizes---size--160px: 6em;
+--_sizes---size--224px: 8.5em;
+--_sizes---size--320px: 12em;
+--_sizes---size--256px: 9.5em;
+--spacing--tablet-256px&lt;deleted|variable-916d0a3e-b68a-1e36-5438-38f6239c015c&gt;: 12em;
+--spacing--mobile-256px&lt;deleted|variable-f160f7f9-1c91-dbef-028c-2ad57aa45df6&gt;: 6em;
+--spacing--tablet-224px&lt;deleted|variable-ead628c9-5f3a-db74-2b37-4fc8c9b0460b&gt;: 10em;
+--spacing--mobile-224px&lt;deleted|variable-9855d4de-3551-ba49-c73f-35436feb24aa&gt;: 5.25em;
+--_sizes---size--192px: 7.25em;
+--spacing--tablet-192px&lt;deleted|variable-95da8060-f85f-6001-2a25-ed668e55b33d&gt;: 8em;
+--spacing--mobile-192px&lt;deleted|variable-1f8ae059-c45a-e7df-4fc9-d2f57d50172d&gt;: 4.5em;
+--spacing--tablet-160px&lt;deleted|variable-063ff5bb-51f0-efdd-5dd1-1b258dc08bac&gt;: 7em;
+--spacing--mobile-160px&lt;deleted|variable-ccbf86d9-b96d-7f3f-1a39-3ceea7a753d5&gt;: 4.25em;
+--spacing--tablet-128px&lt;deleted|variable-692abbe8-7ac6-8dfe-e5ef-0972beaccf77&gt;: 6em;
+--spacing--mobile-128px&lt;deleted|variable-deff835c-7805-b241-712d-4f21fbb7d357&gt;: 4em;
+--spacing--tablet-96px&lt;deleted|variable-358c04c2-a70a-d048-1059-a1da2e2f5b6b&gt;: 5em;
+--spacing--mobile-96px&lt;deleted|variable-fb7ae1bd-8718-b1a9-85a8-432abe81a168&gt;: 3.5em;
+--_sizes---size--88px: 3.25em;
+--spacing--tablet-88px&lt;deleted|variable-57d919a2-626f-7126-2870-f95a5ef58814&gt;: 4.5em;
+--spacing--mobile-88px&lt;deleted|variable-925ca50b-581c-61ff-04c2-8d4436ccc623&gt;: 3.25em;
+--_sizes---size--80px: 3em;
+--spacing--tablet-80px&lt;deleted|variable-4eeec3e9-fd54-e471-5943-7c004fbd4ee1&gt;: 4em;
+--spacing--mobile-80px&lt;deleted|variable-772f0a1e-b3db-6b13-4c2d-65df819a0069&gt;: 3em;
+--_sizes---size--72px: 2.75em;
+--spacing--tablet-72px&lt;deleted|variable-b30e677a-d534-27d1-fa19-aa0996e20938&gt;: 3.5em;
+--spacing--mobile-72px&lt;deleted|variable-cb9dd2a9-55a6-38cd-c697-89578ac94265&gt;: 2.5em;
+--_sizes---size--64px: 2.5em;
+--spacing--tablet-64px&lt;deleted|variable-3a2c49ea-a4a7-69e1-4176-c1f0ad9f624a&gt;: 3em;
+--spacing--mobile-64px&lt;deleted|variable-ea717513-d22f-2cb5-8b15-13122c8f220f&gt;: 2em;
+--_sizes---size--56px: 2.25em;
+--spacing--tablet-56px&lt;deleted|variable-b38f6756-4926-ec42-7946-e0fd6f94e56b&gt;: 2.75em;
+--spacing--mobile-56px&lt;deleted|variable-bd37f518-f02b-43bd-96c2-75648d40de4e&gt;: 1.75em;
+--_sizes---size--48px: 2em;
+--spacing--tablet-48px&lt;deleted|variable-3ac3ad93-56d1-41dc-f645-343bcfd0074e&gt;: 2.5em;
+--spacing--mobile-48px&lt;deleted|variable-63a98136-1756-9cea-98cd-58946d9162df&gt;: 1.5em;
+--_sizes---size--40px: 1.75em;
+--spacing--tablet-40px&lt;deleted|variable-8775444d-0210-196e-c16e-98a48bc11d73&gt;: 2em;
+--spacing--mobile-40px&lt;deleted|variable-bbf13b83-2c9f-902a-0466-bc94b64923d3&gt;: 1.375em;
+--_sizes---size--32px: 1.5em;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 11295 px — 889 nœuds DOM — canvas 1, vidéos 8, images 34</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section .hero theme-dark</td><td>2250</td><td>A new era of enduro starts here.</td><td>6</td></tr>
+<tr><td>2</td><td>section .usp theme-light</td><td>2154</td><td>Radian EXR</td><td>8</td></tr>
+<tr><td>3</td><td>section .about theme-dark</td><td>1125</td><td>Some people wait for change. Others create it.</td><td>1</td></tr>
+<tr><td>4</td><td>section .enduro theme-dark</td><td>3089</td><td>Built for enduro.</td><td>18</td></tr>
+<tr><td>5</td><td>section .parallax__header theme-dark</td><td>2250</td><td>Be the first on the line</td><td>4</td></tr>
+<tr><td>6</td><td>div .footer-wrap</td><td>571</td><td>Explore beyond limits.</td><td>5</td></tr>
+</table>
+<p><b>Navigation :</b> Discover EXR · Our story · Support · Careers · Pre-order · Overview · Performance · Battery · Storage · Design · App · Maintenance · Specs · Pre-order · Home · Radian EXR · Our story · Support · Careers · Pre-order</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Radian | Electric Enduro Motorcycle | Pre-Order Now</li>
+<li>Description : We&#x27;re driven to build an electric future without compromise. Driven by curiosity, shaped by engineering, and made for those who move first.</li>
+<li>Langue : en — canonical : <a href="https://www.rideradian.com/" target="_blank" rel="noopener">https://www.rideradian.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Product</li>
+<li>H1 : 2 — images sans alt : 5/34</li>
+<h3>Plan des titres</h3>
+<li>H1 A new era of enduro starts here.</li>
+<li>H1 Radian EXR</li>
+<li>H2 Swap in 30 seconds</li>
+<li>H2 Power, instantly</li>
+<li>H2 Smart storage</li>
+<li>H2 Ride in silence</li>
+<li>H2 Less maintenance</li>
+<li>H2 Tune your ride</li>
+<li>H2 Confident by design</li>
+<li>H2 Some people wait for change. Others create it.</li>
+<li>H2 Built for enduro.</li>
+<li>H2 Ready for racing</li>
+<li>H3 Built by engineers. Driven by riders.</li>
+<li>H2 Be the first on the line</li>
+<li>H2 Be the first on the line</li>
+<li>H2 Explore beyond limits.</li>
+<li>H3 Stay up to date with our newsletter</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 114 ms · LCP 4096 ms (H1.heading-xl) · CLS 0 · load 2226 ms</li>
+<li>174 requêtes · 19039 Ko transférés</li>
+<li>Par type : Document 6 req / 25 Ko, Stylesheet 3 req / 14 Ko, Script 31 req / 968 Ko, Image 106 req / 8796 Ko, Font 4 req / 160 Ko, Fetch 6 req / 7 Ko, Other 4 req / 50 Ko, Media 8 req / 8838 Ko, Preflight 1 req / 0 Ko, XHR 5 req / 182 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>3649 Ko — Media — <a href="https://vz-6299e355-e25.b-cdn.net/79155e06-0ac6-4fd0-b2f2-baed1610df1a/1080p/video1.ts" target="_blank" rel="noopener">https://vz-6299e355-e25.b-cdn.net/79155e06-0ac6-4fd0-b2f2-baed1610df1a/1080p/video1.ts</a></li>
+<li>1987 Ko — Media — <a href="https://vz-6299e355-e25.b-cdn.net/79155e06-0ac6-4fd0-b2f2-baed1610df1a/720p/video0.ts" target="_blank" rel="noopener">https://vz-6299e355-e25.b-cdn.net/79155e06-0ac6-4fd0-b2f2-baed1610df1a/720p/video0.ts</a></li>
+<li>1738 Ko — Media — <a href="https://uncommon.b-cdn.net/Radian%20-%20hero%20cinematisch.mp4" target="_blank" rel="noopener">https://uncommon.b-cdn.net/Radian%20-%20hero%20cinematisch.mp4</a></li>
+<li>1461 Ko — Media — <a href="https://uncommon.b-cdn.net/hero_final.mp4" target="_blank" rel="noopener">https://uncommon.b-cdn.net/hero_final.mp4</a></li>
+<li>282 Ko — Image — <a href="https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69cd2465cf61f9c747574bb1_Enduro%2002.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69cd2465cf61f9c747574bb1_Enduro%2002.webp</a></li>
+<li>246 Ko — Image — <a href="https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e61150ef5b4f7d0708c37f_463a8c40316b9e236726156e8be04da7_Parallax%20Motor.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e61150ef5b4f7d0708c37f_463a8c40316b9e236726156e8be04da7_Parallax%20Motor.webp</a></li>
+<li>199 Ko — Image — <a href="https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612d44dbaaad20b987a33_54d535443ba60e7e54e71a265618493f_2-%20Bomen%20rechts.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612d44dbaaad20b987a33_54d535443ba60e7e54e71a265618493f_2-%20Bomen%20rechts.webp</a></li>
+<li>180 Ko — Image — <a href="https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612909b13c3d89f65ab4c_e8909813dd5c4c8d5273ab87250fbeca_2-%20Bomen%20links.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/69c0f1e667a0fb75bfd742b5/69e612909b13c3d89f65ab4c_e8909813dd5c4c8d5273ab87250fbeca_2-%20Bomen%20links.webp</a></li>
+<li>Services tiers : cdn.jsdelivr.net, cdn.prod.website-files.com, unpkg.com, cdnjs.cloudflare.com, d3e54v103j8qbb.cloudfront.net, web.cmp.usercentrics.eu, www.googletagmanager.com, slater.app, v1.api.service.cmp.usercentrics.eu, app.usercentrics.eu, uncommon.b-cdn.net, consent-api.service.consent.usercentrics.eu, uct.service.usercentrics.eu, assets.slater.app, challenges.cloudflare.com, region1.google-analytics.com, vz-6299e355-e25.b-cdn.net</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;39.0814px&#x27;, &#x27;lineHeight&#x27;: &#x27;39.0814px&#x27;} · corps : 13.0271px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.rideradian.com/exr" target="_blank" rel="noopener">https://www.rideradian.com/exr</a></li>
+<li><a href="https://www.rideradian.com/our-story" target="_blank" rel="noopener">https://www.rideradian.com/our-story</a></li>
+<li><a href="https://www.rideradian.com/support" target="_blank" rel="noopener">https://www.rideradian.com/support</a></li></main></body></html>

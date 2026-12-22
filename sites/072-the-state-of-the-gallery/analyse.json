@@ -1,0 +1,48 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "galerie de sites web",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "minimaliste"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 2,
+ "resume": "Page d'accueil expérimentale d'une galerie de sites (mesh3d) restée bloquée sur son écran de chargement lors de la capture ; seule la galerie interne, une grille de cartes filtrables, a pu être vue.",
+ "ambiance": "Noir bleuté avec trame de points, jaune citron en accent, grotesque fine en grand corps, rythme indéterminé puisque l'expérience 3D ne s'est pas lancée.",
+ "hero": "Écran noir à trame de points avec un pourcentage de chargement géant en bas à gauche et une barre jaune qui progresse en haut.",
+ "points_forts": [
+  "Compteur de chargement en très grand chiffre, sobre et lisible",
+  "Galerie interne propre : filtres en pilules, cartes avec badge, favori et bouton détails",
+  "Bouton jaune « soumettre un site » toujours visible dans la barre"
+ ],
+ "techniques": [
+  "Next.js avec Three.js et un moteur physique (Rapier/Cannon) pour l'accueil",
+  "Lottie pour le loader, Contentful pour le contenu de la galerie"
+ ],
+ "a_reprendre_pour": [
+  "annuaire ou galerie de références filtrable",
+  "écran de chargement pour une expérience 3D"
+ ],
+ "limites": [
+  "Accueil bloqué au chargement lors de la capture : l'expérience 3D n'a pas pu être vue",
+  "Mettre l'entrée du site derrière un loader WebGL expose à un écran vide"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Pourcentage géant en bas à gauche et fine barre jaune en haut, sur trame de points."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Titre simple, barre de filtres en menus déroulants (type, thème, style, couleur) et grille de cartes."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-03.jpg",
+   "idee": "Cartes de sites avec badge « Featured », favori, auteur, et bouton jaune « détails » au survol."
+  }
+ ]
+}

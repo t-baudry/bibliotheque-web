@@ -1,7 +1,7 @@
 # Partizan
 
 - Site : [https://partizan.com/](https://partizan.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/099-partizan.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : production de films publicitaires
+- Style : vidéo plein cadre, swiss/grille, photographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Société de production dont l'accueil est une mosaïque de vidéos en lecture continue, chaque case étant un film signé par un réalisateur. Les pages internes ont été bloquées par un pare-feu lors de la capture.
+
+**Ambiance :** Mosaïque d'extraits colorés aux coins arrondis, fin liseré dont la couleur change, logo en grotesque minuscule centrée, noms de réalisateurs en serif.
+
+**Hero :** Grille irrégulière de huit à dix vidéos qui remplit tout l'écran sous une barre de navigation blanche très fine.
+
+## Ce qui vaut la peine d'être repris
+- Mosaïque de vidéos de tailles variées qui montre tout le catalogue d'un coup d'œil
+- Nom du réalisateur et du film en surimpression au survol, en serif fine
+- Cadre de couleur autour de la grille qui change selon la vidéo active
+- Version mobile en cartes empilées avec légende réalisateur, marque, titre
+
+## Comment c'est fait
+- Vidéos courtes en boucle dans une grille CSS
+- GSAP, ScrollTrigger et Lenis
+- Three.js présent pour les effets
+
+## À réutiliser pour
+- Société de production ou collectif de réalisateurs
+- Galerie de projets vidéo pour une agence
+- Page portfolio où les visuels doivent parler seuls
+
+## Limites
+- Pages internes bloquées par un pare-feu à la capture, non analysées
+- Dix vidéos simultanées : poids élevé, surtout sur mobile
+- Aucune phrase de positionnement sur l'accueil
+
+## Blocs remarquables
+- **galerie/projets** — Mosaïque irrégulière de vidéos en boucle qui occupe tout l'écran, sans texte. ([capture](captures/desktop-00-arrivee.jpg))
+- **curseur/micro-interaction** — Au survol, nom du réalisateur et du projet en serif fine directement sur la vidéo. ([capture](captures/desktop-01.jpg))
+- **curseur/micro-interaction** — Liseré coloré autour de la grille qui reprend la couleur dominante du film survolé. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Mosaïque traduite en cartes empilées sur mobile, chacune légendée réalisateur, marque et titre. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Lil-GUI/Tweakpane (debug), ScrollTrigger, Taxi.js, Three.js, Virtual scroll, WebGL, WordPress, jQuery

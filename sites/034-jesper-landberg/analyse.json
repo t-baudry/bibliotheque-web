@@ -1,0 +1,56 @@
+{
+ "type": "portfolio",
+ "secteur": "développeur créatif",
+ "style": [
+  "3D/WebGL",
+  "dark tech",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Portfolio d'un développeur créatif réduit à un seul geste : les projets sont des écrans courbés alignés sur un ruban 3D au-dessus d'une grille noire, qu'on fait défiler latéralement.",
+ "ambiance": "Noir total, sol en grille fine qui file vers l'horizon, une sans-serif minuscule pour toute l'interface, rythme continu sans section.",
+ "hero": "Ruban de vignettes de projets courbé en perspective, flottant au-dessus d'une grille, avec seulement le nom en haut à gauche et deux filtres en bas.",
+ "points_forts": [
+  "Galerie entière en un ruban 3D courbé : la navigation est le contenu",
+  "Interface réduite à quatre micro-liens",
+  "Détail projet en carte blanche superposée, sans changer de page",
+  "Version mobile repensée en pile verticale de cartes"
+ ],
+ "techniques": [
+  "Three.js dans un seul canvas, avec Nuxt / Vue",
+  "Images de projets plaquées comme textures sur un plan courbé",
+  "GSAP pour l'inertie du défilement latéral"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de créatif ou de studio",
+  "page « réalisations » d'une agence qui veut un effet signature",
+  "lancement produit avec carrousel de visuels"
+ ],
+ "limites": [
+  "Aucun texte indexable ni discours : rien pour convaincre un prospect",
+  "Pages internes noires pendant le chargement"
+ ],
+ "blocs": [
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Projets en écrans courbés sur un ruban 3D au-dessus d'une grille en perspective."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-07.jpg",
+   "idee": "Le scroll fait glisser le ruban et tourne les écrans selon leur position."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page1-01.jpg",
+   "idee": "Fiche projet en carte blanche superposée : texte court à gauche, visuels à droite, bouton fermer."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page2-01.jpg",
+   "idee": "Écran noir avec trois tirets en guise de chargement, minimal mais vide."
+  }
+ ]
+}

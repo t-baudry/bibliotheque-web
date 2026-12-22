@@ -1,0 +1,73 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence digitale",
+ "style": [
+  "typographique",
+  "ludique/expérimental",
+  "swiss/grille"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Agence canadienne qui empile les jeux typographiques et les rendus 3D, avec un aimant à prospects (deck de présentation) proposé dès la barre de navigation.",
+ "ambiance": "Blanc et noir francs, vert fluo en pointe, grotesque très grasse croisée avec une serif italique en contour, rendus 3D colorés pour les projets.",
+ "hero": "Nom de l'agence en blanc géant sur des rendus 3D qui s'enchaînent, avec un encart pour recevoir le deck en bas à droite.",
+ "points_forts": [
+  "Deck de présentation proposé en continu dans la barre de navigation",
+  "Mot italique en contour superposé à un mot gras pour les titres",
+  "Liste de services où la ligne survolée devient une barre noire",
+  "Matrice de points interactive au survol",
+  "Appel au contact géant avec ondes de part et d'autre"
+ ],
+ "techniques": [
+  "Payload CMS",
+  "GSAP ScrollTrigger, SplitText et DrawSVG",
+  "Lenis et Lottie",
+  "Howler pour le son"
+ ],
+ "a_reprendre_pour": [
+  "Agence ou studio qui veut capter des leads avec un document",
+  "Page services à hiérarchie forte",
+  "Portfolio dense de projets"
+ ],
+ "limites": [
+  "Pages internes bloquées par une vérification anti-robot à la capture",
+  "Accumulation d'effets qui ralentit la lecture"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom d'agence en très grand sur rendu 3D et encart d'offre de deck en coin."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-02.jpg",
+   "idee": "Accroche courte puis appel au contact géant entre parenthèses courbes."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Titre qui superpose un mot serif italique en contour et un mot grotesque très gras, services en quatre colonnes dessous."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-04.jpg",
+   "idee": "Matrice de points qui réagit au survol avec une étiquette au pointeur."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-05.jpg",
+   "idee": "Services numérotés en liste centrée, ligne active en barre noire avec mots clés."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-08.jpg",
+   "idee": "Projets en vignettes de tailles différentes posées en quinconce."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-11.jpg",
+   "idee": "Appel à écrire géant encadré d'ondes, curseur qui devient bouton."
+  }
+ ]
+}

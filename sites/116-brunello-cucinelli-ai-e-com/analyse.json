@@ -1,0 +1,45 @@
+{
+ "type": "luxe/mode",
+ "secteur": "e-commerce de luxe, IA",
+ "style": [
+  "minimaliste",
+  "monochrome"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Page de boutique en ligne de Brunello Cucinelli consacrée à l'IA. Le serveur a refusé l'accès (erreur 403) : toutes les captures montrent la page d'erreur.",
+ "ambiance": "Page d'erreur brute : fond blanc, Times New Roman noire.",
+ "hero": "Titre d'erreur Access Denied en haut à gauche, référence technique dessous.",
+ "points_forts": [
+  "Aucun : site non capturé"
+ ],
+ "techniques": [
+  "Réponse HTTP 403 du réseau de diffusion",
+  "Aucune librairie détectée"
+ ],
+ "a_reprendre_pour": [
+  "À recapturer avant tout usage",
+  "À recapturer depuis un autre réseau ou navigateur"
+ ],
+ "limites": [
+  "Accès refusé au robot de capture : ni design ni contenu visibles",
+  "Analyse impossible en l'état"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Page d'erreur 403 du serveur, rien à reprendre."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Même page d'erreur au défilement : le site bloque les navigateurs automatisés."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Même refus d'accès sur mobile."
+  }
+ ]
+}

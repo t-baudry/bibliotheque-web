@@ -1,7 +1,7 @@
 # Serotoninn
 
 - Site : [https://serotoninn.com/](https://serotoninn.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/090-serotoninn.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : e-commerce — secteur : mode féminine
+- Style : éditorial, photographique, typographique, brutaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Boutique en ligne d'une marque de mode au ton « glam et grunge » : photos de mannequins détourées, titres condensés en capitales avec mentions entre crochets, rubriques numérotées comme un magazine et vidéo de campagne dans un masque en forme de lèvres.
+
+**Ambiance :** Blanc rosé, noir et rouge vif, Thunder ultra-condensée en capitales, Fraktion Mono pour les petites mentions, accents graffiti et papier déchiré, rythme magazine par rubriques numérotées.
+
+**Hero :** Mannequin détourée coupée en deux (couleur / noir et blanc) au centre, nom de marque en haut à gauche, slogan à droite et annonce de nouvelle collection en rouge et noir en bas.
+
+## Ce qui vaut la peine d'être repris
+- Rubriques numérotées (02, 03, 04…) qui structurent la page comme un sommaire de magazine
+- Catégories en bandeau de photos avec noms verticaux et compteur d'articles
+- Vidéo de campagne cadrée dans une forme de lèvres
+- Titres condensés complétés d'une mention entre parenthèses
+- Pied de page en papier déchiré sur photo, avec inscription newsletter
+
+## Comment c'est fait
+- WordPress (WooCommerce probable) avec Barba.js pour les transitions
+- GSAP ScrollTrigger, SplitText et Lenis
+- Swiper pour les produits, Lottie pour les icônes, très nombreuses vidéos
+
+## À réutiliser pour
+- marque de mode ou de cosmétique au ton affirmé
+- e-commerce qui veut une page d'accueil éditoriale
+- lancement de collection
+
+## Limites
+- Pages internes en erreur 403 lors de la capture : seule l'accueil a pu être analysée
+- Serveur lent (TTFB supérieur à 2 s) et page très chargée en images et vidéos
+- Bannière cookies imposante présente sur chaque écran
+
+## Blocs remarquables
+- **hero** — Mannequin détourée scindée couleur / noir et blanc par une déchirure, annonce de collection en bas. ([capture](captures/desktop-00-arrivee.jpg))
+- **fiche produit** — Nouveautés en bande de photos produit avec étiquettes « best seller » et tailles au survol. ([capture](captures/desktop-02.jpg))
+- **liste/index** — Catégories en colonnes photo avec le nom écrit à la verticale et le nombre d'articles. ([capture](captures/desktop-05.jpg))
+- **texte animé** — Mot taggé en rouge façon graffiti derrière une mannequin détourée, manifeste en petit corps. ([capture](captures/desktop-07.jpg))
+- **galerie/projets** — Vidéo de campagne affichée dans un masque en forme de lèvres qui s'agrandit au scroll. ([capture](captures/desktop-08.jpg))
+- **footer** — Bord de papier déchiré sur la vidéo, logo géant et inscription newsletter en pied de page. ([capture](captures/desktop-10.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, WordPress, jQuery

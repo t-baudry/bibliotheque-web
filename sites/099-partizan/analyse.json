@@ -1,0 +1,57 @@
+{
+ "type": "studio/agence",
+ "secteur": "production de films publicitaires",
+ "style": [
+  "vidéo plein cadre",
+  "swiss/grille",
+  "photographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Société de production dont l'accueil est une mosaïque de vidéos en lecture continue, chaque case étant un film signé par un réalisateur. Les pages internes ont été bloquées par un pare-feu lors de la capture.",
+ "ambiance": "Mosaïque d'extraits colorés aux coins arrondis, fin liseré dont la couleur change, logo en grotesque minuscule centrée, noms de réalisateurs en serif.",
+ "hero": "Grille irrégulière de huit à dix vidéos qui remplit tout l'écran sous une barre de navigation blanche très fine.",
+ "points_forts": [
+  "Mosaïque de vidéos de tailles variées qui montre tout le catalogue d'un coup d'œil",
+  "Nom du réalisateur et du film en surimpression au survol, en serif fine",
+  "Cadre de couleur autour de la grille qui change selon la vidéo active",
+  "Version mobile en cartes empilées avec légende réalisateur, marque, titre"
+ ],
+ "techniques": [
+  "Vidéos courtes en boucle dans une grille CSS",
+  "GSAP, ScrollTrigger et Lenis",
+  "Three.js présent pour les effets"
+ ],
+ "a_reprendre_pour": [
+  "Société de production ou collectif de réalisateurs",
+  "Galerie de projets vidéo pour une agence",
+  "Page portfolio où les visuels doivent parler seuls"
+ ],
+ "limites": [
+  "Pages internes bloquées par un pare-feu à la capture, non analysées",
+  "Dix vidéos simultanées : poids élevé, surtout sur mobile",
+  "Aucune phrase de positionnement sur l'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Mosaïque irrégulière de vidéos en boucle qui occupe tout l'écran, sans texte."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-01.jpg",
+   "idee": "Au survol, nom du réalisateur et du projet en serif fine directement sur la vidéo."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-06.jpg",
+   "idee": "Liseré coloré autour de la grille qui reprend la couleur dominante du film survolé."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "mobile-01.jpg",
+   "idee": "Mosaïque traduite en cartes empilées sur mobile, chacune légendée réalisateur, marque et titre."
+  }
+ ]
+}

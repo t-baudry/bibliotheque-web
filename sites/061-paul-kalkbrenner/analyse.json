@@ -1,0 +1,67 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "musicien électro",
+ "style": [
+  "typographique",
+  "swiss/grille",
+  "coloré/pop"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site officiel d'un artiste électro en grille suisse, avec des aplats vert et orange qui rythment discographie, dates et newsletter.",
+ "ambiance": "Diatype Plus noir sur blanc, photos noir et blanc, aplats vert pomme et orange vif, petits carrés noirs comme repères de section.",
+ "hero": "Nom de l'artiste en très grand avec une petite photo glissée entre prénom et nom, lecteur « en écoute » en bas à gauche, son coupé à droite.",
+ "points_forts": [
+  "Photo incrustée entre deux mots du titre",
+  "Révélation des images en pixels carrés",
+  "Dates de tournée en tableau sur aplat vert",
+  "Newsletter sur aplat orange avec bandeau de vignettes"
+ ],
+ "techniques": [
+  "GSAP avec ScrollTrigger, Flip et SplitText",
+  "Barba.js pour les transitions, Lenis pour le scroll",
+  "Lottie pour les icônes animées",
+  "jQuery"
+ ],
+ "a_reprendre_pour": [
+  "site d'artiste ou de label",
+  "événement avec agenda de dates",
+  "marque culturelle à forte identité"
+ ],
+ "limites": [
+  "Beaucoup de sections avant les dates de tournée",
+  "Textes de corps très petits"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom géant avec une photo glissée dans l'espace entre les mots, lecteur discret en bas."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Titre ponctué de gros points noirs sur une grille, suivi d'une rangée de logos de plateformes d'écoute."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-03.jpg",
+   "idee": "Photo qui se révèle par carrés de pixels au scroll."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-05.jpg",
+   "idee": "Dates de tournée en tableau date, lieu, ville sur aplat vert avec bouton pleine largeur."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-08.jpg",
+   "idee": "Archives vidéo avec compteur géant 01/08 et vignettes en pellicule dessous."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "desktop-10.jpg",
+   "idee": "Newsletter sur aplat orange avec champs en cases et frise de photos."
+  }
+ ]
+}

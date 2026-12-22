@@ -1,7 +1,7 @@
 # Nick Ho
 
 - Site : [https://nickho-motorsports.nl/](https://nickho-motorsports.nl/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/022-nick-ho.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : pilote automobile
+- Style : typographique, photographique, coloré/pop, swiss/grille
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site personnel d'un jeune pilote de course qui sert de dossier sponsors : grand numéro de course, manifeste en capitales, casque entouré des logos partenaires et carrière racontée en étapes.
+
+**Ambiance :** Noir et blanc photographique relevé par un jaune vif, Anton condensée en capitales pour les titres et Helvetica en petit corps, grille verticale visible en filigrane.
+
+**Hero :** Portrait noir et blanc du pilote casqué, numéro géant en blanc au centre, statistiques empilées à gauche et prochaine course en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Chiffres clés posés directement sur la photo du hero (podiums, circuits, numéro)
+- Manifeste en capitales condensées avec mots surlignés en jaune
+- Casque au centre entouré d'un nuage de logos sponsors, avec bouton pour devenir partenaire
+- Carrière en chapitres numérotés (1/5, 2/5…) avec photos empilées
+- Titre de section géant en filigrane derrière la grille d'articles
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger et SplitText
+- Lenis pour le défilement, Swiper pour les articles
+- Three.js pour un élément WebGL et curseur personnalisé
+
+## À réutiliser pour
+- sportif, artiste ou personnalité qui cherche des sponsors
+- dossier partenaires d'une équipe ou d'un club
+- page de marque personnelle avec preuves chiffrées
+
+## Limites
+- Un seul appel à l'action partenaire, noyé au milieu des logos
+- Les longs textes en petit corps sur fond noir fatiguent
+
+## Blocs remarquables
+- **hero** — Photo noir et blanc avec un numéro géant et trois chiffres clés empilés sur le côté. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Manifeste en capitales condensées dont quelques mots passent en jaune au scroll. ([capture](captures/desktop-03.jpg))
+- **preuve sociale/logos** — Objet emblématique au centre, logos sponsors en nuage autour, bouton jaune pour devenir partenaire. ([capture](captures/desktop-05.jpg))
+- **process/étapes** — Parcours en chapitres numérotés, titre condensé à gauche, photos empilées au centre, texte à droite. ([capture](captures/desktop-08.jpg))
+- **blog/actualités** — Articles de presse en carrousel horizontal sous un titre géant en filigrane. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL, Webflow, jQuery

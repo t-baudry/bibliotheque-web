@@ -1,7 +1,7 @@
 # Sobha Privy Collection
 
 - Site : [https://sobha-privy-collection.com/](https://sobha-privy-collection.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/040-sobha-privy-collection.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : immobilier de luxe Dubaï
+- Style : luxe/raffiné, éditorial, photographique, monochrome
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Vitrine d'une collection de villas et penthouses à Dubaï, organisée en chapitres comme un livre d'art : ruban noir 3D en ouverture, photos d'intérieurs en mosaïque blanche et carte 3D de localisation.
+
+**Ambiance :** Noir laqué et blanc galerie, serif fine en capitales mêlée à une cursive anglaise, photos d'intérieurs crème et or, rythme lent par chapitres.
+
+**Hero :** Ruban noir brillant en mouvement sur fond noir, titre centré mêlant cursive et capitales serif, vignette « carte 3D » cliquable en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Menu présenté en chapitres numérotés comme une table des matières
+- Titres en capitales serif croisés avec une cursive pour signer le luxe
+- Mosaïque de photos d'intérieurs à tailles variées sur blanc
+- Raccourci permanent vers une carte 3D des adresses
+
+## Comment c'est fait
+- Locomotive Scroll et SplitText pour les apparitions de texte
+- Barba.js pour les transitions entre chapitres
+- Vidéos en boucle (ruban noir, ambiances) et carte 3D en Three.js
+
+## À réutiliser pour
+- promoteur ou agence immobilière haut de gamme
+- hôtel ou résidence de prestige
+- marque de luxe qui veut une narration en chapitres
+
+## Limites
+- Aucun appel à l'action ni formulaire visible sur l'accueil
+- Peu d'informations concrètes (prix, surfaces, disponibilités)
+
+## Blocs remarquables
+- **hero** — Ruban noir 3D en vidéo, titre en cursive et capitales serif, accès carte 3D en vignette. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Trois photos d'intérieur de tailles différentes, la centrale verticale et dominante. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Grand texte en capitales serif sur fond blanc, signé d'une ligne en cursive qui chevauche une photo. ([capture](captures/desktop-04.jpg))
+- **transition de page** — Retour au ruban noir entre deux chapitres, avec une photo qui remonte par-dessus. ([capture](captures/desktop-07.jpg))
+- **carte/géographie** — Carte aérienne en niveaux de gris de Dubaï avec un seul mot en grand au centre. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Barba.js, Keen slider, Locomotive Scroll, ScrollTrigger, SplitText/SplitType, Three.js, jQuery

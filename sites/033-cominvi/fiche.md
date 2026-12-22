@@ -1,7 +1,7 @@
 # CoMinVi
 
 - Site : [https://www.cominvi.com.mx/](https://www.cominvi.com.mx/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/033-cominvi.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : mines souterraines
+- Style : photographique, corporate premium, swiss/grille
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Entrepreneur minier mexicain qui sort du site corporate standard : photos sombres de galeries, chiffres sobres et un sélecteur de minerais en 3D.
+
+**Ambiance :** Nuit des galeries contre blanc et vert de gris, un orange sécurité en accent, grotesque nette et mono pour les étiquettes.
+
+**Hero :** Photo sombre d'un engin dans une galerie, titre blanc en bas à gauche, deux vignettes cliquables en bas à droite vers les rubriques suivantes.
+
+## Ce qui vaut la peine d'être repris
+- Vignettes de navigation dans le héros qui annoncent les pages sœurs
+- Grille de six chiffres clés avec icônes et légende mono
+- Carte de service qui passe en orange au survol
+- Minerais présentés par une roche qui tourne dans un cercle gradué
+
+## Comment c'est fait
+- Webflow
+- GSAP ScrollTrigger et SplitText
+- Transitions Barba.js
+- Lenis, Swiper et Lottie
+
+## À réutiliser pour
+- Industriel ou BTP qui veut un site sérieux mais moins austère
+- Entreprise de services techniques avec chiffres d'activité
+- Recrutement dans un secteur dur
+
+## Limites
+- Peu d'appels au contact ou au devis
+- Photos très sombres qui écrasent les textes sur mobile
+
+## Blocs remarquables
+- **hero** — Deux vignettes-liens en bas du héros pour enchaîner vers services et technologie. ([capture](captures/desktop-00-arrivee.jpg))
+- **chiffres clés** — Six chiffres en grille à côté d'une photo, chacun avec pictogramme et légende en mono. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Cartes de services où la carte survolée bascule en aplat orange avec sa description. ([capture](captures/desktop-05.jpg))
+- **galerie/projets** — Liste de minerais dont l'élément actif s'allume, avec la roche correspondante en rotation dans un cercle gradué. ([capture](captures/desktop-06.jpg))
+- **transition de page** — Pages internes en plein cadre photo, avec les autres rubriques en vignettes dans le coin. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery

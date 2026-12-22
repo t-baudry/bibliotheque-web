@@ -1,0 +1,63 @@
+{
+ "type": "portfolio",
+ "secteur": "pilote automobile",
+ "style": [
+  "typographique",
+  "photographique",
+  "coloré/pop",
+  "swiss/grille"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site personnel d'un jeune pilote de course qui sert de dossier sponsors : grand numéro de course, manifeste en capitales, casque entouré des logos partenaires et carrière racontée en étapes.",
+ "ambiance": "Noir et blanc photographique relevé par un jaune vif, Anton condensée en capitales pour les titres et Helvetica en petit corps, grille verticale visible en filigrane.",
+ "hero": "Portrait noir et blanc du pilote casqué, numéro géant en blanc au centre, statistiques empilées à gauche et prochaine course en bas à droite.",
+ "points_forts": [
+  "Chiffres clés posés directement sur la photo du hero (podiums, circuits, numéro)",
+  "Manifeste en capitales condensées avec mots surlignés en jaune",
+  "Casque au centre entouré d'un nuage de logos sponsors, avec bouton pour devenir partenaire",
+  "Carrière en chapitres numérotés (1/5, 2/5…) avec photos empilées",
+  "Titre de section géant en filigrane derrière la grille d'articles"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger et SplitText",
+  "Lenis pour le défilement, Swiper pour les articles",
+  "Three.js pour un élément WebGL et curseur personnalisé"
+ ],
+ "a_reprendre_pour": [
+  "sportif, artiste ou personnalité qui cherche des sponsors",
+  "dossier partenaires d'une équipe ou d'un club",
+  "page de marque personnelle avec preuves chiffrées"
+ ],
+ "limites": [
+  "Un seul appel à l'action partenaire, noyé au milieu des logos",
+  "Les longs textes en petit corps sur fond noir fatiguent"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Photo noir et blanc avec un numéro géant et trois chiffres clés empilés sur le côté."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Manifeste en capitales condensées dont quelques mots passent en jaune au scroll."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-05.jpg",
+   "idee": "Objet emblématique au centre, logos sponsors en nuage autour, bouton jaune pour devenir partenaire."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-08.jpg",
+   "idee": "Parcours en chapitres numérotés, titre condensé à gauche, photos empilées au centre, texte à droite."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-11.jpg",
+   "idee": "Articles de presse en carrousel horizontal sous un titre géant en filigrane."
+  }
+ ]
+}

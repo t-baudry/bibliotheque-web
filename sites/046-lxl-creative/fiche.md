@@ -1,7 +1,7 @@
 # LxL Creative
 
 - Site : [https://www.lxlcreative.co.uk/](https://www.lxlcreative.co.uk/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/046-lxl-creative.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : marketing de films et séries
+- Style : coloré/pop, typographique, photographique, éditorial
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Agence londonienne qui produit les campagnes de films et séries : fond brun chaud, gros titres en capitales larges mêlés à une écriture manuscrite orange, et un fil orange qui serpente entre les sections.
+
+**Ambiance :** Brun chocolat, crème, orange vif et bleu pour la marque sœur ; grotesque très large en capitales, script manuscrit et Manrope ; rythme soutenu, image à chaque écran.
+
+**Hero :** Photo de casting à gauche, logo géant mi-script mi-grotesque en bas sur toute la largeur, accroche en trois lignes dont une manuscrite.
+
+## Ce qui vaut la peine d'être repris
+- Mélange capitales larges et mot manuscrit en couleur, repris à chaque titre
+- Ligne orange dessinée au scroll qui relie les sections
+- Services en section épinglée : le titre reste, les cartes visuelles défilent
+- Liste de projets filtrable par type de livrable
+- Marque sœur déclinée avec la même grammaire en bleu
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger, SplitText et Flip
+- DrawSVG pour la ligne qui se trace au scroll
+- Barba.js et Lenis pour transitions et défilement
+
+## À réutiliser pour
+- agence créative ou de production
+- marque qui veut une signature typographique forte
+- page services avec visuels qui défilent
+
+## Limites
+- Boutons orange petits face aux images très présentes
+- Paragraphe manifeste très long en capitales, dur à lire
+
+## Blocs remarquables
+- **hero** — Logo géant mi-manuscrit mi-grotesque posé en pied de hero sur une photo de casting. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Manifeste en capitales larges avec un mot manuscrit coloré au milieu, sur photo assombrie. ([capture](captures/desktop-04.jpg))
+- **section épinglée** — Titre de services fixe à gauche, cartes de livrables illustrées qui défilent à droite, reliées par une ligne orange. ([capture](captures/desktop-06.jpg))
+- **équipe/à propos** — La ligne orange encercle une photo d'équipe avant de déboucher sur un bandeau de casting. ([capture](captures/desktop-11.jpg))
+- **liste/index** — Page travaux avec filtres par livrable à gauche et grands visuels d'affiche à droite. ([capture](captures/page1-01.jpg))
+- **CTA final** — Fond bordeaux plein, accroche en trois temps dont une manuscrite, carte de service en dessous. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, DrawSVG/MorphSVG, Flip (GSAP), GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Virtual scroll, Webflow, jQuery

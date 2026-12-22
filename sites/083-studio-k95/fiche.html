@@ -24,7 +24,36 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Studio K95</h1>
 <li>Site : [<a href="https://k95.it/](https://k95.it/" target="_blank" rel="noopener">https://k95.it/](https://k95.it/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-03 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok</li>
+<li>Type : studio/agence — secteur : branding</li>
+<li>Style : 3D/WebGL, coloré/pop, ludique/expérimental</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Studio de marque italien dont la home est une seule scène 3D : une sculpture en voxels chromés entourée de projets en orbite.</p>
+<p><b>Ambiance :</b> Bleu électrique uni sur grille fine, chrome argenté, visuels de projets très colorés, interface blanche minuscule.</p>
+<p><b>Hero :</b> Sculpture de fleur en cubes chromés au centre, une vingtaine de cartes de projets qui flottent en profondeur sur fond bleu vif.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Projets disposés en anneau 3D autour d&#x27;un objet central</li>
+<li>Bascule entre deux dispositions (anneaux ou spirale)</li>
+<li>Compteur de projets sélectionnés en pied d&#x27;écran</li>
+<li>Page travaux avec bascule grille ou liste</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt et Vue</li>
+<li>Three.js pour la scène et les cartes</li>
+<li>GSAP ScrollTrigger</li>
+<li>Scroll lissé Lenis</li>
+<h2>À réutiliser pour</h2>
+<li>Studio de création qui veut une home-vitrine</li>
+<li>Page galerie d&#x27;un artiste ou d&#x27;un festival</li>
+<h2>Limites</h2>
+<li>Aucun texte de présentation ni offre lisible</li>
+<li>Bandeau cookies qui couvre un coin de la scène</li>
+<li>Inutilisable pour une landing de conversion</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Objet 3D signature au centre et projets en cartes flottantes autour. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Cartes de projets en orbite qui tournent au scroll autour de l&#x27;objet. ([capture](captures/desktop-01.jpg))</li>
+<li><b>navigation/menu</b> — Interrupteur anneaux/spirale qui réorganise la scène, carte survolée agrandie avec date. ([capture](captures/desktop-03.jpg))</li>
+<li><b>galerie/projets</b> — Vue grille des travaux avec bascule grille/liste et filtre. ([capture](captures/page1-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/083-studio-k95.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>CMS Strapi, GSAP, Lenis, Nuxt, ScrollTrigger, Three.js, Virtual scroll, Vue, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 23 (voir <code>shaders.glsl</code>)</p>

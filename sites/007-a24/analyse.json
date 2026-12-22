@@ -1,0 +1,68 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "studio de cinéma",
+ "style": [
+  "3D/WebGL",
+  "éditorial",
+  "minimaliste",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 2,
+ "resume": "Catalogue de films du distributeur A24 présenté comme une pile de disques qui défilent et tournent en 3D. Chaque disque porte l'affiche du film, avec fiche technique et citations de presse autour.",
+ "ambiance": "Fond gris très clair, serif fine en capitales pour les titres, grotesque minuscule pour les crédits, toute la couleur vient des visuels des disques.",
+ "hero": "Un compteur en grand chiffre serif et un seul disque incliné au centre, nav minuscule en haut, presque rien d'autre.",
+ "points_forts": [
+  "Métaphore physique forte : le catalogue devient une collection de disques à feuilleter",
+  "Fiche film en haut à gauche façon générique (réalisateur, année, casting) en tableau fin",
+  "Citations de presse étoilées sous les disques, preuve sociale intégrée sans encart",
+  "Page film qui bascule sur une grande typo serif et deux CTA soulignés (voir en ligne, acheter le Blu-ray)"
+ ],
+ "techniques": [
+  "Three.js (r178) pour les disques texturés et leur rotation",
+  "GSAP, ScrollTrigger, SplitText et Lenis pour le défilement piloté",
+  "Barba.js pour les transitions entre catalogue et fiche",
+  "Contenu servi par Contentful"
+ ],
+ "a_reprendre_pour": [
+  "Catalogue de produits culturels (label, éditeur, festival)",
+  "Marque qui veut une métaphore objet forte pour sa collection",
+  "Page d'archives ou de rétrospective"
+ ],
+ "limites": [
+  "Navigation par défilement d'objets 3D peu efficace pour trouver un titre précis",
+  "Très peu de texte et aucun CTA visible sur la page d'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Compteur chiffré serif et un disque seul au centre : un chargement qui présente déjà l'objet du site."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-02.jpg",
+   "idee": "Collection affichée comme des disques qui se chevauchent et tournent au scroll, chaque visuel devient un objet à manipuler."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-03.jpg",
+   "idee": "Deux citations de presse avec étoiles et source, posées sous l'objet en serif capitale, en guise de preuve."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-04.jpg",
+   "idee": "Bloc de crédits en haut à gauche, lignes fines et libellés minuscules, qui change avec l'objet au centre."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page1-01.jpg",
+   "idee": "Le disque reste à l'écran pendant le changement de page et sert de liant entre deux vues."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page2-01.jpg",
+   "idee": "Fiche film en grand titre serif centré, tableau de métadonnées en filets et deux CTA soulignés côte à côte."
+  }
+ ]
+}

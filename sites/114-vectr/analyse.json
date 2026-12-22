@@ -1,0 +1,66 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "intérim technique industriel",
+ "style": [
+  "3D/WebGL",
+  "minimaliste",
+  "corporate premium"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Site d'une société d'intérim pour sites industriels critiques (nucléaire, gaz, data centers) : fond bleu glacier, maquettes isométriques 3D en blanc et un processus en quatre étapes déroulé au scroll, avec deux boutons d'action permanents.",
+ "ambiance": "Bleu glacier très pâle, blanc et bleu nuit, Roboto seule du titre serré au corps de texte, rythme calme et clinique.",
+ "hero": "Titre centré sur deux lignes en grotesque serrée, sous-titre de trois lignes et invitation à scroller ; navigation avec deux pilules « postuler » et « demander des équipes ».",
+ "points_forts": [
+  "Double appel à l'action permanent qui sépare les deux publics (candidats, clients)",
+  "Processus en quatre étapes numérotées : l'étape active s'ouvre, les autres restent en titre",
+  "Maquettes 3D isométriques blanches (immeubles, tours de refroidissement) qui illustrent chaque étape",
+  "Pages internes très lisibles : grand titre, paragraphe à droite, photo large"
+ ],
+ "techniques": [
+  "Astro avec Taxi.js pour les transitions",
+  "Three.js pour la scène isométrique, pilotée par GSAP ScrollTrigger",
+  "Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "société de services B2B (intérim, recrutement, maintenance)",
+  "landing avec deux publics distincts",
+  "section « comment ça marche » en étapes"
+ ],
+ "limites": [
+  "Loader animé très long avant le titre : la majorité des captures desktop ne montrent que l'écran de chargement",
+  "La scène 3D ne s'est pas affichée en desktop lors de la capture, seulement en mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo en pointillés sur des ellipses fines, puis le titre qui émerge en perspective."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-11.jpg",
+   "idee": "Titre centré, sous-titre court, et deux boutons en pilule dans la barre de navigation."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-13.jpg",
+   "idee": "Étapes numérotées en accordéon : seule l'étape active montre son texte, avec un filet de progression."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "mobile-02.jpg",
+   "idee": "Maquette isométrique 3D blanche qui change d'objet selon l'étape du processus."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "page1-01.jpg",
+   "idee": "Page secteurs : grand titre à gauche, paragraphe à droite, photo panoramique en dessous."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "page3-01.jpg",
+   "idee": "Titre court sur les candidats, une phrase et un bouton noir pour postuler."
+  }
+ ]
+}

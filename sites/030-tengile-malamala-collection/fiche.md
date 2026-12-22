@@ -1,7 +1,7 @@
 # Tengile Malamala Collection
 
 - Site : [https://tengilemalamala.com/](https://tengilemalamala.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/030-tengile-malamala-collection.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : hôtellerie/voyage — secteur : safari de luxe
+- Style : photographique, luxe/raffiné, organique/doux
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Collection de lodges de safari en Afrique du Sud : grandes photos de faune, titres serif en capitales décalées et un parcours de réservation clair. La page d'accueil capturée est courte, l'intérêt est dans le ton et la page de réservation.
+
+**Ambiance :** Photos naturelles en plein cadre, vert olive et beige sable, serif fine (PP Fragment) en capitales pour les titres, Inter pour le texte.
+
+**Hero :** Éléphants en plein cadre, titre serif en deux lignes décalées vers la droite, court texte et bouton blanc avec flèche en bas.
+
+## Ce qui vaut la peine d'être repris
+- Titres en deux lignes décalées qui donnent un rythme sans effet
+- Palette tirée de la brousse, vert olive pour le pied de page
+- Page de réservation avec choix des lodges en vignettes et panneau de demande
+- Pied de page en accordéons sur mobile
+
+## Comment c'est fait
+- Next.js avec Sanity
+- GSAP, ScrollTrigger, SplitText pour les titres
+- Lenis et Barba pour le défilement et les transitions
+
+## À réutiliser pour
+- Hôtel, lodge ou maison d'hôtes haut de gamme
+- Agence de voyage sur mesure
+- Domaine ou lieu de séjour qui vend par demande de devis
+
+## Limites
+- Bandeau cookies qui couvre le bouton du hero
+- Accueil capturé très court, peu de preuves (avis, prix)
+
+## Blocs remarquables
+- **hero** — Titre serif en capitales sur deux lignes décalées posé sur la photo, avec un bouton sobre à flèche juste sous le texte. ([capture](captures/desktop-00-arrivee.jpg))
+- **CTA final** — Dernier bloc photo avec phrase d'accompagnement et bouton de planification, enchaîné sur un pied de page vert olive en colonnes. ([capture](captures/desktop-01.jpg))
+- **formulaire/contact** — Réservation en deux temps : on coche un ou plusieurs lodges en vignettes, un panneau à droite garde dates, voyageurs et bouton de demande. ([capture](captures/page1-01.jpg))
+- **hero** — Chaque page interne reprend le même titre serif décalé sur une photo aérienne : système de gabarit simple et cohérent. ([capture](captures/page3-01.jpg))
+- **footer** — Pied de page mobile en accordéons sur fond olive, avec inscription à la newsletter : beaucoup de liens sans longue colonne. ([capture](captures/mobile-04.jpg))
 
 ## Stack détectée
 Barba.js, CMS Sanity, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll

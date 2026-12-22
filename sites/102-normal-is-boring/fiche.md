@@ -1,7 +1,7 @@
 # NORMAL IS BORING
 
 - Site : [https://normalisboring.es/](https://normalisboring.es/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/102-normal-is-boring.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : promoteur de maisons haut de gamme
+- Style : éditorial, typographique, photographique, luxe/raffiné
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un promoteur galicien de maisons contemporaines, mis en page comme un magazine d'architecture : logo coupé en deux aux coins de l'écran, grandes capitales serif décalées, photos d'intérieurs en collages et programmes présentés en cartes.
+
+**Ambiance :** Blanc, noir, beige lin et bleu ciel pâle, serif éditoriale en capitales très fines mêlée à une grotesque et une italique, rythme aéré avec mots désalignés.
+
+**Hero :** Logo scindé : « NORMAL » en haut à gauche, « is BORING » renversé en bas à droite, accroche en capitales désalignées au centre et photo d'intérieur qui glisse depuis la droite.
+
+## Ce qui vaut la peine d'être repris
+- Logo éclaté aux deux coins de l'écran, dont une partie retournée, présent sur tout le site
+- Titres en capitales serif avec mots décalés et espaces volontaires
+- Valeurs de la marque en mots géants qui défilent avec une photo qui les traverse
+- Programmes en cartes photo avec nom, ville, année et statut (disponible, bientôt)
+- Mot vertical répété en bandeau entre deux sections
+
+## Comment c'est fait
+- WordPress avec Swup pour les transitions de page
+- GSAP ScrollTrigger, SplitText et DrawSVG, défilement Lenis
+- Swiper pour le carrousel des programmes
+
+## À réutiliser pour
+- promoteur ou constructeur de maisons
+- architecte d'intérieur ou agence immobilière de standing
+- marque qui veut un ton éditorial sans 3D
+
+## Limites
+- Chaque changement de page passe par un écran de logo, ce qui ralentit la navigation
+- Textes de présentation en très petit corps
+- LCP lent à cause des polices et des grandes images
+
+## Blocs remarquables
+- **hero** — Logo coupé aux coins de l'écran, accroche en capitales décalées au centre, photo qui entre par le bord. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Titre serif fin sur quatre lignes indentées différemment, à côté d'une vignette photo. ([capture](captures/desktop-03.jpg))
+- **équipe/à propos** — Paragraphe de mission en serif blanc sur noir, encadré par une photo et un mot vertical. ([capture](captures/desktop-05.jpg))
+- **section épinglée** — Valeurs en mots géants sur fond bleu pâle, traversées par une vignette photo et un court texte. ([capture](captures/desktop-07.jpg))
+- **galerie/projets** — Programmes en cartes : grande photo, nom en serif sur aplat, ville, année et bouton de statut. ([capture](captures/desktop-09.jpg))
+- **transition de page** — Écran de logo éclaté qui se recompose au centre entre deux pages. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 DrawSVG/MorphSVG, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swiper, Swup, Virtual scroll, WordPress

@@ -1,0 +1,78 @@
+{
+ "type": "e-commerce",
+ "secteur": "abonnement de livres",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Club de lecture par abonnement qui livre des livres reliés chaque mois. Site très coloré mais construit comme une vraie landing : offre, livres du mois, étapes, boîte en 3D, arguments, FAQ et cadeau.",
+ "ambiance": "Aplats jaune, rose fuchsia et bleu ciel en formes ondulées, grotesque ultra-grasse Degular, notes manuscrites en marge, coins très arrondis.",
+ "hero": "Accroche géante en noir sur fond jaune ondulé, livres qui flottent en biais, CTA rose avec flèche et note manuscrite sur la livraison.",
+ "points_forts": [
+  "Parcours de conversion complet : offre, catalogue du mois, étapes, arguments, FAQ, CTA répété",
+  "Étapes en cartes de couleur inclinées et illustrées",
+  "Boîte d'abonnement qui s'ouvre en 3D au scroll",
+  "Arguments sous forme d'étiquettes qui tombent et s'empilent",
+  "Annotations manuscrites qui donnent un ton humain"
+ ],
+ "techniques": [
+  "Webflow avec Barba pour les transitions",
+  "GSAP, ScrollTrigger, SplitText et DrawSVG",
+  "Lenis pour le défilement",
+  "Séquence d'images pour l'ouverture de la boîte"
+ ],
+ "a_reprendre_pour": [
+  "box ou abonnement mensuel",
+  "e-commerce grand public au ton léger",
+  "landing de conversion pour un produit physique"
+ ],
+ "limites": [
+  "Palette très saturée difficile à transposer à une marque sérieuse",
+  "Animations nombreuses qui allongent le chargement mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Accroche ultra-grasse, livres flottants et CTA rose, avec une note manuscrite pour la zone de livraison."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-03.jpg",
+   "idee": "Livres du mois en cartes avec étiquettes de genre colorées et résumé d'une ligne."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-04.jpg",
+   "idee": "Quatre étapes en cartes inclinées de couleurs différentes, chacune illustrée."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Boîte d'abonnement qui s'ouvre en 3D pendant le scroll avant d'afficher les liens d'app."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-08.jpg",
+   "idee": "Liste des genres en très gros, polices variées, couvertures qui gravitent autour."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-10.jpg",
+   "idee": "Arguments en étiquettes arrondies qui tombent et s'empilent comme des stickers."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "desktop-11.jpg",
+   "idee": "Trois questions en accordéon avec formulation familière et bouton vers toutes les réponses."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "page2-01.jpg",
+   "idee": "Page cadeau avec confettis, accroche drôle et logos presse en preuve sociale."
+  }
+ ]
+}

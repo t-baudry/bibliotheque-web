@@ -1,0 +1,69 @@
+{
+ "type": "e-commerce",
+ "secteur": "mode féminine",
+ "style": [
+  "éditorial",
+  "photographique",
+  "typographique",
+  "brutaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Boutique en ligne d'une marque de mode au ton « glam et grunge » : photos de mannequins détourées, titres condensés en capitales avec mentions entre crochets, rubriques numérotées comme un magazine et vidéo de campagne dans un masque en forme de lèvres.",
+ "ambiance": "Blanc rosé, noir et rouge vif, Thunder ultra-condensée en capitales, Fraktion Mono pour les petites mentions, accents graffiti et papier déchiré, rythme magazine par rubriques numérotées.",
+ "hero": "Mannequin détourée coupée en deux (couleur / noir et blanc) au centre, nom de marque en haut à gauche, slogan à droite et annonce de nouvelle collection en rouge et noir en bas.",
+ "points_forts": [
+  "Rubriques numérotées (02, 03, 04…) qui structurent la page comme un sommaire de magazine",
+  "Catégories en bandeau de photos avec noms verticaux et compteur d'articles",
+  "Vidéo de campagne cadrée dans une forme de lèvres",
+  "Titres condensés complétés d'une mention entre parenthèses",
+  "Pied de page en papier déchiré sur photo, avec inscription newsletter"
+ ],
+ "techniques": [
+  "WordPress (WooCommerce probable) avec Barba.js pour les transitions",
+  "GSAP ScrollTrigger, SplitText et Lenis",
+  "Swiper pour les produits, Lottie pour les icônes, très nombreuses vidéos"
+ ],
+ "a_reprendre_pour": [
+  "marque de mode ou de cosmétique au ton affirmé",
+  "e-commerce qui veut une page d'accueil éditoriale",
+  "lancement de collection"
+ ],
+ "limites": [
+  "Pages internes en erreur 403 lors de la capture : seule l'accueil a pu être analysée",
+  "Serveur lent (TTFB supérieur à 2 s) et page très chargée en images et vidéos",
+  "Bannière cookies imposante présente sur chaque écran"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Mannequin détourée scindée couleur / noir et blanc par une déchirure, annonce de collection en bas."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-02.jpg",
+   "idee": "Nouveautés en bande de photos produit avec étiquettes « best seller » et tailles au survol."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-05.jpg",
+   "idee": "Catégories en colonnes photo avec le nom écrit à la verticale et le nombre d'articles."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Mot taggé en rouge façon graffiti derrière une mannequin détourée, manifeste en petit corps."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-08.jpg",
+   "idee": "Vidéo de campagne affichée dans un masque en forme de lèvres qui s'agrandit au scroll."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-10.jpg",
+   "idee": "Bord de papier déchiré sur la vidéo, logo géant et inscription newsletter en pied de page."
+  }
+ ]
+}

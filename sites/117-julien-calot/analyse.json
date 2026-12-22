@@ -1,0 +1,63 @@
+{
+ "type": "portfolio",
+ "secteur": "artiste peintre",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "minimaliste",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Portfolio d'un peintre où chaque série occupe l'écran entier par un détail de toile, et où l'interface se réduit à un nom en capitales condensées et une légende. Les pages internes passent au blanc pour laisser respirer.",
+ "ambiance": "Toiles aux couleurs saturées bord à bord, interface en DIN condensée noire ou blanche très discrète, pages à propos et contact sur fond blanc presque vide.",
+ "hero": "Détail d'un tableau plein écran, nom de l'artiste en capitales condensées en haut à gauche, nom de la série en petit au centre gauche, compteur et filtres en petit.",
+ "points_forts": [
+  "L'œuvre est le hero : un détail recadré plein écran par série",
+  "Série présentée comme un accrochage de toiles sur un mur gris qui défile à l'horizontale",
+  "Navigation par série ou par couleur sur mobile",
+  "Page à propos avec le nom coupé aux deux bords de l'écran",
+  "Contact réduit à une vignette d'œuvre au centre et une phrase répartie de part et d'autre"
+ ],
+ "techniques": [
+  "Swup et Barba.js pour les transitions entre séries",
+  "GSAP avec Flip, ScrollTrigger et SplitText",
+  "PixiJS et Three.js pour les effets sur les images, Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "Artiste, illustrateur, photographe",
+  "Galerie ou marque dont le produit est très visuel",
+  "Page collection où l'image doit suffire"
+ ],
+ "limites": [
+  "Libellés minuscules posés sur des images chargées, peu lisibles",
+  "Peu d'informations pratiques et aucun appel à l'achat"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Détail d'œuvre plein écran avec le nom en condensée en coin et le titre de série en petite capitale."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Série présentée comme des toiles accrochées sur un mur gris qui défilent à l'horizontale."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-06.jpg",
+   "idee": "Passage d'une série à l'autre par glissement d'une toile plein cadre sur la précédente."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Nom coupé en deux et calé aux bords de l'écran, tiret au centre, biographie courte en colonne étroite."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page3-01.jpg",
+   "idee": "Page contact vide avec une petite œuvre au centre et l'invitation écrite en deux mots écartés aux bords."
+  }
+ ]
+}

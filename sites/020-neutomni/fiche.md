@@ -1,7 +1,7 @@
 # Neutomni
 
 - Site : [https://neutomni.com/](https://neutomni.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/020-neutomni.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio web Webflow
+- Style : typographique, coloré/pop, éditorial
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Petit studio de design web polonais. Le site joue une seule couleur rouge, une serif italique mêlée à une grotesque, et transforme le process en graphique animé où un cercle roule sur des barres.
+
+**Ambiance :** Blanc et rouge vif, grotesque droite mêlée de serif italique dans la même phrase, mono pour les métadonnées, rythme posé avec de grands blancs.
+
+**Hero :** Logotype NEUTOMNI en capitales rouges sur toute la largeur, accroche en deux tons droit/italique, mini-vignettes de projets qui glissent, heure locale et statut disponible en pied.
+
+## Ce qui vaut la peine d'être repris
+- Process en quatre colonnes rouges de hauteurs différentes qui montent au scroll
+- Un cercle roule de colonne en colonne, image simple du « chemin cabossé »
+- Accroches qui mélangent droit et italique pour mettre un mot en relief
+- Heure locale et pastille de disponibilité dans le hero
+- Liste des projets avec aperçu qui suit le survol
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger et SplitText
+- DrawSVG pour les tracés de cercles et lignes ondulées
+- Lenis et Swiper
+- Lottie pour les petits pictos
+
+## À réutiliser pour
+- studio ou freelance web
+- agence qui doit expliquer sa méthode en quatre étapes
+- landing de service avec process
+
+## Limites
+- Le rouge saturé sur de grandes surfaces fatigue vite
+- Pas de CTA détecté hors liens de nav : le contact reste discret
+
+## Blocs remarquables
+- **hero** — Logotype rouge pleine largeur et accroche droit/italique, avec heure locale et statut disponible. ([capture](captures/desktop-00-arrivee.jpg))
+- **process/étapes** — Quatre colonnes rouges en escalier qui se remplissent pendant qu'un cercle roule d'une étape à l'autre. ([capture](captures/desktop-07.jpg))
+- **texte animé** — Phrase de positionnement avec la deuxième moitié en serif italique, photo de l'équipe insérée à côté. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Mosaïque de mises en situation (affiche de métro, réseaux sociaux) pour un même client. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Liste numérotée des projets en italique rouge, aperçu de l'écran qui apparaît au survol. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 DrawSVG/MorphSVG, GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery

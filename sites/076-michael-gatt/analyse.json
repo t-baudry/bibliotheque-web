@@ -1,0 +1,48 @@
+{
+ "type": "portfolio",
+ "secteur": "compositeur de musique de film",
+ "style": [
+  "dark tech",
+  "minimaliste"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Site d'un compositeur pour le cinéma et la télévision. Toutes les captures restent bloquées sur l'écran noir qui demande d'activer le son : le site lui-même n'a pas été vu.",
+ "ambiance": "Noir total, petite humaniste en capitales disposée en escalier, lien de sortie souligné en bas.",
+ "hero": "Écran noir avec la consigne d'activer le son écrite en escalier, mot par mot, et un lien pour entrer sans le son.",
+ "points_forts": [
+  "Consigne d'activation du son mise en page en escalier, comme une partition",
+  "Option claire pour entrer sans son",
+  "Fond noir et typographie seule : chargement immédiat pendant que la scène 3D se prépare"
+ ],
+ "techniques": [
+  "Nuxt et Vue avec Prismic",
+  "Three.js et postprocessing annoncés par data.json",
+  "Audio et curseur personnalisé",
+  "Captures bloquées par l'écran d'entrée"
+ ],
+ "a_reprendre_pour": [
+  "musicien ou studio son"
+ ],
+ "limites": [
+  "Site non analysable : desktop et mobile restent sur l'écran d'activation du son",
+  "Un écran obligatoire avant tout contenu nuit à la conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Consigne d'activer le son écrite mot par mot en escalier sur fond noir."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "mobile-01.jpg",
+   "idee": "Version tactile avec lien « entrer sans son » bien visible en bas."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-04.jpg",
+   "idee": "Tout l'écran sert de bouton : un clic n'importe où active le son et ouvre le site."
+  }
+ ]
+}

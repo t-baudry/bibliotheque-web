@@ -1,0 +1,63 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "drone d'inspection LiDAR",
+ "style": [
+  "minimaliste",
+  "3D/WebGL",
+  "swiss/grille"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 3,
+ "resume": "Démo technique pour un drone d'inspection d'infrastructures : page unique très aérée où les caractéristiques se lisent sur un instrument circulaire animé.",
+ "ambiance": "Blanc et bleu glacier, grotesque fine en très grand corps, légendes en mono entre crochets, aucun aplat de couleur.",
+ "hero": "Nom de marque géant en verre dépoli sur un dégradé bleu pâle, accroche en deux lignes en bas à gauche, invitation à scroller à droite.",
+ "points_forts": [
+  "Titre de section en corps énorme qui entre par le bas de l'écran",
+  "Phrase révélée mot à mot du gris au noir",
+  "Jauge en demi-cercle qui pivote vers la caractéristique active",
+  "Onglets par secteur avec photo pour les cas d'usage"
+ ],
+ "techniques": [
+  "Next.js et React",
+  "Three.js via React Three Fiber avec postprocessing",
+  "Animations Rive",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Fiche produit industriel avec trois chiffres clés",
+  "Start-up hardware B2B",
+  "Présentation de spécifications techniques"
+ ],
+ "limites": [
+  "Un seul CTA de contact sur toute la page",
+  "Beaucoup de vide entre les informations, lecture lente",
+  "Démo de studio plus que site commercial"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logotype géant en matière translucide sur dégradé froid, accroche discrète en bas."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Phrase de promesse qui se colore mot à mot au scroll."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-06.jpg",
+   "idee": "Trois caractéristiques sous une jauge en arc ; la valeur active passe en noir, les autres restent grises."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-08.jpg",
+   "idee": "La jauge reste fixe et son index tourne d'une spécification à l'autre."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-11.jpg",
+   "idee": "Titre géant puis onglets de secteurs, texte à gauche et photo aérienne à droite."
+  }
+ ]
+}

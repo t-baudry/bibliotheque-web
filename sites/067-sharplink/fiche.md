@@ -1,7 +1,7 @@
 # Sharplink
 
 - Site : [https://www.sharplink.com/](https://www.sharplink.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/067-sharplink.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : finance/crypto — secteur : trésorerie Ethereum
+- Style : 3D/WebGL, corporate premium, dark tech
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Société cotée de trésorerie en Ethereum qui rend un sujet financier concret avec des objets 3D métalliques et des chiffres en direct.
+
+**Ambiance :** Bleu nuit vers bleu ciel, rendus 3D chromés, Archivo et Archivo Narrow en capitales pour les labels, beaucoup de filets fins.
+
+**Hero :** Sculpture chromée ondulée avec losange Ethereum, titre en deux lignes à gauche, deux boutons, mention de cotation et carte d'actualité en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Carte d'actualité investisseur intégrée au hero
+- Chiffres de détention en carte graphique avec courbe
+- Objet 3D épinglé qui accompagne une liste de propositions
+- FAQ numérotée en lignes avec bouton plus
+- Pied de page avec nom de marque géant en dégradé
+
+## Comment c'est fait
+- Three.js (r179) pour les objets 3D
+- Nuxt/Vue avec contenu Storyblok
+- Lenis, GSAP/ScrollTrigger et SplitText pour les révélations de texte
+- Lottie et Embla pour les icônes et carrousels
+
+## À réutiliser pour
+- société cotée ou fintech
+- page relations investisseurs
+- SaaS B2B avec métriques à afficher
+
+## Limites
+- Labels en capitales minuscules difficiles à lire
+- Beaucoup de sections avant la FAQ
+
+## Blocs remarquables
+- **hero** — Hero avec double CTA, mention de cotation et carte d'actualité datée en bas à droite. ([capture](captures/desktop-00-arrivee.jpg))
+- **chiffres clés** — Carte sombre qui affiche la détention et une courbe, avec bouton vers le tableau de bord. ([capture](captures/desktop-02.jpg))
+- **section épinglée** — Objet 3D fixe à droite pendant que défile une liste de propositions numérotées. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Paragraphe manifeste qui se remplit lettre à lettre au scroll. ([capture](captures/desktop-06.jpg))
+- **FAQ** — Questions en lignes numérotées avec carré plus à droite, sur fond dégradé clair. ([capture](captures/desktop-09.jpg))
+- **footer** — Inscription courte et liens, puis nom de marque géant coupé en bas d'écran. ([capture](captures/desktop-11.jpg))
+- **chiffres clés** — Page investisseurs avec présentation téléchargeable et prochain événement en cartes. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Storyblok, Embla, GSAP, Lenis, Lottie, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

@@ -1,0 +1,68 @@
+{
+ "type": "finance/crypto",
+ "secteur": "carte de paiement premium",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Carte de paiement haut de gamme avec conciergerie : page noire rythmée par la carte en 3D, un globe et un bouton de candidature répété partout.",
+ "ambiance": "Noir profond et gris pierre, éclats blancs, grotesque en capitales serrées, photos d'hôtels feutrées, quelques sections blanches pour respirer.",
+ "hero": "Carte métal en 3D posée sur un socle lumineux, titre en capitales centré au-dessus, bouton pilule blanc en bas.",
+ "points_forts": [
+  "Un seul CTA, répété dans chaque section et dans la barre de navigation",
+  "Globe nocturne avec notifications de réservation qui flottent",
+  "Carte qui pivote au milieu de photos de lieux en profondeur",
+  "Montants en devises qui pleuvent autour de l'argument sans frais de change",
+  "FAQ et liste de bénéfices numérotés sur fond blanc pour la lecture"
+ ],
+ "techniques": [
+  "Webflow",
+  "Three.js pour la carte et le globe",
+  "GSAP ScrollTrigger et SplitText",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Fintech ou carte premium",
+  "Club ou abonnement sur candidature",
+  "Landing de lancement avec liste d'attente"
+ ],
+ "limites": [
+  "Paragraphes en très petit corps sur fond noir",
+  "Scènes 3D lourdes pour mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Produit en 3D sur socle, titre court centré et bouton pilule unique."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-02.jpg",
+   "idee": "Globe de nuit avec petites notifications de réservation pour rendre le service concret."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-04.jpg",
+   "idee": "Carte en rotation entourée de photos de lieux qui flottent à différentes profondeurs."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Argument central entouré de montants en devises qui défilent en fondu."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-09.jpg",
+   "idee": "Catégories numérotées en lignes avec une phrase de bénéfice chacune."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "desktop-11.jpg",
+   "idee": "FAQ en colonnes par thème, titre en capitales sur fond blanc."
+  }
+ ]
+}

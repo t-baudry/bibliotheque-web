@@ -1,0 +1,73 @@
+{
+ "type": "auto/mobilité",
+ "secteur": "voitures de sport",
+ "style": [
+  "typographique",
+  "photographique",
+  "swiss/grille"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Constructeur britannique de sportives légères : photos studio grises, titres condensés éclatés et une grille de repères visible qui rappelle la planche à dessin.",
+ "ambiance": "Gris acier, noir, touches de vert anglais, capitales condensées géantes, serif italique pour les accroches et mono pour le texte courant.",
+ "hero": "Deux voitures grises en studio, nom de marque en capitales condensées blanches coupé par le bas, accroche serif italique à droite, grille de repères visible.",
+ "points_forts": [
+  "Grille de repères avec petites croix superposée à toutes les sections",
+  "Encart édition limitée avec prix de réservation et bouton",
+  "Titres dont les mots se dispersent puis se regroupent",
+  "Logos presse en tête de section",
+  "Vidéo qui grandit jusqu'au plein écran"
+ ],
+ "techniques": [
+  "Webflow",
+  "GSAP ScrollTrigger et SplitText",
+  "Scroll lissé Lenis",
+  "Lottie"
+ ],
+ "a_reprendre_pour": [
+  "Constructeur ou artisan d'objet d'exception",
+  "Précommande d'une édition limitée",
+  "Marque industrielle qui veut un ton éditorial"
+ ],
+ "limites": [
+  "Corps de texte en mono capitales très petit",
+  "Bouton de réservation peu visible hors encart"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom de marque rogné par le bord bas sur photo studio, grille technique visible."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-02.jpg",
+   "idee": "Encart flottant avec vignette, prix de réservation et bouton, posé sur la photo."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Mots du titre écartés sur toute la largeur qui se rapprochent au scroll."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Bandeau noir où un titre condensé se remplit lettre à lettre."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-09.jpg",
+   "idee": "Logos de presse automobile en ligne avant deux colonnes d'arguments."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-11.jpg",
+   "idee": "Vidéo de route qui s'agrandit jusqu'à occuper l'écran."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "page3-01.jpg",
+   "idee": "Page manifeste : capitales condensées sur photo couleur saturée."
+  }
+ ]
+}

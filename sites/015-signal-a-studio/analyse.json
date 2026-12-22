@@ -1,0 +1,73 @@
+{
+ "type": "studio/agence",
+ "secteur": "design produit et web",
+ "style": [
+  "typographique",
+  "swiss/grille",
+  "monochrome",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Studio de design d'interfaces qui se présente par la typographie seule : manifeste justifié pleine largeur, listes de projets et de prix en tableaux filaires.",
+ "ambiance": "Noir sur blanc strict, mélange de serif condensée légère, grotesque grasse et mono, textes en capitales justifiées, filets fins partout.",
+ "hero": "Phrase manifeste en capitales justifiée sur toute la largeur, quelques mots en gras, sous une barre de navigation soulignée et une ligne d'horaires de deux villes.",
+ "points_forts": [
+  "Manifeste justifié qui joue des graisses pour faire ressortir les mots clés",
+  "Liste de cas clients où l'image n'apparaît qu'au survol du nom",
+  "Prix et mentions alignés en tableau filaire",
+  "Footer avec nom géant en défilement alterné serif et sans"
+ ],
+ "techniques": [
+  "Webflow",
+  "GSAP ScrollTrigger et SplitText",
+  "Scroll lissé Lenis",
+  "Swiper et Lottie pour les médias"
+ ],
+ "a_reprendre_pour": [
+  "Studio ou freelance qui veut se distinguer sans visuels",
+  "Cabinet de conseil qui affiche ses distinctions",
+  "Page de références en liste"
+ ],
+ "limites": [
+  "Capitales justifiées peu lisibles sur de longs paragraphes",
+  "Appel à prendre rendez-vous discret, relégué en bas"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Manifeste justifié pleine largeur où seuls les mots clés passent en gras."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-03.jpg",
+   "idee": "Cas clients en lignes avec nom très grand et métadonnées en mono à droite."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-04.jpg",
+   "idee": "Vignette du projet qui surgit derrière le nom survolé, superposée au texte."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Paragraphe de présentation justifié avec un petit pictogramme glissé entre deux mots."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-06.jpg",
+   "idee": "Distinctions listées en tableau à deux colonnes, prix à gauche, mention à droite."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-07.jpg",
+   "idee": "Nom du studio en défilement géant qui alterne deux familles de caractères."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page2-01.jpg",
+   "idee": "Archive complète en tableau numéroté projet, secteur, périmètre."
+  }
+ ]
+}

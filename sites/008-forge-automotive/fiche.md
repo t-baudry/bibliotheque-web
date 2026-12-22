@@ -1,7 +1,7 @@
 # Forge Automotive
 
 - Site : [https://forgeautomotive.co.uk/](https://forgeautomotive.co.uk/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/008-forge-automotive.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : auto/mobilité — secteur : préparation automobile sur mesure
+- Style : dark tech, minimaliste, monochrome
+- Note d'inspiration : 1/5 — transposable sur un site client : 2/5
+
+## En bref
+Atelier de véhicules sur mesure. Les captures ne montrent que l'écran d'entrée noir qui oblige à choisir les cookies avant d'accéder au site ; le contenu réel n'a pas été capturé.
+
+**Ambiance :** Noir intégral, petit logo blanc en haut, phrase en capitales très espacées, deux liens soulignés en serif.
+
+**Hero :** Écran-portail noir : logo centré en haut, une phrase de positionnement au milieu, en bas deux choix « accepter et entrer » ou « refuser et entrer ».
+
+## Ce qui vaut la peine d'être repris
+- Le consentement cookies devient la porte d'entrée du site, au lieu d'un bandeau
+- Les deux choix mènent au site : refuser n'est pas pénalisé
+- Ton très retenu qui pose le positionnement haut de gamme dès la première seconde
+
+## Comment c'est fait
+- Next.js et React avec contenu géré dans Sanity
+- Lenis pour le défilement, GSAP, ScrollTrigger et SplitText annoncés par data.json
+- Captures bloquées par l'écran de consentement
+
+## À réutiliser pour
+- préparateur auto ou atelier haut de gamme
+- marque qui veut un sas d'entrée cérémoniel
+
+## Limites
+- Site non analysable : toutes les captures (desktop et mobile) restent bloquées sur l'écran de consentement
+- Un portail avant tout contenu ajoute un clic et fait fuir sur une landing payante
+
+## Blocs remarquables
+- **loader/intro** — Choix des cookies intégré à un écran d'entrée plein noir, avec deux liens qui donnent tous les deux accès au site. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Une seule phrase de positionnement en capitales très espacées, centrée dans le vide. ([capture](captures/desktop-03.jpg))
+- **loader/intro** — Sur mobile, la même porte d'entrée garde ses deux boutons gros et lisibles en bas d'écran. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Sanity, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll, WebGL

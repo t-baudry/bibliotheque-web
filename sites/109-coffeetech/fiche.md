@@ -1,7 +1,7 @@
 # CoffeeTech
 
 - Site : [https://coffee-tech.com/](https://coffee-tech.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-05 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-05 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/109-coffeetech.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : torréfacteurs industriels
+- Style : corporate premium, photographique, minimaliste
+- Note d'inspiration : 3/5 — transposable sur un site client : 5/5
+
+## En bref
+Fabricant de torréfacteurs professionnels qui présente ses machines comme des objets de design, avec un parcours catalogue très clair.
+
+**Ambiance :** Noir et beige clair en alternance, Inter partout, accent orange brique sur les boutons, photos produit détourées.
+
+**Hero :** Machine en contre-jour sur fond noir, titre centré en deux lignes, nav avec bouton produits orange et contact en contour.
+
+## Ce qui vaut la peine d'être repris
+- Mot du fondateur avec signature manuscrite
+- Catalogue en grille de fiches produit taguées
+- Spécialités en trois cartes photo
+- Témoignage avec compteur géant et flèches
+- Double CTA catalogue / contact avant le pied
+
+## Comment c'est fait
+- GSAP avec ScrollTrigger et SplitText
+- Three.js et PlayCanvas pour les machines
+- Shopify pour le catalogue, Barba.js pour les transitions
+
+## À réutiliser pour
+- fabricant B2B ou industriel
+- catalogue de machines
+- PME qui vend des équipements premium
+
+## Limites
+- Bandeaux de texte défilant qui allongent la page
+- Petits labels entre crochets peu lisibles
+
+## Blocs remarquables
+- **hero** — Produit phare en contre-jour sur noir, titre centré, deux boutons dans la nav. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — Portrait du fondateur, paragraphe et signature, puis grand bandeau de texte défilant. ([capture](captures/desktop-03.jpg))
+- **fiche produit** — Machines détourées sur fond gris clair avec nom et étiquette de gamme. ([capture](captures/desktop-05.jpg))
+- **produit/fonctionnalités** — Trois cartes photo de matières premières avec flèche d'accès. ([capture](captures/desktop-06.jpg))
+- **témoignages/avis** — Citation client avec compteur géant 01 et flèches de navigation. ([capture](captures/desktop-07.jpg))
+- **liste/index** — Approche en trois lignes cliquables à côté d'une photo de détail. ([capture](captures/desktop-08.jpg))
+- **CTA final** — Question courte et deux boutons catalogue / contact avant le pied. ([capture](captures/desktop-10.jpg))
+- **footer** — Bandeau de contact en défilement géant au-dessus d'un pied de page complet. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 Barba.js, CMS Contentful, GSAP, Lottie, PlayCanvas, Postprocessing, ScrollTrigger, Shopify, SplitText/SplitType, Three.js, WebGL, Webflow, jQuery

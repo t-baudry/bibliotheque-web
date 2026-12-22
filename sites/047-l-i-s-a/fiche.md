@@ -1,7 +1,7 @@
 # L.I.S.A.
 
 - Site : [https://lisa.locomotive.ca/en](https://lisa.locomotive.ca/en) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/047-l-i-s-a.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,43 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : agence digitale
+- Style : 3D/WebGL, ludique/expérimental, photographique
+- Note d'inspiration : 5/5 — transposable sur un site client : 2/5
+
+## En bref
+Page d'accueil d'une agence transformée en assistant conversationnel incarné par un personnage à tête de téléviseur qui réagit à l'écran.
+
+**Ambiance :** Gris studio dégradé, personnage photoréaliste, écran du téléviseur qui change (yeux, glitch rouge, images), texte en Helvetica Now sobre.
+
+**Hero :** Personnage au centre, message d'accueil tapé à gauche avec curseur clignotant, réponses suggérées en pilules sous le texte.
+
+## Ce qui vaut la peine d'être repris
+- L'accueil devient une conversation avec des réponses toutes prêtes
+- L'écran du personnage exprime des émotions sans texte
+- Page 404 isométrique avec personnages qui marchent
+- Version mobile en bulle de chat sous le personnage
+
+## Comment c'est fait
+- Three.js (r165) pour le personnage et l'écran
+- Locomotive Scroll et Barba.js
+- Vue, GSAP et SplitText pour le texte tapé
+
+## À réutiliser pour
+- accueil conversationnel ou assistant de qualification
+- site d'agence qui veut un ton de marque fort
+
+## Limites
+- Le visiteur doit dialoguer avant de trouver l'offre
+- Personnage lourd à charger sur mobile
+
+## Blocs remarquables
+- **hero** — Personnage central et message tapé à gauche : la page d'accueil parle au visiteur. ([capture](captures/desktop-00-arrivee.jpg))
+- **curseur/micro-interaction** — Quatre réponses suggérées en pilules (projet, recrutement, message, culture) sous la phrase d'accueil. ([capture](captures/desktop-01.jpg))
+- **texte animé** — L'écran du téléviseur passe en glitch rouge pour marquer une réaction. ([capture](captures/desktop-06.jpg))
+- **loader/intro** — Page 404 sur grille isométrique blanche avec petits personnages qui errent. ([capture](captures/page1-01.jpg))
+- **formulaire/contact** — Sur mobile, le dialogue passe dans un panneau blanc sous le personnage avec bouton de réponse. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Locomotive Scroll, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, Vue, WebGL

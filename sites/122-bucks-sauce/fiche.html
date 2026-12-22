@@ -1,0 +1,236 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bucks Sauce</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Bucks Sauce</h1>
+<li>Site : [<a href="https://buckssauce.com/](https://buckssauce.com/" target="_blank" rel="noopener">https://buckssauce.com/](https://buckssauce.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-07 — statut : ok</li>
+<li>Type : food/boisson — secteur : sauce barbecue artisanale</li>
+<li>Style : coloré/pop, illustratif, typographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 5/5</li>
+<h2>En bref</h2>
+<p>Boutique d&#x27;une sauce barbecue artisanale au ton insolent : mascottes fruits, étiquettes d&#x27;arguments qui s&#x27;empilent, gamme en cartes colorées et pack de trois à composer. Chaque section reste orientée achat.</p>
+<p><b>Ambiance :</b> Brun très sombre et crème, orange et rouge piment par produit, condensée Peperoncino en capitales, Inter Tight pour le texte, fruits détourés qui flottent.</p>
+<p><b>Hero :</b> Accroche en capitales crème sur trois lignes, bouteille au centre avec un fruit mascotte, flèches pour changer de saveur.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Arguments sans additifs en étiquettes qui s&#x27;empilent au défilement</li>
+<li>Une couleur par saveur dans les cartes produit</li>
+<li>Module pack de trois avec économie affichée</li>
+<li>Étapes de fabrication numérotées sur un arc avec mascotte</li>
+<li>Bouton d&#x27;achat en permanence dans l&#x27;en-tête</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js avec Prismic et Contentful</li>
+<li>GSAP, ScrollTrigger, SplitText, Lenis</li>
+<li>Lottie pour les mascottes, React Three Fiber</li>
+<h2>À réutiliser pour</h2>
+<li>Marque alimentaire ou de boisson en vente directe</li>
+<li>E-commerce avec peu de références</li>
+<li>Landing produit qui doit lever des objections</li>
+<h2>Limites</h2>
+<li>Fruits flottants qui alourdissent la page sur mobile</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Carrousel de bouteilles sous une accroche provocante, chaque saveur avec son fruit mascotte et des flèches pour passer à la suivante. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Chaque argument (sans sirop, sans huile, etc.) est une étiquette perforée qui se pose sur la précédente avec son pictogramme. ([capture](captures/desktop-04.jpg))</li>
+<li><b>texte animé</b> — Titre de gamme en capitales pleines au-dessus d&#x27;un mot géant en contour seul. ([capture](captures/desktop-06.jpg))</li>
+<li><b>fiche produit</b> — Cartes produit d&#x27;une couleur par saveur ; au survol, prix, ajout au panier et lien fiche apparaissent. ([capture](captures/desktop-07.jpg))</li>
+<li><b>tarifs</b> — Constructeur de pack de trois avec économie annoncée, cases vides qui se remplissent et bouton qui compte les produits restants. ([capture](captures/desktop-08.jpg))</li>
+<li><b>process/étapes</b> — Étapes numérotées en chiffres contour géants posés sur un arc, mascotte qui suit le défilement. ([capture](captures/desktop-10.jpg))</li>
+<li><b>formulaire/contact</b> — Page revendeurs ouverte par une question directe et des photos de rayons réels. ([capture](captures/page2-01.jpg))</li>
+<li><b>navigation/menu</b> — Sur mobile, bouton d&#x27;achat, panier et menu en trois blocs fixes en haut. ([capture](captures/mobile-02.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/122-bucks-sauce.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Contentful, CMS Prismic, GSAP, Lenis, Lottie, Next.js, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Virtual scroll, jQuery</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#100b06"></i>#100b06</code> · <code><i class="dot" style="background:#f5e4c7"></i>#f5e4c7</code> · <code><i class="dot" style="background:#322c23"></i>#322c23</code> · <code><i class="dot" style="background:#ef8f4a"></i>#ef8f4a</code> · <code><i class="dot" style="background:#be8d3f"></i>#be8d3f</code> · <code><i class="dot" style="background:#f15726"></i>#f15726</code> · <code><i class="dot" style="background:#da1f27"></i>#da1f27</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#f5e4c7"></i>#f5e4c7</code> · <code><i class="dot" style="background:#100b06"></i>#100b06</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Inter Tight · PeperoncinoSansCustom</p>
+<h3>Fichiers de police chargés</h3>
+<li>ab57efd000576a30-s.p.37015d44.woff2</li>
+<li>PeperoncinoSans_Regular_fixed-s.p.982fe238.woff</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>PeperoncinoSansCustom, &quot;PeperoncinoSansCustom Fall</td><td>99.9994px</td><td>400</td><td>87.9994px</td><td>-1.99999px</td><td>uppercase</td></tr>
+<tr><td>h2</td><td>&quot;Inter Tight&quot;, &quot;Inter Tight Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>h3</td><td>PeperoncinoSansCustom, &quot;PeperoncinoSansCustom Fall</td><td>40.0003px</td><td>400</td><td>36.0003px</td><td>-0.800006px</td><td>uppercase</td></tr>
+<tr><td>p</td><td>&quot;Inter Tight&quot;, &quot;Inter Tight Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;Inter Tight&quot;, &quot;Inter Tight Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>PeperoncinoSansCustom, &quot;PeperoncinoSansCustom Fall</td><td>29.9995px</td><td>400</td><td>29.9995px</td><td>-0.59999px</td><td>uppercase</td></tr>
+<tr><td>li</td><td>&quot;Inter Tight&quot;, &quot;Inter Tight Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;Inter Tight&quot;, &quot;Inter Tight Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>99.9994px (126) · 60.0005px (123) · 20.0002px (100) · 29.9995px (77) · 16px (57) · 31.9997px (26) · 168px (13) · 26.0006px (12) · 13.9997px (10) · 140px (10) · 36px (8) · 40.0003px (7) · 403.2px (7) · 432px (6) · 300px (6) · 24.0005px (2)</p>
+<h3>Arrondis</h3>
+<p>10px · 3.35544e+07px · 24px · 8px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.4 0.3s ×20</li>
+<li>cubic-bezier(0.4 0.15s ×4</li>
+<li>cubic-bezier(0.23 0.4s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>64rem · 40rem · 96rem · 48rem · 80rem · 144rem · 1024px · 364px · 719px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>aboutTitleBorderIn, antler-scroll, bucks-loading-dot, spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--font-sans: var(--font-inter-tight);
+--font-serif: var(--font-peperoncino-sans);
+--font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,&quot;Liberation Mono&quot;,&quot;Courier New&quot;,monospace;
+--color-red-500: lab(55.4814% 75.0732 48.8528);
+--color-black: #000;
+--color-white: #fff;
+--spacing: .25rem;
+--container-xl: 36rem;
+--text-sm: .875rem;
+--text-sm--line-height: calc(1.25/.875);
+--text-base: 1rem;
+--text-base--line-height: calc(1.5/1);
+--text-lg: 1.125rem;
+--text-lg--line-height: calc(1.75/1.125);
+--text-xl: clamp(.8889rem,0rem + 1.3889vw,1.6667rem);
+--text-xl--line-height: auto;
+--text-2xl: clamp(1.0667rem,0rem + 1.6667vw,2rem);
+--text-2xl--line-height: 1.25;
+--text-3xl: clamp(1.2444rem,0rem + 1.9444vw,2.3333rem);
+--text-3xl--line-height: 1.14;
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-bold: 700;
+--tracking-normal: 0em;
+--tracking-wide: .025em;
+--leading-tight: 1.25;
+--leading-normal: 1.5;
+--radius-sm: .25rem;
+--radius-lg: .5rem;
+--radius-xl: 10px;
+--radius-3xl: 1.5rem;
+--animate-spin: spin 1s linear infinite;
+--blur-xl: 24px;
+--aspect-video: 16/9;
+--default-transition-duration: .15s;
+--default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+--default-font-family: var(--font-sans);
+--default-mono-font-family: var(--font-mono);
+--color-background: var(--background);
+--color-foreground: var(--foreground);
+--color-menu: var(--menu);
+--color-background-lighter: var(--background-lighter);
+--color-gold: var(--gold);
+--color-orange: var(--orange);
+--color-peach: var(--peach);
+--color-red: var(--red);
+--color-theme: var(--gold);
+--text-100: clamp(4.4444rem,0rem + 6.9444vw,8.3333rem);
+--text-100--line-height: .88;
+--text-100--letter-spacing: -.02em;
+--text-tiny: clamp(.5333rem,0rem + .8333vw,1rem);
+--text-tiny--line-height: 1.5;
+--text-tiny--letter-spacing: 0em;
+--text-small: clamp(.6222rem,0rem + .9722vw,1.1667rem);
+--text-small--line-height: 1.5;
+--text-small--letter-spacing: .08em;
+--text-xl--letter-spacing: -.02em;
+--text-2xl--letter-spacing: -.02em;
+--text-3xl--letter-spacing: -.02em;
+--text-26: clamp(1.1556rem,1.8056vw,2.1667rem);
+--text-26--line-height: auto;
+--text-26--letter-spacing: -.02em;
+--text-30: clamp(1.3333rem,0rem + 2.0833vw,2.5rem);
+--text-30--line-height: auto;
+--text-30--letter-spacing: -.02em;
+--text-32: clamp(1.4222rem,0rem + 2.2222vw,2.6667rem);
+--text-32--line-height: 1.125;
+--text-32--letter-spacing: -.02em;
+--text-36: clamp(1.6rem,0rem + 2.5vw,3rem);
+--text-36--line-height: 1;
+--text-36--letter-spacing: -.02em;
+--text-40: clamp(1.7778rem,0rem + 2.7778vw,3.3333rem);
+--text-40--line-height: 1.1;
+--text-40--letter-spacing: -.02em;
+--text-50: clamp(2.2222rem,0rem + 3.4722vw,4.1667rem);
+--text-50--line-height: .88;
+--text-50--letter-spacing: -.02em;
+--text-60: clamp(2.6667rem,0rem + 4.1667vw,5rem);
+--text-60--line-height: 1;
+--text-60--letter-spacing: -.02em;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 11355 px — 2268 nœuds DOM — canvas 6, vidéos 26, images 55</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section .p-container mt-25! flex flex-col items-c</td><td>1088</td><td>The BBQ sauce that makes other sauces insecure</td><td>16</td></tr>
+<tr><td>2</td><td>div .p-container w-full mt-30 lg:mt-40</td><td>256</td><td></td><td>0</td></tr>
+<tr><td>3</td><td>div .pin-spacer</td><td>2348</td><td></td><td>12</td></tr>
+<tr><td>4</td><td>section .relative p-container flex flex-col items</td><td>1262</td><td>Choose yourweapon</td><td>12</td></tr>
+<tr><td>5</td><td>section .p-container pt-2.5 pb-15</td><td>810</td><td>Build your3Pack &amp;Save $4.00</td><td>7</td></tr>
+<tr><td>6</td><td>section .relative flex flex-col items-center mt-3</td><td>3150</td><td>Why Bucks SauceWhy Bucks Sauce</td><td>4</td></tr>
+<tr><td>7</td><td>section .relative p-container</td><td>1367</td><td>REVIEWS</td><td>26</td></tr>
+</table>
+<p><b>Navigation :</b> logo-full · get sauceget sauce · ShopShop · WholesaleWholesale · AboutAbout · STORESSTORES · ContactContact · ShopShop · WholesaleWholesale · AboutAbout · STORESSTORES · ContactContact · InstagramInstagraminstagraminstagram · FacebookFacebookfacebookfacebook · Add some sauceAdd some sauce · proceed to checkoutproceed to checkoutar</p>
+<p><b>Boutons / CTA :</b> Shop NowShop Now · +</p>
+<h2>SEO</h2>
+<li>Title : Bucks Sauce - Best Small-Batch BBQ Sauce | Gourmet, No HFCS | Bucks Sauce</li>
+<li>Description : Shop small-batch BBQ sauce made with real ingredients. No high fructose corn syrup, no seed oils, no additives. Sweet heat with a balanced finish. Premium BBQ sauce built to perform.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 30/55</li>
+<h3>Plan des titres</h3>
+<li>H1 The BBQ sauce that makes other sauces insecure</li>
+<li>H2 Choose yourweapon</li>
+<li>H3 Crushed Pineapple Sriracha</li>
+<li>H3 Crushed Habanero Garlic</li>
+<li>H3 Crushed Cherry Garlic</li>
+<li>H3 Smoked Peach Chipotle</li>
+<li>H2 Build your3Pack &amp;Save $4.00</li>
+<li>H2 Why Bucks SauceWhy Bucks Sauce</li>
+<li>H3 Small batches</li>
+<li>H3 Real Ingredients</li>
+<li>H3 Oh, This?</li>
+<li>H2 REVIEWS</li>
+<li>H2 Join the Bucks Club</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 204 ms · LCP 4244 ms (DIV.line) · CLS 0.081 · load 1502 ms</li>
+<li>203 requêtes · 12899 Ko transférés</li>
+<li>Par type : Document 2 req / 245 Ko, Image 86 req / 1456 Ko, Stylesheet 1 req / 16 Ko, Script 46 req / 1463 Ko, Font 2 req / 78 Ko, Fetch 53 req / 662 Ko, XHR 5 req / 4 Ko, Preflight 1 req / 0 Ko, Other 1 req / 1 Ko, Media 6 req / 8974 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>2180 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/_6gKPIom1cUCwMpG_Da5LIyNx_bI.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/_6gKPIom1cUCwMpG_Da5LIyNx_bI.mp4</a></li>
+<li>1838 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/PEPP70CKE56OLqpK_DZqHIfYx8gf.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/PEPP70CKE56OLqpK_DZqHIfYx8gf.mp4</a></li>
+<li>1750 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/ZXMGkSuQNmsX73e0_DYAPVhmOn-k.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/ZXMGkSuQNmsX73e0_DYAPVhmOn-k.mp4</a></li>
+<li>1371 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/UWPCeE6AEkVPnuTQ_DYFIT79NWEp.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/UWPCeE6AEkVPnuTQ_DYFIT79NWEp.mp4</a></li>
+<li>1118 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/LaBzmFikJhHddLCB_DX-Jd3pJ5PN.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/LaBzmFikJhHddLCB_DX-Jd3pJ5PN.mp4</a></li>
+<li>717 Ko — Media — <a href="https://buckssauce.cdn.prismic.io/buckssauce/v994xUR9J1F1yD65_DTgrXrkEbJu.mp4" target="_blank" rel="noopener">https://buckssauce.cdn.prismic.io/buckssauce/v994xUR9J1F1yD65_DTgrXrkEbJu.mp4</a></li>
+<li>485 Ko — Fetch — <a href="https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.71.0/dist/dotlottie-player.wasm" target="_blank" rel="noopener">https://cdn.jsdelivr.net/npm/@lottiefiles/dotlottie-web@0.71.0/dist/dotlottie-player.wasm</a></li>
+<li>245 Ko — Document — <a href="https://buckssauce.com/" target="_blank" rel="noopener">https://buckssauce.com/</a></li>
+<li>Services tiers : images.prismic.io, script.crazyegg.com, cdn.logr-in.com, buckssauce.cdn.prismic.io, www.googletagmanager.com, cdn.jsdelivr.net, connect.facebook.net, region1.google-analytics.com, assets-tracking.crazyegg.com, pagestates-tracking.crazyegg.com, tracking.crazyegg.com, www.facebook.com, static.cdn.prismic.io, buckssauce.prismic.io</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;52px&#x27;, &#x27;lineHeight&#x27;: &#x27;45.76px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://buckssauce.com/shop" target="_blank" rel="noopener">https://buckssauce.com/shop</a></li>
+<li><a href="https://buckssauce.com/wholesale" target="_blank" rel="noopener">https://buckssauce.com/wholesale</a></li>
+<li><a href="https://buckssauce.com/about" target="_blank" rel="noopener">https://buckssauce.com/about</a></li></main></body></html>

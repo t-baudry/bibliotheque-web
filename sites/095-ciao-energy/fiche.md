@@ -1,7 +1,7 @@
 # CIAO ENERGY
 
 - Site : [https://www.ciaoenergy.com/](https://www.ciaoenergy.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/095-ciao-energy.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : food/boisson — secteur : boisson énergisante
+- Style : 3D/WebGL, typographique, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Boisson énergisante française présentée par sa canette en 3D : chaque argument (sucre, arômes, caféine) est une scène où la canette tourne.
+
+**Ambiance :** Noir et violet néon, canettes multicolores, capitales très grasses en italique, petites icônes rondes, son activable.
+
+**Hero :** Canette 3D centrée sur dégradé gris, nom du goût en capitales grasses dessous, barre de progression et invitation à scroller.
+
+## Ce qui vaut la peine d'être repris
+- Loader avec logo extrudé et pourcentage
+- Argument présenté en barrant ce que le produit ne contient pas
+- Slogan géant derrière la canette sur halo violet
+- Toute la gamme en arc de canettes
+- FAQ et inscription en fin de page sans sortir de l'univers
+
+## Comment c'est fait
+- Webflow
+- Three.js avec postprocessing
+- GSAP ScrollTrigger et SplitText
+- Lenis et lecture audio
+
+## À réutiliser pour
+- Lancement de boisson ou de produit de grande consommation
+- Marque jeune avec un seul produit héros
+- Page de précommande ou de liste d'attente
+
+## Limites
+- Pas de bouton d'achat ni de points de vente
+- Scène 3D gourmande sur mobile
+
+## Blocs remarquables
+- **loader/intro** — Logo en relief dans le noir avec compteur de chargement. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Produit 3D seul au centre, nom du goût dessous et barre de progression. ([capture](captures/desktop-01.jpg))
+- **produit/fonctionnalités** — Étiquette barrée de l'ingrédient absent au-dessus de l'ingrédient présent, icônes de navigation à droite. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Slogan en capitales géantes estompées derrière la canette sur halo coloré. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Gamme complète en arc de canettes inclinées. ([capture](captures/desktop-05.jpg))
+- **FAQ** — Titre énorme qui monte puis accordéon de questions sur fond noir. ([capture](captures/desktop-06.jpg))
+- **formulaire/contact** — Inscription en un champ, canette coupée qui dépasse du bas de l'écran. ([capture](captures/desktop-07.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Lenis, Lottie, Postprocessing, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow, jQuery

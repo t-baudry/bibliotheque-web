@@ -24,7 +24,33 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Why Zero</h1>
 <li>Site : [<a href="https://why.zero.university/](https://why.zero.university/" target="_blank" rel="noopener">https://why.zero.university/](https://why.zero.university/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-03 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok</li>
+<li>Type : campagne/expérience — secteur : emploi tech, formation</li>
+<li>Style : 3D/WebGL, ludique/expérimental, dark tech</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Page d&#x27;entrée d&#x27;un programme d&#x27;insertion professionnelle qui demande de dessiner un zéro au curseur pour entrer. Les captures restent sur ce geste.</p>
+<p><b>Ambiance :</b> Vert d&#x27;eau marbré façon pierre mouillée, main 3D verte, petite mono blanche (PP Supply Mono).</p>
+<p><b>Hero :</b> Main 3D au doigt levé sur fond de marbre vert, consigne mono au centre et cercle blanc qui suit le tracé du curseur.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Geste d&#x27;entrée qui reprend le nom de la marque</li>
+<li>Cercle de progression qui rend le geste évident</li>
+<li>Logotype qui se forme en glitch sur mobile</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Three.js r160 avec post-processing</li>
+<li>GSAP, ScrollTrigger et SplitText</li>
+<li>Howler pour le son, Lil-GUI et Stats.js laissés en debug</li>
+<h2>À réutiliser pour</h2>
+<li>Page teaser d&#x27;un lancement</li>
+<li>Expérience de marque à partager sur les réseaux</li>
+<h2>Limites</h2>
+<li>Rien n&#x27;est lisible avant d&#x27;avoir réussi le geste</li>
+<li>Pas d&#x27;offre, de prix ni de contact visibles</li>
+<li>Captures bloquées à l&#x27;étape du dessin</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Main 3D sculptée sur fond marbré, consigne courte au centre : un objet fort et une seule action. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Un arc blanc se dessine derrière le curseur et se complète à mesure qu&#x27;on trace le cercle : le geste devient barre de progression. ([capture](captures/desktop-03.jpg))</li>
+<li><b>texte animé</b> — Le logotype apparaît en bas en lettres déchirées et pixelisées, comme s&#x27;il sortait de l&#x27;eau. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/056-why-zero.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Postprocessing, ScrollTrigger, SplitText/SplitType, Stats.js, Three.js, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 40 (voir <code>shaders.glsl</code>)</p>

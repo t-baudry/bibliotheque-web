@@ -1,7 +1,7 @@
 # Odyssee
 
 - Site : [https://www.odysseeclinic.com.au/](https://www.odysseeclinic.com.au/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/025-odyssee.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : santé/bien-être — secteur : médecine esthétique
+- Style : photographique, éditorial, minimaliste, luxe/raffiné
+- Note d'inspiration : 4/5 — transposable sur un site client : 5/5
+
+## En bref
+Site d'une clinique de médecine esthétique à Sydney, porté par des portraits en très gros plan et une serif de presse. Le ton clinique et rassurant tient à la retenue : peu de texte, beaucoup d'air, un CTA de réservation partout.
+
+**Ambiance :** Fond crème, peau et gris perle, grande serif fine Times pour les phrases d'accroche, grotesque Basel en petit pour le reste, rythme lent.
+
+**Hero :** Portrait plein cadre qui remplit l'écran, une ligne de nav très fine posée à mi-hauteur sur la photo avec le lien de réservation à droite.
+
+## Ce qui vaut la peine d'être repris
+- Photographie de peau en gros plan, traitée comme un sujet éditorial et non comme une banque d'images
+- Phrases de positionnement en grande serif, coupées en deux et réparties de part et d'autre de la photo
+- Bloc 1/4 numéroté pour les arguments avec onglets et vignettes
+- Lien de réservation présent dans la nav à chaque écran
+- Pied de page pratique : adresse, horaires jour par jour, contact
+
+## Comment c'est fait
+- Next.js/React avec Lenis pour un défilement lent
+- GSAP, ScrollTrigger et SplitText pour les révélations de texte
+- Contenu géré dans Sanity
+
+## À réutiliser pour
+- Clinique, cabinet médical ou dentaire haut de gamme
+- Institut de beauté, spa, dermatologue
+- Marque de soin qui veut une image médicale sans froideur
+
+## Limites
+- Navigation à mi-hauteur sur la photo, peu visible au premier coup d'œil
+- Texte secondaire très petit et gris, faible contraste
+
+## Blocs remarquables
+- **hero** — Portrait plein écran avec une seule ligne de nav fine posée en travers, lien de réservation inclus. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — Grande phrase serif d'engagement à côté d'un portrait de praticien, puis lien de consultation discret. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Arguments en carrousel numéroté 1/4 avec vignettes photo et onglets, un seul visible à la fois. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Accroche courte en serif à gauche, collage de vignettes et paragraphe en petit à droite. ([capture](captures/desktop-08.jpg))
+- **footer** — Pied de page utile avec horaires jour par jour et adresse, au-dessus d'une photo produit minimaliste. ([capture](captures/desktop-11.jpg))
+- **hero** — Accroche de page coupée en deux, moitié à gauche et moitié à droite, sur une photo plein cadre. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll, jQuery

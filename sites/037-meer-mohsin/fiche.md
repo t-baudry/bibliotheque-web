@@ -1,7 +1,7 @@
 # MEER MOHSIN
 
 - Site : [https://www.meermohsin.me/](https://www.meermohsin.me/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/037-meer-mohsin.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : développeur front 3D
+- Style : dark tech, ludique/expérimental, typographique, brutaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 1/5
+
+## En bref
+Portfolio de développeur créatif construit autour d'un emblème tribal rouge qui se transforme d'une section à l'autre. Le site joue la carte de l'univers graphique gothique plutôt que celle de l'information.
+
+**Ambiance :** Noir et rouge sang uniquement, flammes et ornements tranchants, grotesque capitale serrée mêlée à une calligraphie script, ligne de mots-clés fixe en bas d'écran.
+
+**Hero :** Portrait en buste sur dégradé rouge, emblème rouge posé sur les yeux, très grand texte blanc qui défile derrière la tête, petit bloc Let's Connect en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Emblème unique décliné et transformé à chaque section, fil conducteur visuel
+- Superposition texte script géant et grotesque capitale sur la même phrase
+- Chiffres clés posés en script fine dans les flammes, intégrés au décor
+- Galerie de projets dans une grille en perspective qui converge vers le centre
+- Barre de trois mots-clés fixe en pied d'écran
+
+## Comment c'est fait
+- Three.js (r180) pour l'emblème et la galerie en perspective
+- GSAP, ScrollTrigger et SplitText pour les textes
+- Lenis pour le défilement
+
+## À réutiliser pour
+- Portfolio de créatif qui veut une signature visuelle forte
+- Site d'artiste, de label musical ou de marque de streetwear
+
+## Limites
+- Contraste rouge sur noir et textes minuscules difficiles à lire
+- Textes de remplissage encore présents dans la structure (titres lorem ipsum)
+- Univers très clivant, inutilisable pour une PME classique
+
+## Blocs remarquables
+- **loader/intro** — Écran d'entrée réduit à l'emblème rouge sur noir, qui deviendra le fil conducteur du site. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Portrait avec l'emblème posé sur le regard et un mot géant qui défile derrière la tête. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Phrase d'accroche qui superpose grotesque capitale rouge et script calligraphique sur la même ligne. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Chiffres d'expérience écrits en script fin et dispersés autour de l'emblème, au milieu des flammes. ([capture](captures/desktop-05.jpg))
+- **galerie/projets** — Projets qui surgissent au centre d'une grille filaire en perspective, derrière un mot script géant. ([capture](captures/desktop-10.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL

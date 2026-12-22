@@ -1,7 +1,7 @@
 # MIU MIU A House that we shaped
 
 - Site : [https://immersivebags.miumiu.com/](https://immersivebags.miumiu.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/069-miu-miu-a-house-that-we-shaped.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,39 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : luxe/mode — secteur : maroquinerie de luxe
+- Style : typographique, minimaliste, 3D/WebGL
+- Note d'inspiration : 2/5 — transposable sur un site client : 2/5
+
+## En bref
+Expérience de campagne pour une collection de sacs Miu Miu, présentée comme une maison à explorer. La capture n'a vu que l'écran d'entrée, identique sur toutes les vues.
+
+**Ambiance :** Aplat bleu nuit uniforme, grotesque Work Sans en capitales blanches, lettres du dernier mot espacées pour remplir la largeur.
+
+**Hero :** Titre en trois lignes justifié en bloc, mots éloignés aux deux bords, petite phrase d'invitation, bouton Enter blanc et rappel d'activer le son en haut.
+
+## Ce qui vaut la peine d'être repris
+- Titre justifié en bloc où l'espacement des mots dessine un rectangle
+- Écran d'entrée réduit à une couleur, une phrase et un bouton
+- Version mobile qui garde exactement la même composition
+
+## Comment c'est fait
+- Three.js pour la maison 3D derrière l'écran d'entrée
+- Vue pour l'interface
+
+## À réutiliser pour
+- Écran d'entrée d'une campagne de lancement
+- Page d'attente ou de teasing avant ouverture
+
+## Limites
+- Capture bloquée sur l'intro : l'expérience 3D n'a pas été vue
+- Rien n'est accessible sans clic d'entrée et son
+
+## Blocs remarquables
+- **loader/intro** — Titre justifié en bloc par l'espacement des mots, sur aplat de couleur, avec un unique bouton Enter. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Même bloc typographique sur mobile, la justification forcée tient sur un écran étroit. ([capture](captures/mobile-01.jpg))
+- **curseur/micro-interaction** — Rappel d’activer le son en une ligne avec icône de haut-parleur, au-dessus du titre. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 Three.js, Vue, WebGL

@@ -1,7 +1,7 @@
 # Moto Finance
 
 - Site : [https://www.moto-card.com/](https://www.moto-card.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/039-moto-finance.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : finance/crypto — secteur : carte de paiement premium
+- Style : dark tech, 3D/WebGL, luxe/raffiné
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Carte de paiement haut de gamme avec conciergerie : page noire rythmée par la carte en 3D, un globe et un bouton de candidature répété partout.
+
+**Ambiance :** Noir profond et gris pierre, éclats blancs, grotesque en capitales serrées, photos d'hôtels feutrées, quelques sections blanches pour respirer.
+
+**Hero :** Carte métal en 3D posée sur un socle lumineux, titre en capitales centré au-dessus, bouton pilule blanc en bas.
+
+## Ce qui vaut la peine d'être repris
+- Un seul CTA, répété dans chaque section et dans la barre de navigation
+- Globe nocturne avec notifications de réservation qui flottent
+- Carte qui pivote au milieu de photos de lieux en profondeur
+- Montants en devises qui pleuvent autour de l'argument sans frais de change
+- FAQ et liste de bénéfices numérotés sur fond blanc pour la lecture
+
+## Comment c'est fait
+- Webflow
+- Three.js pour la carte et le globe
+- GSAP ScrollTrigger et SplitText
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Fintech ou carte premium
+- Club ou abonnement sur candidature
+- Landing de lancement avec liste d'attente
+
+## Limites
+- Paragraphes en très petit corps sur fond noir
+- Scènes 3D lourdes pour mobile
+
+## Blocs remarquables
+- **hero** — Produit en 3D sur socle, titre court centré et bouton pilule unique. ([capture](captures/desktop-00-arrivee.jpg))
+- **carte/géographie** — Globe de nuit avec petites notifications de réservation pour rendre le service concret. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Carte en rotation entourée de photos de lieux qui flottent à différentes profondeurs. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Argument central entouré de montants en devises qui défilent en fondu. ([capture](captures/desktop-05.jpg))
+- **liste/index** — Catégories numérotées en lignes avec une phrase de bénéfice chacune. ([capture](captures/desktop-09.jpg))
+- **FAQ** — FAQ en colonnes par thème, titre en capitales sur fond blanc. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow, jQuery

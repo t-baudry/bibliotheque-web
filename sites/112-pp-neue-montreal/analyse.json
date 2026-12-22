@@ -1,0 +1,69 @@
+{
+ "type": "produit/marque",
+ "secteur": "fonderie typographique",
+ "style": [
+  "typographique",
+  "rétro/vintage",
+  "coloré/pop",
+  "éditorial"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 4,
+ "resume": "Site de présentation d'une police de Pangram Pangram mise en scène comme un guide de voyage de Montréal : cartes postales, photos d'Expo 67, timeline, graisses en bandes colorées.",
+ "ambiance": "Rouge corail, crème et noir, photos d'archives saturées, la police elle-même en très grand, palette arc-en-ciel pour les graisses.",
+ "hero": "Couverture de guide de voyage sur fond corail : titre de rubrique en haut, nom de la police géant en bas, photo d'archive à droite, tampon circulaire.",
+ "points_forts": [
+  "Fil narratif du guide de voyage qui rend une police concrète",
+  "Cartes postales manuscrites et timbres en vignettes",
+  "Paragraphe dont la graisse change à chaque pas de scroll sur une vidéo aérienne",
+  "Graisses présentées en bandes verticales colorées",
+  "Comparaison texte et display par deux « a » géants"
+ ],
+ "techniques": [
+  "Framer avec Lenis",
+  "Lottie pour les petits éléments animés",
+  "Vidéo de fond sur la section des graisses",
+  "Police variable pilotée au scroll"
+ ],
+ "a_reprendre_pour": [
+  "lancement de produit avec un récit",
+  "marque qui veut raconter son origine locale",
+  "landing produit B2B à présenter de façon ludique"
+ ],
+ "limites": [
+  "Récit long : le bouton d'achat ne vit que dans la nav",
+  "Pas de version mobile complète du spécimen"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Couverture façon guide touristique : nom géant, photo d'archive, tampon circulaire, fond corail."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-02.jpg",
+   "idee": "Cartes postales manuscrites et photos rétro qui servent de spécimen."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-04.jpg",
+   "idee": "Timeline des versions par année, accompagnée d'affiches et autocollants épars."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-07.jpg",
+   "idee": "Paragraphe épinglé sur vidéo aérienne dont la graisse change à chaque pas de scroll."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-09.jpg",
+   "idee": "Graisses en bandes verticales de couleurs différentes, nom écrit dans chaque bande."
+  },
+  {
+   "categorie": "comparatif",
+   "capture": "desktop-11.jpg",
+   "idee": "Deux lettres géantes côte à côte pour montrer la différence entre version texte et display."
+  }
+ ]
+}

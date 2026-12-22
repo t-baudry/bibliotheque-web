@@ -1,0 +1,204 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Vectr</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Vectr</h1>
+<li>Site : [<a href="https://vectrfl.com/](https://vectrfl.com/" target="_blank" rel="noopener">https://vectrfl.com/](https://vectrfl.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-06 — statut : ok</li>
+<li>Type : industrie/B2B — secteur : intérim technique industriel</li>
+<li>Style : 3D/WebGL, minimaliste, corporate premium</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une société d&#x27;intérim pour sites industriels critiques (nucléaire, gaz, data centers) : fond bleu glacier, maquettes isométriques 3D en blanc et un processus en quatre étapes déroulé au scroll, avec deux boutons d&#x27;action permanents.</p>
+<p><b>Ambiance :</b> Bleu glacier très pâle, blanc et bleu nuit, Roboto seule du titre serré au corps de texte, rythme calme et clinique.</p>
+<p><b>Hero :</b> Titre centré sur deux lignes en grotesque serrée, sous-titre de trois lignes et invitation à scroller ; navigation avec deux pilules « postuler » et « demander des équipes ».</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Double appel à l&#x27;action permanent qui sépare les deux publics (candidats, clients)</li>
+<li>Processus en quatre étapes numérotées : l&#x27;étape active s&#x27;ouvre, les autres restent en titre</li>
+<li>Maquettes 3D isométriques blanches (immeubles, tours de refroidissement) qui illustrent chaque étape</li>
+<li>Pages internes très lisibles : grand titre, paragraphe à droite, photo large</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Astro avec Taxi.js pour les transitions</li>
+<li>Three.js pour la scène isométrique, pilotée par GSAP ScrollTrigger</li>
+<li>Lenis pour le défilement</li>
+<h2>À réutiliser pour</h2>
+<li>société de services B2B (intérim, recrutement, maintenance)</li>
+<li>landing avec deux publics distincts</li>
+<li>section « comment ça marche » en étapes</li>
+<h2>Limites</h2>
+<li>Loader animé très long avant le titre : la majorité des captures desktop ne montrent que l&#x27;écran de chargement</li>
+<li>La scène 3D ne s&#x27;est pas affichée en desktop lors de la capture, seulement en mobile</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Logo en pointillés sur des ellipses fines, puis le titre qui émerge en perspective. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Titre centré, sous-titre court, et deux boutons en pilule dans la barre de navigation. ([capture](captures/desktop-11.jpg))</li>
+<li><b>process/étapes</b> — Étapes numérotées en accordéon : seule l&#x27;étape active montre son texte, avec un filet de progression. ([capture](captures/desktop-13.jpg))</li>
+<li><b>section épinglée</b> — Maquette isométrique 3D blanche qui change d&#x27;objet selon l&#x27;étape du processus. ([capture](captures/mobile-02.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Page secteurs : grand titre à gauche, paragraphe à droite, photo panoramique en dessous. ([capture](captures/page1-01.jpg))</li>
+<li><b>CTA final</b> — Titre court sur les candidats, une phrase et un bouton noir pour postuler. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/114-vectr.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Astro, GSAP, Lenis, Lil-GUI/Tweakpane (debug), ScrollTrigger, Taxi.js, Three.js, Virtual scroll, WebGL</p>
+<p>Versions : GSAP 3.13.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 3 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#fcfcfc"></i>#fcfcfc</code> · <code><i class="dot" style="background:#050419"></i>#050419</code> · <code><i class="dot" style="background:#e6e6e8"></i>#e6e6e8</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#585765"></i>#585765</code> · <code><i class="dot" style="background:#050419"></i>#050419</code> · <code><i class="dot" style="background:#fcfcfc"></i>#fcfcfc</code> · <code><i class="dot" style="background:#8c8c95"></i>#8c8c95</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Roboto</p>
+<h3>Fichiers de police chargés</h3>
+<li>KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Roboto, sans-serif</td><td>96px</td><td>500</td><td>86.4px</td><td>-5.76px</td><td>none</td></tr>
+<tr><td>h2</td><td>Roboto, sans-serif</td><td>64px</td><td>500</td><td>64px</td><td>-3.2px</td><td>none</td></tr>
+<tr><td>h3</td><td>Roboto, sans-serif</td><td>24px</td><td>500</td><td>28.8px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>Roboto, sans-serif</td><td>24px</td><td>400</td><td>28.8px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>Roboto, sans-serif</td><td>12px</td><td>400</td><td>12px</td><td>0.72px</td><td>uppercase</td></tr>
+<tr><td>button</td><td>Roboto, sans-serif</td><td>18px</td><td>400</td><td>25.2px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>Roboto, sans-serif</td><td>18px</td><td>400</td><td>25.2px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>14px (15) · 18px (15) · 24px (14) · 64px (5) · 36px (3) · 12px (2) · 96px (2) · 80px (2)</p>
+<h3>Arrondis</h3>
+<p>156px · 12px · 6px · 2px · 24px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.25 0.3s ×12</li>
+<li>cubic-bezier(0.25 0.8s ×9</li>
+<li>ease 0.3s ×8</li>
+<li>cubic-bezier(0.16 0.5s ×5</li>
+<li>cubic-bezier(0.25 1.2s ×1</li>
+<li>cubic-bezier(0.16 1.5s ×1</li>
+<li>cubic-bezier(0.16 0.6s ×1</li>
+<li>ease 0.6s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>820px · 1200px · 1080px · 1380px · 960px · 520px · 769px · 1024px · 1280px · 1079px · 980px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>form-file-spin, dash-move, dash-move-reverse, draw-line, erase-line-outer, erase-line-inner, logo-rotate, cube-fade, cube-slide, fade-out</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--app-height: 100vh;
+--bp-desktop: 1200px;
+--bp-tablet: 820px;
+--bp-mobile: 480px;
+--color-bg: #fcfcfc;
+--color-bg-alt: #d9e8f1;
+--color-bg-muted: #eff4f4;
+--color-highlight: #3932DC;
+--color-dark: #050419;
+--color-dark-alt: #373647;
+--color-text: #050419;
+--color-text-light: #fcfcfc;
+--color-text-muted: #585765;
+--color-text-disabled: #8c8c95;
+--color-text-subtle: #b2b1b8;
+--color-border: #e6e6e8;
+--color-border-dark: #373647;
+--font-ui: &quot;Roboto&quot;, sans-serif;
+--font-body: &quot;Roboto&quot;, sans-serif;
+--text-xs: 12px;
+--text-sm: 14px;
+--text-base: 18px;
+--text-lg: 24px;
+--text-xl: 36px;
+--text-2xl: 80px;
+--text-3xl: 96px;
+--tracking-wide: .72px;
+--tracking-tight: -.96px;
+--tracking-tighter: -1.44px;
+--tracking-tightest: -3.2px;
+--tracking-hero: -5.76px;
+--leading-none: 1;
+--leading-tight: .9;
+--leading-snug: 1.2;
+--leading-normal: 1.4;
+--space-xs: 12px;
+--space-sm: 18px;
+--space-md: 20px;
+--space-lg: 24px;
+--space-xl: 40px;
+--space-2xl: 48px;
+--space-3xl: 96px;
+--space-4xl: 128px;
+--space-5xl: 192px;
+--radius-sm: 2px;
+--radius-md: 12px;
+--radius-full: 156px;
+--btn-height: 40px;
+--header-height: 64px;
+--icon-size: 48px;
+--icon-lg: 96px;
+--ease-default: cubic-bezier(.25, 1, .5, 1);
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 10896 px — 312 nœuds DOM — canvas 1, vidéos 0, images 15</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .</td><td>10301</td><td>The New Standard in Staffing</td><td>11</td></tr>
+</table>
+<p><b>Navigation :</b> Our Industries · Our Mission · Apply · Request Crews · Our Industries · Our Mission · Apply · Request Crews · Our Industries · Our Mission · Apply</p>
+<p><b>Boutons / CTA :</b> Apply · Request Crews · Explore our industries</p>
+<h2>SEO</h2>
+<li>Title : Vectr</li>
+<li>Description : AI driven precision staffing for critical outages</li>
+<li>Langue : en-US — canonical : <a href="https://www.vectrfl.com/" target="_blank" rel="noopener">https://www.vectrfl.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Organization, WebSite</li>
+<li>H1 : 1 — images sans alt : 10/15</li>
+<h3>Plan des titres</h3>
+<li>H1 The New Standard in Staffing</li>
+<li>H3 Activation, simplified</li>
+<li>H3 Cleared to count</li>
+<li>H3 Proven field match</li>
+<li>H3 Seamless arrival</li>
+<li>H2 Designed for today&#x27;s operations, beyond legacy staffing workflows.</li>
+<li>H3 Rapid Activation</li>
+<li>H3 Rigorous Selection</li>
+<li>H3 100% Verified Before Arrival</li>
+<li>H3 Controlled Outcomes</li>
+<li>H2 Nuclear-grade standards across every site.</li>
+<li>H2 How we work and how we deliver industrial-grade staffing.</li>
+<li>H2 Staff your outage with fast response, and crews you can rely on.</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 282 ms · LCP 616 ms (SPAN.hsbtn-in) · CLS 0.001 · load 598 ms</li>
+<li>22 requêtes · 2197 Ko transférés</li>
+<li>Par type : Document 2 req / 7 Ko, Script 6 req / 744 Ko, Stylesheet 4 req / 16 Ko, Other 4 req / 1383 Ko, Font 2 req / 42 Ko, Image 4 req / 5 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>700 Ko — Script — <a href="https://www.vectrfl.com/_astro/vendor.CCTvz0au.js" target="_blank" rel="noopener">https://www.vectrfl.com/_astro/vendor.CCTvz0au.js</a></li>
+<li>691 Ko — Other — data:application/octet-stream;base64,AGFzbQEAAAABqwVRYAF/AX9gAX8AYAJ/fwBgAn9/AX9gA39/fwF/YAN/f38AYAAAYAR/f39/AGAFf39/f38Bf2AGf39/f39/AX9gBH9/f38Bf2AFf39/f38AYAZ</li>
+<li>691 Ko — Other — data:application/octet-stream;base64,AGFzbQEAAAABqwVRYAF/AX9gAX8AYAJ/fwBgAn9/AX9gA39/fwF/YAN/f38AYAAAYAR/f39/AGAFf39/f38Bf2AGf39/f39/AX9gBH9/f38Bf2AFf39/f38AYAZ</li>
+<li>42 Ko — Font — <a href="https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2" target="_blank" rel="noopener">https://fonts.gstatic.com/s/roboto/v51/KFO7CnqEu92Fr1ME7kSn66aGLdTylUAMa3yUBA.woff2</a></li>
+<li>40 Ko — Script — <a href="https://www.vectrfl.com/_astro/CommonScripts.astro_astro_type_script_index_0_lang.Cp1n2Suu.js" target="_blank" rel="noopener">https://www.vectrfl.com/_astro/CommonScripts.astro_astro_type_script_index_0_lang.Cp1n2Suu.js</a></li>
+<li>14 Ko — Stylesheet — <a href="https://www.vectrfl.com/_astro/apply.B-bC7KCE.css" target="_blank" rel="noopener">https://www.vectrfl.com/_astro/apply.B-bC7KCE.css</a></li>
+<li>7 Ko — Document — <a href="https://www.vectrfl.com/" target="_blank" rel="noopener">https://www.vectrfl.com/</a></li>
+<li>3 Ko — Script — <a href="https://www.vectrfl.com/_astro/renderer.B6xq097O.js" target="_blank" rel="noopener">https://www.vectrfl.com/_astro/renderer.B6xq097O.js</a></li>
+<li>Services tiers : fonts.googleapis.com, fonts.gstatic.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;64px&#x27;, &#x27;lineHeight&#x27;: &#x27;57.6px&#x27;} · corps : 18px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.vectrfl.com/industries" target="_blank" rel="noopener">https://www.vectrfl.com/industries</a></li>
+<li><a href="https://www.vectrfl.com/our-mission" target="_blank" rel="noopener">https://www.vectrfl.com/our-mission</a></li>
+<li><a href="https://www.vectrfl.com/apply" target="_blank" rel="noopener">https://www.vectrfl.com/apply</a></li></main></body></html>

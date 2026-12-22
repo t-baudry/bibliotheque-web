@@ -1,0 +1,61 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "investissement immobilier",
+ "style": [
+  "typographique",
+  "coloré/pop",
+  "photographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Agence d'investissement immobilier à Chypre, au Monténégro et en Géorgie, qui range son offre en quatre collections de couleur. Chaque collection reprend le même gabarit recoloré.",
+ "ambiance": "Blanc et bleu marine, puis un aplat par collection (marine, vert, prune, noir) ; sans-serif ronde (Google Sans) en très gros corps, logo en capitales larges (Monument Extended).",
+ "hero": "Mot géant qui défile en boucle derrière une petite photo carrée centrée, accroche courte, badge de prix d'entrée et bouton de sélection en bas à droite.",
+ "points_forts": [
+  "Offre découpée en quatre collections nommées, chacune avec sa couleur",
+  "Prix d'entrée affiché dès le premier écran",
+  "Même gabarit recoloré par collection, facile à décliner",
+  "Cartes de collection lisibles sur mobile"
+ ],
+ "techniques": [
+  "GSAP 3.12 avec ScrollTrigger et SplitText",
+  "Texte en défilement continu masqué par une image centrale",
+  "Pages collection générées sur un seul modèle de couleur"
+ ],
+ "a_reprendre_pour": [
+  "Promoteur ou agence immobilière avec plusieurs gammes",
+  "Landing qui doit orienter vers trois ou quatre offres",
+  "Marque qui segmente par univers de couleur"
+ ],
+ "limites": [
+  "Mot géant coupé par l'image, lecture du titre approximative",
+  "Très peu de contenu sous les cartes de collection"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Mot géant en boucle qui passe derrière une petite photo centrale, avec prix d'entrée en badge sous l'accroche."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-02.jpg",
+   "idee": "Quatre colonnes verticales de couleur avec titre pivoté à 90°, phrase de description et photo en bas : un sommaire d'offres en un écran."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page1-01.jpg",
+   "idee": "La page d'une collection reprend le hero de l'accueil dans sa couleur : on sait où l'on est sans lire."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "mobile-02.jpg",
+   "idee": "Sur mobile les colonnes deviennent des cartes horizontales titre plus photo, empilées et lisibles."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "page2-01.jpg",
+   "idee": "Bouton de sélection et icône de menu groupés en bas à droite sur chaque page, toujours au même endroit."
+  }
+ ]
+}

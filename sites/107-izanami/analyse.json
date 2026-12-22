@@ -1,0 +1,74 @@
+{
+ "type": "santé/bien-être",
+ "secteur": "art de vivre japonais",
+ "style": [
+  "photographique",
+  "luxe/raffiné",
+  "organique/doux"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Maison qui diffuse l'esprit japonais par l'éducation, l'artisanat et des retraites : un récit lent dans la brume, de la forêt au pavillon de verre.",
+ "ambiance": "Noir brun et brume vert-gris, serif fine (Playfair, mincho), textes minuscules espacés, photos de bonsaï, d'encens et d'eau.",
+ "hero": "Écran noir puis forêt de conifères qui se dégage de la brume, une seule courte phrase en serif à gauche.",
+ "points_forts": [
+  "Entrée par la brume qui se dissipe au scroll",
+  "Passage de la forêt à l'intérieur d'un pavillon vitré",
+  "Collages d'images carrées qui flottent sur les photos d'architecture",
+  "Activités présentées en rangées texte et photo",
+  "Footer avec l'heure de deux villes"
+ ],
+ "techniques": [
+  "Three.js pour les effets de brume",
+  "GSAP ScrollTrigger et SplitText",
+  "Transitions Swup et Alpine.js",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Spa, retraite ou lieu de bien-être haut de gamme",
+  "Marque d'artisanat ou de thé",
+  "Fondation culturelle"
+ ],
+ "limites": [
+  "Textes minuscules et peu contrastés",
+  "Aucun CTA de réservation",
+  "Erreur de capture : page2-01 montre un autre site, sans rapport"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran noir avec une phrase unique avant que l'image n'apparaisse."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Forêt dans la brume en plein cadre, phrase courte en serif, repères discrets aux coins."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-03.jpg",
+   "idee": "On entre dans un pavillon vitré tandis que des vignettes carrées flottent par-dessus."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-04.jpg",
+   "idee": "Texte serif à gauche, collage photo à droite, sur l'intérieur du pavillon qui reste fixe."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-07.jpg",
+   "idee": "Activités en rangées : titre serif, phrase, paragraphe, photo à droite."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-08.jpg",
+   "idee": "Nom de la rubrique écrit verticalement dans la marge gauche."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Footer noir avec adresses et heure en direct de deux villes."
+  }
+ ]
+}

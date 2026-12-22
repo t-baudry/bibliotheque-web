@@ -1,0 +1,57 @@
+{
+ "type": "studio/agence",
+ "secteur": "production de films de mode",
+ "style": [
+  "luxe/raffiné",
+  "vidéo plein cadre",
+  "minimaliste"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Société de production de films pour le luxe et la mode. L'accueil est une suite de vidéos plein écran, chacune légendée par un titre entre guillemets en serif italique, réalisateur et marque.",
+ "ambiance": "Vidéo plein cadre, EB Garamond en petit corps blanc, chiffres romains pour la numérotation, aucune autre couleur que l'image.",
+ "hero": "Film plein écran avec titre entre guillemets en serif italique au centre, nom du réalisateur dessous, nav minuscule et baseline en italique en haut.",
+ "points_forts": [
+  "Chaque projet est un écran de film légendé comme un générique",
+  "Numérotation en chiffres romains sur le bord gauche",
+  "Nom de la marque cliente discret sur le bord droit",
+  "Archive en liste numérotée en romains superposée au film"
+ ],
+ "techniques": [
+  "WordPress avec GSAP, ScrollTrigger et SplitText",
+  "Three.js pour les transitions entre films",
+  "Howler pour le son",
+  "16 vidéos en lecture automatique"
+ ],
+ "a_reprendre_pour": [
+  "boîte de production ou réalisateur",
+  "marque de mode ou de luxe",
+  "photographe de campagne"
+ ],
+ "limites": [
+  "Texte minuscule sur vidéo, peu contrasté",
+  "Deux pages internes capturées sur un écran de transition blanc"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Film plein écran légendé au centre par un titre entre guillemets et le réalisateur, comme un générique."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Défilé de films où chaque écran porte un numéro romain à gauche et la marque à droite."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Archive en liste numérotée en chiffres romains, posée en surimpression sur le film en cours."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page2-01.jpg",
+   "idee": "Écran de transition blanc avec deux initiales espacées en serif."
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "infrastructure GPU IA",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "corporate premium"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Site d'une infrastructure GPU serverless pour l'IA temps réel, qui alterne scènes 3D magenta sur fond nocturne et sections claires très lisibles où chaque argument est prouvé par un mini-composant d'interface.",
+ "ambiance": "Bleu nuit et magenta en 3D, puis gris bleuté très clair ; Suisse Intl en grand corps avec un mot clé en rose, Suisse Mono pour les labels techniques ; rythme alterné sombre / clair.",
+ "hero": "Rubans 3D magenta qui s'enroulent sur fond étoilé, titre sur trois lignes avec la fin en rose, texte court et deux boutons (essai, démo) à droite, navigation complète avec connexion et inscription.",
+ "points_forts": [
+  "Liste d'arguments épinglée à gauche, l'argument actif en noir, illustré à droite par un composant (carte, terminal, graphique)",
+  "Comparatif de temps de démarrage en barres face aux concurrents",
+  "Bandeau de logos clients sur la scène 3D dès le premier scroll",
+  "Section sécurité avec certifications et taux de disponibilité",
+  "Page tarifs avec grille de prix au GPU, lisible et directe"
+ ],
+ "techniques": [
+  "Astro avec îlots React, Swup pour les transitions",
+  "Three.js et Postprocessing pour les rubans et la sphère 3D",
+  "Lenis, GSAP ScrollTrigger et SplitText pour la section épinglée",
+  "Lottie pour les micro-animations, Swiper pour les études de cas"
+ ],
+ "a_reprendre_pour": [
+  "SaaS B2B technique ou API",
+  "landing produit tech avec démonstrations chiffrées",
+  "startup qui veut un effet wow sans sacrifier la lisibilité"
+ ],
+ "limites": [
+  "Chargement lourd : la scène 3D retarde l'affichage du titre (LCP autour de 9 s)",
+  "La bannière cookies masque une partie des pages internes"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Rubans 3D magenta, titre avec mot clé coloré et deux boutons essai / démo côte à côte."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Logos clients en blanc posés directement sur la scène 3D, juste sous le hero."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-04.jpg",
+   "idee": "Liste d'arguments fixe à gauche ; chacun déclenche à droite une preuve visuelle (carte des régions, terminal, courbe)."
+  },
+  {
+   "categorie": "comparatif",
+   "capture": "desktop-03.jpg",
+   "idee": "Barres horizontales de temps de démarrage contre les concurrents, dans une carte à onglets."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-08.jpg",
+   "idee": "Exemples d'usage en cartes à onglets (voix, LLM…) posées sur une sphère 3D."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "page2-01.jpg",
+   "idee": "Titre court à gauche, grille de prix unitaires par GPU dans une carte blanche à droite."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page3-01.jpg",
+   "idee": "Article à la une en grand visuel 3D, liste compacte à droite, filtres par type en bas."
+  }
+ ]
+}

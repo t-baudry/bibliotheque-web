@@ -1,0 +1,60 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "agence digitale",
+ "style": [
+  "3D/WebGL",
+  "ludique/expérimental",
+  "photographique"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 2,
+ "resume": "Page d'accueil d'une agence transformée en assistant conversationnel incarné par un personnage à tête de téléviseur qui réagit à l'écran.",
+ "ambiance": "Gris studio dégradé, personnage photoréaliste, écran du téléviseur qui change (yeux, glitch rouge, images), texte en Helvetica Now sobre.",
+ "hero": "Personnage au centre, message d'accueil tapé à gauche avec curseur clignotant, réponses suggérées en pilules sous le texte.",
+ "points_forts": [
+  "L'accueil devient une conversation avec des réponses toutes prêtes",
+  "L'écran du personnage exprime des émotions sans texte",
+  "Page 404 isométrique avec personnages qui marchent",
+  "Version mobile en bulle de chat sous le personnage"
+ ],
+ "techniques": [
+  "Three.js (r165) pour le personnage et l'écran",
+  "Locomotive Scroll et Barba.js",
+  "Vue, GSAP et SplitText pour le texte tapé"
+ ],
+ "a_reprendre_pour": [
+  "accueil conversationnel ou assistant de qualification",
+  "site d'agence qui veut un ton de marque fort"
+ ],
+ "limites": [
+  "Le visiteur doit dialoguer avant de trouver l'offre",
+  "Personnage lourd à charger sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Personnage central et message tapé à gauche : la page d'accueil parle au visiteur."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-01.jpg",
+   "idee": "Quatre réponses suggérées en pilules (projet, recrutement, message, culture) sous la phrase d'accueil."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "L'écran du téléviseur passe en glitch rouge pour marquer une réaction."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Page 404 sur grille isométrique blanche avec petits personnages qui errent."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "mobile-02.jpg",
+   "idee": "Sur mobile, le dialogue passe dans un panneau blanc sous le personnage avec bouton de réponse."
+  }
+ ]
+}

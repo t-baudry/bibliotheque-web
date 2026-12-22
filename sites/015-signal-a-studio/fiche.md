@@ -1,7 +1,7 @@
 # Signal-A Studio
 
 - Site : [https://signal-a.studio/](https://signal-a.studio/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/015-signal-a-studio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : design produit et web
+- Style : typographique, swiss/grille, monochrome, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio de design d'interfaces qui se présente par la typographie seule : manifeste justifié pleine largeur, listes de projets et de prix en tableaux filaires.
+
+**Ambiance :** Noir sur blanc strict, mélange de serif condensée légère, grotesque grasse et mono, textes en capitales justifiées, filets fins partout.
+
+**Hero :** Phrase manifeste en capitales justifiée sur toute la largeur, quelques mots en gras, sous une barre de navigation soulignée et une ligne d'horaires de deux villes.
+
+## Ce qui vaut la peine d'être repris
+- Manifeste justifié qui joue des graisses pour faire ressortir les mots clés
+- Liste de cas clients où l'image n'apparaît qu'au survol du nom
+- Prix et mentions alignés en tableau filaire
+- Footer avec nom géant en défilement alterné serif et sans
+
+## Comment c'est fait
+- Webflow
+- GSAP ScrollTrigger et SplitText
+- Scroll lissé Lenis
+- Swiper et Lottie pour les médias
+
+## À réutiliser pour
+- Studio ou freelance qui veut se distinguer sans visuels
+- Cabinet de conseil qui affiche ses distinctions
+- Page de références en liste
+
+## Limites
+- Capitales justifiées peu lisibles sur de longs paragraphes
+- Appel à prendre rendez-vous discret, relégué en bas
+
+## Blocs remarquables
+- **hero** — Manifeste justifié pleine largeur où seuls les mots clés passent en gras. ([capture](captures/desktop-00-arrivee.jpg))
+- **liste/index** — Cas clients en lignes avec nom très grand et métadonnées en mono à droite. ([capture](captures/desktop-03.jpg))
+- **curseur/micro-interaction** — Vignette du projet qui surgit derrière le nom survolé, superposée au texte. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Paragraphe de présentation justifié avec un petit pictogramme glissé entre deux mots. ([capture](captures/desktop-05.jpg))
+- **preuve sociale/logos** — Distinctions listées en tableau à deux colonnes, prix à gauche, mention à droite. ([capture](captures/desktop-06.jpg))
+- **footer** — Nom du studio en défilement géant qui alterne deux familles de caractères. ([capture](captures/desktop-07.jpg))
+- **liste/index** — Archive complète en tableau numéroté projet, secteur, périmètre. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Lenis, Locomotive Scroll, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery

@@ -1,7 +1,7 @@
 # ESR Bespoke
 
 - Site : [https://www.esrbespoke.au/](https://www.esrbespoke.au/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/010-esr-bespoke.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : auto/mobilité — secteur : carrosserie automobile de luxe
+- Style : photographique, minimaliste, corporate premium, monochrome
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un carrossier australien agréé Porsche, construit sur une vidéo d'atelier plein écran puis une alternance sobre de grands paragraphes et de listes. La retenue et la photo d'atelier font le prestige.
+
+**Ambiance :** Noir, blanc et gris bleuté tirés de la photo, une sans-serif grotesque en très gros paragraphes et des micro-labels capitales, rythme lent par blocs pleine largeur.
+
+**Hero :** Vidéo plein cadre d'une Porsche devant l'atelier, accroche courte en bas à gauche, navigation en petites capitales alignée en haut et bouton son discret.
+
+## Ce qui vaut la peine d'être repris
+- Liste des marques traitées en très gros caractères, la marque active en noir et les autres grisées, avec une vignette qui change
+- Services en liste numérotée sobre sur fond noir, lisible d'un coup d'œil
+- Paragraphes de réassurance en grand corps, sans titres décoratifs
+- Logo géant en pied de page qui ferme la page avec autorité
+
+## Comment c'est fait
+- Next.js avec CMS (Sanity/Contentful) et vidéos en fond
+- Lenis pour le défilement doux, GSAP ScrollTrigger et SplitText pour les révélations
+- Effet de rideau noir entre les pages et curseur personnalisé
+
+## À réutiliser pour
+- artisan ou atelier haut de gamme (carrosserie, menuiserie, horlogerie)
+- concession ou garage premium
+- PME de service qui veut paraître établie sans en faire trop
+
+## Limites
+- Aucun bouton d'appel à l'action visible hors du lien contact
+- LCP lent à cause de la vidéo d'ouverture
+
+## Blocs remarquables
+- **hero** — Vidéo d'atelier plein cadre et accroche de quatre mots, sans bouton ni surcharge. ([capture](captures/desktop-00-arrivee.jpg))
+- **liste/index** — Liste de marques en très gros texte où l'élément actif s'éclaire et pilote une petite vignette. ([capture](captures/desktop-04.jpg))
+- **produit/fonctionnalités** — Services en liste numérotée à filets fins sur fond noir, à côté d'un paragraphe d'engagement. ([capture](captures/desktop-07.jpg))
+- **section épinglée** — Photo d'atelier où un cadre lumineux et une vignette se superposent au scroll pour zoomer sur un détail. ([capture](captures/desktop-03.jpg))
+- **footer** — Logo géant à gauche et coordonnées complètes en petites capitales à droite. ([capture](captures/desktop-09.jpg))
+- **équipe/à propos** — Page à propos ouverte par un titre court sur fond blanc qui débouche sur une photo d'intérieur plein cadre. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, DrawSVG/MorphSVG, GSAP, Keen slider, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType

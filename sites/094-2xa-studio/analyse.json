@@ -1,0 +1,69 @@
+{
+ "type": "studio/agence",
+ "secteur": "design génératif",
+ "style": [
+  "typographique",
+  "ludique/expérimental",
+  "monochrome",
+  "dark tech"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 2,
+ "resume": "Studio de design par le code entre Amsterdam et Athènes. Le site est un catalogue d'expériences génératives : graphes de bulles, logo en pixels, images qui se décomposent, textes qui se mélangent.",
+ "ambiance": "Noir et blanc, mono variable maison très étroite et Helvetica, touches de bleu et vert vif, compositions générées en direct.",
+ "hero": "Graphe de bulles bleues reliées par des fils sur trame de points, généré en direct, avec deux horloges des villes en barre de tête.",
+ "points_forts": [
+  "Logo du studio dessiné en traits arrondis comme une matrice LED",
+  "Mots du titre qui se dispersent sur l'écran au scroll",
+  "Texte de présentation dont les lettres se brouillent puis se recomposent",
+  "Fiches projets avec bouton voir et détails sur l'image",
+  "Tableau des prix en grande liste avec titre animé"
+ ],
+ "techniques": [
+  "Three.js et plusieurs canvas pour les visuels génératifs",
+  "Swup pour les transitions de page",
+  "GSAP, ScrollTrigger et SplitText",
+  "Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "studio de creative coding",
+  "agence tech qui veut prouver son savoir-faire",
+  "événement autour du design numérique"
+ ],
+ "limites": [
+  "Texte brouillé volontairement : lecture difficile",
+  "Pages internes capturées sur un écran de transition seulement"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Graphe de bulles relié par des fils, généré en direct sur une trame de points."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Les mots de la baseline éclatés en très grand sur l'écran, au-dessus d'un texte en colonnes."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-02.jpg",
+   "idee": "Logotype en traits arrondis façon afficheur LED, pleine largeur."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Mot coupé en deux par une colonne d'images génératives qui se décomposent."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-10.jpg",
+   "idee": "Liste des prix en tableau mono, titre qui se découpe en barres pendant l'animation."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page1-01.jpg",
+   "idee": "Écran de transition noir avec la baseline mot par mot, un mot surligné en bleu."
+  }
+ ]
+}

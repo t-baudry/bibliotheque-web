@@ -1,7 +1,7 @@
 # TRIONN
 
 - Site : [https://trionn.com/](https://trionn.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/098-trionn.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio digital
+- Style : dark tech, 3D/WebGL, typographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio de design et développement indien : scène 3D d'éclats lumineux, manifeste qui se révèle au défilement, chiffres clés en cartes inclinées et projets en défilement horizontal. Un parcours complet d'agence, plus classique qu'il n'y paraît.
+
+**Ambiance :** Noir puis gris clair et blanc, éclats orange dans la 3D, grotesques Familjen et Neue Haas, mono Martian pour les étiquettes.
+
+**Hero :** Éclats de verre sombres qui flottent, accroche en grand en haut à gauche, invitation à maintenir le clic pour faire exploser la scène, pastille d'ancienneté en bas.
+
+## Ce qui vaut la peine d'être repris
+- Interaction maintenir pour exploser sur la scène du hero
+- Paragraphe manifeste qui s'éclaire mot à mot
+- Chiffres clés en cartes 3D inclinées
+- Projets en défilement horizontal avec description et lien
+- Bouton de prise de rendez-vous visible dans l'en-tête
+
+## Comment c'est fait
+- Next.js, Three.js r128 pour la scène d'éclats
+- GSAP, ScrollTrigger, SplitText, DrawSVG/MorphSVG
+- Lenis et défilement virtuel, Swiper
+
+## À réutiliser pour
+- Agence web ou studio de design
+- Prestataire tech qui veut un hero interactif
+- Page de références avec chiffres et logos
+
+## Limites
+- Pages internes capturées sur leur chargement
+- Long défilement avant le premier projet
+
+## Blocs remarquables
+- **hero** — Scène d'éclats 3D avec consigne de maintenir le clic pour la faire exploser : le visiteur déclenche lui-même l'animation. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Paragraphe de présentation dont les mots passent du gris au blanc au fil du défilement. ([capture](captures/desktop-02.jpg))
+- **texte animé** — Bandeau de trois mots-valeurs géants qui défilent en boucle, séparés par des croix. ([capture](captures/desktop-03.jpg))
+- **chiffres clés** — Trois cartes inclinées en perspective, chacune avec un chiffre, une image et une légende. ([capture](captures/desktop-06.jpg))
+- **preuve sociale/logos** — Logos partenaires en ligne sous les chiffres, sur fond blanc dégradé. ([capture](captures/desktop-07.jpg))
+- **scroll horizontal** — Projets en cartes qui glissent de côté, titre de section géant coupé à gauche. ([capture](captures/desktop-08.jpg))
+- **loader/intro** — Chargement réduit au logo dans un cadre gris qui se resserre. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, DrawSVG/MorphSVG, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL, jQuery

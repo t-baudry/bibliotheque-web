@@ -1,7 +1,7 @@
 # No Art
 
 - Site : [https://www.noartmusic.com/](https://www.noartmusic.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/088-no-art.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : festival et label musical
+- Style : éditorial, photographique, swiss/grille
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Organisateur d'événements et label musical néerlandais qui tourne dans le monde. Le site réunit agenda, globe des villes, boutique de vêtements et catalogue de vinyles dans une mise en page mono très cadrée.
+
+**Ambiance :** Blanc et noir, typo mono en capitales justifiées, logo manuscrit, affiches illustrées très colorées pour chaque date, photos de foule.
+
+**Hero :** Vidéo aérienne d'un festival au bord de l'eau avec logo manuscrit, petite carte du prochain événement en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Prochaine date épinglée en vignette dans le coin du hero
+- Globe 3D qui pointe les villes passées et à venir
+- Affiches illustrées uniques par événement, présentées en cartes
+- Boutique intégrée avec photos de mannequins en coulisses
+- Carrousel de vinyles dont le disque sort de la pochette
+
+## Comment c'est fait
+- Webflow avec Shopify pour la boutique
+- Three.js pour le globe
+- GSAP, ScrollTrigger, SplitText et Flip
+- Swiper et Lenis
+
+## À réutiliser pour
+- festival ou organisateur de soirées
+- label ou salle de concert
+- marque qui mêle agenda et boutique
+
+## Limites
+- Corps mono minuscule et justifié, pénible à lire
+- Plusieurs univers (agenda, shop, label) qui diluent l'action principale
+
+## Blocs remarquables
+- **hero** — Vidéo aérienne du festival avec la prochaine date épinglée en vignette cliquable en bas à droite. ([capture](captures/desktop-00-arrivee.jpg))
+- **carte/géographie** — Globe filaire qui pointe les villes de la tournée, coordonnées affichées à côté. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Événements à venir en cartes d'affiches illustrées, une identité par ville. ([capture](captures/desktop-03.jpg))
+- **fiche produit** — Boutique de t-shirts photographiés en coulisses, prix et nom sous chaque photo. ([capture](captures/page2-01.jpg))
+- **scroll horizontal** — Carrousel de vinyles où le disque central sort de sa pochette. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 Flip (GSAP), GSAP, Lenis, Lottie, ScrollTrigger, Shopify, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL, Webflow, jQuery

@@ -1,7 +1,7 @@
 # Noho
 
 - Site : [https://noho.ink/](https://noho.ink/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/045-noho.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : produit/marque — secteur : mobilier
+- Style : coloré/pop, organique/doux, photographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 5/5
+
+## En bref
+Fabricant néo-zélandais de chaises : une page produit chaleureuse et complète, de la preuve écologique au quiz d'achat, avec des photos de gens sur fonds colorés.
+
+**Ambiance :** Beige papier et taupe, photos à fonds pastel saturés, grotesque Switzer serrée, cartes arrondies, ton léger.
+
+**Hero :** Titre en grand à gauche, damier de photos de personnes assises dans des postures inattendues sur fonds colorés à droite.
+
+## Ce qui vaut la peine d'être repris
+- Vignettes insérées au milieu d'une phrase pour illustrer les matériaux
+- Fiches produit avec prix d'appel, pastilles de couleurs et deux boutons
+- Quiz de choix en quatre étapes à côté d'une question libre
+- Avis clients en cartes avec bouton rond qui suit le curseur
+- Sélecteur de consommation d'énergie du site sur mobile
+
+## Comment c'est fait
+- Webflow
+- GSAP ScrollTrigger et SplitText
+- Lenis et carrousels Embla
+- OGL et Three.js pour les effets WebGL
+
+## À réutiliser pour
+- E-commerce de produit de design
+- Marque DTC avec argument écologique
+- Landing produit avec quiz d'orientation
+
+## Limites
+- Petits textes gris sur beige peu contrastés
+- Beaucoup de sections avant d'atteindre l'achat
+
+## Blocs remarquables
+- **hero** — Damier de portraits sur fonds de couleur qui donne de la personnalité à un produit simple. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Phrase sur les matériaux ponctuée de mini-photos insérées entre les mots. ([capture](captures/desktop-02.jpg))
+- **fiche produit** — Deux produits côte à côte, prix « à partir de », pastilles de coloris et boutons en savoir plus / acheter. ([capture](captures/desktop-03.jpg))
+- **chiffres clés** — Trois cartes beige avec un chiffre d'engagement chacune et une étiquette. ([capture](captures/desktop-04.jpg))
+- **témoignages/avis** — Avis en cartes avec étoiles et pastille sombre qui suit le pointeur. ([capture](captures/desktop-06.jpg))
+- **formulaire/contact** — Quiz d'orientation par étapes avec réponses en boutons, à côté d'un onglet pour poser une question. ([capture](captures/desktop-07.jpg))
+- **navigation/menu** — Sélecteur de niveau de consommation du site dans l'en-tête mobile. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Contentful, Embla, GSAP, Lenis, Lottie, OGL, PlayCanvas, Postprocessing, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow, jQuery

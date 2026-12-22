@@ -1,7 +1,7 @@
 # Awards Racing
 
 - Site : [https://awards.racing/](https://awards.racing/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/006-awards-racing.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : jeu de course web
+- Style : 3D/WebGL, ludique/expérimental, coloré/pop
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Jeu de course en navigateur avec un personnage 3D caricatural, présenté comme une épreuve à laquelle on participe. La capture n'a pas dépassé l'écran de choix du son.
+
+**Ambiance :** Rouge saturé texturé façon pâte à modeler, typo extra-large étirée (Druk Wide) en blanc, noir pour le chargement.
+
+**Hero :** Gros plan 3D d'une tête de personnage aux sourcils froncés, question sur le son au centre, touches Échap et Entrée en bas de part et d'autre.
+
+## Ce qui vaut la peine d'être repris
+- Personnage 3D expressif qui donne un ton immédiatement
+- Choix du son mappé sur des touches clavier, comme un jeu console
+- Lettres du titre qui se remplacent une à une en boucle
+- Écran mobile qui liste honnêtement la stack et les appareils compatibles
+
+## Comment c'est fait
+- Three.js r180 avec React Three Fiber et post-processing
+- Moteur physique Bullet3 pour la conduite (cité sur la version mobile)
+- Howler pour l'audio, GSAP pour les animations d'interface
+- Nuxt / Vue autour de la scène
+
+## À réutiliser pour
+- Mini-jeu de marque ou jeu concours
+- Activation événementielle autour d'une course ou d'un classement
+
+## Limites
+- Aucun contenu lisible avant d'entrer dans le jeu
+- Mobile réduit à une page de crédits et de compatibilité
+- Captures bloquées sur l'écran son : le jeu lui-même n'est pas visible
+
+## Blocs remarquables
+- **loader/intro** — Message d'accueil dont les lettres apparaissent dans le désordre avec un numéro de participant, pour faire sentir qu'on rejoint une partie. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Personnage 3D plein cadre qui regarde l'écran, avec deux choix de son placés comme des boutons de manette. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Mot central dont chaque lettre change de graisse ou de contour à tour de rôle : un titre vivant sans vidéo. ([capture](captures/desktop-03.jpg))
+- **preuve sociale/logos** — Le personnage tient un panneau qui liste les technos utilisées et les appareils pris en charge : la fiche technique devient un élément de mise en scène. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 Embla, GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Nuxt, Postprocessing, React Three Fiber, ScrollTrigger, Three.js, Vue, WebGL

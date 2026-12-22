@@ -1,7 +1,7 @@
 # Cartier - Le Choeur des Pierres
 
 - Site : [https://www.cartier.com/en-fr/lechoeurdespierres](https://www.cartier.com/en-fr/lechoeurdespierres) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/013-cartier-le-choeur-des-pierres.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : luxe/mode — secteur : joaillerie
+- Style : luxe/raffiné, minimaliste, photographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Expérience de marque Cartier autour des pierres de couleur, où l'on choisit une gemme pour entendre son histoire. La capture n'a quasiment rien saisi : modale de cookies sur desktop et accès refusé sur les pages internes.
+
+**Ambiance :** Fond gris soyeux puis blanc nacré, serif de la maison en capitales et italiques mêlées, pierres saphir et émeraude comme seules couleurs.
+
+**Hero :** Titre serif sur deux lignes décalées en bas de l'écran, mention de chapitre, bouton son en bas à droite ; sur mobile, deux pierres en gros plan au centre.
+
+## Ce qui vaut la peine d'être repris
+- Titre composé en jeu de casse et de décalage, très typé maison de luxe
+- Pierres photographiées seules, en très gros plan, comme sujets uniques de l'écran
+- Halo coloré qui se diffuse autour de la pierre choisie (vu sur mobile)
+- Son et pause proposés dès l'arrivée
+
+## Comment c'est fait
+- Nuxt/Vue avec GSAP, ScrollTrigger et SplitText selon data.json
+- Barba.js pour les transitions
+- Polices propriétaires Brilliant Cut et Fancy Cut
+
+## À réutiliser pour
+- Lancement de collection pour une marque de bijoux ou de cosmétique
+- Page de choix d'un produit-héros parmi quelques variantes
+
+## Limites
+- Capture inexploitable sur desktop : modale de cookies sur chaque écran, pages internes en Access Denied
+- Navigation et contenu réel non observés, analyse fondée surtout sur le mobile
+- Expérience sonore et narrative, sans parcours d'achat
+
+## Blocs remarquables
+- **hero** — Titre serif en deux lignes décalées, mélange italique et capitales, posé bas dans le cadre sur fond soyeux. ([capture](captures/desktop-00-arrivee.jpg))
+- **produit/fonctionnalités** — Deux pierres en très gros plan empilées avec une invite courte à choisir : un sélecteur de produit réduit à l'essentiel. ([capture](captures/mobile-01.jpg))
+- **curseur/micro-interaction** — Halo de couleur qui se diffuse autour du produit sélectionné pour confirmer le choix sans texte. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 Barba.js, CMS Contentful, GSAP, Lil-GUI/Tweakpane (debug), Nuxt, React, ScrollTrigger, SplitText/SplitType, Vue, WebGL, jQuery

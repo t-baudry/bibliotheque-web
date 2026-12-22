@@ -1,0 +1,72 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "architecture",
+ "style": [
+  "photographique",
+  "swiss/grille",
+  "corporate premium"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 5,
+ "resume": "Cabinet d'architecture et d'intérieur qui présente ses cinq domaines comme des panneaux de couleur glissant à côté des photos.",
+ "ambiance": "Photos d'architecture lumineuses, aplats terre cuite, sauge, bleu pâle et pêche, Aeonik partout, grille très régulière.",
+ "hero": "Photo d'intérieur plein écran, phrase de positionnement en bas à gauche en grand corps, menu dans une petite pastille en haut à droite.",
+ "points_forts": [
+  "Chaque domaine reçoit une couleur et un panneau numéroté 1/5 à 5/5",
+  "Filtres de projets avec compteur par catégorie",
+  "Actualités présentées en liste de lignes datées, très sobres",
+  "Pages domaine avec sélecteur de couleur pour passer à un autre"
+ ],
+ "techniques": [
+  "Swup et Highway pour les transitions de pages",
+  "Lenis et GSAP/ScrollTrigger pour le défilement horizontal des panneaux",
+  "Flickity pour les carrousels",
+  "jQuery"
+ ],
+ "a_reprendre_pour": [
+  "cabinet d'architecte ou bureau d'études",
+  "PME de services à plusieurs métiers",
+  "site de promoteur"
+ ],
+ "limites": [
+  "Pas de CTA de prise de contact visible avant le pied de page",
+  "Défilement horizontal des panneaux un peu long avant le contenu"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Photo plein écran et phrase de positionnement en bas à gauche, sans bouton ni slogan creux."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-03.jpg",
+   "idee": "Domaines en panneaux couleur numérotés qui glissent latéralement, chacun avec ses sous-catégories en liens."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-07.jpg",
+   "idee": "Quatre valeurs en une phrase-titre puis un paragraphe court, dans une mise en page aérée."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-08.jpg",
+   "idee": "Sélection de projets avec onglets de filtres et compteurs en exposant."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-09.jpg",
+   "idee": "Actualités en liste de lignes datées avec flèche, plus lisible qu'une grille de cartes."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "page2-01.jpg",
+   "idee": "Sur une page domaine, un sélecteur de pastilles colorées permet de passer directement à un autre domaine."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "mobile-02.jpg",
+   "idee": "Sur mobile, les domaines deviennent des cartes colorées empilées avec photo et compteur."
+  }
+ ]
+}

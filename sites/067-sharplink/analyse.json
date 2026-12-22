@@ -1,0 +1,73 @@
+{
+ "type": "finance/crypto",
+ "secteur": "trésorerie Ethereum",
+ "style": [
+  "3D/WebGL",
+  "corporate premium",
+  "dark tech"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Société cotée de trésorerie en Ethereum qui rend un sujet financier concret avec des objets 3D métalliques et des chiffres en direct.",
+ "ambiance": "Bleu nuit vers bleu ciel, rendus 3D chromés, Archivo et Archivo Narrow en capitales pour les labels, beaucoup de filets fins.",
+ "hero": "Sculpture chromée ondulée avec losange Ethereum, titre en deux lignes à gauche, deux boutons, mention de cotation et carte d'actualité en bas à droite.",
+ "points_forts": [
+  "Carte d'actualité investisseur intégrée au hero",
+  "Chiffres de détention en carte graphique avec courbe",
+  "Objet 3D épinglé qui accompagne une liste de propositions",
+  "FAQ numérotée en lignes avec bouton plus",
+  "Pied de page avec nom de marque géant en dégradé"
+ ],
+ "techniques": [
+  "Three.js (r179) pour les objets 3D",
+  "Nuxt/Vue avec contenu Storyblok",
+  "Lenis, GSAP/ScrollTrigger et SplitText pour les révélations de texte",
+  "Lottie et Embla pour les icônes et carrousels"
+ ],
+ "a_reprendre_pour": [
+  "société cotée ou fintech",
+  "page relations investisseurs",
+  "SaaS B2B avec métriques à afficher"
+ ],
+ "limites": [
+  "Labels en capitales minuscules difficiles à lire",
+  "Beaucoup de sections avant la FAQ"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Hero avec double CTA, mention de cotation et carte d'actualité datée en bas à droite."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-02.jpg",
+   "idee": "Carte sombre qui affiche la détention et une courbe, avec bouton vers le tableau de bord."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-04.jpg",
+   "idee": "Objet 3D fixe à droite pendant que défile une liste de propositions numérotées."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Paragraphe manifeste qui se remplit lettre à lettre au scroll."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "desktop-09.jpg",
+   "idee": "Questions en lignes numérotées avec carré plus à droite, sur fond dégradé clair."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Inscription courte et liens, puis nom de marque géant coupé en bas d'écran."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "page2-01.jpg",
+   "idee": "Page investisseurs avec présentation téléchargeable et prochain événement en cartes."
+  }
+ ]
+}

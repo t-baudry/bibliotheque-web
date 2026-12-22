@@ -24,7 +24,36 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Awards Racing</h1>
 <li>Site : [<a href="https://awards.racing/](https://awards.racing/" target="_blank" rel="noopener">https://awards.racing/](https://awards.racing/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : campagne/expérience — secteur : jeu de course web</li>
+<li>Style : 3D/WebGL, ludique/expérimental, coloré/pop</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Jeu de course en navigateur avec un personnage 3D caricatural, présenté comme une épreuve à laquelle on participe. La capture n&#x27;a pas dépassé l&#x27;écran de choix du son.</p>
+<p><b>Ambiance :</b> Rouge saturé texturé façon pâte à modeler, typo extra-large étirée (Druk Wide) en blanc, noir pour le chargement.</p>
+<p><b>Hero :</b> Gros plan 3D d&#x27;une tête de personnage aux sourcils froncés, question sur le son au centre, touches Échap et Entrée en bas de part et d&#x27;autre.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Personnage 3D expressif qui donne un ton immédiatement</li>
+<li>Choix du son mappé sur des touches clavier, comme un jeu console</li>
+<li>Lettres du titre qui se remplacent une à une en boucle</li>
+<li>Écran mobile qui liste honnêtement la stack et les appareils compatibles</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Three.js r180 avec React Three Fiber et post-processing</li>
+<li>Moteur physique Bullet3 pour la conduite (cité sur la version mobile)</li>
+<li>Howler pour l&#x27;audio, GSAP pour les animations d&#x27;interface</li>
+<li>Nuxt / Vue autour de la scène</li>
+<h2>À réutiliser pour</h2>
+<li>Mini-jeu de marque ou jeu concours</li>
+<li>Activation événementielle autour d&#x27;une course ou d&#x27;un classement</li>
+<h2>Limites</h2>
+<li>Aucun contenu lisible avant d&#x27;entrer dans le jeu</li>
+<li>Mobile réduit à une page de crédits et de compatibilité</li>
+<li>Captures bloquées sur l&#x27;écran son : le jeu lui-même n&#x27;est pas visible</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Message d&#x27;accueil dont les lettres apparaissent dans le désordre avec un numéro de participant, pour faire sentir qu&#x27;on rejoint une partie. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Personnage 3D plein cadre qui regarde l&#x27;écran, avec deux choix de son placés comme des boutons de manette. ([capture](captures/desktop-01.jpg))</li>
+<li><b>texte animé</b> — Mot central dont chaque lettre change de graisse ou de contour à tour de rôle : un titre vivant sans vidéo. ([capture](captures/desktop-03.jpg))</li>
+<li><b>preuve sociale/logos</b> — Le personnage tient un panneau qui liste les technos utilisées et les appareils pris en charge : la fiche technique devient un élément de mise en scène. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/006-awards-racing.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>Embla, GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Nuxt, Postprocessing, React Three Fiber, ScrollTrigger, Three.js, Vue, WebGL</p>
 <h2>Design tokens</h2>

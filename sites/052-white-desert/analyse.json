@@ -1,0 +1,78 @@
+{
+ "type": "hôtellerie/voyage",
+ "secteur": "expéditions de luxe",
+ "style": [
+  "photographique",
+  "luxe/raffiné",
+  "éditorial"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 4,
+ "resume": "Voyages de luxe en Antarctique : un récit photographique qui alterne grandes images polaires, textes en serif et transitions de glace, jusqu'aux dates, tarifs et formulaire de projet.",
+ "ambiance": "Blancs et bleus glacier, roche brune, un orange vif réservé à l'onglet de contact, capitales condensées, serif italique et fins filets verticaux en fond.",
+ "hero": "Photo plein cadre d'un manchot empereur, nom du continent en capitales condensées géantes en bas, accroche en serif italique et lien vers le film.",
+ "points_forts": [
+  "Onglet orange vertical fixé à droite pour demander un devis à tout moment",
+  "Titre qui émerge d'une brume au scroll",
+  "Transition par bandes verticales de glace entre deux photos",
+  "Voyages en cartes qui s'élargissent en accordéon",
+  "Dates et tarifs par saison, formulaire de projet en étapes"
+ ],
+ "techniques": [
+  "Next.js et React avec Sanity",
+  "GSAP ScrollTrigger et DrawSVG pour les tracés manuscrits",
+  "Framer Motion",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Voyagiste ou hôtel haut de gamme",
+  "Destination ou expérience à forte charge émotionnelle",
+  "Offre premium où le devis est l'objectif"
+ ],
+ "limites": [
+  "Poids des images élevé",
+  "Long scroll avant d'accéder aux tarifs"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Photo animalière plein cadre et nom de lieu en capitales géantes qui sort du bas de l'écran."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Titre qui apparaît en se dégageant d'une nappe de brume."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-04.jpg",
+   "idee": "Onglet de demande vertical orange collé au bord droit, visible pendant tout le récit."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-06.jpg",
+   "idee": "Voyages en accordéon horizontal : la carte active s'ouvre, les autres restent en lamelles."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-10.jpg",
+   "idee": "Passage d'une photo à l'autre par lamelles verticales de glace."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-11.jpg",
+   "idee": "Fiche du camp avec coordonnées GPS posée sur une vue aérienne de banquise."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "page1-01.jpg",
+   "idee": "Dates et prix filtrés par saison avec onglets, sous une photo de montagne."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Formulaire de projet qui commence par le choix de la saison en gros boutons."
+  }
+ ]
+}

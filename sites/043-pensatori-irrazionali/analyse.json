@@ -1,0 +1,69 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence créative",
+ "style": [
+  "éditorial",
+  "3D/WebGL",
+  "swiss/grille",
+  "typographique"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 3,
+ "resume": "Agence européenne qui mêle gravures anciennes, calligraphie et grille suisse pour présenter ses clients et ses quatre métiers. Le site alterne gros effets (faisceau de rubans de marques en 3D, globe) et blocs de service très structurés.",
+ "ambiance": "Fond blanc, grotesque Helvetica Now, titres en script Ballet, gravures d'animaux en noir, bandeaux défilants fluo vert ou rose comme ponctuation.",
+ "hero": "Faisceau de rubans colorés portant chacun le logo d'un client qui jaillit du coin supérieur, phrase de positionnement en bas à gauche, logo blason en haut.",
+ "points_forts": [
+  "Preuve sociale transformée en objet : les logos clients deviennent des rubans en 3D",
+  "Titres de section en script géant associé à une gravure et un mot en grotesque",
+  "Services numérotés en grand chiffre script avec tableau des prestations ligne par ligne",
+  "Bandeau défilant fluo d'appel au contact entre chaque service",
+  "Liste de clients en grandes lignes avec secteur et pictogramme"
+ ],
+ "techniques": [
+  "Three.js et Matter.js pour les rubans et objets physiques",
+  "GSAP, ScrollTrigger, SplitText et DrawSVG pour les titres script",
+  "Next.js, contenu Sanity, carrousels Swiper",
+  "Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "Agence ou studio qui veut présenter plusieurs métiers clairement",
+  "Page services avec tableaux de prestations",
+  "Mur de références clients original"
+ ],
+ "limites": [
+  "Effets lourds et nombreux, temps de chargement à surveiller",
+  "Liens Learn More répétés et peu explicites"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Faisceau de rubans en 3D portant chacun un logo client, la preuve sociale devient le visuel d'accueil."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Clients listés en grandes lignes typographiques avec secteur et pictogramme, sous un titre script et une gravure."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-03.jpg",
+   "idee": "Grille de logos en cartes grises régulières avec une phrase d'introduction courte."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Service présenté avec un numéro script géant à gauche et un tableau de prestations ligne par ligne à droite, puis un bouton."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-06.jpg",
+   "idee": "Bandeau défilant fluo d'appel au contact glissé entre la galerie et le service suivant."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "page3-01.jpg",
+   "idee": "Globe en noir et blanc au centre d'un tableau de bord de données, entouré de listes de métiers et d'années."
+  }
+ ]
+}

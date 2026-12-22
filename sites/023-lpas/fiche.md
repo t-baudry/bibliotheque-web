@@ -1,7 +1,7 @@
 # LPAS
 
 - Site : [https://lpas.com/](https://lpas.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/023-lpas.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : architecture
+- Style : photographique, swiss/grille, corporate premium
+- Note d'inspiration : 3/5 — transposable sur un site client : 5/5
+
+## En bref
+Cabinet d'architecture et d'intérieur qui présente ses cinq domaines comme des panneaux de couleur glissant à côté des photos.
+
+**Ambiance :** Photos d'architecture lumineuses, aplats terre cuite, sauge, bleu pâle et pêche, Aeonik partout, grille très régulière.
+
+**Hero :** Photo d'intérieur plein écran, phrase de positionnement en bas à gauche en grand corps, menu dans une petite pastille en haut à droite.
+
+## Ce qui vaut la peine d'être repris
+- Chaque domaine reçoit une couleur et un panneau numéroté 1/5 à 5/5
+- Filtres de projets avec compteur par catégorie
+- Actualités présentées en liste de lignes datées, très sobres
+- Pages domaine avec sélecteur de couleur pour passer à un autre
+
+## Comment c'est fait
+- Swup et Highway pour les transitions de pages
+- Lenis et GSAP/ScrollTrigger pour le défilement horizontal des panneaux
+- Flickity pour les carrousels
+- jQuery
+
+## À réutiliser pour
+- cabinet d'architecte ou bureau d'études
+- PME de services à plusieurs métiers
+- site de promoteur
+
+## Limites
+- Pas de CTA de prise de contact visible avant le pied de page
+- Défilement horizontal des panneaux un peu long avant le contenu
+
+## Blocs remarquables
+- **hero** — Photo plein écran et phrase de positionnement en bas à gauche, sans bouton ni slogan creux. ([capture](captures/desktop-00-arrivee.jpg))
+- **scroll horizontal** — Domaines en panneaux couleur numérotés qui glissent latéralement, chacun avec ses sous-catégories en liens. ([capture](captures/desktop-03.jpg))
+- **process/étapes** — Quatre valeurs en une phrase-titre puis un paragraphe court, dans une mise en page aérée. ([capture](captures/desktop-07.jpg))
+- **galerie/projets** — Sélection de projets avec onglets de filtres et compteurs en exposant. ([capture](captures/desktop-08.jpg))
+- **blog/actualités** — Actualités en liste de lignes datées avec flèche, plus lisible qu'une grille de cartes. ([capture](captures/desktop-09.jpg))
+- **navigation/menu** — Sur une page domaine, un sélecteur de pastilles colorées permet de passer directement à un autre domaine. ([capture](captures/page2-01.jpg))
+- **produit/fonctionnalités** — Sur mobile, les domaines deviennent des cartes colorées empilées avec photo et compteur. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 Flickity, GSAP, Highway, Lenis, ScrollTrigger, Swup, Virtual scroll, WordPress, jQuery

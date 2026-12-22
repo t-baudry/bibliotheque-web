@@ -1,7 +1,7 @@
 # Dont Look up game
 
 - Site : [https://www.dontlookup.app/](https://www.dontlookup.app/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/001-dont-look-up-game.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : jeu web satirique
+- Style : illustratif, ludique/expérimental, monochrome, 3D/WebGL
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Petit jeu navigateur satirique : on incarne un géant debout sur une foule qu'il faut empêcher de lever les yeux. Tout le propos passe par la mécanique de jeu plutôt que par du texte.
+
+**Ambiance :** Fond blanc cassé, trait noir façon dessin à l'encre, une seule touche de rouge pour la jauge, typo ronde Nunito et titre manuscrit épais.
+
+**Hero :** Titre manuscrit géant à gauche, jambes du géant qui sortent du haut du cadre, foule de petits personnages en 3D éparpillés, deux boutons pilule Start et Tutorial.
+
+## Ce qui vaut la peine d'être repris
+- Un tutoriel en cartes successives (illustration, jauge, texte court, Skip/Next) qui explique la règle en trois secondes
+- Contraste d'échelle géant/foule qui raconte le propos sans un mot
+- Palette réduite au noir et blanc, le rouge réservé à l'information critique
+- Bandeau de consentement analytics rédigé en une phrase honnête, intégré au style
+
+## Comment c'est fait
+- Scène Three.js (r170) avec personnages low-poly et rendu en contours
+- GSAP + SplitText pour les apparitions de texte
+- Interface de jeu en DOM superposée au canvas
+
+## À réutiliser pour
+- Campagne de sensibilisation ou ONG qui veut faire comprendre un mécanisme par le jeu
+- Onboarding produit en cartes pas à pas
+- Mini-jeu promotionnel de marque
+
+## Limites
+- Aucun parcours vers une offre ou un contact
+- Scène 3D lourde, expérience pensée pour l'interaction et non pour la lecture
+
+## Blocs remarquables
+- **hero** — Écran titre de jeu : titre dessiné énorme, une phrase de contexte, deux boutons, le décor 3D déjà vivant derrière. ([capture](captures/desktop-00-arrivee.jpg))
+- **process/étapes** — Tutoriel en carte modale numérotée avec illustration, jauge et Skip/Next : un modèle d'onboarding court et lisible. ([capture](captures/desktop-01.jpg))
+- **curseur/micro-interaction** — Jauge à seuil rouge qui montre la limite à ne pas dépasser, une donnée rendue tangible par un seul trait de couleur. ([capture](captures/desktop-04.jpg))
+- **loader/intro** — Les jambes du géant traversent le cadre en premier plan : l'échelle sert de transition entre les étapes. ([capture](captures/desktop-07.jpg))
+- **formulaire/contact** — Bandeau de consentement analytics en une phrase franche avec deux boutons dans le même style dessiné que le jeu. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, ScrollTrigger, SplitText/SplitType, Three.js, WebGL

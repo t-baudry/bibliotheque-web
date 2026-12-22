@@ -1,0 +1,73 @@
+{
+ "type": "food/boisson",
+ "secteur": "boisson énergisante",
+ "style": [
+  "3D/WebGL",
+  "typographique",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Boisson énergisante française présentée par sa canette en 3D : chaque argument (sucre, arômes, caféine) est une scène où la canette tourne.",
+ "ambiance": "Noir et violet néon, canettes multicolores, capitales très grasses en italique, petites icônes rondes, son activable.",
+ "hero": "Canette 3D centrée sur dégradé gris, nom du goût en capitales grasses dessous, barre de progression et invitation à scroller.",
+ "points_forts": [
+  "Loader avec logo extrudé et pourcentage",
+  "Argument présenté en barrant ce que le produit ne contient pas",
+  "Slogan géant derrière la canette sur halo violet",
+  "Toute la gamme en arc de canettes",
+  "FAQ et inscription en fin de page sans sortir de l'univers"
+ ],
+ "techniques": [
+  "Webflow",
+  "Three.js avec postprocessing",
+  "GSAP ScrollTrigger et SplitText",
+  "Lenis et lecture audio"
+ ],
+ "a_reprendre_pour": [
+  "Lancement de boisson ou de produit de grande consommation",
+  "Marque jeune avec un seul produit héros",
+  "Page de précommande ou de liste d'attente"
+ ],
+ "limites": [
+  "Pas de bouton d'achat ni de points de vente",
+  "Scène 3D gourmande sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo en relief dans le noir avec compteur de chargement."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Produit 3D seul au centre, nom du goût dessous et barre de progression."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-03.jpg",
+   "idee": "Étiquette barrée de l'ingrédient absent au-dessus de l'ingrédient présent, icônes de navigation à droite."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Slogan en capitales géantes estompées derrière la canette sur halo coloré."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Gamme complète en arc de canettes inclinées."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "desktop-06.jpg",
+   "idee": "Titre énorme qui monte puis accordéon de questions sur fond noir."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "desktop-07.jpg",
+   "idee": "Inscription en un champ, canette coupée qui dépasse du bas de l'écran."
+  }
+ ]
+}

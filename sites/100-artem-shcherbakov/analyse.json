@@ -1,0 +1,63 @@
+{
+ "type": "portfolio",
+ "secteur": "réalisateur CGI",
+ "style": [
+  "typographique",
+  "vidéo plein cadre",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Portfolio d'un réalisateur qui mêle prise de vue réelle et 3D. Ton direct à la première personne, gribouillis verts sur les titres, vidéos traitées comme un vieil écran cathodique.",
+ "ambiance": "Blanc ou vidéo plein cadre, grotesque ronde très grasse, griffonnages vert fluo, effet de lignes de balayage sur les images.",
+ "hero": "« Hey » griffonné en vert sur le nom, vidéo dans une capsule au centre, courte bio à droite et petit personnage dessiné.",
+ "points_forts": [
+  "Annotations manuscrites vert fluo sur les titres",
+  "Vidéo dans une capsule qui s'agrandit en plein écran au scroll",
+  "Liste de projets en très gros texte gris sur la vidéo, le projet survolé passe en blanc",
+  "Paragraphe-CV géant où les noms de clients s'enchaînent",
+  "Page travaux avec filtres en gros mots et bascule grille/liste"
+ ],
+ "techniques": [
+  "Next.js et React Three Fiber",
+  "Postprocessing pour l'effet cathodique et les lignes de balayage",
+  "GSAP, ScrollTrigger et Lenis",
+  "Curseur personnalisé"
+ ],
+ "a_reprendre_pour": [
+  "réalisateur ou motion designer",
+  "studio vidéo ou 3D",
+  "portfolio personnel au ton direct"
+ ],
+ "limites": [
+  "Effet cathodique qui dégrade la lecture des images",
+  "Contact réduit à un lien en haut à droite"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Mot d'accueil griffonné en vert sur le nom, vidéo en capsule et bio courte de part et d'autre."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Compteur de chargement seul au centre d'un écran blanc."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-03.jpg",
+   "idee": "Projets en très gros texte gris empilés sur la vidéo, le projet actif en blanc et rayé au feutre."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Paragraphe-CV géant centré qui égrène les réalisations et clients."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-01.jpg",
+   "idee": "Filtres de catégories en gros mots et bascule grille/liste en tête de la page travaux."
+  }
+ ]
+}

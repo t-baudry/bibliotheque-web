@@ -1,0 +1,49 @@
+{
+ "type": "auto/mobilité",
+ "secteur": "préparation automobile sur mesure",
+ "style": [
+  "dark tech",
+  "minimaliste",
+  "monochrome"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 2,
+ "resume": "Atelier de véhicules sur mesure. Les captures ne montrent que l'écran d'entrée noir qui oblige à choisir les cookies avant d'accéder au site ; le contenu réel n'a pas été capturé.",
+ "ambiance": "Noir intégral, petit logo blanc en haut, phrase en capitales très espacées, deux liens soulignés en serif.",
+ "hero": "Écran-portail noir : logo centré en haut, une phrase de positionnement au milieu, en bas deux choix « accepter et entrer » ou « refuser et entrer ».",
+ "points_forts": [
+  "Le consentement cookies devient la porte d'entrée du site, au lieu d'un bandeau",
+  "Les deux choix mènent au site : refuser n'est pas pénalisé",
+  "Ton très retenu qui pose le positionnement haut de gamme dès la première seconde"
+ ],
+ "techniques": [
+  "Next.js et React avec contenu géré dans Sanity",
+  "Lenis pour le défilement, GSAP, ScrollTrigger et SplitText annoncés par data.json",
+  "Captures bloquées par l'écran de consentement"
+ ],
+ "a_reprendre_pour": [
+  "préparateur auto ou atelier haut de gamme",
+  "marque qui veut un sas d'entrée cérémoniel"
+ ],
+ "limites": [
+  "Site non analysable : toutes les captures (desktop et mobile) restent bloquées sur l'écran de consentement",
+  "Un portail avant tout contenu ajoute un clic et fait fuir sur une landing payante"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Choix des cookies intégré à un écran d'entrée plein noir, avec deux liens qui donnent tous les deux accès au site."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-03.jpg",
+   "idee": "Une seule phrase de positionnement en capitales très espacées, centrée dans le vide."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, la même porte d'entrée garde ses deux boutons gros et lisibles en bas d'écran."
+  }
+ ]
+}

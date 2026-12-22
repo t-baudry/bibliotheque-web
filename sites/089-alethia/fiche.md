@@ -1,7 +1,7 @@
 # Alethia
 
 - Site : [https://www.alethia.earth/](https://www.alethia.earth/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/089-alethia.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : données carbone
+- Style : photographique, dark tech, organique/doux
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Plateforme de mesure carbone qui oppose rochers moussus et capteurs scientifiques : nature en rendu photoréaliste, preuve technique sur fond noir.
+
+**Ambiance :** Vert mousse profond, noir, blanc cassé, accent vert fluo en étiquettes mono, grotesque Geist, brume et matières naturelles.
+
+**Hero :** Rocher couvert de mousse qui flotte avec deux pierres, titre blanc à gauche sur trois lignes et bouton de contact discret.
+
+## Ce qui vaut la peine d'être repris
+- Visuel nature en rendu qui ancre un sujet abstrait
+- Zoom dans le rocher pour introduire la promesse
+- Carte de données en verre dépoli sur photo de brume
+- Capteurs en 3D sur fond noir avec étiquettes vert fluo
+- Formulaire où l'on choisit d'abord un motif en pastilles
+
+## Comment c'est fait
+- Framer
+- Lottie pour les animations d'interface
+- Scroll lissé Lenis
+- Vidéos et rendus précalculés
+
+## À réutiliser pour
+- Climate tech ou greentech B2B
+- SaaS de données qui doit rassurer sur la rigueur
+- Landing qui mêle émotion et preuve technique
+
+## Limites
+- Longues séquences sombres sans information
+- Petits textes peu contrastés sur photos
+
+## Blocs remarquables
+- **loader/intro** — Le rocher émerge lentement du noir avant l'apparition du titre. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Objet naturel flottant à droite, titre à gauche, CTA en petit bouton cadré. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Plongée dans la matière du rocher avec la promesse centrée par-dessus. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Carte de données translucide et liste de capacités posées sur une photo de brume. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Capteur isolé sur noir, titre centré et étiquettes mono vert fluo. ([capture](captures/desktop-07.jpg))
+- **chiffres clés** — Cartes d'interface et chiffres flottants autour d'un titre sur fond clair. ([capture](captures/desktop-11.jpg))
+- **formulaire/contact** — Motif de contact en pastilles cliquables puis champs alignés sur une grille. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Contentful, Framer, Lenis, Lottie, React, Virtual scroll

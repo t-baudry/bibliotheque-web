@@ -1,7 +1,7 @@
 # United Carriers
 
 - Site : [https://unitedcarriers.com/](https://unitedcarriers.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/057-united-carriers.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : transport et logistique
+- Style : corporate premium, 3D/WebGL, dark tech, typographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un transitaire international qui raconte son métier par un globe lumineux puis par un conteneur que l'on suit, du chariot élévateur au camion, au fil du scroll. Les chiffres et les CTA restent visibles et clairs.
+
+**Ambiance :** Noir spatial et bleu électrique en ouverture puis fond blanc franc, grotesque large en capitales très grasses, mono Steinhart pour les petits libellés.
+
+**Hero :** Globe terrestre en points lumineux avec routes orange entre les ports, titre en trois lignes capitales en bas à gauche, deux boutons pilule (parler à l'équipe, services).
+
+## Ce qui vaut la peine d'être repris
+- Globe avec routes et ports nommés qui montre l'étendue du réseau en un regard
+- Narration au scroll d'un conteneur levé puis chargé sur un camion qui part
+- Bloc de chiffres clés en très grand (volume mensuel, taux de ponctualité, ancienneté)
+- Accroche en deux temps grisé puis noir pour opposer promesse et engagement
+- Barre utilitaire en haut (calculateur carbone, suivi d'expédition) pour les clients existants
+
+## Comment c'est fait
+- Three.js pour le globe et les objets du scroll
+- GSAP ScrollTrigger et Lenis pour la scène pilotée au défilement
+- Webflow avec Barba.js pour les transitions, Swiper pour les carrousels
+
+## À réutiliser pour
+- Entreprise B2B de transport, logistique ou industrie
+- Landing qui doit rendre concret un service invisible
+- Page d'accueil avec chiffres de preuve forts
+
+## Limites
+- Longue séquence de scroll sans texte pendant l'animation du conteneur
+- Globe et scène 3D coûteux sur mobile modeste
+
+## Blocs remarquables
+- **hero** — Globe en points lumineux avec routes entre ports, titre capitale en trois lignes et deux boutons pilule. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Passage du noir au blanc par un horizon bleu qui s'éclaircit : le globe devient le ciel de la section suivante. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Trois chiffres énormes empilés avec libellé court, en face d'une accroche en deux tons gris puis noir. ([capture](captures/desktop-04.jpg))
+- **section épinglée** — Un engin de manutention isolé sur fond blanc qui soulève un conteneur au rythme du scroll. ([capture](captures/desktop-06.jpg))
+- **section épinglée** — Le conteneur se pose sur un camion qui sort du cadre : le service raconté de bout en bout sans texte. ([capture](captures/desktop-10.jpg))
+- **blog/actualités** — Article d'actualité avec titre capitale en dégradé de bleu qui s'efface et photos en diptyque. ([capture](captures/page1-01.jpg))
+- **hero** — Page service avec photo terrain plein cadre, titre capitale en bas à gauche et paragraphe court à droite. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, CMS Contentful, GSAP, Highway, Lenis, React, ScrollTrigger, Swiper, Three.js, Virtual scroll, WebGL, Webflow, jQuery

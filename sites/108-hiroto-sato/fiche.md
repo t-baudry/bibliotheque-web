@@ -1,7 +1,7 @@
 # Hiroto Sato
 
 - Site : [https://www.hirotos.com/](https://www.hirotos.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/108-hiroto-sato.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : développeur créatif
+- Style : 3D/WebGL, ludique/expérimental, minimaliste, coloré/pop
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio d'un développeur créatif japonais dont la navigation est un poteau de rue en 3D : feu tricolore et panneaux fléchés (projets, contact) tournent au scroll et servent de menu.
+
+**Ambiance :** Fond blanc pur, jaune signalisation et bleu de panneau routier, Helvetica Neue en capitales pour tout le texte, rythme rotatif autour d'un seul objet.
+
+**Hero :** Poteau 3D au centre portant un feu jaune, une plaque ronde et des panneaux de direction, nom en haut à gauche et trois infos (ville, spécialité, index) en bas.
+
+## Ce qui vaut la peine d'être repris
+- Un objet du quotidien (poteau de signalisation) transformé en menu de navigation
+- Panneaux fléchés vers les rubriques, y compris en japonais
+- Interface texte réduite à un nom et une ligne d'infos en pied d'écran
+- Loader en texte qui se brouille puis se recompose
+
+## Comment c'est fait
+- Next.js avec React Three Fiber et Postprocessing
+- GSAP ScrollTrigger pour la rotation de la scène au scroll
+- Texte brouillé (scramble) pendant le chargement
+
+## À réutiliser pour
+- portfolio de développeur ou designer 3D
+- page de marque qui veut un objet-totem interactif
+- campagne ludique autour d'un produit unique
+
+## Limites
+- Mobile bloqué sur l'écran de chargement lors de la capture
+- Pages internes noires pendant le chargement, peu de contenu texte
+- Aucun discours ni appel à l'action en dehors du panneau contact
+
+## Blocs remarquables
+- **hero** — Objet 3D unique au centre dont les panneaux annoncent le métier et les rubriques. ([capture](captures/desktop-01.jpg))
+- **navigation/menu** — Panneau de direction 3D qui indique « contact » : la signalétique sert de menu. ([capture](captures/desktop-06.jpg))
+- **section épinglée** — La caméra tourne autour du poteau au scroll pour révéler un nouveau panneau à chaque étape. ([capture](captures/desktop-03.jpg))
+- **loader/intro** — Écran noir avec une ligne de lettres aléatoires qui se stabilisent en message. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Grande courbe noire qui balaie l'écran blanc pour changer de page. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Next.js, Postprocessing, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Three.js, WebGL

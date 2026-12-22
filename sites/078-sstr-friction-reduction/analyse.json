@@ -1,0 +1,74 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "équipement de forage pétrolier",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "swiss/grille",
+  "corporate premium"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'un fabricant d'équipements anti-friction pour le forage, qui rend lisible un produit invisible : un train de tiges en 3D qu'on descend au scroll, chaque outil étant présenté à sa place, et des résultats chiffrés sur courbes réelles.",
+ "ambiance": "Anthracite à trame de points, gris clair pour les sections de preuve, orange vif réservé aux boutons et repères, grotesque Monument en capitales serrées, rythme d'ingénieur par écrans numérotés.",
+ "hero": "Gros plan 3D d'un outil métallique sur fond sombre, titre en capitales sur deux lignes à gauche, paragraphe court et bouton orange vers les études de cas.",
+ "points_forts": [
+  "Visite guidée du produit en 3D : la caméra longe le train de tiges et s'arrête sur chaque outil",
+  "Chiffres de résultat énormes (−48 %, −23 t) accolés à la courbe de mesure qui les prouve",
+  "Offre en trois colonnes illustrées au trait (équipement, ingénierie, terrain)",
+  "Études de cas en fiches sobres sur fond clair",
+  "Commandes « retour au début » et « passer » pendant la séquence 3D"
+ ],
+ "techniques": [
+  "Astro avec Barba.js pour les transitions",
+  "Three.js piloté par GSAP ScrollTrigger pour la caméra le long du modèle",
+  "Lenis et SplitText pour le défilement et les titres"
+ ],
+ "a_reprendre_pour": [
+  "industriel B2B dont le produit est technique ou caché",
+  "fabricant de pièces ou de machines",
+  "landing B2B qui doit prouver par les chiffres"
+ ],
+ "limites": [
+  "Écran de chargement « ready » avant tout contenu",
+  "Décalages de mise en page notables (CLS élevé)",
+  "Longs paragraphes en capitales dans la séquence produit"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Gros plan 3D de la pièce, titre capitale court et un seul bouton orange vers les preuves."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-02.jpg",
+   "idee": "Offre en trois colonnes à filets, chacune illustrée d'un pictogramme au trait."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-03.jpg",
+   "idee": "Un chiffre géant de résultat à gauche et la courbe de mesure qui le démontre à droite."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Modèle 3D du train de tiges que la caméra parcourt au scroll, avec texte explicatif à chaque arrêt."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-09.jpg",
+   "idee": "Chaque outil présenté dans sa position réelle, avec étiquette orange et commandes passer / recommencer."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Études de cas en fiches à filets sur fond clair, avec lieu et type de puits en en-tête."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran sombre à trame de points avec un simple statut « prêt » et un carré orange."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # 2xA Studio
 
 - Site : [https://2xa.studio/](https://2xa.studio/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/094-2xa-studio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : design génératif
+- Style : typographique, ludique/expérimental, monochrome, dark tech
+- Note d'inspiration : 5/5 — transposable sur un site client : 2/5
+
+## En bref
+Studio de design par le code entre Amsterdam et Athènes. Le site est un catalogue d'expériences génératives : graphes de bulles, logo en pixels, images qui se décomposent, textes qui se mélangent.
+
+**Ambiance :** Noir et blanc, mono variable maison très étroite et Helvetica, touches de bleu et vert vif, compositions générées en direct.
+
+**Hero :** Graphe de bulles bleues reliées par des fils sur trame de points, généré en direct, avec deux horloges des villes en barre de tête.
+
+## Ce qui vaut la peine d'être repris
+- Logo du studio dessiné en traits arrondis comme une matrice LED
+- Mots du titre qui se dispersent sur l'écran au scroll
+- Texte de présentation dont les lettres se brouillent puis se recomposent
+- Fiches projets avec bouton voir et détails sur l'image
+- Tableau des prix en grande liste avec titre animé
+
+## Comment c'est fait
+- Three.js et plusieurs canvas pour les visuels génératifs
+- Swup pour les transitions de page
+- GSAP, ScrollTrigger et SplitText
+- Lenis pour le défilement
+
+## À réutiliser pour
+- studio de creative coding
+- agence tech qui veut prouver son savoir-faire
+- événement autour du design numérique
+
+## Limites
+- Texte brouillé volontairement : lecture difficile
+- Pages internes capturées sur un écran de transition seulement
+
+## Blocs remarquables
+- **hero** — Graphe de bulles relié par des fils, généré en direct sur une trame de points. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Les mots de la baseline éclatés en très grand sur l'écran, au-dessus d'un texte en colonnes. ([capture](captures/desktop-05.jpg))
+- **hero** — Logotype en traits arrondis façon afficheur LED, pleine largeur. ([capture](captures/desktop-02.jpg))
+- **galerie/projets** — Mot coupé en deux par une colonne d'images génératives qui se décomposent. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Liste des prix en tableau mono, titre qui se découpe en barres pendant l'animation. ([capture](captures/desktop-10.jpg))
+- **transition de page** — Écran de transition noir avec la baseline mot par mot, un mot surligné en bleu. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swup, Three.js, Virtual scroll, WebGL

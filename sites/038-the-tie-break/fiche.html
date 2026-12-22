@@ -24,7 +24,36 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>The Tie-break</h1>
 <li>Site : [<a href="https://thetiebreak.merci-michel.com/](https://thetiebreak.merci-michel.com/" target="_blank" rel="noopener">https://thetiebreak.merci-michel.com/](https://thetiebreak.merci-michel.com/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : campagne/expérience — secteur : mode et sport</li>
+<li>Style : ludique/expérimental, luxe/raffiné, photographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Mini-jeu de tennis façon Pong pour la collaboration Miu Miu et New Balance : on joue un tie-break en 7 points sur un court tracé par-dessus des photos floues de la collection.</p>
+<p><b>Ambiance :</b> Gris chaud et photo très floue, lignes de court blanches fines, serif italique pour les titres, gros chiffres de score en serif.</p>
+<p><b>Hero :</b> Lignes d&#x27;un court de tennis dessinées sur une photo floue de chaussure, logos des deux marques, titre en serif italique et petit bouton de départ.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Le court est tracé en filets blancs directement sur la photo produit</li>
+<li>Règles données en trois écrans d&#x27;une ligne avant de jouer</li>
+<li>Score en grands chiffres serif aux deux coins</li>
+<li>Compte à rebours en chiffre italique au centre</li>
+<li>Le fond change de photo à chaque point</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Vue avec un canvas Three.js pour la balle et les raquettes</li>
+<li>Photos plein écran floutées en fond</li>
+<li>Interface très légère (116 nœuds DOM)</li>
+<h2>À réutiliser pour</h2>
+<li>activation de marque mode ou sport</li>
+<li>jeu concours sur une landing de lancement</li>
+<li>collaboration entre deux marques</li>
+<h2>Limites</h2>
+<li>Aucune information produit ni lien d&#x27;achat visible</li>
+<li>Jeu peu jouable au doigt sur mobile</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Lignes de court en filets blancs posées sur une photo produit floue, titre en serif italique. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>loader/intro</b> — Règles du jeu en une phrase par écran, avec un simple lien suivant. ([capture](captures/desktop-02.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Partie de Pong où les raquettes sont deux traits verticaux sur les bords. ([capture](captures/desktop-03.jpg))</li>
+<li><b>chiffres clés</b> — Compte à rebours et score en grands chiffres serif, discrets mais lisibles sur la photo. ([capture](captures/desktop-04.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/038-the-tie-break.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>Three.js, Vue, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 20 (voir <code>shaders.glsl</code>)</p>

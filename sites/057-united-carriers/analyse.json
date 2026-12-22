@@ -1,0 +1,73 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "transport et logistique",
+ "style": [
+  "corporate premium",
+  "3D/WebGL",
+  "dark tech",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'un transitaire international qui raconte son métier par un globe lumineux puis par un conteneur que l'on suit, du chariot élévateur au camion, au fil du scroll. Les chiffres et les CTA restent visibles et clairs.",
+ "ambiance": "Noir spatial et bleu électrique en ouverture puis fond blanc franc, grotesque large en capitales très grasses, mono Steinhart pour les petits libellés.",
+ "hero": "Globe terrestre en points lumineux avec routes orange entre les ports, titre en trois lignes capitales en bas à gauche, deux boutons pilule (parler à l'équipe, services).",
+ "points_forts": [
+  "Globe avec routes et ports nommés qui montre l'étendue du réseau en un regard",
+  "Narration au scroll d'un conteneur levé puis chargé sur un camion qui part",
+  "Bloc de chiffres clés en très grand (volume mensuel, taux de ponctualité, ancienneté)",
+  "Accroche en deux temps grisé puis noir pour opposer promesse et engagement",
+  "Barre utilitaire en haut (calculateur carbone, suivi d'expédition) pour les clients existants"
+ ],
+ "techniques": [
+  "Three.js pour le globe et les objets du scroll",
+  "GSAP ScrollTrigger et Lenis pour la scène pilotée au défilement",
+  "Webflow avec Barba.js pour les transitions, Swiper pour les carrousels"
+ ],
+ "a_reprendre_pour": [
+  "Entreprise B2B de transport, logistique ou industrie",
+  "Landing qui doit rendre concret un service invisible",
+  "Page d'accueil avec chiffres de preuve forts"
+ ],
+ "limites": [
+  "Longue séquence de scroll sans texte pendant l'animation du conteneur",
+  "Globe et scène 3D coûteux sur mobile modeste"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Globe en points lumineux avec routes entre ports, titre capitale en trois lignes et deux boutons pilule."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-02.jpg",
+   "idee": "Passage du noir au blanc par un horizon bleu qui s'éclaircit : le globe devient le ciel de la section suivante."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-04.jpg",
+   "idee": "Trois chiffres énormes empilés avec libellé court, en face d'une accroche en deux tons gris puis noir."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Un engin de manutention isolé sur fond blanc qui soulève un conteneur au rythme du scroll."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-10.jpg",
+   "idee": "Le conteneur se pose sur un camion qui sort du cadre : le service raconté de bout en bout sans texte."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page1-01.jpg",
+   "idee": "Article d'actualité avec titre capitale en dégradé de bleu qui s'efface et photos en diptyque."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page2-01.jpg",
+   "idee": "Page service avec photo terrain plein cadre, titre capitale en bas à gauche et paragraphe court à droite."
+  }
+ ]
+}

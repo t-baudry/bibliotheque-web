@@ -1,7 +1,7 @@
 # Gionatan Nese 26
 
 - Site : [https://www.gionatannese.com/](https://www.gionatannese.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/058-gionatan-nese-26.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer multidisciplinaire
+- Style : minimaliste, 3D/WebGL, ludique/expérimental
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Portfolio d'un designer : sur fond blanc, une vingtaine de vignettes de projets flottent en nuage et tournent lentement dans un espace 3D. Une page à propos tient en une phrase et un objet chromé.
+
+**Ambiance :** Blanc presque vide, vignettes minuscules, grotesque et serif en tout petit corps, beaucoup de silence.
+
+**Hero :** Nuage circulaire de petites vignettes flottantes au centre d'un écran blanc, nav en minuscule en haut au centre.
+
+## Ce qui vaut la peine d'être repris
+- Projets disposés en sphère qui tourne et se recompose
+- Nav réduite à un nom et trois numéros d'espace
+- Page à propos d'une phrase en serif avec un objet chromé déformé par-dessus
+- Version mobile qui garde le nuage en plus serré
+
+## Comment c'est fait
+- Next.js et React Three Fiber via Three.js
+- Postprocessing pour l'objet chromé
+- GSAP, ScrollTrigger et SplitText
+- Contenu dans Sanity
+
+## À réutiliser pour
+- portfolio de designer ou directeur artistique
+- page galerie d'un studio photo
+
+## Limites
+- Vignettes trop petites pour juger un projet
+- Aucun texte d'explication ni contact visible
+
+## Blocs remarquables
+- **galerie/projets** — Vignettes de projets disposées en sphère 3D qui tourne lentement sur fond blanc. ([capture](captures/desktop-01.jpg))
+- **loader/intro** — Une seule vignette au centre qui annonce l'arrivée du nuage. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — Présentation en une phrase serif centrée, traversée par un objet chromé 3D. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Sanity, GSAP, Lil-GUI/Tweakpane (debug), Next.js, Postprocessing, React, ScrollTrigger, SplitText/SplitType, Three.js, WebGL

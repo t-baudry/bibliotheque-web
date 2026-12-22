@@ -1,7 +1,7 @@
 # Huy Phan Vol.2
 
 - Site : [https://huyml.co/](https://huyml.co/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/019-huy-phan-vol-2.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer web
+- Style : swiss/grille, éditorial, photographique, typographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Portfolio de designer où les projets défilent en colonne centrale, avec un grand compteur et des visuels qui s'envolent en biais autour. Chaque projet est documenté comme une fiche : rôle, date de lancement, prix obtenus.
+
+**Ambiance :** Fond gris clair, grotesque noire très serrée, petits caractères partout sauf le compteur géant, photos saturées en contrepoint.
+
+**Hero :** Logo vertical à gauche, menu en pile, liste des projets au centre en gris pâle avec le projet actif net, visuel principal et compteur 01/19 énorme en bas à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Compteur géant de projet qui sert de repère de progression
+- Projet actif net au milieu d'une liste grisée : on voit où on est dans la collection
+- Colonne de métadonnées à gauche (équipe, lancement, récompenses) très lisible
+- Pastilles de couleurs du projet affichées à côté de sa description
+- Version mobile qui garde le compteur et la fiche courte
+
+## Comment c'est fait
+- Three.js et Rive pour les visuels animés et le logo
+- Lenis pour le défilement fluide
+- React avec contenu Contentful
+
+## À réutiliser pour
+- Portfolio de freelance ou de petit studio
+- Page références d'une agence avec fiches projet courtes
+- Liste de cas clients avec résultats
+
+## Limites
+- Texte minuscule en gris pâle, lisibilité faible hors projet actif
+- Pas d'appel à l'action visible hors l'adresse mail en haut à droite
+
+## Blocs remarquables
+- **liste/index** — Liste de projets centrée où seul l'élément actif est net, les autres restent en gris pâle. ([capture](captures/desktop-00-arrivee.jpg))
+- **chiffres clés** — Compteur de projet en chiffres géants qui se renouvellent au scroll, ancré en bas à gauche. ([capture](captures/desktop-02.jpg))
+- **galerie/projets** — Visuels de projets inclinés qui entrent et sortent du cadre en biais autour de la liste. ([capture](captures/desktop-03.jpg))
+- **preuve sociale/logos** — Colonne de métadonnées à gauche qui liste les récompenses du projet affiché, preuve rangée comme une fiche. ([capture](captures/desktop-06.jpg))
+- **fiche produit** — Page projet avec titre rouge énorme calé en bas à droite et capture du site dans une fenêtre au centre. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Contentful, Framer, GSAP, Lenis, Lottie, React, Rive, ScrollTrigger, Three.js, WebGL

@@ -1,7 +1,7 @@
 # Vero New-York
 
 - Site : [https://verostudio.com/](https://verostudio.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/086-vero-new-york.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : luxe/mode — secteur : sculpture de robe de mariée
+- Style : luxe/raffiné, éditorial, photographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Studio new-yorkais qui transforme une robe de mariée en sculpture de résine. Le site raconte le passage de la robe à la donnée puis à l'objet, avec un bouton de commande présent du début à la fin.
+
+**Ambiance :** Orange brûlé et blanc cassé, sculptures blanches en studio, serif d'affichage Louize en capitales mêlée d'italiques.
+
+**Hero :** Portrait de femme sur fond orange en vidéo, logo en serif blanc centré avec sa promesse en petit dessous.
+
+## Ce qui vaut la peine d'être repris
+- Phrase coupée en deux écrans, la sculpture monte entre les deux
+- Capitales et italiques mêlées dans chaque titre
+- Séquence horizontale robe, donnée, sculpture
+- Bouton de commande fixe en haut à droite
+- Page d'achat qui annonce un nombre limité de commandes par mois
+
+## Comment c'est fait
+- Next.js avec Sanity
+- Anime.js et SplitText pour les titres
+- Vidéo en plein cadre et images en défilement horizontal
+
+## À réutiliser pour
+- Artisan ou atelier haut de gamme sur commande
+- Produit personnalisé à forte charge émotionnelle
+- Landing de service premium avec prise de rendez-vous
+
+## Limites
+- Défilement long avant de comprendre le prix ou le délai
+- Petits textes de description en serif peu contrastés
+
+## Blocs remarquables
+- **hero** — Portrait vidéo sur aplat orange et logo serif centré : l'émotion d'abord, le produit ensuite. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Titre réparti sur deux écrans, la sculpture blanche monte entre les deux moitiés de la phrase. ([capture](captures/desktop-02.jpg))
+- **scroll horizontal** — Les étapes défilent de côté sous une phrase en trois temps qui s'allume mot par mot. ([capture](captures/desktop-07.jpg))
+- **process/étapes** — Titre de processus en serif puis trois photos de détails de robe en bandeau. ([capture](captures/desktop-10.jpg))
+- **galerie/projets** — Grande sculpture à gauche, deux détails à droite et un court texte centré en dessous. ([capture](captures/desktop-11.jpg))
+- **formulaire/contact** — Page de commande avec texte court, bouton noir, rareté annoncée et lien vers une consultation privée. ([capture](captures/page1-01.jpg))
+- **navigation/menu** — Menu à gauche et bouton de commande à droite restent fixes sur toutes les sections. ([capture](captures/desktop-05.jpg))
 
 ## Stack détectée
 Anime.js, CMS Sanity, Next.js, React, SplitText/SplitType, WebGL

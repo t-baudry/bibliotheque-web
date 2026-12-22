@@ -1,0 +1,73 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence réseaux sociaux",
+ "style": [
+  "éditorial",
+  "ludique/expérimental",
+  "photographique",
+  "coloré/pop"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Agence finlandaise de contenu social organique qui vend avec aplomb : accroche provocante, logo serif à esperluette chromée, résultats chiffrés de cas clients, services en cartes colorées et objets 3D chromés qui flottent dans les marges.",
+ "ambiance": "Gris clair, noir et vert anis, une touche de vert émeraude, Editorial New serif pour les titres et Neue Montreal pour le texte, émojis chromés en 3D, rythme vif.",
+ "hero": "Logo géant en serif avec une esperluette chromée, accroche provocante en trois lignes centrée, deux boutons (approche, travailler avec nous) et un émoji chromé qui flotte.",
+ "points_forts": [
+  "Accroche provocante qui qualifie le prospect dès la première ligne",
+  "Étude de cas avec chiffres de portée en gros sur aplat vert anis et carrousel de vidéos",
+  "Services en cartes empilées colorées et numérotées, chacune avec son bouton",
+  "Fin de page qui laisse choisir entre « on vous appelle » et « contactez-nous »",
+  "Page approche avec comparatif à coches en trois colonnes"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger et SplitText",
+  "Locomotive / Lenis pour le défilement, Swiper pour les carrousels",
+  "Lottie et vidéos courtes pour les objets chromés et les cas"
+ ],
+ "a_reprendre_pour": [
+  "agence marketing ou social media",
+  "landing de service B2B avec preuves chiffrées",
+  "PME qui veut un ton direct et décalé"
+ ],
+ "limites": [
+  "Les objets chromés dispersés peuvent faire gadget sur une offre sérieuse",
+  "Bannière cookies sombre qui recouvre le coin bas droit"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo serif géant à esperluette chromée, accroche provocante et deux boutons contrastés."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-03.jpg",
+   "idee": "Cas client : titre serif, chiffres de portée géants sur aplats, vidéos en éventail à droite."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-05.jpg",
+   "idee": "Services en cartes colorées numérotées qui s'empilent l'une sur l'autre au scroll."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-09.jpg",
+   "idee": "Citation client en grande serif, avec compteur 3/5 et flèches, sur fond clair."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-11.jpg",
+   "idee": "Deux cartes au choix : « on vous rappelle » (vert, téléphone) ou « contact » (gris, enveloppe)."
+  },
+  {
+   "categorie": "comparatif",
+   "capture": "page3-01.jpg",
+   "idee": "Trois raisons en cartes vert anis avec coches et croix comparant l'organique et la publicité."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Formulaire court à gauche et portraits des associés avec téléphone et e-mail à droite."
+  }
+ ]
+}

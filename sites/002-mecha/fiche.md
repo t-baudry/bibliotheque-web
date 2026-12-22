@@ -1,7 +1,7 @@
 # MECHA
 
 - Site : [https://mecha-xyz.webflow.io/](https://mecha-xyz.webflow.io/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/002-mecha.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : finance/crypto — secteur : capital-risque robotique
+- Style : éditorial, swiss/grille, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un fonds qui rachète des entreprises traditionnelles pour les automatiser. Mise en page de revue technique : sommaire fixe à gauche, études de cas déroulées comme des chapitres, dessins isométriques au trait et photos de robots.
+
+**Ambiance :** Blanc et gris très clairs, serif d'affichage fine (Flecha) sur grotesque Neue Haas en petit corps, un seul accent bordeaux réservé au CTA, rythme lent et aéré.
+
+**Hero :** Colonne gauche avec monogramme M en fil de fer 3D et sommaire numéroté ; à droite une phrase-manifeste en grande serif ; bouton bordeaux fixé en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Sommaire latéral fixe qui suit la lecture et souligne le chapitre en cours
+- CTA unique bordeaux collé en bas à droite pendant tout le scroll
+- Études de cas présentées avec logo, texte court et tableau de chiffres avant/après
+- Mélange de dessins isométriques au trait et de photos détourées sur fond clair
+- Page blog sobre en liste d'essais avec texture gravée
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger et SplitText pour les entrées de texte
+- Lenis pour le défilement doux
+- Monogramme 3D en Three.js dans un canvas
+- Lottie et DrawSVG pour les tracés de dessins techniques
+
+## À réutiliser pour
+- fonds d'investissement ou holding
+- cabinet de conseil industriel
+- entreprise deeptech B2B qui doit rassurer par le sérieux
+
+## Limites
+- Corps de texte minuscule, difficile à lire sur portable
+- Long défilement de 12 000 px avant d'atteindre le contact
+
+## Blocs remarquables
+- **hero** — Phrase-manifeste en serif fine à côté d'un monogramme 3D au trait, sans image lourde. ([capture](captures/desktop-00-arrivee.jpg))
+- **navigation/menu** — Sommaire numéroté fixe à gauche dont l'entrée active se souligne au fil des chapitres. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Chaque étude de cas finit par un tableau de résultats à deux colonnes, sobre et lisible. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Dessin isométrique au trait d'une usine placé en contrepoint des photos de robots. ([capture](captures/desktop-04.jpg))
+- **CTA final** — Bouton bordeaux unique, toujours visible en bas à droite, seule touche de couleur du site. ([capture](captures/desktop-01.jpg))
+- **équipe/à propos** — Citation sur l'équipe en grande serif suivie d'une rangée de portraits avec rôle en petites capitales. ([capture](captures/desktop-11.jpg))
+- **blog/actualités** — Liste d'essais numérotés façon table des matières sur fond crème avec gravure en bas. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 DrawSVG/MorphSVG, GSAP, Lenis, Locomotive Scroll, Lottie, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow, jQuery

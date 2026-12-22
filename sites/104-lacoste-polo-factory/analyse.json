@@ -1,0 +1,49 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "mode, polo",
+ "style": [
+  "illustratif",
+  "organique/doux",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 2,
+ "resume": "Visite interactive de la fabrication du polo pour les membres du programme de fidélité. Au-delà du premier écran, les captures sont recouvertes par la fenêtre de consentement.",
+ "ambiance": "Vert tendre en rayons, crocodiles et polos en couleurs pastel qui flottent, typo propriétaire Lacoste en vert foncé.",
+ "hero": "Titre centré au-dessus d'un écusson rond, phrase d'accroche, bouton blanc pour commencer la visite et carte jaune de jeu concours en bas à droite.",
+ "points_forts": [
+  "Un seul bouton clair pour démarrer",
+  "Carte de jeu concours posée dans le coin, sans bloquer le parcours",
+  "Éléments de marque qui flottent en fond au lieu d'une vidéo"
+ ],
+ "techniques": [
+  "Vue avec Three.js pour la visite",
+  "Barba pour les transitions",
+  "Bouton son en haut à droite"
+ ],
+ "a_reprendre_pour": [
+  "Expérience de marque liée à un programme de fidélité",
+  "Jeu concours avec parcours interactif"
+ ],
+ "limites": [
+  "Fenêtre de consentement qui masque tout le contenu sur la quasi-totalité des captures",
+  "La visite elle-même n'est pas documentée"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écusson, titre et bouton unique centrés sur fond à rayons : une porte d'entrée lisible avant l'expérience."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Carte jaune de jeu concours dans le coin inférieur droit, qui propose l'inscription sans interrompre la visite."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, crocodiles colorés en nuée autour de l'écusson au-dessus du bouton et de la carte concours."
+  }
+ ]
+}

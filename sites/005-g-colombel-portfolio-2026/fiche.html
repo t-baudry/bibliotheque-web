@@ -24,7 +24,36 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>G. Colombel - Portfolio 2026</h1>
 <li>Site : [<a href="https://guillaumecolombel.fr/](https://guillaumecolombel.fr/" target="_blank" rel="noopener">https://guillaumecolombel.fr/](https://guillaumecolombel.fr/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : portfolio — secteur : développeur créatif</li>
+<li>Style : 3D/WebGL, minimaliste, monochrome</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Portfolio d&#x27;un développeur interactif réduit à une seule forme 3D en fil de fer sur fond noir, autour de laquelle tournent les projets.</p>
+<p><b>Ambiance :</b> Noir profond, trait blanc fin, Neue Montreal en tout petit corps, aucun autre élément décoratif.</p>
+<p><b>Hero :</b> Un contour ovale tracé en ligne claire occupe le centre, le nom en haut à gauche, un lien « About » et un bouton son.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Une seule forme sert de fil rouge à toutes les vues</li>
+<li>Page À propos résumée en une liste de distinctions datées très lisible</li>
+<li>Navigation projet par simples flèches latérales</li>
+<li>Sobriété qui met le WebGL au premier plan</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Three.js (r185) pour la forme et ses déformations</li>
+<li>Nuxt/Vue avec contenu Contentful</li>
+<li>Howler pour l&#x27;ambiance sonore</li>
+<li>GSAP et SplitText pour les apparitions de texte</li>
+<h2>À réutiliser pour</h2>
+<li>portfolio de développeur ou de créatif</li>
+<li>page vitrine d&#x27;un objet unique</li>
+<h2>Limites</h2>
+<li>Presque aucun contenu visible au premier écran</li>
+<li>Aucun appel à l&#x27;action ni contact mis en avant</li>
+<li>Texte en très petit corps, peu lisible sur mobile</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Une forme 3D unique en trait fin comme seul visuel d&#x27;accueil, qui sert ensuite de cadre aux projets. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>équipe/à propos</b> — Bio de trois lignes suivie d&#x27;une liste de prix datés en colonne : crédibilité en un coup d&#x27;œil. ([capture](captures/page1-01.jpg))</li>
+<li><b>galerie/projets</b> — Projet présenté par un court texte en bas à gauche et deux flèches latérales pour passer au suivant. ([capture](captures/page2-01.jpg))</li>
+<li><b>galerie/projets</b> — Sur mobile, une fenêtre de navigateur miniature apparaît dans la forme pour montrer le site du projet. ([capture](captures/mobile-06.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/005-g-colombel-portfolio-2026.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>CMS Contentful, GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Locomotive Scroll, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 8 (voir <code>shaders.glsl</code>)</p>

@@ -1,7 +1,7 @@
 # G. Colombel - Portfolio 2026
 
 - Site : [https://guillaumecolombel.fr/](https://guillaumecolombel.fr/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/005-g-colombel-portfolio-2026.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : développeur créatif
+- Style : 3D/WebGL, minimaliste, monochrome
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Portfolio d'un développeur interactif réduit à une seule forme 3D en fil de fer sur fond noir, autour de laquelle tournent les projets.
+
+**Ambiance :** Noir profond, trait blanc fin, Neue Montreal en tout petit corps, aucun autre élément décoratif.
+
+**Hero :** Un contour ovale tracé en ligne claire occupe le centre, le nom en haut à gauche, un lien « About » et un bouton son.
+
+## Ce qui vaut la peine d'être repris
+- Une seule forme sert de fil rouge à toutes les vues
+- Page À propos résumée en une liste de distinctions datées très lisible
+- Navigation projet par simples flèches latérales
+- Sobriété qui met le WebGL au premier plan
+
+## Comment c'est fait
+- Three.js (r185) pour la forme et ses déformations
+- Nuxt/Vue avec contenu Contentful
+- Howler pour l'ambiance sonore
+- GSAP et SplitText pour les apparitions de texte
+
+## À réutiliser pour
+- portfolio de développeur ou de créatif
+- page vitrine d'un objet unique
+
+## Limites
+- Presque aucun contenu visible au premier écran
+- Aucun appel à l'action ni contact mis en avant
+- Texte en très petit corps, peu lisible sur mobile
+
+## Blocs remarquables
+- **hero** — Une forme 3D unique en trait fin comme seul visuel d'accueil, qui sert ensuite de cadre aux projets. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — Bio de trois lignes suivie d'une liste de prix datés en colonne : crédibilité en un coup d'œil. ([capture](captures/page1-01.jpg))
+- **galerie/projets** — Projet présenté par un court texte en bas à gauche et deux flèches latérales pour passer au suivant. ([capture](captures/page2-01.jpg))
+- **galerie/projets** — Sur mobile, une fenêtre de navigateur miniature apparaît dans la forme pour montrer le site du projet. ([capture](captures/mobile-06.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Locomotive Scroll, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL

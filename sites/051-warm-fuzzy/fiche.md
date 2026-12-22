@@ -1,7 +1,7 @@
 # Warm & Fuzzy
 
 - Site : [https://www.warmnfuzzy.tv/](https://www.warmnfuzzy.tv/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/051-warm-fuzzy.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : production créative
+- Style : coloré/pop, typographique, vidéo plein cadre
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Société de production et de création américaine. Ton joyeux assumé : stickers, grosses capitales, aplats bleu et jaune, objets 3D qui flottent entre les mots.
+
+**Ambiance :** Bleu électrique, jaune citron et noir, Suisse Intl en gras serré, vidéos de campagnes saturées, ton léger.
+
+**Hero :** Vidéo plein cadre d'une campagne avec bandeau de texte courbé en violet qui la traverse, phrase de positionnement en capitales en bas.
+
+## Ce qui vaut la peine d'être repris
+- Mur de stickers de la marque en plein écran en guise de transition
+- Gros paragraphe jaune avec petits pictos insérés entre les mots
+- Liste de services en gras avec objet 3D qui tourne à côté
+- Page contact où les infos alternent avec des objets 3D (dé, cassette)
+- Fiche projet qui ouvre sur la vidéo et le nom du client en capitales
+
+## Comment c'est fait
+- Next.js et React avec Storyblok
+- Nombreux canvas WebGL pour les objets 3D
+- Lenis pour le défilement
+- Vidéos en lecture automatique
+
+## À réutiliser pour
+- boîte de production ou agence créative
+- marque grand public au ton décalé
+- site d'événement festif
+
+## Limites
+- Contraste et densité épuisants sur une longue lecture
+- Beaucoup de vidéo et de 3D : performance mobile fragile
+
+## Blocs remarquables
+- **hero** — Vidéo de campagne traversée par un bandeau de texte courbé aux couleurs de la marque. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Mur de stickers de la marque en plein écran entre deux sections. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Paragraphe géant sur fond jaune avec mini-pictos glissés entre les mots. ([capture](captures/desktop-06.jpg))
+- **produit/fonctionnalités** — Liste des services en gras empilés, objet 3D qui tourne à côté. ([capture](captures/desktop-07.jpg))
+- **galerie/projets** — Mosaïque de projets en tailles variées sur fond noir, client et année en légende. ([capture](captures/desktop-03.jpg))
+- **formulaire/contact** — Contact en lignes simples (mail, texto, villes, postes ouverts) ponctuées d'objets 3D. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Storyblok, Lenis, Next.js, React, Virtual scroll, WebGL

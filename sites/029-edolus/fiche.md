@@ -1,7 +1,7 @@
 # EDOLUS
 
 - Site : [https://edolus.com/](https://edolus.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/029-edolus.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : infrastructure IA
+- Style : dark tech, 3D/WebGL, minimaliste
+- Note d'inspiration : 2/5 — transposable sur un site client : 1/5
+
+## En bref
+Site d'une société d'IA « à l'échelle planétaire » construit autour d'une Terre vue de l'orbite ; la capture est restée bloquée sur le premier écran.
+
+**Ambiance :** Noir spatial et bleu nuit, logotype espacé en General Sans, détails en JetBrains Mono.
+
+**Hero :** Courbure de la Terre en bas, titre en deux lignes en capitales fines, bouton blanc rectangulaire et pictogramme casque audio.
+
+## Ce qui vaut la peine d'être repris
+- Loader minimal avec logotype et pourcentage
+- Révélation de la Terre en fondu après le chargement
+- Bouton unique qui lance l'expérience
+
+## Comment c'est fait
+- PlayCanvas pour la scène 3D
+- GSAP pour les transitions
+- Calque de transition dédié entre les étapes
+
+## À réutiliser pour
+- lancement d'une marque tech ambitieuse
+- teaser avant ouverture d'un produit
+
+## Limites
+- Seul le premier écran a été capturé, le reste du site n'a pas pu être analysé
+- Expérience qui exige un clic et du son avant toute information
+
+## Blocs remarquables
+- **loader/intro** — Logotype seul au centre avec un petit pourcentage de chargement dessous. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Le noir s'ouvre sur la courbure de la Terre, le logo restant en place. ([capture](captures/desktop-02.jpg))
+- **hero** — Titre court en capitales fines, sous-ligne mono et bouton blanc unique, plus une invite à mettre un casque. ([capture](captures/desktop-03.jpg))
 
 ## Stack détectée
 GSAP, PlayCanvas, ScrollTrigger, WebGL

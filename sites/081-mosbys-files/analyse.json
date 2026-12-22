@@ -1,0 +1,63 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "histoire de l'architecture",
+ "style": [
+  "éditorial",
+  "coloré/pop",
+  "typographique",
+  "rétro/vintage"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 3,
+ "resume": "Projet éditorial sur les architectes du modernisme américain, présenté comme un classeur à onglets colorés. Chaque architecte est un intercalaire qu'on tire pour ouvrir sa fiche.",
+ "ambiance": "Fond noir, intercalaires bleu, vert, violet et rouge vifs, grotesque condensée noire très grasse pour les titres, serif Signifier pour les noms, mono IBM Plex pour les notes.",
+ "hero": "Titre condensé blanc énorme centré, sous-titre en serif grise, puis une pile d'intercalaires colorés portant les noms d'architectes qui remonte en bas de l'écran.",
+ "points_forts": [
+  "Navigation en onglets de classeur colorés : la métaphore du dossier rend l'index ludique",
+  "Chaque rangée d'onglets correspond à un courant, libellé à droite",
+  "Fiche architecte en carte de bibliothèque perforée avec photo, dates et lettrine",
+  "Article long en mise en page de magazine sur fond crème",
+  "Pied de page rouge avec pictogrammes dessinés"
+ ],
+ "techniques": [
+  "Nuxt/Vue avec contenu Storyblok",
+  "GSAP, ScrollTrigger et SplitText pour la remontée des onglets",
+  "Lenis pour le défilement, Swiper pour les carrousels"
+ ],
+ "a_reprendre_pour": [
+  "Site éditorial, revue, archive ou exposition en ligne",
+  "Annuaire ou équipe présentée en fiches",
+  "Base de connaissances avec catégories colorées"
+ ],
+ "limites": [
+  "Texte mono minuscule sur rouge, contraste faible",
+  "Pas d'objectif de conversion, pensé pour la lecture"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre condensé géant et pile d'intercalaires colorés aux noms des sujets, prêts à être tirés."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-02.jpg",
+   "idee": "Index en onglets de classeur par rangée de couleur, chaque rangée étiquetée avec sa catégorie à droite."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-03.jpg",
+   "idee": "Pied de page en aplat rouge avec une rangée de pictogrammes dessinés et crédits en mono."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page1-01.jpg",
+   "idee": "Article en carte crème façon magazine : titre condensé, photo noir et blanc légendée, texte en colonne serif."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Fiche personne en carte perforée avec photo, dates en mono, lettrine et onglet latéral vers la fiche suivante."
+  }
+ ]
+}

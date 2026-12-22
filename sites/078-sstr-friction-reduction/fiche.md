@@ -1,7 +1,7 @@
 # SSTR - Friction Reduction
 
 - Site : [https://sstr.tech/en/](https://sstr.tech/en/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/078-sstr-friction-reduction.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : équipement de forage pétrolier
+- Style : dark tech, 3D/WebGL, swiss/grille, corporate premium
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un fabricant d'équipements anti-friction pour le forage, qui rend lisible un produit invisible : un train de tiges en 3D qu'on descend au scroll, chaque outil étant présenté à sa place, et des résultats chiffrés sur courbes réelles.
+
+**Ambiance :** Anthracite à trame de points, gris clair pour les sections de preuve, orange vif réservé aux boutons et repères, grotesque Monument en capitales serrées, rythme d'ingénieur par écrans numérotés.
+
+**Hero :** Gros plan 3D d'un outil métallique sur fond sombre, titre en capitales sur deux lignes à gauche, paragraphe court et bouton orange vers les études de cas.
+
+## Ce qui vaut la peine d'être repris
+- Visite guidée du produit en 3D : la caméra longe le train de tiges et s'arrête sur chaque outil
+- Chiffres de résultat énormes (−48 %, −23 t) accolés à la courbe de mesure qui les prouve
+- Offre en trois colonnes illustrées au trait (équipement, ingénierie, terrain)
+- Études de cas en fiches sobres sur fond clair
+- Commandes « retour au début » et « passer » pendant la séquence 3D
+
+## Comment c'est fait
+- Astro avec Barba.js pour les transitions
+- Three.js piloté par GSAP ScrollTrigger pour la caméra le long du modèle
+- Lenis et SplitText pour le défilement et les titres
+
+## À réutiliser pour
+- industriel B2B dont le produit est technique ou caché
+- fabricant de pièces ou de machines
+- landing B2B qui doit prouver par les chiffres
+
+## Limites
+- Écran de chargement « ready » avant tout contenu
+- Décalages de mise en page notables (CLS élevé)
+- Longs paragraphes en capitales dans la séquence produit
+
+## Blocs remarquables
+- **hero** — Gros plan 3D de la pièce, titre capitale court et un seul bouton orange vers les preuves. ([capture](captures/desktop-01.jpg))
+- **produit/fonctionnalités** — Offre en trois colonnes à filets, chacune illustrée d'un pictogramme au trait. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Un chiffre géant de résultat à gauche et la courbe de mesure qui le démontre à droite. ([capture](captures/desktop-03.jpg))
+- **section épinglée** — Modèle 3D du train de tiges que la caméra parcourt au scroll, avec texte explicatif à chaque arrêt. ([capture](captures/desktop-06.jpg))
+- **process/étapes** — Chaque outil présenté dans sa position réelle, avec étiquette orange et commandes passer / recommencer. ([capture](captures/desktop-09.jpg))
+- **liste/index** — Études de cas en fiches à filets sur fond clair, avec lieu et type de puits en en-tête. ([capture](captures/page1-01.jpg))
+- **loader/intro** — Écran sombre à trame de points avec un simple statut « prêt » et un carré orange. ([capture](captures/desktop-00-arrivee.jpg))
 
 ## Stack détectée
 Astro, Barba.js, GSAP, Lenis, Lil-GUI/Tweakpane (debug), ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL

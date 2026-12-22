@@ -1,0 +1,57 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "logiciel d'architecture",
+ "style": [
+  "illustratif",
+  "3D/WebGL",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 3,
+ "resume": "Outil de conception architecturale assistée : la page est une scène 3D bichrome dans laquelle la caméra plonge jusqu'au croquis qui devient un plan.",
+ "ambiance": "Bleu Klein et crème sur papier quadrillé, grotesque grasse, mono pour l'interface, annotations manuscrites autour des titres.",
+ "hero": "Titre centré entouré d'annotations à la main, sous lequel une scène 3D en deux tons montre une architecte à sa table devant la fenêtre.",
+ "points_forts": [
+  "Scène 3D en deux couleurs qui ressemble à une illustration",
+  "Caméra qui avance vers la table au fil du scroll",
+  "Croquis qui se transforme en plan pour démontrer la fonction",
+  "Bouton d'essai orange toujours visible dans la barre"
+ ],
+ "techniques": [
+  "Nuxt et Vue",
+  "Three.js avec postprocessing",
+  "Theatre.js pour séquencer la caméra",
+  "GSAP ScrollTrigger, SplitText et Lenis"
+ ],
+ "a_reprendre_pour": [
+  "SaaS créatif qui veut montrer un avant/après",
+  "Lancement produit avec démonstration narrative",
+  "Marque qui a une identité illustrée forte"
+ ],
+ "limites": [
+  "Scène 3D lourde et longue avant le premier bénéfice",
+  "Sur mobile la scène se réduit à une image fixe"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre annoté à la main au-dessus d'une scène 3D bichrome."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-01.jpg",
+   "idee": "Barre centrale compacte avec trois liens et un bouton d'essai contrasté."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-03.jpg",
+   "idee": "La caméra s'approche de la table pendant que la scène reste épinglée."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-06.jpg",
+   "idee": "Le croquis sur la table devient un plan propre, titre de fonction et bouton démo à gauche."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "bureaux tertiaires",
+ "style": [
+  "corporate premium",
+  "photographique",
+  "minimaliste",
+  "dark tech"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Site de commercialisation d'un centre d'affaires de classe A, porté par des rendus nocturnes du bâtiment. Il propose de choisir un bureau et de le garder en favori, comme un catalogue.",
+ "ambiance": "Bleu nuit et blanc, rendus 3D éclairés au crépuscule, une seule grotesque TT Norms en capitales espacées, détails dorés de la façade.",
+ "hero": "Logotype en capitales très espacées dans un cartouche blanc qui mord sur le rendu du bâtiment, courte promesse à droite dans le ciel.",
+ "points_forts": [
+  "Cartouche blanc du logo qui découpe la photo et se réduit au scroll",
+  "Grande lettre de classe A encadrée, posée devant le bâtiment comme un label",
+  "Accès Choisir un bureau et Favoris en permanence dans la nav",
+  "Page Favoris pour retrouver les bureaux retenus avant de contacter"
+ ],
+ "techniques": [
+  "Locomotive Scroll pour le défilement",
+  "Barba.js pour les transitions, Keen Slider pour les galeries",
+  "Three.js pour l'objet de verre en cubes"
+ ],
+ "a_reprendre_pour": [
+  "Commercialisation de bureaux ou de locaux d'activité",
+  "Programme immobilier avec sélection de lots",
+  "Promoteur qui veut un parcours catalogue simple"
+ ],
+ "limites": [
+  "Texte courant en petites capitales sur bleu sombre, peu lisible",
+  "Titres de sections mêlant anglais et russe dans le code (contenu pas finalisé)"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Cartouche blanc du logotype qui mord sur le rendu, la photo semble découpée par la marque."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Classe du bâtiment affichée en grande lettre dans un cadre fin, comme un label de qualité."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Manifeste en capitales blanches sur bleu nuit avec un objet de verre en 3D en dessous."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-07.jpg",
+   "idee": "Collage de détails de façade en grille serrée, plans rapprochés de la matière."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page1-01.jpg",
+   "idee": "Page de favoris pour garder les bureaux repérés, avec bouton direct vers la sélection."
+  }
+ ]
+}

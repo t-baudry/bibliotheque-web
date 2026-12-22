@@ -1,0 +1,63 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio de design",
+ "style": [
+  "minimaliste",
+  "monochrome",
+  "swiss/grille",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Studio de design ukrainien dont l'accueil est une bande verticale de projets en niveaux de gris qui défile au centre, le projet actif encadré par deux grandes parenthèses noires. Tout le reste est du petit texte aligné sur une grille.",
+ "ambiance": "Fond blanc, images désaturées sauf la vignette active, une seule grotesque maison en noir, petites tailles partout sauf le logotype.",
+ "hero": "Logotype en haut à gauche, colonne de vignettes au centre, projet actif entre deux parenthèses géantes, nom et disciplines sur la ligne médiane, liste des projets en gris à gauche.",
+ "points_forts": [
+  "Parenthèses géantes qui encadrent le projet actif, un repère de sélection fort et économe",
+  "Vignettes en gris et seul le projet actif en couleur",
+  "Ligne médiane qui aligne client, discipline, rôle et numéro",
+  "Choix de vue Vertical, Horizontal ou Grille en bas à gauche",
+  "Chargement réduit au symbole des parenthèses sur fond noir"
+ ],
+ "techniques": [
+  "Défilement vertical piloté qui fait passer chaque vignette dans le cadre central",
+  "Filtre niveaux de gris levé sur l'élément actif",
+  "Police propriétaire unique, aucune librairie détectée dans data.json"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de studio ou de freelance avec beaucoup de projets",
+  "Page références avec sélection d'un projet à la fois",
+  "Catalogue sobre où l'identité tient à un seul signe graphique"
+ ],
+ "limites": [
+  "Textes très petits et gris, lecture difficile",
+  "Pas de phrase d'offre lisible ni de CTA en dehors du lien contact"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Projet actif encadré par deux parenthèses géantes au milieu d'une colonne de vignettes grises."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-02.jpg",
+   "idee": "Liste des projets en gris à gauche, le nom du projet actif passe en noir sur la ligne médiane."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-04.jpg",
+   "idee": "Seule la vignette dans le cadre reprend sa couleur, les autres restent en niveaux de gris."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-07.jpg",
+   "idee": "Sélecteur de vue Vertical, Horizontal, Grille discret en bas à gauche pour changer d'affichage."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Chargement en noir réduit au symbole des parenthèses et un compteur, cohérent avec le cadre de l'accueil."
+  }
+ ]
+}

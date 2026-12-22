@@ -1,0 +1,48 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "événement musical",
+ "style": [
+  "minimaliste",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Site d'événement autour du bilan annuel d'une plateforme musicale ; la capture n'a rien rendu, aucun contenu n'est visible.",
+ "ambiance": "Non évaluable : écrans crème uniformes sur desktop, page d'erreur sur mobile.",
+ "hero": "Écran crème vide, aucun élément affiché au moment de la capture.",
+ "points_forts": [
+  "Physique 2D (Matter.js) détectée dans le code, probablement des éléments qui tombent ou s'entrechoquent",
+  "Transitions de page Barba et animations Flip prévues",
+  "Rien de vérifiable visuellement : capture à refaire"
+ ],
+ "techniques": [
+  "GSAP avec Flip et SplitText",
+  "Matter.js pour une physique 2D",
+  "Transitions Barba.js",
+  "Contenu géré dans Sanity"
+ ],
+ "a_reprendre_pour": [
+  "À revoir après une nouvelle capture"
+ ],
+ "limites": [
+  "Captures desktop vides (fond crème) et mobile en erreur 429 Too Many Requests",
+  "Aucune section ni CTA relevés dans data.json"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Rien d'exploitable : écran crème vide à l'arrivée."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-04.jpg",
+   "idee": "Même écran vide plus bas dans la page, le contenu ne s'est pas chargé."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Page d'erreur 429 : le serveur a refusé la capture mobile."
+  }
+ ]
+}

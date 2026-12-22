@@ -1,7 +1,7 @@
 # Aardvark Book Club
 
 - Site : [https://aardvarkbookclub.com/](https://aardvarkbookclub.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/064-aardvark-book-club.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,49 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : e-commerce — secteur : abonnement de livres
+- Style : coloré/pop, illustratif, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 5/5
+
+## En bref
+Club de lecture par abonnement qui livre des livres reliés chaque mois. Site très coloré mais construit comme une vraie landing : offre, livres du mois, étapes, boîte en 3D, arguments, FAQ et cadeau.
+
+**Ambiance :** Aplats jaune, rose fuchsia et bleu ciel en formes ondulées, grotesque ultra-grasse Degular, notes manuscrites en marge, coins très arrondis.
+
+**Hero :** Accroche géante en noir sur fond jaune ondulé, livres qui flottent en biais, CTA rose avec flèche et note manuscrite sur la livraison.
+
+## Ce qui vaut la peine d'être repris
+- Parcours de conversion complet : offre, catalogue du mois, étapes, arguments, FAQ, CTA répété
+- Étapes en cartes de couleur inclinées et illustrées
+- Boîte d'abonnement qui s'ouvre en 3D au scroll
+- Arguments sous forme d'étiquettes qui tombent et s'empilent
+- Annotations manuscrites qui donnent un ton humain
+
+## Comment c'est fait
+- Webflow avec Barba pour les transitions
+- GSAP, ScrollTrigger, SplitText et DrawSVG
+- Lenis pour le défilement
+- Séquence d'images pour l'ouverture de la boîte
+
+## À réutiliser pour
+- box ou abonnement mensuel
+- e-commerce grand public au ton léger
+- landing de conversion pour un produit physique
+
+## Limites
+- Palette très saturée difficile à transposer à une marque sérieuse
+- Animations nombreuses qui allongent le chargement mobile
+
+## Blocs remarquables
+- **hero** — Accroche ultra-grasse, livres flottants et CTA rose, avec une note manuscrite pour la zone de livraison. ([capture](captures/desktop-00-arrivee.jpg))
+- **fiche produit** — Livres du mois en cartes avec étiquettes de genre colorées et résumé d'une ligne. ([capture](captures/desktop-03.jpg))
+- **process/étapes** — Quatre étapes en cartes inclinées de couleurs différentes, chacune illustrée. ([capture](captures/desktop-04.jpg))
+- **section épinglée** — Boîte d'abonnement qui s'ouvre en 3D pendant le scroll avant d'afficher les liens d'app. ([capture](captures/desktop-06.jpg))
+- **liste/index** — Liste des genres en très gros, polices variées, couvertures qui gravitent autour. ([capture](captures/desktop-08.jpg))
+- **chiffres clés** — Arguments en étiquettes arrondies qui tombent et s'empilent comme des stickers. ([capture](captures/desktop-10.jpg))
+- **FAQ** — Trois questions en accordéon avec formulation familière et bouton vers toutes les réponses. ([capture](captures/desktop-11.jpg))
+- **CTA final** — Page cadeau avec confettis, accroche drôle et logos presse en preuve sociale. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, DrawSVG/MorphSVG, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Virtual scroll, Webflow, jQuery

@@ -1,0 +1,72 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "bibliothèque d'effets web",
+ "style": [
+  "dark tech",
+  "minimaliste",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 5,
+ "resume": "Landing d'une bibliothèque payante d'effets d'animation web : chaque section démontre un effet en direct, avec une structure de vente classique (bénéfices, logos, tarif unique, FAQ) très bien exécutée.",
+ "ambiance": "Noir profond et blanc, vert pomme pour les boutons et une carte, pastels pour les cartes d'arguments, LayGrotesk en grand corps centré, mono pour les labels, rythme démonstratif.",
+ "hero": "Titre scindé aux deux bords de l'écran avec une vignette d'effet animé au centre qu'on peut faire glisser, navigation en pilule avec bouton vert d'adhésion.",
+ "points_forts": [
+  "Le site sert de démonstration : chaque section est un effet de la collection",
+  "Arguments en cartes colorées numérotées qui se déploient en éventail au scroll",
+  "Chiffre clé révélé lettre à lettre en très grand texte",
+  "Offre unique avec bascule trimestriel / annuel et liste de ce qui est inclus",
+  "Bandeau de logos clients et avatars d'utilisateurs juste sous la promesse"
+ ],
+ "techniques": [
+  "GSAP avec ScrollTrigger et SplitText, Lenis pour le défilement",
+  "Vidéos courtes en boucle pour montrer chaque effet",
+  "Pop-up de mise en avant d'un nouvel effet en bas à gauche"
+ ],
+ "a_reprendre_pour": [
+  "landing SaaS ou produit numérique à abonnement",
+  "vente de templates, cours ou ressources créatives",
+  "page tarifs avec une offre unique"
+ ],
+ "limites": [
+  "Pop-up promotionnel collé en bas à gauche sur tous les écrans",
+  "Le texte qui se révèle lettre à lettre est illisible pendant l'animation"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre coupé en deux aux bords de l'écran, démonstration interactive glissable au centre."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-03.jpg",
+   "idee": "Avatars empilés, compteur d'utilisateurs et logos clients en grille serrée sous un bouton."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Promesse chiffrée en très grand texte centré dont les lettres apparaissent au scroll."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-10.jpg",
+   "idee": "Quatre arguments en cartes pastel numérotées qui se déploient en éventail."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "page2-01.jpg",
+   "idee": "Une seule carte de prix avec bascule de période, et la liste de ce qui est inclus à côté."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "page3-01.jpg",
+   "idee": "Grand titre centré, filtres de thèmes en pilules et questions en accordéon."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Catalogue avec titre et compteur aux deux bords, filtres par type d'interaction et cartes datées."
+  }
+ ]
+}

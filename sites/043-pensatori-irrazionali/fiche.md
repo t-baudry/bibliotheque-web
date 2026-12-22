@@ -1,7 +1,7 @@
 # Pensatori Irrazionali
 
 - Site : [https://pensatori-irrazionali.com/](https://pensatori-irrazionali.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/043-pensatori-irrazionali.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : agence créative
+- Style : éditorial, 3D/WebGL, swiss/grille, typographique
+- Note d'inspiration : 5/5 — transposable sur un site client : 3/5
+
+## En bref
+Agence européenne qui mêle gravures anciennes, calligraphie et grille suisse pour présenter ses clients et ses quatre métiers. Le site alterne gros effets (faisceau de rubans de marques en 3D, globe) et blocs de service très structurés.
+
+**Ambiance :** Fond blanc, grotesque Helvetica Now, titres en script Ballet, gravures d'animaux en noir, bandeaux défilants fluo vert ou rose comme ponctuation.
+
+**Hero :** Faisceau de rubans colorés portant chacun le logo d'un client qui jaillit du coin supérieur, phrase de positionnement en bas à gauche, logo blason en haut.
+
+## Ce qui vaut la peine d'être repris
+- Preuve sociale transformée en objet : les logos clients deviennent des rubans en 3D
+- Titres de section en script géant associé à une gravure et un mot en grotesque
+- Services numérotés en grand chiffre script avec tableau des prestations ligne par ligne
+- Bandeau défilant fluo d'appel au contact entre chaque service
+- Liste de clients en grandes lignes avec secteur et pictogramme
+
+## Comment c'est fait
+- Three.js et Matter.js pour les rubans et objets physiques
+- GSAP, ScrollTrigger, SplitText et DrawSVG pour les titres script
+- Next.js, contenu Sanity, carrousels Swiper
+- Lenis pour le défilement
+
+## À réutiliser pour
+- Agence ou studio qui veut présenter plusieurs métiers clairement
+- Page services avec tableaux de prestations
+- Mur de références clients original
+
+## Limites
+- Effets lourds et nombreux, temps de chargement à surveiller
+- Liens Learn More répétés et peu explicites
+
+## Blocs remarquables
+- **hero** — Faisceau de rubans en 3D portant chacun un logo client, la preuve sociale devient le visuel d'accueil. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Clients listés en grandes lignes typographiques avec secteur et pictogramme, sous un titre script et une gravure. ([capture](captures/desktop-02.jpg))
+- **preuve sociale/logos** — Grille de logos en cartes grises régulières avec une phrase d'introduction courte. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Service présenté avec un numéro script géant à gauche et un tableau de prestations ligne par ligne à droite, puis un bouton. ([capture](captures/desktop-05.jpg))
+- **CTA final** — Bandeau défilant fluo d'appel au contact glissé entre la galerie et le service suivant. ([capture](captures/desktop-06.jpg))
+- **carte/géographie** — Globe en noir et blanc au centre d'un tableau de bord de données, entouré de listes de métiers et d'années. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, DrawSVG/MorphSVG, GSAP, Lenis, Matter.js, Next.js, React, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL

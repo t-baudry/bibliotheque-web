@@ -1,0 +1,51 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio 3D et WebGL",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "typographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Vitrine annuelle d'un studio spécialisé en 3D web, ouverte sur un manifeste en capitales traversé par une structure de sphères chromées. La capture n'a saisi que cet écran d'ouverture.",
+ "ambiance": "Noir étoilé et halo bleu électrique, grotesque Neue Montreal en capitales sur toute la largeur, mots clés en gras, mono GT America pour les libellés.",
+ "hero": "Manifeste en cinq lignes justifiées sur toute la largeur, mots importants en gras ou surlignés de bleu, sculpture de sphères et de tubes en 3D au milieu du texte, bouton Get started en bas.",
+ "points_forts": [
+  "Paragraphe-manifeste qui occupe tout l'écran comme un titre",
+  "Mots-clés mis en valeur par la graisse et un surlignage de couleur",
+  "Objet 3D qui s'imbrique dans le texte au lieu d'être posé à côté",
+  "Bouton d'entrée unique centré en pied d'écran"
+ ],
+ "techniques": [
+  "Three.js pour la sculpture de sphères et le fond étoilé",
+  "GSAP et ScrollTrigger pour l'enchaînement",
+  "Nuxt/Vue"
+ ],
+ "a_reprendre_pour": [
+  "Page d'accueil de studio créatif ou tech",
+  "Rétrospective annuelle d'une agence"
+ ],
+ "limites": [
+  "Captures figées sur l'écran d'ouverture : les études de cas n'ont pas été vues",
+  "Texte en capitales sur toute la largeur, lecture lente",
+  "Scène 3D lourde en arrivée"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Manifeste justifié pleine largeur avec mots surlignés en bleu et une sculpture 3D glissée entre les mots."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Le surlignage de couleur disparaît pour laisser le texte en blanc pur, l'accent se déplace au fil du temps."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-02.jpg",
+   "idee": "Sur mobile, le manifeste laisse place au nom du studio en très grand traversé par l'objet 3D, avec le bouton en bas."
+  }
+ ]
+}

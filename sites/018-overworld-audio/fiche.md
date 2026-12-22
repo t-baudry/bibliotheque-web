@@ -1,7 +1,7 @@
 # Overworld Audio
 
 - Site : [https://overworldaudio.com/](https://overworldaudio.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/018-overworld-audio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,41 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : sound design jeu vidéo
+- Style : dark tech, minimaliste, 3D/WebGL
+- Note d'inspiration : 2/5 — transposable sur un site client : 1/5
+
+## En bref
+Studio audio pour le jeu vidéo dont l'accueil impose de choisir d'entrer avec ou sans le son. Toutes les captures, pages internes comprises, restent sur cet écran.
+
+**Ambiance :** Bleu nuit presque noir, logo en traits fins à peine visibles, petites capitales espacées (PP Frama).
+
+**Hero :** Logo géométrique en trait fin centré, nom du studio en capitales espacées, bouton encadré d'entrée avec le son en bas.
+
+## Ce qui vaut la peine d'être repris
+- Retenue extrême : un logo filaire et un bouton
+- Choix explicite avec ou sans son, plus respectueux qu'un son automatique
+- Même porte sur chaque URL, cohérente avec une expérience pensée pour le casque
+
+## Comment c'est fait
+- Three.js r184 et Theatre.js pour la scène séquencée
+- Howler pour l'audio
+- Nuxt / Vue, Sanity comme CMS, Lenis
+
+## À réutiliser pour
+- Studio son ou musique qui veut imposer l'écoute
+- Écran d'entrée d'une expérience audio
+
+## Limites
+- Aucun contenu, aucune preuve, aucun contact avant d'entrer
+- Contraste du logo trop faible pour être lu
+- Captures bloquées sur l'écran d'entrée, l'intérieur du site n'est pas documenté
+
+## Blocs remarquables
+- **loader/intro** — Logo en trait fin presque fondu dans le fond : la marque se devine avant de se montrer. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Deux sorties superposées, un bouton encadré avec le son et un lien souligné sans, pour laisser le choix sans le cacher. ([capture](captures/mobile-01.jpg))
+- **navigation/menu** — Chaque page interne passe par la même porte sonore : le son fait partie de la visite, pas d'une option dans un coin. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Sanity, GSAP, Howler (audio), Lenis, Lil-GUI/Tweakpane (debug), Nuxt, ScrollTrigger, SplitText/SplitType, Theatre.js, Three.js, Virtual scroll, Vue, WebGL

@@ -1,0 +1,68 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio de branding",
+ "style": [
+  "typographique",
+  "minimaliste",
+  "photographique",
+  "monochrome"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Studio de branding parisien qui laisse parler ses projets : nom géant en ouverture, puis une étude de cas de café de spécialité déroulée en grandes images de packaging et d'application, sur une mise en page noir et blanc très sobre.",
+ "ambiance": "Blanc et noir purs, toute la couleur vient des projets ; Neue Montreal du très gros titre au petit corps, IBM Plex Mono pour les mentions ; rythme en grandes grilles d'images.",
+ "hero": "Nom du studio en grotesque noire massive sur toute la largeur, accroche en deux lignes et bouton « réserver un appel » en haut à gauche.",
+ "points_forts": [
+  "Nom du studio en titre géant qui occupe l'écran",
+  "Étude de cas en grilles d'images asymétriques (packaging, signalétique, textile, sol)",
+  "En-tête de projet façon fiche : nom, numéro, année, disciplines",
+  "Bouton « réserver un appel » dès le premier écran et pastille de contact fixe",
+  "Page presse et prix en titre scindé gauche / droite"
+ ],
+ "techniques": [
+  "Webflow avec Taxi.js pour les transitions",
+  "GSAP ScrollTrigger et Lenis pour les apparitions",
+  "Three.js pour l'objet du loader (smiley froissé)"
+ ],
+ "a_reprendre_pour": [
+  "studio de design ou agence de branding",
+  "page étude de cas détaillée",
+  "indépendant qui veut un site sobre où le travail fait tout"
+ ],
+ "limites": [
+  "Bannière cookies qui couvre le bas gauche de chaque écran",
+  "Mise en page instable au chargement (CLS très élevé)"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom du studio en très grosse grotesque noire, bouton d'appel discret en haut à gauche."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-01.jpg",
+   "idee": "Ouverture d'étude de cas : nom du projet à gauche, numéro à droite, texte court et image qui monte."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Planches de charte (couleurs, matières) posées sur des aplats de couleur du projet."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Loader noir où un objet 3D froissé remplace la lettre O du logo."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Vidéo décalée et drôle en fond, phrase de présentation et bouton de discussion."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "page3-01.jpg",
+   "idee": "Page presse et prix avec titre scindé aux deux bords et texte sourcé."
+  }
+ ]
+}

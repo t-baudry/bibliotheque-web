@@ -1,7 +1,7 @@
 # Gil Huybrecht
 
 - Site : [https://gilhuybrecht.com/](https://gilhuybrecht.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/042-gil-huybrecht.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer, direction artistique
+- Style : swiss/grille, monochrome, éditorial
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio de designer indépendant qui affiche toutes les images de tous les projets en un seul mur de vignettes numérotées sur fond noir. Une bascule de mode et un en-tête qui liste services et récompenses complètent le tout.
+
+**Ambiance :** Noir intégral, vignettes claires, grotesque en petits corps blancs, aucun ornement.
+
+**Hero :** En-tête en colonnes (nom, disponibilité, services, récompenses), puis mur de vignettes groupées par projet avec nom et numéro de visuel.
+
+## Ce qui vaut la peine d'être repris
+- Tout le travail visible d'un coup, comme une planche contact
+- Numérotation de chaque visuel par projet
+- Disponibilité et récompenses dans l'en-tête, pas dans une page à part
+- Survol qui éteint les autres projets pour isoler le bon
+
+## Comment c'est fait
+- Nuxt / Vue avec Lenis et défilement virtuel
+- Three.js r185 pour le mur d'images
+- GSAP, ScrollTrigger, SplitText
+
+## À réutiliser pour
+- Portfolio de designer ou photographe
+- Page de références avec beaucoup de visuels
+- Archive de projets pour un studio
+
+## Limites
+- Vignettes trop petites pour juger un projet sans cliquer
+- Aucun texte d'accroche sur le métier ou la cible
+- Page profil capturée sur son chargement
+
+## Blocs remarquables
+- **navigation/menu** — En-tête en colonnes qui annonce date de disponibilité, services et palmarès en une ligne de lecture. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Mur de vignettes rangées par projet, chaque projet nommé et chaque visuel numéroté : une planche contact navigable. ([capture](captures/desktop-02.jpg))
+- **curseur/micro-interaction** — Au survol d'un projet les autres s'assombrissent, ce qui isole un ensemble dans le mur sans quitter la page. ([capture](captures/desktop-03.jpg))
+- **galerie/projets** — Page galerie en collage d'images qui se chevauchent, avec titre en capitales sur la photo. ([capture](captures/page3-01.jpg))
+- **liste/index** — Sur mobile le mur devient une liste de projets, deux visuels côte à côte sous chaque nom. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Datocms, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

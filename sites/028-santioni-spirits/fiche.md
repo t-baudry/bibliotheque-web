@@ -1,7 +1,7 @@
 # Santioni Spirits
 
 - Site : [https://santionispirits.com/](https://santionispirits.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/028-santioni-spirits.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,39 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : food/boisson — secteur : spiritueux
+- Style : minimaliste, monochrome
+- Note d'inspiration : 1/5 — transposable sur un site client : 1/5
+
+## En bref
+Site de marque de spiritueux qui, lors de la capture, n'affichait qu'un écran « navigateur non supporté » avec le logo. Le contenu réel n'a pas pu être vu.
+
+**Ambiance :** Fond gris anthracite, logo au trait blanc avec médaillon gravé et une serif fantaisie en capitales, aucun rythme puisque tout tient sur un écran.
+
+**Hero :** Logo centré (médaillon illustré et signature manuscrite) et message d'incompatibilité du navigateur, identique sur desktop et mobile.
+
+## Ce qui vaut la peine d'être repris
+- Logo au trait finement gravé, cohérent avec l'univers spiritueux
+- Même un écran d'erreur reste dans la charte (couleurs, typo)
+- Page légère et instantanée
+
+## Comment c'est fait
+- Détection du navigateur qui bloque l'accès (le site cible probablement WebGL ou une fonction absente du navigateur de capture)
+- Traces de ScrollTrigger, SplitText, Lottie et Sanity dans les scripts, non exécutés
+
+## À réutiliser pour
+- contre-exemple : ne jamais bloquer l'accès sur un critère de navigateur
+- écran d'erreur ou de maintenance aux couleurs de la marque
+
+## Limites
+- Site inaccessible à la capture : écran « browser not supported » sur desktop et mobile, analyse impossible
+- Bloquer un visiteur revient à perdre 100 % du trafic payant concerné
+
+## Blocs remarquables
+- **hero** — Seul écran visible : logo gravé et message d'incompatibilité, sans lien de repli. ([capture](captures/desktop-00-arrivee.jpg))
+- **loader/intro** — Écran d'erreur qui garde la charte, à reprendre seulement comme page de maintenance. ([capture](captures/desktop-03.jpg))
+- **hero** — Même blocage en mobile : à éviter absolument. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Sanity, Lottie, ScrollTrigger, SplitText/SplitType, WebGL

@@ -1,0 +1,54 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "exposition photo presse",
+ "style": [
+  "photographique",
+  "3D/WebGL",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Exposition en ligne de photos de célébrités tirées de deux magazines. Après une intro où les clichés tourbillonnent, le visiteur choisit l'une des deux couvertures pour entrer dans sa galerie.",
+ "ambiance": "Noir intégral, serif de magazine pour le titre, couvertures en couleur comme seuls points lumineux.",
+ "hero": "Titre empilé en serif gris sur noir, mention discrète du lieu d'exposition en bas.",
+ "points_forts": [
+  "Intro où les photos tournent en spirale avant de se poser",
+  "Choix binaire entre deux couvertures pour entrer",
+  "Couvertures réelles comme boutons, aucune interface autour"
+ ],
+ "techniques": [
+  "Next.js, React Three Fiber (Three.js r182)",
+  "GSAP, ScrollTrigger, SplitText",
+  "Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "Exposition ou événement culturel en ligne",
+  "Page d'entrée qui oriente vers deux univers ou deux offres"
+ ],
+ "limites": [
+  "Rien sur les dates, le lieu ou l'accès hormis une ligne",
+  "Les galeries elles-mêmes ne sont pas capturées"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre serif empilé qui apparaît dans le noir, comme un générique."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-01.jpg",
+   "idee": "Les photos de l'expo tournent en spirale autour d'un point puis s'écartent, pour amener vers le choix."
+  },
+  {
+   "categorie": "comparatif",
+   "capture": "desktop-03.jpg",
+   "idee": "Deux couvertures côte à côte sous une question courte : un aiguillage visuel entre deux galeries."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile le titre passe en blanc plein et un indicateur de chargement tourne dessous."
+  }
+ ]
+}

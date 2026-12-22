@@ -1,7 +1,7 @@
 # Unbelievably Crap
 
 - Site : [https://www.unbelievablycrap.com/](https://www.unbelievablycrap.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/004-unbelievably-crap.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer digital
+- Style : ludique/expérimental, 3D/WebGL, brutaliste, coloré/pop
+- Note d'inspiration : 5/5 — transposable sur un site client : 1/5
+
+## En bref
+Portfolio d'un designer digital pensé comme une interface de jeu : un personnage 3D scanné au centre, des colonnes de texte qui défilent, puis un buste blanc traversé de bandes rouges. Le site assume le chaos et bloque le mobile.
+
+**Ambiance :** Noir puis blanc cassé avec un rouge vif saturé, une seule police mono-espacée condensée en petits corps façon HUD, rythme saccadé de scène en scène.
+
+**Hero :** Silhouette 3D en nuage de points au centre d'un écran noir, entourée de micro-textes de type interface (coordonnées, horloge, menu en liste à droite) et d'une barre de navigation basse.
+
+## Ce qui vaut la peine d'être repris
+- Un personnage 3D scanné sert de fil conducteur et réagit au scroll
+- Habillage HUD complet : compteurs, horloge, micro-labels, barre de statut en bas d'écran
+- Bascule radicale noir vers blanc avec un buste découpé et des aplats rouges qui pivotent
+- Page 404 traitée comme une scène à part entière, avec des formes rouges en distorsion
+
+## Comment c'est fait
+- Three.js / React Three Fiber pour le personnage et les décors en points
+- GSAP et SplitText pour les cascades de texte
+- Barba.js / Swup pour les transitions entre pages sans rechargement
+- Mobile volontairement bloqué par un écran « à voir sur desktop »
+
+## À réutiliser pour
+- portfolio de créatif qui veut marquer un jury
+- campagne événementielle courte au ton décalé
+- page manifeste d'un studio
+
+## Limites
+- Mobile inaccessible : rédhibitoire pour toute acquisition payante
+- Aucun message clair ni appel à l'action, texte quasi illisible
+- Chargement lourd et LCP très tardif, mise en page instable
+
+## Blocs remarquables
+- **hero** — Un personnage 3D en nuage de points comme seul visuel, entouré d'un habillage d'interface en micro-texte. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Des colonnes de texte qui déferlent autour du personnage pour raconter un parcours sans paragraphe classique. ([capture](captures/desktop-02.jpg))
+- **section épinglée** — Buste blanc fixe traversé par des bandes rouges qui tournent au scroll, avec un gros compteur vertical. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Projets disposés en vignettes flottantes sur fond sombre flouté, comme un mur d'écrans. ([capture](captures/page1-01.jpg))
+- **transition de page** — Une 404 rouge en distorsion qui prolonge l'univers au lieu de le casser. ([capture](captures/page3-01.jpg))
+- **navigation/menu** — Barre de statut fixe en bas d'écran façon logiciel, avec horloge et accès contact. ([capture](captures/desktop-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, React Three Fiber, ScrollTrigger, SplitText/SplitType, Svelte, Swup, Three.js, WebGL

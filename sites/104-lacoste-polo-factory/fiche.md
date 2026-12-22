@@ -1,7 +1,7 @@
 # Lacoste - Polo Factory
 
 - Site : [https://members-play.lacoste.com/polo-factory-experience](https://members-play.lacoste.com/polo-factory-experience) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/104-lacoste-polo-factory.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : mode, polo
+- Style : illustratif, organique/doux, 3D/WebGL
+- Note d'inspiration : 2/5 — transposable sur un site client : 2/5
+
+## En bref
+Visite interactive de la fabrication du polo pour les membres du programme de fidélité. Au-delà du premier écran, les captures sont recouvertes par la fenêtre de consentement.
+
+**Ambiance :** Vert tendre en rayons, crocodiles et polos en couleurs pastel qui flottent, typo propriétaire Lacoste en vert foncé.
+
+**Hero :** Titre centré au-dessus d'un écusson rond, phrase d'accroche, bouton blanc pour commencer la visite et carte jaune de jeu concours en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Un seul bouton clair pour démarrer
+- Carte de jeu concours posée dans le coin, sans bloquer le parcours
+- Éléments de marque qui flottent en fond au lieu d'une vidéo
+
+## Comment c'est fait
+- Vue avec Three.js pour la visite
+- Barba pour les transitions
+- Bouton son en haut à droite
+
+## À réutiliser pour
+- Expérience de marque liée à un programme de fidélité
+- Jeu concours avec parcours interactif
+
+## Limites
+- Fenêtre de consentement qui masque tout le contenu sur la quasi-totalité des captures
+- La visite elle-même n'est pas documentée
+
+## Blocs remarquables
+- **hero** — Écusson, titre et bouton unique centrés sur fond à rayons : une porte d'entrée lisible avant l'expérience. ([capture](captures/desktop-00-arrivee.jpg))
+- **CTA final** — Carte jaune de jeu concours dans le coin inférieur droit, qui propose l'inscription sans interrompre la visite. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Sur mobile, crocodiles colorés en nuée autour de l'écusson au-dessus du bouton et de la carte concours. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 Barba.js, Three.js, Vue, WebGL, WordPress

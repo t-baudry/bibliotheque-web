@@ -1,7 +1,7 @@
 # Cipher
 
 - Site : [https://cipher.tv/](https://cipher.tv/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/074-cipher.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : production, agence de talents
+- Style : photographique, 3D/WebGL, monochrome
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Société de production et agence de talents dont l'accueil est un anneau d'images de campagnes qui tourne autour du logo. Les pages internes passent sur un fond clair très typographique.
+
+**Ambiance :** Noir pur pour l'accueil, gris clair pour l'intérieur, logotype arrondi, serif en capitales pour les noms et textes.
+
+**Hero :** Anneau d'une trentaine d'images de mode et de beauté qui tourne autour d'un petit logo central, menu minimal en haut.
+
+## Ce qui vaut la peine d'être repris
+- Un seul geste visuel montre tout le catalogue
+- L'anneau tourne au défilement et se recompose
+- Pages talents réduites au nom en grand et une photo
+- Page à propos en répétition typographique d'acronymes
+
+## Comment c'est fait
+- Three.js r183 pour l'anneau d'images
+- Nuxt / Vue, Prismic comme CMS
+- Lenis et défilement virtuel, GSAP, ScrollTrigger, SplitText
+
+## À réutiliser pour
+- Agence de production ou de talents
+- Photographe ou réalisateur avec beaucoup de visuels
+- Marque de mode qui veut montrer une collection d'un coup
+
+## Limites
+- Aucune information lisible sur l'accueil
+- Images trop petites pour être reconnues
+- Contact et offre absents du premier écran
+
+## Blocs remarquables
+- **hero** — Anneau d'images autour du logo : le portfolio entier devient une seule forme. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Au défilement l'anneau tourne et redistribue les images, ce qui remplace la grille de projets. ([capture](captures/desktop-04.jpg))
+- **équipe/à propos** — Fiche talent en serif capitale centrée, rôle en petit, une seule photo noir et blanc en bas. ([capture](captures/page2-01.jpg))
+- **texte animé** — Variantes de l'acronyme de la marque empilées en serif, en miroir au-dessus et au-dessous du nom répété. ([capture](captures/page3-01.jpg))
+- **hero** — Sur mobile l'anneau déborde de l'écran et devient une mosaïque dense autour du logo. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Prismic, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

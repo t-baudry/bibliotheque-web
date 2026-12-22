@@ -1,0 +1,50 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "emploi tech, formation",
+ "style": [
+  "3D/WebGL",
+  "ludique/expérimental",
+  "dark tech"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 1,
+ "resume": "Page d'entrée d'un programme d'insertion professionnelle qui demande de dessiner un zéro au curseur pour entrer. Les captures restent sur ce geste.",
+ "ambiance": "Vert d'eau marbré façon pierre mouillée, main 3D verte, petite mono blanche (PP Supply Mono).",
+ "hero": "Main 3D au doigt levé sur fond de marbre vert, consigne mono au centre et cercle blanc qui suit le tracé du curseur.",
+ "points_forts": [
+  "Geste d'entrée qui reprend le nom de la marque",
+  "Cercle de progression qui rend le geste évident",
+  "Logotype qui se forme en glitch sur mobile"
+ ],
+ "techniques": [
+  "Three.js r160 avec post-processing",
+  "GSAP, ScrollTrigger et SplitText",
+  "Howler pour le son, Lil-GUI et Stats.js laissés en debug"
+ ],
+ "a_reprendre_pour": [
+  "Page teaser d'un lancement",
+  "Expérience de marque à partager sur les réseaux"
+ ],
+ "limites": [
+  "Rien n'est lisible avant d'avoir réussi le geste",
+  "Pas d'offre, de prix ni de contact visibles",
+  "Captures bloquées à l'étape du dessin"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Main 3D sculptée sur fond marbré, consigne courte au centre : un objet fort et une seule action."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-03.jpg",
+   "idee": "Un arc blanc se dessine derrière le curseur et se complète à mesure qu'on trace le cercle : le geste devient barre de progression."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "mobile-01.jpg",
+   "idee": "Le logotype apparaît en bas en lettres déchirées et pixelisées, comme s'il sortait de l'eau."
+  }
+ ]
+}

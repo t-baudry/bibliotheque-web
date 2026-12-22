@@ -1,0 +1,72 @@
+{
+ "type": "luxe/mode",
+ "secteur": "sculpture de robe de mariée",
+ "style": [
+  "luxe/raffiné",
+  "éditorial",
+  "photographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Studio new-yorkais qui transforme une robe de mariée en sculpture de résine. Le site raconte le passage de la robe à la donnée puis à l'objet, avec un bouton de commande présent du début à la fin.",
+ "ambiance": "Orange brûlé et blanc cassé, sculptures blanches en studio, serif d'affichage Louize en capitales mêlée d'italiques.",
+ "hero": "Portrait de femme sur fond orange en vidéo, logo en serif blanc centré avec sa promesse en petit dessous.",
+ "points_forts": [
+  "Phrase coupée en deux écrans, la sculpture monte entre les deux",
+  "Capitales et italiques mêlées dans chaque titre",
+  "Séquence horizontale robe, donnée, sculpture",
+  "Bouton de commande fixe en haut à droite",
+  "Page d'achat qui annonce un nombre limité de commandes par mois"
+ ],
+ "techniques": [
+  "Next.js avec Sanity",
+  "Anime.js et SplitText pour les titres",
+  "Vidéo en plein cadre et images en défilement horizontal"
+ ],
+ "a_reprendre_pour": [
+  "Artisan ou atelier haut de gamme sur commande",
+  "Produit personnalisé à forte charge émotionnelle",
+  "Landing de service premium avec prise de rendez-vous"
+ ],
+ "limites": [
+  "Défilement long avant de comprendre le prix ou le délai",
+  "Petits textes de description en serif peu contrastés"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Portrait vidéo sur aplat orange et logo serif centré : l'émotion d'abord, le produit ensuite."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Titre réparti sur deux écrans, la sculpture blanche monte entre les deux moitiés de la phrase."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-07.jpg",
+   "idee": "Les étapes défilent de côté sous une phrase en trois temps qui s'allume mot par mot."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-10.jpg",
+   "idee": "Titre de processus en serif puis trois photos de détails de robe en bandeau."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-11.jpg",
+   "idee": "Grande sculpture à gauche, deux détails à droite et un court texte centré en dessous."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page1-01.jpg",
+   "idee": "Page de commande avec texte court, bouton noir, rareté annoncée et lien vers une consultation privée."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-05.jpg",
+   "idee": "Menu à gauche et bouton de commande à droite restent fixes sur toutes les sections."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # HAOQI.DESIGN
 
 - Site : [https://haoqi.design/](https://haoqi.design/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/080-haoqi-design.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : design engineering, IA
+- Style : ludique/expérimental, 3D/WebGL, coloré/pop
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Portfolio d'un designer-ingénieur : un hello 3D en verre gonflé sur fond bleu ciel, des autocollants qui volent, puis des projets éparpillés sur une grille. Une bascule de thème et de son et une ligne d'heure et de météo jouent avec l'interface.
+
+**Ambiance :** Bleu ciel lumineux et blanc cassé quadrillé, rouge et bleu vif pour les pictos, grotesque noire en capitales et mono pour les détails.
+
+**Hero :** Mot hello en 3D translucide derrière une promesse en capitales noires, curseur bleu géant, autocollants qui tombent, petite bio mono en haut.
+
+## Ce qui vaut la peine d'être repris
+- Objet 3D translucide qui reste lisible derrière le titre
+- Projets posés librement sur une grille avec étiquettes année et type
+- Section manifeste qui bascule d'un fond clair à un tunnel de lignes sombre
+- Pages projet sobres en article avec téléchargements
+
+## Comment c'est fait
+- Next.js, React Three Fiber et post-processing (Three.js r184)
+- Lenis et défilement virtuel
+- Polices mono et TikTok Sans, thème et son commutables dans l'en-tête
+
+## À réutiliser pour
+- Portfolio de designer produit ou développeur
+- Studio tech qui veut un ton joueur
+- Page à propos d'un fondateur
+
+## Limites
+- Fond quadrillé et éléments volants chargés pour une page de conversion
+- Pages projet en partie en chinois, accès difficile pour un public francophone
+
+## Blocs remarquables
+- **hero** — Mot 3D en verre derrière une promesse en capitales, autocollants qui tombent et heure plus météo en pied d'écran. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — Portrait carré avec signature manuscrite fluo et phrase de positionnement en grand, liens soulignés vers les anciens employeurs. ([capture](captures/desktop-02.jpg))
+- **galerie/projets** — Projets éparpillés sur une grille avec badge vert et étiquettes année, comme un bureau rangé à moitié. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Phrase manifeste qui passe d'un fond clair avec curseur géant à un tunnel de lignes néon sur fond noir. ([capture](captures/desktop-07.jpg))
+- **navigation/menu** — Sur mobile le hero garde l'objet 3D et la promesse, menu replié en deux traits. ([capture](captures/mobile-01.jpg))
+- **blog/actualités** — Page projet en article : titre, date, texte, bouton de téléchargement et visuels, sans effet. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Lenis, Next.js, Postprocessing, React, React Three Fiber, Three.js, Virtual scroll, WebGL

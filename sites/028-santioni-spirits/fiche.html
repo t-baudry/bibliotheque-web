@@ -24,7 +24,31 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Santioni Spirits</h1>
 <li>Site : [<a href="https://santionispirits.com/](https://santionispirits.com/" target="_blank" rel="noopener">https://santionispirits.com/](https://santionispirits.com/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : food/boisson — secteur : spiritueux</li>
+<li>Style : minimaliste, monochrome</li>
+<li>Note d&#x27;inspiration : 1/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Site de marque de spiritueux qui, lors de la capture, n&#x27;affichait qu&#x27;un écran « navigateur non supporté » avec le logo. Le contenu réel n&#x27;a pas pu être vu.</p>
+<p><b>Ambiance :</b> Fond gris anthracite, logo au trait blanc avec médaillon gravé et une serif fantaisie en capitales, aucun rythme puisque tout tient sur un écran.</p>
+<p><b>Hero :</b> Logo centré (médaillon illustré et signature manuscrite) et message d&#x27;incompatibilité du navigateur, identique sur desktop et mobile.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Logo au trait finement gravé, cohérent avec l&#x27;univers spiritueux</li>
+<li>Même un écran d&#x27;erreur reste dans la charte (couleurs, typo)</li>
+<li>Page légère et instantanée</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Détection du navigateur qui bloque l&#x27;accès (le site cible probablement WebGL ou une fonction absente du navigateur de capture)</li>
+<li>Traces de ScrollTrigger, SplitText, Lottie et Sanity dans les scripts, non exécutés</li>
+<h2>À réutiliser pour</h2>
+<li>contre-exemple : ne jamais bloquer l&#x27;accès sur un critère de navigateur</li>
+<li>écran d&#x27;erreur ou de maintenance aux couleurs de la marque</li>
+<h2>Limites</h2>
+<li>Site inaccessible à la capture : écran « browser not supported » sur desktop et mobile, analyse impossible</li>
+<li>Bloquer un visiteur revient à perdre 100 % du trafic payant concerné</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Seul écran visible : logo gravé et message d&#x27;incompatibilité, sans lien de repli. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>loader/intro</b> — Écran d&#x27;erreur qui garde la charte, à reprendre seulement comme page de maintenance. ([capture](captures/desktop-03.jpg))</li>
+<li><b>hero</b> — Même blocage en mobile : à éviter absolument. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/028-santioni-spirits.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>CMS Sanity, Lottie, ScrollTrigger, SplitText/SplitType, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 4 (voir <code>shaders.glsl</code>)</p>

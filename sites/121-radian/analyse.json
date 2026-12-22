@@ -1,0 +1,72 @@
+{
+ "type": "auto/mobilité",
+ "secteur": "moto électrique",
+ "style": [
+  "photographique",
+  "vidéo plein cadre",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Lancement d'une moto d'enduro électrique en précommande : produit en studio, terrain en forêt et un parcours clair jusqu'à la réservation.",
+ "ambiance": "Gris studio et vert forêt, jaune moto en seul accent, Instrument Sans, détails en IBM Plex Mono.",
+ "hero": "Face avant de la moto en gros plan, titre à gauche, deux boutons (découvrir, configurer) et vignette vidéo de lancement à droite.",
+ "points_forts": [
+  "Liste d'atouts qui s'éclaire au scroll avec photo associée",
+  "Tracé GPS qui relie les photos de terrain",
+  "Prix et acompte affichés clairement avec deux CTA",
+  "Page modèle avec fiche technique posée sur la photo",
+  "FAQ avec recherche et catégories"
+ ],
+ "techniques": [
+  "GSAP avec ScrollTrigger, Flip, SplitText et DrawSVG pour le tracé",
+  "Barba.js et Lenis",
+  "Swiper pour les galeries, Lottie pour les icônes"
+ ],
+ "a_reprendre_pour": [
+  "précommande de produit physique",
+  "landing véhicule ou matériel sportif",
+  "marque hardware avec configurateur"
+ ],
+ "limites": [
+  "Bannière de confidentialité qui masque le bas des pages internes",
+  "Blocs de texte clair sur vidéo parfois peu lisibles"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Produit en gros plan, titre et double CTA à gauche, vignette vidéo de lancement à droite."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-03.jpg",
+   "idee": "Un seul avantage par écran en titre simple, à côté du produit détouré."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-04.jpg",
+   "idee": "Liste d'avantages en grand dont la ligne active passe en noir, photo qui change à droite."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Ligne de tracé GPS qui serpente et relie des photos de terrain."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "desktop-10.jpg",
+   "idee": "Prix, montant de réservation et deux boutons centrés sur fond de forêt."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page1-01.jpg",
+   "idee": "Fiche du modèle en tableau compact posé sur la photo en situation."
+  },
+  {
+   "categorie": "FAQ",
+   "capture": "page3-01.jpg",
+   "idee": "Support avec contacts en colonnes et FAQ par catégories avec champ de recherche."
+  }
+ ]
+}

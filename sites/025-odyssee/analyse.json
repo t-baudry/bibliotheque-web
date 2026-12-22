@@ -1,0 +1,68 @@
+{
+ "type": "santé/bien-être",
+ "secteur": "médecine esthétique",
+ "style": [
+  "photographique",
+  "éditorial",
+  "minimaliste",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Site d'une clinique de médecine esthétique à Sydney, porté par des portraits en très gros plan et une serif de presse. Le ton clinique et rassurant tient à la retenue : peu de texte, beaucoup d'air, un CTA de réservation partout.",
+ "ambiance": "Fond crème, peau et gris perle, grande serif fine Times pour les phrases d'accroche, grotesque Basel en petit pour le reste, rythme lent.",
+ "hero": "Portrait plein cadre qui remplit l'écran, une ligne de nav très fine posée à mi-hauteur sur la photo avec le lien de réservation à droite.",
+ "points_forts": [
+  "Photographie de peau en gros plan, traitée comme un sujet éditorial et non comme une banque d'images",
+  "Phrases de positionnement en grande serif, coupées en deux et réparties de part et d'autre de la photo",
+  "Bloc 1/4 numéroté pour les arguments avec onglets et vignettes",
+  "Lien de réservation présent dans la nav à chaque écran",
+  "Pied de page pratique : adresse, horaires jour par jour, contact"
+ ],
+ "techniques": [
+  "Next.js/React avec Lenis pour un défilement lent",
+  "GSAP, ScrollTrigger et SplitText pour les révélations de texte",
+  "Contenu géré dans Sanity"
+ ],
+ "a_reprendre_pour": [
+  "Clinique, cabinet médical ou dentaire haut de gamme",
+  "Institut de beauté, spa, dermatologue",
+  "Marque de soin qui veut une image médicale sans froideur"
+ ],
+ "limites": [
+  "Navigation à mi-hauteur sur la photo, peu visible au premier coup d'œil",
+  "Texte secondaire très petit et gris, faible contraste"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Portrait plein écran avec une seule ligne de nav fine posée en travers, lien de réservation inclus."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-03.jpg",
+   "idee": "Grande phrase serif d'engagement à côté d'un portrait de praticien, puis lien de consultation discret."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-04.jpg",
+   "idee": "Arguments en carrousel numéroté 1/4 avec vignettes photo et onglets, un seul visible à la fois."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-08.jpg",
+   "idee": "Accroche courte en serif à gauche, collage de vignettes et paragraphe en petit à droite."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Pied de page utile avec horaires jour par jour et adresse, au-dessus d'une photo produit minimaliste."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page2-01.jpg",
+   "idee": "Accroche de page coupée en deux, moitié à gauche et moitié à droite, sur une photo plein cadre."
+  }
+ ]
+}

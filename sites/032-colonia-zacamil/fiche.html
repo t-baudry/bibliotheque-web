@@ -24,7 +24,34 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Colonia Zacamil</h1>
 <li>Site : [<a href="https://coloniazacamil.com/](https://coloniazacamil.com/" target="_blank" rel="noopener">https://coloniazacamil.com/](https://coloniazacamil.com/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : culture/média/événement — secteur : documentaire urbain</li>
+<li>Style : 3D/WebGL, typographique, éditorial</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Expérience web sur un quartier d&#x27;habitat collectif de San Salvador : une maquette 3D du quartier qu&#x27;on survole, liée à une série vidéo. Seul l&#x27;écran d&#x27;accueil desktop a été capturé.</p>
+<p><b>Ambiance :</b> Fond crème, très grande linéale condensée, mono pour les mentions, photo aérienne glissée dans le titre ; sur mobile, maquette 3D colorée.</p>
+<p><b>Hero :</b> Titre en trois mots très condensés sur une ligne, avec une photo aérienne du quartier insérée entre les mots, bouton pilule noir et invitation à activer le son.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Photo glissée à l&#x27;intérieur de la ligne de titre</li>
+<li>Survol 3D d&#x27;une maquette isométrique du quartier aux façades peintes</li>
+<li>Sélecteur de période en pilule en bas d&#x27;écran</li>
+<li>Invitation explicite à activer le son avant d&#x27;entrer</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt et Vue avec Barba pour les transitions</li>
+<li>Three.js pour la maquette 3D survolée</li>
+<li>GSAP, ScrollTrigger et DrawSVG</li>
+<li>Lenis pour le défilement</li>
+<h2>À réutiliser pour</h2>
+<li>projet culturel ou patrimonial</li>
+<li>promotion immobilière qui veut montrer un quartier en 3D</li>
+<h2>Limites</h2>
+<li>Une seule capture desktop : le parcours 3D n&#x27;a pas pu être analysé</li>
+<li>Expérience lourde, dépendante du son et de WebGL</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Photo aérienne en bandeau insérée entre les mots du titre condensé. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>carte/géographie</b> — Maquette isométrique 3D du quartier qu&#x27;on survole, façades peintes visibles. ([capture](captures/mobile-02.jpg))</li>
+<li><b>navigation/menu</b> — Sélecteur de période en pilule avec flèches et miniature, posé en bas d&#x27;écran. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/032-colonia-zacamil.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a></div><h2>Stack détectée</h2>
 <p>Barba.js, DrawSVG/MorphSVG, GSAP, Lenis, Nuxt, ScrollTrigger, Three.js, Virtual scroll, Vue, WebGL</p>
 <p>Versions : GSAP 3.13.0 · Three.js r?</p>

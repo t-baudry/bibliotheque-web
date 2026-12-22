@@ -1,0 +1,73 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "décoration d'intérieur",
+ "style": [
+  "éditorial",
+  "luxe/raffiné",
+  "photographique",
+  "coloré/pop"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 4,
+ "resume": "Collectif de décoratrices d'intérieur californien dont le site associe photos de maisons, grandes capitales grasses et une script rose fuchsia qui déborde des sections. L'ensemble a la tenue d'un magazine déco avec un ton chaleureux.",
+ "ambiance": "Rose poudré et brun chocolat, grotesque Neue Haas noire très grasse, serif Noe en capitales, script calligraphique rose vif en surimpression géante.",
+ "hero": "Nom du studio en capitales grasses sur toute la largeur avec un petit mot script au milieu, deux lignes de promesse aux deux bords, grande photo d'intérieur dessous.",
+ "points_forts": [
+  "Titre de section doublé d'une script rose géante qui déborde et sert de décor",
+  "Bicolore rose et chocolat tenu partout, avec la photo comme seule source d'autres couleurs",
+  "Projets en trois colonnes avec nom en capitales et coordonnées GPS en légende",
+  "Rubrique de conseils façon courrier des lecteurs, numérotée et datée",
+  "Pied de page en formes géométriques (arc, rectangle) avec deux adresses de studios"
+ ],
+ "techniques": [
+  "Next.js/React avec contenu Sanity",
+  "Lenis pour le défilement, Embla pour les carrousels",
+  "Rive pour le logo animé"
+ ],
+ "a_reprendre_pour": [
+  "Décorateur, architecte d'intérieur, paysagiste",
+  "Boutique de mobilier ou marque de maison",
+  "Restaurant ou hôtel boutique avec une identité affirmée"
+ ],
+ "limites": [
+  "Script rose superposée aux photos qui gêne parfois la lecture des titres",
+  "Contact repoussé en fin de page, peu de CTA dans le parcours"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom en capitales grasses pleine largeur avec un mot en script au milieu et deux promesses calées aux bords."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Script rose géante qui déborde du cadre en fond de section, avec une phrase courte en capitales serif."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Trois projets en colonnes, photo verticale, nom en capitales et coordonnées GPS en guise de légende."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-07.jpg",
+   "idee": "Rubrique conseils façon chronique avec titre serif, script en fond, numéro et date."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "desktop-09.jpg",
+   "idee": "Carte de contact rose posée sur une photo d'intérieur avec une phrase d'invitation et un seul lien."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Pied de page construit en formes géométriques (arc, rectangle) avec deux adresses et liens rangés en colonnes."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page3-01.jpg",
+   "idee": "En-tête de page sur aplat chocolat avec petit titre serif et script rose géante qui reprend le nom de la rubrique."
+  }
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "type": "portfolio",
+ "secteur": "développeur front 3D",
+ "style": [
+  "dark tech",
+  "ludique/expérimental",
+  "typographique",
+  "brutaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 1,
+ "resume": "Portfolio de développeur créatif construit autour d'un emblème tribal rouge qui se transforme d'une section à l'autre. Le site joue la carte de l'univers graphique gothique plutôt que celle de l'information.",
+ "ambiance": "Noir et rouge sang uniquement, flammes et ornements tranchants, grotesque capitale serrée mêlée à une calligraphie script, ligne de mots-clés fixe en bas d'écran.",
+ "hero": "Portrait en buste sur dégradé rouge, emblème rouge posé sur les yeux, très grand texte blanc qui défile derrière la tête, petit bloc Let's Connect en bas à droite.",
+ "points_forts": [
+  "Emblème unique décliné et transformé à chaque section, fil conducteur visuel",
+  "Superposition texte script géant et grotesque capitale sur la même phrase",
+  "Chiffres clés posés en script fine dans les flammes, intégrés au décor",
+  "Galerie de projets dans une grille en perspective qui converge vers le centre",
+  "Barre de trois mots-clés fixe en pied d'écran"
+ ],
+ "techniques": [
+  "Three.js (r180) pour l'emblème et la galerie en perspective",
+  "GSAP, ScrollTrigger et SplitText pour les textes",
+  "Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de créatif qui veut une signature visuelle forte",
+  "Site d'artiste, de label musical ou de marque de streetwear"
+ ],
+ "limites": [
+  "Contraste rouge sur noir et textes minuscules difficiles à lire",
+  "Textes de remplissage encore présents dans la structure (titres lorem ipsum)",
+  "Univers très clivant, inutilisable pour une PME classique"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran d'entrée réduit à l'emblème rouge sur noir, qui deviendra le fil conducteur du site."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Portrait avec l'emblème posé sur le regard et un mot géant qui défile derrière la tête."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Phrase d'accroche qui superpose grotesque capitale rouge et script calligraphique sur la même ligne."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-05.jpg",
+   "idee": "Chiffres d'expérience écrits en script fin et dispersés autour de l'emblème, au milieu des flammes."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-10.jpg",
+   "idee": "Projets qui surgissent au centre d'une grille filaire en perspective, derrière un mot script géant."
+  }
+ ]
+}

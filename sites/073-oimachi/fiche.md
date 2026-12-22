@@ -1,7 +1,7 @@
 # Oimachi
 
 - Site : [https://www.oimachi.co/](https://www.oimachi.co/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/073-oimachi.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio Webflow
+- Style : éditorial, minimaliste, photographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Studio de branding et Webflow qui mêle cas clients, articles et expérimentations dans une même grille éditoriale dense.
+
+**Ambiance :** Blanc cassé, Aeonik noir avec mots en italique, vignettes de projets très colorées, colonne d'articles à droite.
+
+**Hero :** Accroche courte avec un mot en italique, vidéo d'ambiance large à gauche et colonne d'articles récents à droite.
+
+## Ce qui vaut la peine d'être repris
+- Témoignages en vidéo avec nom et logo client
+- Liste de clients à gauche qui pilote la grille de projets
+- Mur d'expérimentations façon moodboard
+- Fondateurs présentés avec bouton de prise de rendez-vous
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger et SplitText
+- Lottie pour les icônes
+- jQuery
+
+## À réutiliser pour
+- site d'agence ou de freelance
+- studio qui publie du contenu
+- landing de service avec prise de rendez-vous
+
+## Limites
+- Densité d'images élevée, peu de respiration
+- Bouton de rendez-vous qui arrive tard dans la page
+
+## Blocs remarquables
+- **hero** — Accroche avec mot en italique, vidéo large et colonne d'articles récents à côté. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Clients listés à gauche avec secteur, mosaïque de visuels de leurs projets à droite. ([capture](captures/desktop-02.jpg))
+- **témoignages/avis** — Deux témoignages vidéo côte à côte avec nom, poste et logo du client. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Expérimentations et produits internes en mosaïque libre légendée. ([capture](captures/desktop-05.jpg))
+- **équipe/à propos** — Positionnement en trois lignes, portraits des deux fondateurs et bouton de rendez-vous. ([capture](captures/desktop-07.jpg))
+- **footer** — Pied de page en index sur quatre colonnes : projets, services, produits, articles. ([capture](captures/desktop-08.jpg))
+- **liste/index** — Services rangés en trois familles avec listes de prestations soulignées. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 GSAP, Lottie, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Webflow, jQuery

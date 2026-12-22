@@ -1,7 +1,7 @@
 # Emotion Agency
 
 - Site : [https://emotion-agency.com/](https://emotion-agency.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/011-emotion-agency.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio digital
+- Style : minimaliste, typographique
+- Note d'inspiration : 1/5 — transposable sur un site client : 1/5
+
+## En bref
+Site d'agence bloqué derrière un écran d'entrée avec ou sans son : la capture n'a jamais dépassé ce seuil.
+
+**Ambiance :** Fond lilas pâle, logo en serif maison, accroche en IBM Plex Mono capitales, boutons en pilule violette.
+
+**Hero :** Logo centré, une ligne mono en dessous, et en bas deux choix d'entrée : avec audio (pilule) ou sans audio (lien).
+
+## Ce qui vaut la peine d'être repris
+- Écran d'entrée très épuré qui annonce une expérience sonore
+- Barre de chargement en mono avec pourcentage répartie sur toute la largeur
+
+## Comment c'est fait
+- Three.js et Postprocessing pour la scène principale
+- Nuxt/Vue, contenu Storyblok
+- Lenis et GSAP/ScrollTrigger pour le scroll
+- Howler pour le son
+
+## À réutiliser pour
+- écran d'entrée d'une expérience sonore
+- teaser d'agence avant ouverture
+
+## Limites
+- La capture n'a montré que l'écran d'entrée : le site lui-même n'a pas pu être analysé
+- Un écran-portail avant tout contenu coûte des visiteurs en conversion
+
+## Blocs remarquables
+- **loader/intro** — Choix explicite « avec ou sans son » présenté comme deux boutons hiérarchisés avant d'entrer. ([capture](captures/desktop-00-arrivee.jpg))
+- **loader/intro** — Barre de chargement mono sur toute la largeur, découpée en mots espacés avec pourcentage final. ([capture](captures/page2-01.jpg))
+- **loader/intro** — Même portail sur mobile, boutons agrandis et centrés en bas de l'écran. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Storyblok, GSAP, Highway, Howler (audio), Lenis, Nuxt, Postprocessing, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

@@ -1,0 +1,66 @@
+{
+ "type": "produit/marque",
+ "secteur": "charte de marque",
+ "style": [
+  "3D/WebGL",
+  "typographique",
+  "dark tech"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Site de charte de marque de Squarespace qui présente logo, typographie, photo, campagne et motion comme des chapitres numérotés, chacun ouvert par une mise en scène différente.",
+ "ambiance": "Noir profond, blanc pur pour le logo, typo d'affichage Clarkson, chapitres annoncés en petits libellés entre parenthèses.",
+ "hero": "Fragments du logo et vignettes de campagne flottant en 3D autour d'une phrase centrée sur fond noir.",
+ "points_forts": [
+  "Chaque chapitre a sa propre mise en scène visuelle",
+  "Glyphe géant avec ses points de Bézier pour la typographie",
+  "Anneau de lumière 3D pour la photographie",
+  "Navigation par numéro, nom de chapitre et flèches en bas"
+ ],
+ "techniques": [
+  "Nuxt / Vue avec Three.js r180",
+  "GSAP, ScrollTrigger, SplitText, Lenis",
+  "Rive pour des animations vectorielles, Barba pour les transitions"
+ ],
+ "a_reprendre_pour": [
+  "Charte graphique en ligne d'une marque",
+  "Présentation d'identité visuelle à un client",
+  "Page de lancement de rebranding"
+ ],
+ "limites": [
+  "Contenu de la charte peu visible sur l'accueil, surtout de la mise en scène",
+  "Navigation chapitre par chapitre lente pour retrouver une règle"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Fragments du logo et images de campagne en 3D qui flottent autour d'une phrase d'introduction."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-02.jpg",
+   "idee": "Bas d'écran avec numéro de chapitre, nom entre parenthèses et flèches : on feuillette la charte comme un diaporama."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-02.jpg",
+   "idee": "Lettre géante avec ses points de contrôle visibles pour ouvrir le chapitre typographie."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Chapitre motion en pile de visuels de campagne qui se chevauchent au centre."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Chapitre photo ouvert par un anneau de lumière 3D autour d'une sphère, comme un studio de prise de vue."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Chapitre campagne en vidéo plein cadre avec une barre de recherche de domaine incrustée par-dessus."
+  }
+ ]
+}

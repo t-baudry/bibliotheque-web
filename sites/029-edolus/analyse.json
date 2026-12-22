@@ -1,0 +1,49 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "infrastructure IA",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "minimaliste"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Site d'une société d'IA « à l'échelle planétaire » construit autour d'une Terre vue de l'orbite ; la capture est restée bloquée sur le premier écran.",
+ "ambiance": "Noir spatial et bleu nuit, logotype espacé en General Sans, détails en JetBrains Mono.",
+ "hero": "Courbure de la Terre en bas, titre en deux lignes en capitales fines, bouton blanc rectangulaire et pictogramme casque audio.",
+ "points_forts": [
+  "Loader minimal avec logotype et pourcentage",
+  "Révélation de la Terre en fondu après le chargement",
+  "Bouton unique qui lance l'expérience"
+ ],
+ "techniques": [
+  "PlayCanvas pour la scène 3D",
+  "GSAP pour les transitions",
+  "Calque de transition dédié entre les étapes"
+ ],
+ "a_reprendre_pour": [
+  "lancement d'une marque tech ambitieuse",
+  "teaser avant ouverture d'un produit"
+ ],
+ "limites": [
+  "Seul le premier écran a été capturé, le reste du site n'a pas pu être analysé",
+  "Expérience qui exige un clic et du son avant toute information"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logotype seul au centre avec un petit pourcentage de chargement dessous."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-02.jpg",
+   "idee": "Le noir s'ouvre sur la courbure de la Terre, le logo restant en place."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-03.jpg",
+   "idee": "Titre court en capitales fines, sous-ligne mono et bouton blanc unique, plus une invite à mettre un casque."
+  }
+ ]
+}

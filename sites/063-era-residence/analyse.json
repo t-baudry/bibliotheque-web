@@ -1,0 +1,68 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "promotion résidentielle",
+ "style": [
+  "luxe/raffiné",
+  "photographique",
+  "éditorial",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site de commercialisation d'une résidence fermée de 25 logements sur la Costa del Sol. Il vend un art de vivre méditerranéen par la photo, une typographie condensée très affirmée et des touches de bougainvillier.",
+ "ambiance": "Ciel bleu profond, bleu pâle et crème, bordeaux pour le chargement, serif condensée haute en capitales, script cursive pour le nom de la ville, fleurs roses en bord de cadre.",
+ "hero": "Nom de la résidence en serif condensée géante au centre du ciel, nom de la ville en script par-dessus, rendu 3D de la piscine et des terrasses en dessous, phrase coupée de part et d'autre.",
+ "points_forts": [
+  "Titre en serif condensée associé à une script manuscrite, très typé immobilier de prestige",
+  "Demi-cercle bleu avec texte courbe qui introduit les trois raisons de choisir",
+  "Fleurs de bougainvillier qui débordent dans les coins et relient les sections",
+  "Bloc contact avec plan d'accès stylisé, adresse du bureau de vente et horaires",
+  "Accès direct Choisir un appartement et Prendre rendez-vous en haut à droite"
+ ],
+ "techniques": [
+  "GSAP, ScrollTrigger et SplitText pour les titres",
+  "Barba.js pour les transitions et un chargement bordeaux à chaque page",
+  "Lenis pour le défilement, Swiper pour les galeries, Lottie pour l'emblème"
+ ],
+ "a_reprendre_pour": [
+  "Programme immobilier neuf ou résidence de standing",
+  "Hôtel ou maison d'hôtes méditerranéenne",
+  "Landing de commercialisation avec prise de rendez-vous"
+ ],
+ "limites": [
+  "Panneau de cookies volumineux qui masque le coin bas droit de chaque écran",
+  "Écran de chargement répété à chaque changement de page"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Chargement sur aplat bordeaux avec logotype et localisation répartie de chaque côté."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Nom du programme en serif condensée géante dans le ciel, ville en script superposée, phrase scindée de part et d'autre."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Demi-cercle de couleur qui monte sur la photo avec un titre écrit en arc le long de sa courbe."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-06.jpg",
+   "idee": "Section emplacement avec grand titre condensé, une vignette photo et un compteur de diapositives."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-08.jpg",
+   "idee": "Citation des architectes posée en capitales sur la photo de la piscine, avec signature."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Page contact en trois colonnes (écrire, bureau de vente, appeler) au-dessus d'un plan d'accès dessiné."
+  }
+ ]
+}

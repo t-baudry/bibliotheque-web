@@ -1,0 +1,63 @@
+{
+ "type": "santé/bien-être",
+ "secteur": "complément alimentaire",
+ "style": [
+  "3D/WebGL",
+  "organique/doux",
+  "corporate premium"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site de marque d'un complément alimentaire d'Otsuka. Le produit flotte dans une salle verte éclairée, puis un halo de lumière blanche s'ouvre et devient le cadre de lecture du discours.",
+ "ambiance": "Vert vif de la marque sur fond vert sombre, halo blanc flou, Helvetica Now et gothique japonaise, lent et lumineux.",
+ "hero": "Intro noire avec logotype géant et photo de randonneur, puis sachet du produit en 3D qui flotte dans une pièce verte sous un spot, accroche en deux temps au-dessus et en dessous.",
+ "points_forts": [
+  "Produit 3D sous un projecteur, comme un objet exposé",
+  "Halo lumineux qui grandit et sert de page au texte manifeste",
+  "Texte qui apparaît ligne à ligne au centre du halo",
+  "Pages internes avec grand titre précédé d'une barre oblique et sommaire numéroté",
+  "Bouton boutique en ligne vert toujours visible en haut à droite"
+ ],
+ "techniques": [
+  "Astro avec Barba pour les transitions",
+  "Three.js et postprocessing pour la scène 3D et le halo",
+  "GSAP, ScrollTrigger et Lenis",
+  "Alpine.js pour les menus"
+ ],
+ "a_reprendre_pour": [
+  "marque santé ou complément alimentaire",
+  "lancement d'un produit unique",
+  "laboratoire qui veut un site de marque grand public"
+ ],
+ "limites": [
+  "Très long (44 000 px) : la boutique est loin derrière le récit",
+  "Le halo blanc rend le texte petit et pâle"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logotype géant blanc sur noir avec photo d'usage glissée derrière, avant d'entrer dans la scène 3D."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Produit 3D sous un projecteur dans une pièce verte, accroche coupée en deux autour de lui."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Halo blanc flou qui sert de page au manifeste, lignes révélées une à une."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-11.jpg",
+   "idee": "Le halo s'ouvre sur un tourbillon d'images floues qui mène à la suite."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "page1-01.jpg",
+   "idee": "Page interne avec grand titre précédé d'une barre oblique et sommaire numéroté en haut à droite."
+  }
+ ]
+}

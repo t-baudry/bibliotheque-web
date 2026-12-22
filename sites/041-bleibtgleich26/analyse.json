@@ -1,0 +1,66 @@
+{
+ "type": "portfolio",
+ "secteur": "designer UX/UI",
+ "style": [
+  "typographique",
+  "monochrome",
+  "swiss/grille"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 2,
+ "resume": "Portfolio d'un designer-développeur entièrement typographique, en noir sur blanc, avec une invention d'interface à chaque section.",
+ "ambiance": "Akzidenz Grotesk noir très serré, blanc total, moitiés du pseudo en gris clair aux coins de l'écran, un seul avatar masqué comme signe.",
+ "hero": "Avatar noir stylisé en haut, ligne verticale fine, nom et titre en bloc typographique décalé, deux moitiés du pseudo en gris aux coins bas.",
+ "points_forts": [
+  "Mise en page typographique en escalier, très reconnaissable",
+  "Projets en orbite 3D de vignettes autour du titre",
+  "Tableau de prix serré et lisible",
+  "Contact sous forme de cadran de téléphone rotatif"
+ ],
+ "techniques": [
+  "GSAP avec ScrollTrigger, SplitText et DrawSVG",
+  "Three.js (r128) pour les orbites de vignettes",
+  "Barba.js pour les transitions, Lenis pour le scroll"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de designer",
+  "site de studio indépendant",
+  "page manifeste typographique"
+ ],
+ "limites": [
+  "Les idées de navigation demandent un temps d'apprentissage",
+  "Peu de visuels de projets sur la page d'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom et titre composés en escalier le long d'un filet vertical, pseudo coupé en deux aux coins de l'écran."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Vignettes de projets qui tournent en anneau 3D autour du mot « Work » et des années."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-06.jpg",
+   "idee": "Prix listés en tableau très fin par année, avec une seule image de trophée en couleur."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Phrase manifeste en escalier et compteur entre parenthèses qui défile en bas."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Liens de contact disposés sur un cadran de téléphone rotatif autour de l'avatar."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page3-01.jpg",
+   "idee": "Expérimentations en cadres flottants dispersés autour d'un mot central."
+  }
+ ]
+}

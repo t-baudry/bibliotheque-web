@@ -1,0 +1,66 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio de branding",
+ "style": [
+  "minimaliste",
+  "3D/WebGL",
+  "photographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Studio de branding dont l'accueil assemble des tuiles d'image au scroll pour révéler un rocher couvert de mousse portant le logo.",
+ "ambiance": "Noir mat, vert mousse, wordmark At Aero très large avec O barré, labels en DM Mono entre crochets.",
+ "hero": "Wordmark géant en haut sur toute la largeur, accroche en deux lignes en bas à gauche, paragraphe mono à droite.",
+ "points_forts": [
+  "Image qui se recompose en carrés au scroll",
+  "Menu en libellés mono entre crochets",
+  "Cartes projets avec tags et lien « voir le projet »",
+  "Page lab qui met en avant des ressources gratuites"
+ ],
+ "techniques": [
+  "Three.js (r182) pour les tuiles et le reel",
+  "Next.js avec contenu Sanity",
+  "Lenis et GSAP/ScrollTrigger"
+ ],
+ "a_reprendre_pour": [
+  "studio de branding",
+  "agence créative",
+  "révélation d'une identité au lancement"
+ ],
+ "limites": [
+  "Longue séquence d'animation avant les projets",
+  "Bandeau cookies permanent à droite"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Wordmark sur toute la largeur et accroche courte en bas, rien d'autre."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Carrés d'image qui flottent et convergent au scroll."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-06.jpg",
+   "idee": "Les tuiles se recomposent en une photo avec le logo posé au centre."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-08.jpg",
+   "idee": "Bouton « play reel » isolé dans le noir avec un halo."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-10.jpg",
+   "idee": "Projet en grande vignette, tags de prestations et lien d'accès à droite."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page3-01.jpg",
+   "idee": "Page lab : side projects et ressources gratuites en cartes illustrées."
+  }
+ ]
+}

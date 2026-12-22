@@ -1,0 +1,62 @@
+{
+ "type": "portfolio",
+ "secteur": "designer, direction artistique",
+ "style": [
+  "swiss/grille",
+  "monochrome",
+  "éditorial"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Portfolio de designer indépendant qui affiche toutes les images de tous les projets en un seul mur de vignettes numérotées sur fond noir. Une bascule de mode et un en-tête qui liste services et récompenses complètent le tout.",
+ "ambiance": "Noir intégral, vignettes claires, grotesque en petits corps blancs, aucun ornement.",
+ "hero": "En-tête en colonnes (nom, disponibilité, services, récompenses), puis mur de vignettes groupées par projet avec nom et numéro de visuel.",
+ "points_forts": [
+  "Tout le travail visible d'un coup, comme une planche contact",
+  "Numérotation de chaque visuel par projet",
+  "Disponibilité et récompenses dans l'en-tête, pas dans une page à part",
+  "Survol qui éteint les autres projets pour isoler le bon"
+ ],
+ "techniques": [
+  "Nuxt / Vue avec Lenis et défilement virtuel",
+  "Three.js r185 pour le mur d'images",
+  "GSAP, ScrollTrigger, SplitText"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de designer ou photographe",
+  "Page de références avec beaucoup de visuels",
+  "Archive de projets pour un studio"
+ ],
+ "limites": [
+  "Vignettes trop petites pour juger un projet sans cliquer",
+  "Aucun texte d'accroche sur le métier ou la cible",
+  "Page profil capturée sur son chargement"
+ ],
+ "blocs": [
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "En-tête en colonnes qui annonce date de disponibilité, services et palmarès en une ligne de lecture."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-02.jpg",
+   "idee": "Mur de vignettes rangées par projet, chaque projet nommé et chaque visuel numéroté : une planche contact navigable."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-03.jpg",
+   "idee": "Au survol d'un projet les autres s'assombrissent, ce qui isole un ensemble dans le mur sans quitter la page."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page3-01.jpg",
+   "idee": "Page galerie en collage d'images qui se chevauchent, avec titre en capitales sur la photo."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile le mur devient une liste de projets, deux visuels côte à côte sous chaque nom."
+  }
+ ]
+}

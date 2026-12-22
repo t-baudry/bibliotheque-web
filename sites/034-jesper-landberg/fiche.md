@@ -1,7 +1,7 @@
 # Jesper Landberg
 
 - Site : [http://jesperlandberg.com/](http://jesperlandberg.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/034-jesper-landberg.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,43 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : développeur créatif
+- Style : 3D/WebGL, dark tech, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio d'un développeur créatif réduit à un seul geste : les projets sont des écrans courbés alignés sur un ruban 3D au-dessus d'une grille noire, qu'on fait défiler latéralement.
+
+**Ambiance :** Noir total, sol en grille fine qui file vers l'horizon, une sans-serif minuscule pour toute l'interface, rythme continu sans section.
+
+**Hero :** Ruban de vignettes de projets courbé en perspective, flottant au-dessus d'une grille, avec seulement le nom en haut à gauche et deux filtres en bas.
+
+## Ce qui vaut la peine d'être repris
+- Galerie entière en un ruban 3D courbé : la navigation est le contenu
+- Interface réduite à quatre micro-liens
+- Détail projet en carte blanche superposée, sans changer de page
+- Version mobile repensée en pile verticale de cartes
+
+## Comment c'est fait
+- Three.js dans un seul canvas, avec Nuxt / Vue
+- Images de projets plaquées comme textures sur un plan courbé
+- GSAP pour l'inertie du défilement latéral
+
+## À réutiliser pour
+- portfolio de créatif ou de studio
+- page « réalisations » d'une agence qui veut un effet signature
+- lancement produit avec carrousel de visuels
+
+## Limites
+- Aucun texte indexable ni discours : rien pour convaincre un prospect
+- Pages internes noires pendant le chargement
+
+## Blocs remarquables
+- **galerie/projets** — Projets en écrans courbés sur un ruban 3D au-dessus d'une grille en perspective. ([capture](captures/desktop-00-arrivee.jpg))
+- **scroll horizontal** — Le scroll fait glisser le ruban et tourne les écrans selon leur position. ([capture](captures/desktop-07.jpg))
+- **fiche produit** — Fiche projet en carte blanche superposée : texte court à gauche, visuels à droite, bouton fermer. ([capture](captures/page1-01.jpg))
+- **loader/intro** — Écran noir avec trois tirets en guise de chargement, minimal mais vide. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Datocms, GSAP, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL

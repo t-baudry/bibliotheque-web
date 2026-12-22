@@ -1,0 +1,63 @@
+{
+ "type": "portfolio",
+ "secteur": "designer web",
+ "style": [
+  "swiss/grille",
+  "éditorial",
+  "photographique",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Portfolio de designer où les projets défilent en colonne centrale, avec un grand compteur et des visuels qui s'envolent en biais autour. Chaque projet est documenté comme une fiche : rôle, date de lancement, prix obtenus.",
+ "ambiance": "Fond gris clair, grotesque noire très serrée, petits caractères partout sauf le compteur géant, photos saturées en contrepoint.",
+ "hero": "Logo vertical à gauche, menu en pile, liste des projets au centre en gris pâle avec le projet actif net, visuel principal et compteur 01/19 énorme en bas à gauche.",
+ "points_forts": [
+  "Compteur géant de projet qui sert de repère de progression",
+  "Projet actif net au milieu d'une liste grisée : on voit où on est dans la collection",
+  "Colonne de métadonnées à gauche (équipe, lancement, récompenses) très lisible",
+  "Pastilles de couleurs du projet affichées à côté de sa description",
+  "Version mobile qui garde le compteur et la fiche courte"
+ ],
+ "techniques": [
+  "Three.js et Rive pour les visuels animés et le logo",
+  "Lenis pour le défilement fluide",
+  "React avec contenu Contentful"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de freelance ou de petit studio",
+  "Page références d'une agence avec fiches projet courtes",
+  "Liste de cas clients avec résultats"
+ ],
+ "limites": [
+  "Texte minuscule en gris pâle, lisibilité faible hors projet actif",
+  "Pas d'appel à l'action visible hors l'adresse mail en haut à droite"
+ ],
+ "blocs": [
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Liste de projets centrée où seul l'élément actif est net, les autres restent en gris pâle."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-02.jpg",
+   "idee": "Compteur de projet en chiffres géants qui se renouvellent au scroll, ancré en bas à gauche."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Visuels de projets inclinés qui entrent et sortent du cadre en biais autour de la liste."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-06.jpg",
+   "idee": "Colonne de métadonnées à gauche qui liste les récompenses du projet affiché, preuve rangée comme une fiche."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page1-01.jpg",
+   "idee": "Page projet avec titre rouge énorme calé en bas à droite et capture du site dans une fenêtre au centre."
+  }
+ ]
+}

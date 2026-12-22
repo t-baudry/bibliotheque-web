@@ -1,0 +1,212 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Julien Calot</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Julien Calot</h1>
+<li>Site : [<a href="https://www.juliencalot.com/](https://www.juliencalot.com/" target="_blank" rel="noopener">https://www.juliencalot.com/](https://www.juliencalot.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-06 — statut : ok</li>
+<li>Type : portfolio — secteur : artiste peintre</li>
+<li>Style : coloré/pop, illustratif, minimaliste, typographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Portfolio d&#x27;un peintre où chaque série occupe l&#x27;écran entier par un détail de toile, et où l&#x27;interface se réduit à un nom en capitales condensées et une légende. Les pages internes passent au blanc pour laisser respirer.</p>
+<p><b>Ambiance :</b> Toiles aux couleurs saturées bord à bord, interface en DIN condensée noire ou blanche très discrète, pages à propos et contact sur fond blanc presque vide.</p>
+<p><b>Hero :</b> Détail d&#x27;un tableau plein écran, nom de l&#x27;artiste en capitales condensées en haut à gauche, nom de la série en petit au centre gauche, compteur et filtres en petit.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>L&#x27;œuvre est le hero : un détail recadré plein écran par série</li>
+<li>Série présentée comme un accrochage de toiles sur un mur gris qui défile à l&#x27;horizontale</li>
+<li>Navigation par série ou par couleur sur mobile</li>
+<li>Page à propos avec le nom coupé aux deux bords de l&#x27;écran</li>
+<li>Contact réduit à une vignette d&#x27;œuvre au centre et une phrase répartie de part et d&#x27;autre</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Swup et Barba.js pour les transitions entre séries</li>
+<li>GSAP avec Flip, ScrollTrigger et SplitText</li>
+<li>PixiJS et Three.js pour les effets sur les images, Lenis pour le défilement</li>
+<h2>À réutiliser pour</h2>
+<li>Artiste, illustrateur, photographe</li>
+<li>Galerie ou marque dont le produit est très visuel</li>
+<li>Page collection où l&#x27;image doit suffire</li>
+<h2>Limites</h2>
+<li>Libellés minuscules posés sur des images chargées, peu lisibles</li>
+<li>Peu d&#x27;informations pratiques et aucun appel à l&#x27;achat</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Détail d&#x27;œuvre plein écran avec le nom en condensée en coin et le titre de série en petite capitale. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Série présentée comme des toiles accrochées sur un mur gris qui défilent à l&#x27;horizontale. ([capture](captures/desktop-05.jpg))</li>
+<li><b>transition de page</b> — Passage d&#x27;une série à l&#x27;autre par glissement d&#x27;une toile plein cadre sur la précédente. ([capture](captures/desktop-06.jpg))</li>
+<li><b>équipe/à propos</b> — Nom coupé en deux et calé aux bords de l&#x27;écran, tiret au centre, biographie courte en colonne étroite. ([capture](captures/page2-01.jpg))</li>
+<li><b>formulaire/contact</b> — Page contact vide avec une petite œuvre au centre et l&#x27;invitation écrite en deux mots écartés aux bords. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/117-julien-calot.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Barba.js, DrawSVG/MorphSVG, Flip (GSAP), GSAP, Lenis, PixiJS, ScrollTrigger, SplitText/SplitType, Swup, Three.js, Virtual scroll, WebGL, Webflow, jQuery</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 10 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#fafafa"></i>#fafafa</code> · <code><i class="dot" style="background:#dddddd"></i>#dddddd</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Doner · FFDINProCondensedBlack</p>
+<h3>Fichiers de police chargés</h3>
+<li>687ff0e19714d741bd9d8b4d_Doner-BoldText.woff2</li>
+<li>687ff0e19714d741bd9d8b4a_font.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>a</td><td>Doner, Impact, sans-serif</td><td>8px</td><td>700</td><td>9.6px</td><td>0.16px</td><td>uppercase</td></tr>
+<tr><td>body</td><td>Doner, Impact, sans-serif</td><td>12px</td><td>400</td><td>19.2px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>8px (162) · 12px (42) · 23px (11) · 18px (2) · 15px (1) · 56px (1)</p>
+<h3>Arrondis</h3>
+<p>9px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.75 0.5s ×100</li>
+<li>ease 0.4s ×10</li>
+<li>cubic-bezier(0.75 1.5s ×1</li>
+<li>cubic-bezier(0.76 1s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>767px · 479px · 991px · 768px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--body--background: var(--_primitives---colors--grey-ultra-light);
+--_typography--size---font-styles--body: Doner,Impact,sans-serif;
+--body--text: var(--_primitives---colors--black);
+--_typography--size---text-courant--font-size-fluid: max(var(--_typography--size---text-courant--font-size-px),calc(var(--_typography--size---text-courant--font-size-unit)/var(--_primitives---s;
+--_typography--size---text-courant--line-height: 1.6;
+--_typography--size---font-styles--heading: FFDINProRegular,Arial,sans-serif;
+--_primitives---size--base-screen-width: 1800;
+--_primitives---colors--black: black;
+--_typography--size---button--padding-fluid: max(var(--_typography--size---button--padding-px),calc(var(--_typography--size---button--padding-unit)/var(--_primitives---size--base-screen;
+--button-black--border: var(--_primitives---colors--black);
+--_typography--size---button--font-family: var(--_typography--size---font-styles--body);
+--button-black--text: var(--_primitives---colors--white);
+--_typography--size---button--font-size-fluid: max(var(--_typography--size---button--font-size-px),calc(var(--_typography--size---button--font-size-unit)/var(--_primitives---size--base-sc;
+--_typography--size---button--line-height: 1;
+--button-white--border: var(--_primitives---colors--white);
+--button-white--background: var(--_primitives---colors--white);
+--button-white--text: var(--_primitives---colors--black);
+--button-outline-black--border: var(--_primitives---colors--black);
+--button-outline-black--background: transparent;
+--button-outline-black--text: var(--_primitives---colors--black);
+--button-outline-white--border: var(--_primitives---colors--white);
+--button-outline-white--background: transparent;
+--_primitives---opacity--transparent&lt;deleted|relume-variable-transparent&gt;: transparent;
+--_primitives---colors--white: #fff;
+--_primitives---opacity--neutral-darkest-60&lt;deleted|relume-variable-neutral-shade-7-60&gt;: #0009;
+--_ui-styles---stroke--border-width: 1px;
+--_ui-styles---radius--medium: 0px;
+--border-color--border-primary&lt;deleted|relume-variable-border-color-1&gt;: var(--base-color-neutral--black\&lt;deleted\|relume-variable-color-neutral-1\&gt;);
+--_primitives---size--global-padding-fluid: max(var(--_primitives---size--global-padding-px),var(--_primitives---size--global-padding-unit)/var(--_primitives---size--base-screen-width);
+--_ui-styles---radius--small: 0px;
+--background-color--background-secondary&lt;deleted|relume-variable-background-color-2&gt;: var(--base-color-neutral--neutral-lightest\&lt;deleted\|relume-variable-color-neutral-3\&gt;);
+--_primitives---colors--neutral-lightest&lt;deleted|relume-variable-neutral-shade-1&gt;: #eee;
+--color-scheme-1--border&lt;deleted|relume-variable-color-scheme-1-border&gt;: var(--_primitives---colors--black);
+--_ui-styles---radius--large: 0px;
+--color-scheme-1--foreground&lt;deleted|relume-variable-color-scheme-1-foreground&gt;: var(--_primitives---colors--neutral-lightest\&lt;deleted\|relume-variable-neutral-shade-1\&gt;);
+--_typography--size---nav--font-familly: var(--_typography--size---font-styles--body);
+--_typography--size---nav--font-size-fluid: max(var(--_typography--size---nav--font-size-px),calc(var(--_typography--size---nav--font-size-unit)/var(--_primitives---size--base-screen-w;
+--_typography--size---nav--line-height: 1.2;
+--_typography--size---nav--letter-spacing: .02em;
+--_typography--size---title-medium--font-familly: FFDINProCondensedBlack,Arial,sans-serif;
+--_typography--size---title-medium--font-size-fluid: max(var(--_typography--size---title-medium--font-size-px),calc(var(--_typography--size---title-medium--font-size-unit)/var(--_primitives---s;
+--_typography--size---title-medium--letter-spacing: .02em;
+--_typography--size---title-home--font-familly: FFDINProCondensedBlack,Arial,sans-serif;
+--_typography--size---title-home--font-size-fluid: max(var(--_typography--size---title-home--font-size-px),calc(var(--_typography--size---title-home--font-size-unit)/var(--_primitives---size-;
+--_typography--size---title-home--line-height: 1;
+--_typography--size---title-home--letter-spacing: .02em;
+--_typography--size---title-small--font-familly: FFDINProCondensedBlack,Arial,sans-serif;
+--_typography--size---title-small--font-size-fluid: max(var(--_typography--size---title-small--font-size-px),calc(var(--_typography--size---title-small--font-size-unit)/var(--_primitives---siz;
+--_typography--size---title-small--line-height: 1;
+--_typography--size---title-small--letter-spacing: .02em;
+--_typography--size---text-courant--font-familly: FFDINProRegular,Arial,sans-serif;
+--_typography--size---info--font-familly: var(--_typography--size---font-styles--body);
+--_typography--size---info--font-size-fluid: max(var(--_typography--size---info--font-size-px),calc(var(--_typography--size---info--font-size-unit)/var(--_primitives---size--base-screen;
+--_typography--size---info--line-height: 1.2;
+--_typography--size---info--letter-spacing: 0em;
+--_typography--size---price--font-familly: FFDINProBold,Arial,sans-serif;
+--_typography--size---price--font-size-fluid: max(var(--_typography--size---price--font-size-px),calc(var(--_typography--size---price--font-size-unit)/var(--_primitives---size--base-scre;
+--_typography--size---price--line-height: 1.8;
+--_typography--size---price--letter-spacing: -.02em;
+--_typography--size---text-desc-produit--font-familly: FFDINProRegular,Arial,sans-serif;
+--_typography--size---text-desc-produit--font-size-fluid: max(var(--_typography--size---text-desc-produit--font-size-px),calc(var(--_typography--size---text-desc-produit--font-size-unit)/var(--_prim;
+--_typography--size---text-desc-produit--line-height: 1.6;
+--_typography--size---text-desc-produit--letter-spacing: -.02em;
+--_primitives---colors--grey-ultra-light: #fafafa;
+--_primitives---colors--grey-off: #b3b3b3;
+--_typography--size---link-medium--padding-fluid: max(var(--_typography--size---link-medium--padding-px),calc(var(--_typography--size---link-small--padding-unit)/var(--_primitives---size--ba;
+--_typography--size---link-medium--font-family: var(--_typography--size---font-styles--body);
+--link-black--text: var(--_primitives---colors--black);
+--_typography--size---link-medium--font-size-fluid: max(var(--_typography--size---link-medium--font-size-px),calc(var(--_typography--size---link-medium--font-size-unit)/var(--_primitives---siz;
+--_typography--size---link-small--line-height: 1;
+--_typography--size---link-medium--letter-spacing: .02em;
+--_typography--size---link-small--padding-fluid: max(var(--_typography--size---link-small--padding-px),calc(var(--_typography--size---link-small--padding-unit)/var(--_primitives---size--bas;
+--_typography--size---link-small--font-family: var(--_typography--size---font-styles--body);
+--_typography--size---link-small--font-size-fluid: max(var(--_typography--size---link-small--font-size-px),calc(var(--_typography--size---link-small--font-size-unit)/var(--_primitives---size-;
+--_typography--size---button--letter-spacing: .02em;
+--link-white--text: var(--_primitives---colors--white);
+--_typography--size---link-small--letter-spacing: .02em;
+--_primitives---size--global-padding-px: 20px;
+--_primitives---size--global-padding-unit: 20;
+--_typography--size---logo--line-height: .85;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 6489 px — 1098 nœuds DOM — canvas 1, vidéos 0, images 111</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .padding-global</td><td>6280</td><td></td><td>100</td></tr>
+</table>
+<p><b>Navigation :</b> BY SeRIES · BY COLORS · MENU · ARTWORK · DRAWINGS · Embroideries · About · Contact · Panier0 · Pay with browser. · Continue to Checkout · instagram · legals · BY SeRIES · BY COLORS</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Julien Calot | Visual Artist &amp; Multidisciplinary Creative</li>
+<li>Description : Julien Calot paints teeming worlds — filled with vibrant colors, expressive figures, animals, bustling cities, and inner landscapes.</li>
+<li>Langue : en — canonical : <a href="https://www.juliencalot.com/" target="_blank" rel="noopener">https://www.juliencalot.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Person</li>
+<li>H1 : 1 — images sans alt : 11/111</li>
+<h3>Plan des titres</h3>
+<li>H1 Julien Calot | Visual Artist &amp; Multidisciplinary Creative</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 1137 ms · LCP 1708 ms (IMG) · CLS 0.028 · load 1822 ms</li>
+<li>136 requêtes · 8310 Ko transférés</li>
+<li>Par type : Document 1 req / 41 Ko, Script 32 req / 656 Ko, Stylesheet 1 req / 23 Ko, Image 78 req / 6800 Ko, Font 2 req / 92 Ko, Fetch 21 req / 695 Ko, Other 1 req / 3 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>396 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c284d751443600ffcd7c3_4%20-%20Seascapes%20-%202024%20-%202025_pro.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c284d751443600ffcd7c3_4%20-%20Seascapes%20-%202024%20-%202025_pro.webp</a></li>
+<li>366 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c3775b1df85abf474242e_11%20-%20EARLY%20WORKS_%20THE%20DOTS%20PAINTINGS%20_%202015%20-%202018_m-p-" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c3775b1df85abf474242e_11%20-%20EARLY%20WORKS_%20THE%20DOTS%20PAINTINGS%20_%202015%20-%202018_m-p-</a></li>
+<li>336 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2a2d4c928045f5bc80a4_6%20-%20Daydreaming%20-%202022%20-%202023_pro-p-1600.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2a2d4c928045f5bc80a4_6%20-%20Daydreaming%20-%202022%20-%202023_pro-p-1600.webp</a></li>
+<li>320 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c3010bde258b2abc19fff_9%20-%20MOONLIGHT%20-%202019%20-%202020_pro-p-1600.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c3010bde258b2abc19fff_9%20-%20MOONLIGHT%20-%202019%20-%202020_pro-p-1600.webp</a></li>
+<li>320 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2c916e5dad4389038809_8%20-%20WOLRD%20TOUR%20-%202020_pro-p-1600.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2c916e5dad4389038809_8%20-%20WOLRD%20TOUR%20-%202020_pro-p-1600.webp</a></li>
+<li>294 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c293559b5a7e7eadb5192_5%20-%20%20Landscape%20of%20the%20Mind%20II%20-%202024%20-%202025_pro-p-160" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c293559b5a7e7eadb5192_5%20-%20%20Landscape%20of%20the%20Mind%20II%20-%202024%20-%202025_pro-p-160</a></li>
+<li>287 Ko — Image — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2675210fd89be183296e_2%20-%20Landscape%20of%20the%20Mind%20I%20-%202024%20-%202025_pro-p-1600.we" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8af6/699c2675210fd89be183296e_2%20-%20Landscape%20of%20the%20Mind%20I%20-%202024%20-%202025_pro-p-1600.we</a></li>
+<li>264 Ko — Script — <a href="https://cdn.prod.website-files.com/687ff0e19714d741bd9d8aea/js/webflow.achunk.7a143ecb35f54dba.js" target="_blank" rel="noopener">https://cdn.prod.website-files.com/687ff0e19714d741bd9d8aea/js/webflow.achunk.7a143ecb35f54dba.js</a></li>
+<li>Services tiers : cdn.jsdelivr.net, d3e54v103j8qbb.cloudfront.net, cdn.prod.website-files.com, unpkg.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;40px&#x27;, &#x27;lineHeight&#x27;: &#x27;48px&#x27;} · corps : 12px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.juliencalot.com/category/artwork" target="_blank" rel="noopener">https://www.juliencalot.com/category/artwork</a></li>
+<li><a href="https://www.juliencalot.com/about" target="_blank" rel="noopener">https://www.juliencalot.com/about</a></li>
+<li><a href="https://www.juliencalot.com/contact" target="_blank" rel="noopener">https://www.juliencalot.com/contact</a></li></main></body></html>

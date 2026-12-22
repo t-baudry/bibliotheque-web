@@ -1,0 +1,69 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "promoteur de maisons haut de gamme",
+ "style": [
+  "éditorial",
+  "typographique",
+  "photographique",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'un promoteur galicien de maisons contemporaines, mis en page comme un magazine d'architecture : logo coupé en deux aux coins de l'écran, grandes capitales serif décalées, photos d'intérieurs en collages et programmes présentés en cartes.",
+ "ambiance": "Blanc, noir, beige lin et bleu ciel pâle, serif éditoriale en capitales très fines mêlée à une grotesque et une italique, rythme aéré avec mots désalignés.",
+ "hero": "Logo scindé : « NORMAL » en haut à gauche, « is BORING » renversé en bas à droite, accroche en capitales désalignées au centre et photo d'intérieur qui glisse depuis la droite.",
+ "points_forts": [
+  "Logo éclaté aux deux coins de l'écran, dont une partie retournée, présent sur tout le site",
+  "Titres en capitales serif avec mots décalés et espaces volontaires",
+  "Valeurs de la marque en mots géants qui défilent avec une photo qui les traverse",
+  "Programmes en cartes photo avec nom, ville, année et statut (disponible, bientôt)",
+  "Mot vertical répété en bandeau entre deux sections"
+ ],
+ "techniques": [
+  "WordPress avec Swup pour les transitions de page",
+  "GSAP ScrollTrigger, SplitText et DrawSVG, défilement Lenis",
+  "Swiper pour le carrousel des programmes"
+ ],
+ "a_reprendre_pour": [
+  "promoteur ou constructeur de maisons",
+  "architecte d'intérieur ou agence immobilière de standing",
+  "marque qui veut un ton éditorial sans 3D"
+ ],
+ "limites": [
+  "Chaque changement de page passe par un écran de logo, ce qui ralentit la navigation",
+  "Textes de présentation en très petit corps",
+  "LCP lent à cause des polices et des grandes images"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Logo coupé aux coins de l'écran, accroche en capitales décalées au centre, photo qui entre par le bord."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Titre serif fin sur quatre lignes indentées différemment, à côté d'une vignette photo."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-05.jpg",
+   "idee": "Paragraphe de mission en serif blanc sur noir, encadré par une photo et un mot vertical."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-07.jpg",
+   "idee": "Valeurs en mots géants sur fond bleu pâle, traversées par une vignette photo et un court texte."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-09.jpg",
+   "idee": "Programmes en cartes : grande photo, nom en serif sur aplat, ville, année et bouton de statut."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page2-01.jpg",
+   "idee": "Écran de logo éclaté qui se recompose au centre entre deux pages."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Produx Design
 
 - Site : [https://www.produx.design/](https://www.produx.design/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/085-produx-design.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio de branding
+- Style : minimaliste, 3D/WebGL, photographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio de branding dont l'accueil assemble des tuiles d'image au scroll pour révéler un rocher couvert de mousse portant le logo.
+
+**Ambiance :** Noir mat, vert mousse, wordmark At Aero très large avec O barré, labels en DM Mono entre crochets.
+
+**Hero :** Wordmark géant en haut sur toute la largeur, accroche en deux lignes en bas à gauche, paragraphe mono à droite.
+
+## Ce qui vaut la peine d'être repris
+- Image qui se recompose en carrés au scroll
+- Menu en libellés mono entre crochets
+- Cartes projets avec tags et lien « voir le projet »
+- Page lab qui met en avant des ressources gratuites
+
+## Comment c'est fait
+- Three.js (r182) pour les tuiles et le reel
+- Next.js avec contenu Sanity
+- Lenis et GSAP/ScrollTrigger
+
+## À réutiliser pour
+- studio de branding
+- agence créative
+- révélation d'une identité au lancement
+
+## Limites
+- Longue séquence d'animation avant les projets
+- Bandeau cookies permanent à droite
+
+## Blocs remarquables
+- **hero** — Wordmark sur toute la largeur et accroche courte en bas, rien d'autre. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Carrés d'image qui flottent et convergent au scroll. ([capture](captures/desktop-03.jpg))
+- **transition de page** — Les tuiles se recomposent en une photo avec le logo posé au centre. ([capture](captures/desktop-06.jpg))
+- **loader/intro** — Bouton « play reel » isolé dans le noir avec un halo. ([capture](captures/desktop-08.jpg))
+- **galerie/projets** — Projet en grande vignette, tags de prestations et lien d'accès à droite. ([capture](captures/desktop-10.jpg))
+- **blog/actualités** — Page lab : side projects et ressources gratuites en cartes illustrées. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Sanity, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Next.js, React, ScrollTrigger, Three.js, Virtual scroll, WebGL

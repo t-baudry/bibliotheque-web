@@ -1,0 +1,78 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio web B2B",
+ "style": [
+  "typographique",
+  "éditorial",
+  "corporate premium"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Studio de marque et de sites pour fondateurs B2B : un site d'agence construit comme une landing de conversion, chiffres de résultats et prise de rendez-vous intégrée.",
+ "ambiance": "Blanc cassé et noir, grotesque très grasse en grand, mono pour les légendes, photos de projets chaudes, alternance de sections claires et sombres.",
+ "hero": "Titre de promesse en grotesque grasse sur quatre lignes, intro et bouton d'appel à gauche, cartes de résultats chiffrés posées sur une photo en bas.",
+ "points_forts": [
+  "Résultats clients chiffrés dès le premier écran",
+  "Logos clients en grille légendée",
+  "Manifeste dont la fin s'estompe pour pousser à lire",
+  "Cas clients avec pourcentage de gain à côté de chaque visuel",
+  "Agenda de réservation directement dans la page contact"
+ ],
+ "techniques": [
+  "Astro",
+  "GSAP ScrollTrigger et SplitText",
+  "Transitions Barba.js",
+  "Lenis, Three.js et Howler pour le son"
+ ],
+ "a_reprendre_pour": [
+  "Agence ou freelance qui vend à des dirigeants B2B",
+  "Landing de service avec prise de rendez-vous",
+  "Page de cas clients orientée résultats"
+ ],
+ "limites": [
+  "Effets sonores et transitions qui peuvent gêner",
+  "Sections sombres longues au milieu de la page"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Promesse en très gros, CTA d'appel à gauche et cartes de résultats clients chiffrés dès l'arrivée."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Logos clients en grille avec nom en légende mono."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-03.jpg",
+   "idee": "Citation client en colonne étroite face à un manifeste en grand dont la fin s'estompe."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Titre géant coupé par une image qui surgit entre les mots."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-07.jpg",
+   "idee": "Cas clients en rangées avec chiffre de résultat en gros à côté du visuel."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-11.jpg",
+   "idee": "Services en liste géante sur noir, l'élément actif en blanc avec vignette."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page1-01.jpg",
+   "idee": "Présentation du fondateur dans un panneau qui glisse par-dessus la page."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Calendrier de réservation intégré sous un titre court."
+  }
+ ]
+}

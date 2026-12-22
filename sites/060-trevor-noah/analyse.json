@@ -1,0 +1,68 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "humoriste",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "typographique",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 4,
+ "resume": "Site officiel d'un humoriste construit sur une idée simple : sa tête détourée dont s'échappent des objets 3D (micro, livre, écran), chaque objet devenant une rubrique. Collage, papier déchiré et rose bonbon.",
+ "ambiance": "Bleu nuit et anthracite, rose bonbon pour les titres, grotesque grasse en très grand corps, collages photo détourés et bords de papier déchiré, rythme joueur.",
+ "hero": "Nom en rose géant en haut, tête détourée en bas dont sortent des objets 3D, bouton billetterie en pilule et pastille « Latest » en bas à gauche.",
+ "points_forts": [
+  "Un objet 3D par univers (micro pour les spectacles, écran pour les médias, livre pour les livres) qui sert de repère",
+  "Bords de papier déchiré comme transition entre sections",
+  "Titres en deux temps, la seconde ligne en rose",
+  "Actualités en liste datée sobre sur fond sombre",
+  "Bouton billetterie fixe en haut à droite sur toutes les pages"
+ ],
+ "techniques": [
+  "Webflow avec Taxi.js pour les transitions de page",
+  "Three.js et Postprocessing pour les objets 3D",
+  "GSAP ScrollTrigger, SplitText et Lenis pour les apparitions"
+ ],
+ "a_reprendre_pour": [
+  "artiste, humoriste, conférencier ou personnalité",
+  "marque personnelle qui veut un ton drôle",
+  "site d'événement avec billetterie"
+ ],
+ "limites": [
+  "Image hero lourde : LCP très tardif",
+  "Bannière cookies imposante qui couvre le bas de l'écran"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Tête détourée façon collage d'où jaillissent des objets 3D qui résument les activités."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Objet 3D central entouré de vignettes photo inclinées, un seul bouton blanc en dessous."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-05.jpg",
+   "idee": "Bord de papier déchiré qui découpe l'écran pour passer d'une section à l'autre."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-06.jpg",
+   "idee": "Tête détourée avec bulle de pensée et petits objets flottants au-dessus d'une phrase de présentation."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-08.jpg",
+   "idee": "Actualités en lignes datées : date en rose, titre, résumé, séparées par des filets."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page1-01.jpg",
+   "idee": "Titre de rubrique géant en rose traversé par l'objet 3D qui la symbolise."
+  }
+ ]
+}

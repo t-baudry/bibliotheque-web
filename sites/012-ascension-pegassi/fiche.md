@@ -1,7 +1,7 @@
 # Ascension - Pegassi
 
 - Site : [https://ascension.pegassi.be/](https://ascension.pegassi.be/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/012-ascension-pegassi.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : musique, sortie d'EP
+- Style : minimaliste, monochrome, 3D/WebGL
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Site de sortie d'un EP électronique réduit à une pochette au centre d'un écran noir ; le disque sort de la pochette avant d'entrer.
+
+**Ambiance :** Noir grainé, pochette en noir et blanc, typo grotesque grise en petits corps dans les pages internes.
+
+**Hero :** Pochette carrée seule au centre, invitation discrète à cliquer pour entrer.
+
+## Ce qui vaut la peine d'être repris
+- Une seule image comme porte d'entrée, aucun bruit autour
+- Vinyle blanc qui glisse hors de la pochette au survol
+- Pages légales traitées comme une fiche de sortie (faces A et B, date, producteur)
+
+## Comment c'est fait
+- Three.js r185 pour la pochette et le disque
+- Nuxt / Vue avec Lenis et défilement virtuel
+- GSAP, ScrollTrigger et SplitText pour les textes
+
+## À réutiliser pour
+- Sortie d'album ou de single
+- Teaser d'un produit unique avant lancement
+
+## Limites
+- Tout le contenu est derrière un clic, la page d'accueil ne dit rien
+- Pas d'appel à l'écoute ou à l'achat visible avant d'entrer
+- Les captures internes montrent surtout la porte d'entrée et les pages légales
+
+## Blocs remarquables
+- **loader/intro** — Pochette minuscule sur fond noir grainé comme unique élément : l'objet produit fait office de bouton d'entrée. ([capture](captures/desktop-00-arrivee.jpg))
+- **curseur/micro-interaction** — Au survol, le disque sort de la pochette et l'invite à entrer s'écrit dessus : un geste physique de vinyle traduit en interaction. ([capture](captures/desktop-02.jpg))
+- **navigation/menu** — En-tête qui affiche la fiche de sortie (faces, date à la minute, crédit) à côté des liens Listen, Sequencer, About, Buy. ([capture](captures/page2-01.jpg))
+- **hero** — Sur mobile la pochette reste centrée et grossie, avec l'invite juste dessous : même rituel, aucune adaptation lourde. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

@@ -1,7 +1,7 @@
 # Dragonfly Redux
 
 - Site : [https://dragonfly2.studiofreight.dev/](https://dragonfly2.studiofreight.dev/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/103-dragonfly-redux.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : finance/crypto — secteur : capital-risque crypto
+- Style : dark tech, éditorial, 3D/WebGL
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Fonds d'investissement crypto en noir et orange, avec une libellule en particules et des listes éditoriales sobres pour articles, équipe et portefeuille.
+
+**Ambiance :** Noir total, orange vif en accent, serif FK Roman pour les titres, grotesque et mono pour les labels, lettres du nom aux quatre coins de l'écran.
+
+**Hero :** Nom du fonds en orange au centre, libellule en nuage de points derrière, lettres aux coins comme cadre.
+
+## Ce qui vaut la peine d'être repris
+- Sections numérotées 01 à 04 avec titre centré
+- Liste d'articles filtrable avec ligne active en orange
+- Grand trombinoscope en grille serrée
+- Portefeuille en liste de noms géants surlignés en orange au survol
+
+## Comment c'est fait
+- Three.js (r179) pour les particules
+- Nuxt/Vue avec contenus Sanity et Storyblok
+- Lenis, GSAP/ScrollTrigger et SplitText
+
+## À réutiliser pour
+- fonds d'investissement ou family office
+- cabinet de conseil avec publications
+- site corporate à ton éditorial
+
+## Limites
+- Texte gris sur noir souvent peu contrasté
+- Formulaire de contact relégué sur une page à part
+
+## Blocs remarquables
+- **hero** — Nom en orange sur une libellule en particules, cadre formé par les lettres du nom aux coins. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Phrase d'ancrage en serif géant centrée sur trois lignes. ([capture](captures/desktop-03.jpg))
+- **blog/actualités** — Articles en liste avec filtres par type, la ligne survolée en bandeau orange. ([capture](captures/desktop-05.jpg))
+- **équipe/à propos** — Équipe en grille de petits portraits avec nom et rôle, très dense mais rangée. ([capture](captures/desktop-07.jpg))
+- **liste/index** — Participations en noms géants serif, la ligne active sur fond orange avec catégorie en exposant. ([capture](captures/desktop-10.jpg))
+- **formulaire/contact** — Formulaire étroit centré avec choix de sujet en cases. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, CMS Storyblok, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

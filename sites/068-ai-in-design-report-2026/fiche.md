@@ -1,7 +1,7 @@
 # Ai in Design Report 2026
 
 - Site : [https://stateofaidesign.com/](https://stateofaidesign.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/068-ai-in-design-report-2026.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : rapport d'étude design
+- Style : éditorial, coloré/pop, swiss/grille
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Rapport annuel sur l'IA dans le design publié en site éditorial : chiffres d'enquête, citations, trois chapitres et études de cas vidéo. Les visuels de fleurs tramées et pixelisées donnent une identité forte à un contenu dense.
+
+**Ambiance :** Blanc, aplats orange, lilas et vert sauge, photos de fleurs en trame et pixels, sans-serif Beausite et Geist Mono pour les étiquettes.
+
+**Hero :** Collage de fleurs tramées en haut, titre noir en très grand en bas à droite, sous-titre court à gauche, onglet orange pour lire le rapport dans l'en-tête.
+
+## Ce qui vaut la peine d'être repris
+- Code couleur par chapitre repris partout
+- Chiffres d'enquête en grand à côté d'une photo d'équipe
+- Chaque chapitre annonce son sommaire en liste avant le bouton de lecture
+- Études de cas vidéo en carrousel
+- Visuels générés à partir d'une même série de fleurs
+
+## Comment c'est fait
+- Contentful comme CMS, React
+- Lenis, SplitText, Barba pour les transitions de chapitre
+- Lottie pour les animations, trames et pixels en images
+
+## À réutiliser pour
+- Livre blanc ou étude publiée en ligne
+- Rapport annuel ou baromètre sectoriel
+- Landing de contenu de marque qui collecte des inscriptions
+
+## Limites
+- Contenu long, l'inscription aux prochaines parutions est discrète
+- Petites étiquettes mono peu lisibles
+
+## Blocs remarquables
+- **hero** — Collage d'images tramées en haut et titre massif en bas : la couverture d'un rapport transposée en premier écran. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Bandeau des partenaires juste après le hero, suivi d'une phrase de contexte en deux temps. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Chiffres de l'enquête dans des cases de couleur collées à une photo de participants. ([capture](captures/desktop-03.jpg))
+- **témoignages/avis** — Citation en grand sur fond sauge avec portrait et poste de la personne dans une case noire. ([capture](captures/desktop-05.jpg))
+- **liste/index** — Carte de chapitre orange avec numéro géant, résumé, liste des points couverts et bouton pleine largeur. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Études de cas vidéo en carrousel avec flèches, une entreprise par carte. ([capture](captures/desktop-10.jpg))
+- **hero** — Page chapitre avec titre géant sur aplat de couleur, temps de lecture et images tramées en dessous. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, CMS Contentful, Framer, Lenis, Lottie, React, SplitText/SplitType

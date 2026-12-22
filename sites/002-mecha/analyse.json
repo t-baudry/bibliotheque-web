@@ -1,0 +1,73 @@
+{
+ "type": "finance/crypto",
+ "secteur": "capital-risque robotique",
+ "style": [
+  "éditorial",
+  "swiss/grille",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'un fonds qui rachète des entreprises traditionnelles pour les automatiser. Mise en page de revue technique : sommaire fixe à gauche, études de cas déroulées comme des chapitres, dessins isométriques au trait et photos de robots.",
+ "ambiance": "Blanc et gris très clairs, serif d'affichage fine (Flecha) sur grotesque Neue Haas en petit corps, un seul accent bordeaux réservé au CTA, rythme lent et aéré.",
+ "hero": "Colonne gauche avec monogramme M en fil de fer 3D et sommaire numéroté ; à droite une phrase-manifeste en grande serif ; bouton bordeaux fixé en bas à droite.",
+ "points_forts": [
+  "Sommaire latéral fixe qui suit la lecture et souligne le chapitre en cours",
+  "CTA unique bordeaux collé en bas à droite pendant tout le scroll",
+  "Études de cas présentées avec logo, texte court et tableau de chiffres avant/après",
+  "Mélange de dessins isométriques au trait et de photos détourées sur fond clair",
+  "Page blog sobre en liste d'essais avec texture gravée"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger et SplitText pour les entrées de texte",
+  "Lenis pour le défilement doux",
+  "Monogramme 3D en Three.js dans un canvas",
+  "Lottie et DrawSVG pour les tracés de dessins techniques"
+ ],
+ "a_reprendre_pour": [
+  "fonds d'investissement ou holding",
+  "cabinet de conseil industriel",
+  "entreprise deeptech B2B qui doit rassurer par le sérieux"
+ ],
+ "limites": [
+  "Corps de texte minuscule, difficile à lire sur portable",
+  "Long défilement de 12 000 px avant d'atteindre le contact"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Phrase-manifeste en serif fine à côté d'un monogramme 3D au trait, sans image lourde."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-02.jpg",
+   "idee": "Sommaire numéroté fixe à gauche dont l'entrée active se souligne au fil des chapitres."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-06.jpg",
+   "idee": "Chaque étude de cas finit par un tableau de résultats à deux colonnes, sobre et lisible."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Dessin isométrique au trait d'une usine placé en contrepoint des photos de robots."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-01.jpg",
+   "idee": "Bouton bordeaux unique, toujours visible en bas à droite, seule touche de couleur du site."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-11.jpg",
+   "idee": "Citation sur l'équipe en grande serif suivie d'une rangée de portraits avec rôle en petites capitales."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page1-01.jpg",
+   "idee": "Liste d'essais numérotés façon table des matières sur fond crème avec gravure en bas."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # NOTHIN
 
 - Site : [https://www.noth.in/](https://www.noth.in/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/084-nothin.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio de branding
+- Style : typographique, minimaliste, photographique, monochrome
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Studio de branding parisien qui laisse parler ses projets : nom géant en ouverture, puis une étude de cas de café de spécialité déroulée en grandes images de packaging et d'application, sur une mise en page noir et blanc très sobre.
+
+**Ambiance :** Blanc et noir purs, toute la couleur vient des projets ; Neue Montreal du très gros titre au petit corps, IBM Plex Mono pour les mentions ; rythme en grandes grilles d'images.
+
+**Hero :** Nom du studio en grotesque noire massive sur toute la largeur, accroche en deux lignes et bouton « réserver un appel » en haut à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Nom du studio en titre géant qui occupe l'écran
+- Étude de cas en grilles d'images asymétriques (packaging, signalétique, textile, sol)
+- En-tête de projet façon fiche : nom, numéro, année, disciplines
+- Bouton « réserver un appel » dès le premier écran et pastille de contact fixe
+- Page presse et prix en titre scindé gauche / droite
+
+## Comment c'est fait
+- Webflow avec Taxi.js pour les transitions
+- GSAP ScrollTrigger et Lenis pour les apparitions
+- Three.js pour l'objet du loader (smiley froissé)
+
+## À réutiliser pour
+- studio de design ou agence de branding
+- page étude de cas détaillée
+- indépendant qui veut un site sobre où le travail fait tout
+
+## Limites
+- Bannière cookies qui couvre le bas gauche de chaque écran
+- Mise en page instable au chargement (CLS très élevé)
+
+## Blocs remarquables
+- **hero** — Nom du studio en très grosse grotesque noire, bouton d'appel discret en haut à gauche. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Ouverture d'étude de cas : nom du projet à gauche, numéro à droite, texte court et image qui monte. ([capture](captures/desktop-01.jpg))
+- **galerie/projets** — Planches de charte (couleurs, matières) posées sur des aplats de couleur du projet. ([capture](captures/desktop-05.jpg))
+- **loader/intro** — Loader noir où un objet 3D froissé remplace la lettre O du logo. ([capture](captures/page1-01.jpg))
+- **équipe/à propos** — Vidéo décalée et drôle en fond, phrase de présentation et bouton de discussion. ([capture](captures/page2-01.jpg))
+- **preuve sociale/logos** — Page presse et prix avec titre scindé aux deux bords et texte sourcé. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, Taxi.js, Three.js, Virtual scroll, WebGL, Webflow, jQuery

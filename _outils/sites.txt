@@ -182,3 +182,106 @@
 184|Adcker|https://adcker.com/
 185|Studio375|https://375.studio/en
 186|PieterKoopt|https://pieterkoopt.nl/
+187|Playfield|https://playfield.so/|Saaspo (landings SaaS)
+188|Causaprima|https://causaprima.ai/|Saaspo (landings SaaS)
+189|Cadvel|https://www.cadvel.com/|Saaspo (landings SaaS)
+190|Shaders|https://shaders.com/|Saaspo (landings SaaS)
+191|Replay|https://www.replay.ai/|Saaspo (landings SaaS)
+192|Baukit|https://baukit.app/|Saaspo (landings SaaS)
+193|Unicorn|https://www.unicorn.studio/|Saaspo (landings SaaS)
+194|Lassocommerce|https://lassocommerce.com/|Saaspo (landings SaaS)
+195|Polar|https://polar.sh/|Saaspo (landings SaaS)
+196|Bytebase|https://www.bytebase.com/|Saaspo (landings SaaS)
+197|Notara|https://notara.ai/|Saaspo (landings SaaS)
+198|Getquotient|https://www.getquotient.ai/|Saaspo (landings SaaS)
+199|Mistral|https://mistral.ai/|Saaspo (landings SaaS)
+200|Dash0|https://www.dash0.com/|Saaspo (landings SaaS)
+201|Spellbook|https://www.spellbook.legal/|Saaspo (landings SaaS)
+202|Notion|https://www.notion.so/|Saaspo (landings SaaS)
+203|Beside|https://www.beside.com/|Saaspo (landings SaaS)
+204|Jackandjill|https://www.jackandjill.ai/|Saaspo (landings SaaS)
+205|Ossa|https://ossa.wine/|Httpster (e-commerce)
+206|Counter-forms|https://counter-forms.com/|Httpster (e-commerce)
+207|Limlondon|https://www.limlondon.com/|Httpster (e-commerce)
+208|Deonlibra|https://deonlibra.com/|Httpster (e-commerce)
+209|Shopmrbeast|https://shopmrbeast.com/|Httpster (e-commerce)
+210|Fellowship|https://fellowship.xyz/|Httpster (e-commerce)
+211|099|https://099.supply/|Httpster (e-commerce)
+212|Darkroom|https://www.darkroom.au/|Httpster (e-commerce)
+213|Kada|https://kada.co.nz/|Httpster (e-commerce)
+214|Puresunfarms|https://puresunfarms.com/|Httpster (e-commerce)
+215|Marcoicecream|https://www.marcoicecream.com/|Httpster (e-commerce)
+216|Counter-print|https://www.counter-print.co.uk/|Httpster (e-commerce)
+217|Uspsdelivers|https://www.uspsdelivers.com/2020-2021-generational-research-report/|Httpster (services)
+218|Huddle|https://www.huddle.works/|Httpster (services)
+219|Lorenzodaldosso|https://www.lorenzodaldosso.it/|Httpster (services)
+220|Ot|https://ot.studio/|Httpster (services)
+221|July|https://july.fund/|Httpster (services)
+222|Standards|https://standards.site/|Httpster (services)
+223|Handsomefrank|https://www.handsomefrank.com/|Httpster (services)
+224|Lunchbox|https://www.lunchbox.io/|Httpster (services)
+225|Pixelpoetry|https://pixelpoetry.heredesign.com/|Httpster (produit)
+226|Designedbywomen|https://designedbywomen.org/|Httpster (produit)
+227|Crumpler|https://crumpler.com/|Httpster (produit)
+228|Samara|https://www.samara.com/|Httpster (produit)
+229|Sketch|https://www.sketch.com/|Httpster (produit)
+230|Fontshare|https://fontshare.com/|Httpster (produit)
+231|Font|http://font.k95.it/july01/|Httpster (produit)
+232|Pad|https://pad.dotincorp.com/|Httpster (produit)
+233|Logo|https://logo.daartlab.com/|One Page Love
+234|Ryodgie|https://ryodgie.com/|One Page Love
+235|Allo|https://allo.joshpuckett.me/|One Page Love
+236|Texthyper|https://texthyper.com/|One Page Love
+237|Lio|https://lio.studio/|One Page Love
+238|Ofici|https://www.ofici.studio/|One Page Love
+239|Edgedrop|https://www.edgedrop.app/|One Page Love
+240|Aveen|https://aveen.co/|One Page Love
+241|Tagegallery|https://tagegallery.com/|Siteinspire
+242|Studiesincounting|https://studiesincounting.com/|Siteinspire
+243|Superlogical|https://www.superlogical.com/|Siteinspire
+244|Palehall|https://palehall.co.uk/|Siteinspire
+245|Almaceciliasuarez|https://almaceciliasuarez.com/|Siteinspire
+246|Lostmemories|https://lostmemories.space/|Siteinspire
+247|Mercaticulturalipordenone|https://mercaticulturalipordenone.it/|Siteinspire
+248|Eunjeongyoo|https://eunjeongyoo.com/|Siteinspire
+249|Arch|https://arch.bard.edu/|Siteinspire
+250|Dylanblaty|https://dylanblaty.com/|Siteinspire
+251|Dazed100|https://dazed100.dazed.me/|Siteinspire
+252|Byobmag|https://byobmag.com/|Siteinspire
+253|Red Collar|https://redcollar.co/|CSS Design Awards WOTD
+254|Unhued website|https://unhued.4wide.jp/en/|CSS Design Awards WOTD
+255|Psychoactive Studios|https://www.psychoactive.co.nz/|CSS Design Awards WOTD
+256|Daiki Fujita — Portfolio V2|https://daikifujita.com/|CSS Design Awards WOTD
+257|BBF|https://bbf.com/|CSS Design Awards WOTD
+258|De Marinis Group|https://www.demarinisgroup.com/en/|CSS Design Awards WOTD
+259|Katia Smet • Portfolio|https://katiasmet.com/|CSS Design Awards WOTD
+260|Tinsly & Co.|http://tinsly.co/|CSS Design Awards WOTD
+261|The Fold|https://thefold.news/|CSS Design Awards WOTD
+262|WOOLAB — Meelo's Little World|https://woolab.art/|CSS Design Awards WOTD
+263|Usepylon|https://www.usepylon.com/|Curated.design
+264|Prado|https://prado.com/en-eu|Curated.design
+265|Sandbar|https://www.sandbar.com/|Curated.design
+266|Span|https://www.span.app/|Curated.design
+267|Clusia|https://www.clusia.com/|Curated.design
+268|Getsphere|https://www.getsphere.com/|Curated.design
+269|Zero|https://zero.inc/|Curated.design
+270|Plnty|https://plnty.app/|Curated.design
+271|Outsidework|https://www.outsidework.design/|Curated.design
+272|Incolume|https://www.incolume.mx/|Curated.design
+273|Joelmeshak|https://joelmeshak.com/|Curated.design
+274|Trbn|https://trbn.design/|Curated.design
+275|Loopsii|https://loopsii.com/|Awwwards SOTD
+276|Launch|https://launch.joinautopilot.com/|Awwwards SOTD
+277|Baseline|https://www.baseline.agency/|Awwwards SOTD
+278|Dwell|https://dwell.au/|Awwwards SOTD
+279|Booleansequence|https://booleansequence.niceunderground.xyz/|Awwwards SOTD
+280|Quynh|https://quynh.moe/|Awwwards SOTD
+281|Streamline - Variant C|https://go.streamlinehq.com/guidance-elegant-wayfinding-icons|Awwwards SOTD
+282|No|https://no.merci-michel.com/|Awwwards SOTD
+283|Contentarchitecture|https://www.contentarchitecture.dev/|Awwwards SOTD
+284|Ysuriadesign|https://ysuriadesign.co/|Awwwards SOTD
+285|Fineacts|https://fineacts.co/|Awwwards SOTD
+286|Ethiack|https://ethiack.com/|Awwwards SOTD
+287|Monument|https://monument.tv/|Awwwards SOTD
+288|Labs|https://labs.griflan.com/|Awwwards SOTD
+289|Continuance|https://continuance.ai/|Awwwards SOTD

@@ -1,7 +1,7 @@
 # Why Zero
 
 - Site : [https://why.zero.university/](https://why.zero.university/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/056-why-zero.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,41 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : emploi tech, formation
+- Style : 3D/WebGL, ludique/expérimental, dark tech
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Page d'entrée d'un programme d'insertion professionnelle qui demande de dessiner un zéro au curseur pour entrer. Les captures restent sur ce geste.
+
+**Ambiance :** Vert d'eau marbré façon pierre mouillée, main 3D verte, petite mono blanche (PP Supply Mono).
+
+**Hero :** Main 3D au doigt levé sur fond de marbre vert, consigne mono au centre et cercle blanc qui suit le tracé du curseur.
+
+## Ce qui vaut la peine d'être repris
+- Geste d'entrée qui reprend le nom de la marque
+- Cercle de progression qui rend le geste évident
+- Logotype qui se forme en glitch sur mobile
+
+## Comment c'est fait
+- Three.js r160 avec post-processing
+- GSAP, ScrollTrigger et SplitText
+- Howler pour le son, Lil-GUI et Stats.js laissés en debug
+
+## À réutiliser pour
+- Page teaser d'un lancement
+- Expérience de marque à partager sur les réseaux
+
+## Limites
+- Rien n'est lisible avant d'avoir réussi le geste
+- Pas d'offre, de prix ni de contact visibles
+- Captures bloquées à l'étape du dessin
+
+## Blocs remarquables
+- **hero** — Main 3D sculptée sur fond marbré, consigne courte au centre : un objet fort et une seule action. ([capture](captures/desktop-00-arrivee.jpg))
+- **curseur/micro-interaction** — Un arc blanc se dessine derrière le curseur et se complète à mesure qu'on trace le cercle : le geste devient barre de progression. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Le logotype apparaît en bas en lettres déchirées et pixelisées, comme s'il sortait de l'eau. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, Howler (audio), Lil-GUI/Tweakpane (debug), Postprocessing, ScrollTrigger, SplitText/SplitType, Stats.js, Three.js, WebGL

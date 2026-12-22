@@ -1,7 +1,7 @@
 # zeroz Brand Site
 
 - Site : [https://otsuka-air.jp/](https://otsuka-air.jp/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/070-zeroz-brand-site.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : santé/bien-être — secteur : complément alimentaire
+- Style : 3D/WebGL, organique/doux, corporate premium
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Site de marque d'un complément alimentaire d'Otsuka. Le produit flotte dans une salle verte éclairée, puis un halo de lumière blanche s'ouvre et devient le cadre de lecture du discours.
+
+**Ambiance :** Vert vif de la marque sur fond vert sombre, halo blanc flou, Helvetica Now et gothique japonaise, lent et lumineux.
+
+**Hero :** Intro noire avec logotype géant et photo de randonneur, puis sachet du produit en 3D qui flotte dans une pièce verte sous un spot, accroche en deux temps au-dessus et en dessous.
+
+## Ce qui vaut la peine d'être repris
+- Produit 3D sous un projecteur, comme un objet exposé
+- Halo lumineux qui grandit et sert de page au texte manifeste
+- Texte qui apparaît ligne à ligne au centre du halo
+- Pages internes avec grand titre précédé d'une barre oblique et sommaire numéroté
+- Bouton boutique en ligne vert toujours visible en haut à droite
+
+## Comment c'est fait
+- Astro avec Barba pour les transitions
+- Three.js et postprocessing pour la scène 3D et le halo
+- GSAP, ScrollTrigger et Lenis
+- Alpine.js pour les menus
+
+## À réutiliser pour
+- marque santé ou complément alimentaire
+- lancement d'un produit unique
+- laboratoire qui veut un site de marque grand public
+
+## Limites
+- Très long (44 000 px) : la boutique est loin derrière le récit
+- Le halo blanc rend le texte petit et pâle
+
+## Blocs remarquables
+- **loader/intro** — Logotype géant blanc sur noir avec photo d'usage glissée derrière, avant d'entrer dans la scène 3D. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Produit 3D sous un projecteur dans une pièce verte, accroche coupée en deux autour de lui. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Halo blanc flou qui sert de page au manifeste, lignes révélées une à une. ([capture](captures/desktop-06.jpg))
+- **transition de page** — Le halo s'ouvre sur un tourbillon d'images floues qui mène à la suite. ([capture](captures/desktop-11.jpg))
+- **navigation/menu** — Page interne avec grand titre précédé d'une barre oblique et sommaire numéroté en haut à droite. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Alpine.js, Astro, Barba.js, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Postprocessing, ScrollTrigger, Three.js, Virtual scroll, WebGL, jQuery

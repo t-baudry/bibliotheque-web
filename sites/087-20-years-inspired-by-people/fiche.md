@@ -1,7 +1,7 @@
 # 20 Years Inspired by People
 
 - Site : [https://inspiring.nk.studio/es](https://inspiring.nk.studio/es) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/087-20-years-inspired-by-people.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,43 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : anniversaire d'agence
+- Style : éditorial, dark tech, minimaliste
+- Note d'inspiration : 3/5 — transposable sur un site client : 3/5
+
+## En bref
+Site anniversaire des 20 ans d'une agence argentine, qui rassemble les inspirations confiées par des collègues, clients et amis. L'accueil tient en une phrase et un bouton vers l'archive, puis les cartes de témoignage surgissent au scroll.
+
+**Ambiance :** Fond vert-bleu nuit brumeux, fines traînées lumineuses, serif Instrument en grand avec mots soulignés, DM Sans en petit, bouton turquoise vif.
+
+**Hero :** Phrase serif centrée sur deux lignes avec deux mots soulignés, mention de l'année de création au-dessus, paragraphe court et bouton turquoise vers l'archive.
+
+## Ce qui vaut la peine d'être repris
+- Accroche en serif avec mots-clés soulignés qui portent tout le message
+- Un seul bouton de couleur vive sur fond sombre, impossible à rater
+- Carte de témoignage avec portrait qui sort de la phrase quand on fait défiler
+- Bascule de langue et version anglaise à l'identique
+
+## Comment c'est fait
+- Next.js/React avec React Three Fiber pour le fond animé
+- GSAP, ScrollTrigger et SplitText pour le flou et l'apparition des cartes
+- Rive et Lottie pour les petits motifs, Howler pour le son
+
+## À réutiliser pour
+- Anniversaire ou rétrospective d'entreprise
+- Page de collecte ou d'affichage de témoignages
+- Landing à une seule action vers une archive ou un contenu
+
+## Limites
+- Le texte d'accueil passe au flou dès les premiers scrolls, lecture interrompue
+- Contenu de l'archive non capturé (page restée blanche)
+
+## Blocs remarquables
+- **hero** — Phrase serif centrée avec mots soulignés, ligne de contexte et un bouton turquoise unique sur fond brumeux. ([capture](captures/desktop-00-arrivee.jpg))
+- **témoignages/avis** — La phrase passe au flou et une carte de témoignage avec portrait surgit à côté du mot resté net. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Seul le mot-clé reste net pendant que le reste du titre se dissout, pour garder l'idée centrale à l'écran. ([capture](captures/desktop-04.jpg))
+- **hero** — Version anglaise qui reprend exactement la mise en page, un bon modèle de site bilingue sans rupture. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Howler (audio), Lenis, Lil-GUI/Tweakpane (debug), Lottie, Next.js, React, React Three Fiber, Rive, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL

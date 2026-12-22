@@ -1,0 +1,50 @@
+{
+ "type": "studio/agence",
+ "secteur": "sound design jeu vidéo",
+ "style": [
+  "dark tech",
+  "minimaliste",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Studio audio pour le jeu vidéo dont l'accueil impose de choisir d'entrer avec ou sans le son. Toutes les captures, pages internes comprises, restent sur cet écran.",
+ "ambiance": "Bleu nuit presque noir, logo en traits fins à peine visibles, petites capitales espacées (PP Frama).",
+ "hero": "Logo géométrique en trait fin centré, nom du studio en capitales espacées, bouton encadré d'entrée avec le son en bas.",
+ "points_forts": [
+  "Retenue extrême : un logo filaire et un bouton",
+  "Choix explicite avec ou sans son, plus respectueux qu'un son automatique",
+  "Même porte sur chaque URL, cohérente avec une expérience pensée pour le casque"
+ ],
+ "techniques": [
+  "Three.js r184 et Theatre.js pour la scène séquencée",
+  "Howler pour l'audio",
+  "Nuxt / Vue, Sanity comme CMS, Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Studio son ou musique qui veut imposer l'écoute",
+  "Écran d'entrée d'une expérience audio"
+ ],
+ "limites": [
+  "Aucun contenu, aucune preuve, aucun contact avant d'entrer",
+  "Contraste du logo trop faible pour être lu",
+  "Captures bloquées sur l'écran d'entrée, l'intérieur du site n'est pas documenté"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo en trait fin presque fondu dans le fond : la marque se devine avant de se montrer."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Deux sorties superposées, un bouton encadré avec le son et un lien souligné sans, pour laisser le choix sans le cacher."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "page1-01.jpg",
+   "idee": "Chaque page interne passe par la même porte sonore : le son fait partie de la visite, pas d'une option dans un coin."
+  }
+ ]
+}

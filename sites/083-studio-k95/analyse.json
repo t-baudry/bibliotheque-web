@@ -1,0 +1,57 @@
+{
+ "type": "studio/agence",
+ "secteur": "branding",
+ "style": [
+  "3D/WebGL",
+  "coloré/pop",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 1,
+ "resume": "Studio de marque italien dont la home est une seule scène 3D : une sculpture en voxels chromés entourée de projets en orbite.",
+ "ambiance": "Bleu électrique uni sur grille fine, chrome argenté, visuels de projets très colorés, interface blanche minuscule.",
+ "hero": "Sculpture de fleur en cubes chromés au centre, une vingtaine de cartes de projets qui flottent en profondeur sur fond bleu vif.",
+ "points_forts": [
+  "Projets disposés en anneau 3D autour d'un objet central",
+  "Bascule entre deux dispositions (anneaux ou spirale)",
+  "Compteur de projets sélectionnés en pied d'écran",
+  "Page travaux avec bascule grille ou liste"
+ ],
+ "techniques": [
+  "Nuxt et Vue",
+  "Three.js pour la scène et les cartes",
+  "GSAP ScrollTrigger",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Studio de création qui veut une home-vitrine",
+  "Page galerie d'un artiste ou d'un festival"
+ ],
+ "limites": [
+  "Aucun texte de présentation ni offre lisible",
+  "Bandeau cookies qui couvre un coin de la scène",
+  "Inutilisable pour une landing de conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Objet 3D signature au centre et projets en cartes flottantes autour."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-01.jpg",
+   "idee": "Cartes de projets en orbite qui tournent au scroll autour de l'objet."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-03.jpg",
+   "idee": "Interrupteur anneaux/spirale qui réorganise la scène, carte survolée agrandie avec date."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-01.jpg",
+   "idee": "Vue grille des travaux avec bascule grille/liste et filtre."
+  }
+ ]
+}

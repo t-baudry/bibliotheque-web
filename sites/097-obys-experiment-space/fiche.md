@@ -1,7 +1,7 @@
 # Obys Experiment Space
 
 - Site : [https://experiment.obys.agency/](https://experiment.obys.agency/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/097-obys-experiment-space.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio digital
+- Style : typographique, monochrome, 3D/WebGL
+- Note d'inspiration : 4/5 — transposable sur un site client : 1/5
+
+## En bref
+Archive des projets non publiés d'un studio, présentée comme un nuage 3D de couvertures puis un carrousel légendé en très grand.
+
+**Ambiance :** Blanc, grotesque maison noire en capitales serrées, vignettes en niveaux de gris, une seule vignette active en noir.
+
+**Hero :** Titre empilé en trois lignes en haut, nuage de vignettes inclinées en perspective dessous, mentions de date aux coins.
+
+## Ce qui vaut la peine d'être repris
+- Passage d'un nuage 3D à une rangée alignée
+- Légende géante nom / année sous la vignette active
+- Choix de dispositions (anneau, fleur, sphère, cylindre) en bas d'écran
+
+## Comment c'est fait
+- Three.js (r170) pour la disposition 3D
+- GSAP et SplitText
+- Webflow avec jQuery
+
+## À réutiliser pour
+- archive de projets d'agence
+- galerie de recherches graphiques
+
+## Limites
+- Mobile bloqué par un message « conçu pour desktop »
+- La page interne a renvoyé une erreur 403
+- Aucun contact ni CTA
+
+## Blocs remarquables
+- **galerie/projets** — Vignettes de projets en nuage 3D sous un titre typographique empilé. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Carrousel de vignettes grises, la vignette active en noir et sa légende en très grand dessous. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Légende projet / année qui change au survol, centrée en bas de l'écran. ([capture](captures/desktop-06.jpg))
+- **hero** — Message sobre sur fond noir qui renvoie vers un écran plus large au lieu d'une version dégradée. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, ScrollTrigger, SplitText/SplitType, Three.js, WebGL, Webflow, jQuery

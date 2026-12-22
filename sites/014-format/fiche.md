@@ -1,7 +1,7 @@
 # FORMAT
 
 - Site : [https://format.obys.agency/](https://format.obys.agency/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/014-format.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : projet expérimental de studio
+- Style : typographique, ludique/expérimental, monochrome, swiss/grille
+- Note d'inspiration : 5/5 — transposable sur un site client : 1/5
+
+## En bref
+Projet d'exploration du studio Obys sur les formats de mise en page : vertical, horizontal, cercle, triangle. Chaque forme devient un objet manipulable, avec cadrans, textes en rotation et physique.
+
+**Ambiance :** Noir, blanc et gris, photos désaturées, une seule grotesque maison en gras serré, compositions centrées qui changent de forme à chaque section.
+
+**Hero :** Logotype FORMAT géant pixelisé sur toute la largeur, fine barre d'infos dessous, puis une petite carte verticale centrée sur fond anthracite.
+
+## Ce qui vaut la peine d'être repris
+- Chaque section adopte la forme qu'elle décrit : carte verticale, cadran circulaire, panneau triangulaire
+- Cadran rond avec repères et aiguille qui tourne au scroll
+- Texte qui s'enroule le long d'un cercle
+- Fragments noirs qui tombent dans un cercle grâce à un moteur physique
+- Listes d'usages qui défilent en boucle dans des cadres
+
+## Comment c'est fait
+- GSAP, ScrollTrigger et SplitText pour les rotations et révélations
+- Matter.js pour les morceaux qui tombent et s'empilent
+- Lenis pour le défilement doux
+- Version mobile volontairement désactivée
+
+## À réutiliser pour
+- site manifeste de studio créatif
+- campagne de lancement d'une identité visuelle
+- microsite pour une école de design
+
+## Limites
+- Inaccessible sur mobile : un message renvoie vers l'ordinateur
+- Aucun CTA ni parcours de conversion
+
+## Blocs remarquables
+- **hero** — Logotype bitmap qui occupe toute la largeur comme un bandeau de couverture. ([capture](captures/desktop-00-arrivee.jpg))
+- **curseur/micro-interaction** — Cadran circulaire avec graduations et aiguille pilotée par le scroll. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Phrase descriptive enroulée sur le bord d'un disque qui tourne. ([capture](captures/desktop-05.jpg))
+- **section épinglée** — Panneau triangulaire épinglé, texte en capitales qui rétrécit avec la pointe. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Formes noires découpées qui tombent et s'empilent dans un cercle sous l'effet de la gravité. ([capture](captures/desktop-09.jpg))
+- **liste/index** — Liste d'usages en grande grotesque qui défile en boucle dans une carte. ([capture](captures/desktop-02.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Matter.js, ScrollTrigger, SplitText/SplitType, Virtual scroll

@@ -1,7 +1,7 @@
 # Trevor Noah
 
 - Site : [https://www.trevornoah.com/](https://www.trevornoah.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/060-trevor-noah.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : humoriste
+- Style : coloré/pop, illustratif, typographique, ludique/expérimental
+- Note d'inspiration : 5/5 — transposable sur un site client : 4/5
+
+## En bref
+Site officiel d'un humoriste construit sur une idée simple : sa tête détourée dont s'échappent des objets 3D (micro, livre, écran), chaque objet devenant une rubrique. Collage, papier déchiré et rose bonbon.
+
+**Ambiance :** Bleu nuit et anthracite, rose bonbon pour les titres, grotesque grasse en très grand corps, collages photo détourés et bords de papier déchiré, rythme joueur.
+
+**Hero :** Nom en rose géant en haut, tête détourée en bas dont sortent des objets 3D, bouton billetterie en pilule et pastille « Latest » en bas à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Un objet 3D par univers (micro pour les spectacles, écran pour les médias, livre pour les livres) qui sert de repère
+- Bords de papier déchiré comme transition entre sections
+- Titres en deux temps, la seconde ligne en rose
+- Actualités en liste datée sobre sur fond sombre
+- Bouton billetterie fixe en haut à droite sur toutes les pages
+
+## Comment c'est fait
+- Webflow avec Taxi.js pour les transitions de page
+- Three.js et Postprocessing pour les objets 3D
+- GSAP ScrollTrigger, SplitText et Lenis pour les apparitions
+
+## À réutiliser pour
+- artiste, humoriste, conférencier ou personnalité
+- marque personnelle qui veut un ton drôle
+- site d'événement avec billetterie
+
+## Limites
+- Image hero lourde : LCP très tardif
+- Bannière cookies imposante qui couvre le bas de l'écran
+
+## Blocs remarquables
+- **hero** — Tête détourée façon collage d'où jaillissent des objets 3D qui résument les activités. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Objet 3D central entouré de vignettes photo inclinées, un seul bouton blanc en dessous. ([capture](captures/desktop-04.jpg))
+- **transition de page** — Bord de papier déchiré qui découpe l'écran pour passer d'une section à l'autre. ([capture](captures/desktop-05.jpg))
+- **équipe/à propos** — Tête détourée avec bulle de pensée et petits objets flottants au-dessus d'une phrase de présentation. ([capture](captures/desktop-06.jpg))
+- **blog/actualités** — Actualités en lignes datées : date en rose, titre, résumé, séparées par des filets. ([capture](captures/desktop-08.jpg))
+- **hero** — Titre de rubrique géant en rose traversé par l'objet 3D qui la symbolise. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Lenis, Locomotive Scroll, Postprocessing, ScrollTrigger, SplitText/SplitType, Taxi.js, Three.js, Virtual scroll, WebGL, Webflow, jQuery

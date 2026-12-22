@@ -1,0 +1,66 @@
+{
+ "type": "finance/crypto",
+ "secteur": "capital-risque crypto",
+ "style": [
+  "dark tech",
+  "éditorial",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Fonds d'investissement crypto en noir et orange, avec une libellule en particules et des listes éditoriales sobres pour articles, équipe et portefeuille.",
+ "ambiance": "Noir total, orange vif en accent, serif FK Roman pour les titres, grotesque et mono pour les labels, lettres du nom aux quatre coins de l'écran.",
+ "hero": "Nom du fonds en orange au centre, libellule en nuage de points derrière, lettres aux coins comme cadre.",
+ "points_forts": [
+  "Sections numérotées 01 à 04 avec titre centré",
+  "Liste d'articles filtrable avec ligne active en orange",
+  "Grand trombinoscope en grille serrée",
+  "Portefeuille en liste de noms géants surlignés en orange au survol"
+ ],
+ "techniques": [
+  "Three.js (r179) pour les particules",
+  "Nuxt/Vue avec contenus Sanity et Storyblok",
+  "Lenis, GSAP/ScrollTrigger et SplitText"
+ ],
+ "a_reprendre_pour": [
+  "fonds d'investissement ou family office",
+  "cabinet de conseil avec publications",
+  "site corporate à ton éditorial"
+ ],
+ "limites": [
+  "Texte gris sur noir souvent peu contrasté",
+  "Formulaire de contact relégué sur une page à part"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Nom en orange sur une libellule en particules, cadre formé par les lettres du nom aux coins."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Phrase d'ancrage en serif géant centrée sur trois lignes."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-05.jpg",
+   "idee": "Articles en liste avec filtres par type, la ligne survolée en bandeau orange."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-07.jpg",
+   "idee": "Équipe en grille de petits portraits avec nom et rôle, très dense mais rangée."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-10.jpg",
+   "idee": "Participations en noms géants serif, la ligne active sur fond orange avec catégorie en exposant."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page1-01.jpg",
+   "idee": "Formulaire étroit centré avec choix de sujet en cases."
+  }
+ ]
+}

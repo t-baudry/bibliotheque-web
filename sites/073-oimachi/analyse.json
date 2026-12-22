@@ -1,0 +1,71 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio Webflow",
+ "style": [
+  "éditorial",
+  "minimaliste",
+  "photographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Studio de branding et Webflow qui mêle cas clients, articles et expérimentations dans une même grille éditoriale dense.",
+ "ambiance": "Blanc cassé, Aeonik noir avec mots en italique, vignettes de projets très colorées, colonne d'articles à droite.",
+ "hero": "Accroche courte avec un mot en italique, vidéo d'ambiance large à gauche et colonne d'articles récents à droite.",
+ "points_forts": [
+  "Témoignages en vidéo avec nom et logo client",
+  "Liste de clients à gauche qui pilote la grille de projets",
+  "Mur d'expérimentations façon moodboard",
+  "Fondateurs présentés avec bouton de prise de rendez-vous"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger et SplitText",
+  "Lottie pour les icônes",
+  "jQuery"
+ ],
+ "a_reprendre_pour": [
+  "site d'agence ou de freelance",
+  "studio qui publie du contenu",
+  "landing de service avec prise de rendez-vous"
+ ],
+ "limites": [
+  "Densité d'images élevée, peu de respiration",
+  "Bouton de rendez-vous qui arrive tard dans la page"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Accroche avec mot en italique, vidéo large et colonne d'articles récents à côté."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-02.jpg",
+   "idee": "Clients listés à gauche avec secteur, mosaïque de visuels de leurs projets à droite."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-04.jpg",
+   "idee": "Deux témoignages vidéo côte à côte avec nom, poste et logo du client."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-05.jpg",
+   "idee": "Expérimentations et produits internes en mosaïque libre légendée."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-07.jpg",
+   "idee": "Positionnement en trois lignes, portraits des deux fondateurs et bouton de rendez-vous."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-08.jpg",
+   "idee": "Pied de page en index sur quatre colonnes : projets, services, produits, articles."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page2-01.jpg",
+   "idee": "Services rangés en trois familles avec listes de prestations soulignées."
+  }
+ ]
+}

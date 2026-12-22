@@ -1,7 +1,7 @@
 # Decathlon Yestalgia
 
 - Site : [https://decathlonyestalgia.com/](https://decathlonyestalgia.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/066-decathlon-yestalgia.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : collection capsule sport
+- Style : rétro/vintage, coloré/pop, illustratif, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Mini-site de campagne pour une collection capsule rétro d'une grande marque de sport : esthétique Memphis années 80-90, illustration d'un skateur rétro, photos lookbook et produits achetables directement.
+
+**Ambiance :** Rose bonbon, vert, violet et jaune fluo sur blanc cassé, formes Memphis (éclairs, demi-cercles, soleil couchant), titres en grotesque condensée noire capitale, rythme rebondissant.
+
+**Hero :** Vidéo lookbook en petit cadre centré sur fond clair, entourée de formes Memphis flottantes, logo au centre et deux boutons jaunes (menu, boutique) en haut.
+
+## Ce qui vaut la peine d'être repris
+- Formes graphiques flottantes qui bougent au scroll autour des photos
+- Grand titre condensé avec photos qui passent par-dessus
+- Grille produits façon lookbook avec nom et prix en petit au-dessus de chaque photo
+- Section artiste qui présente l'illustratrice derrière la collection
+- Bouton boutique jaune toujours visible, y compris en mobile
+
+## Comment c'est fait
+- WordPress avec Swup pour les transitions
+- Rive pour les animations de formes et d'illustration
+- GSAP ScrollTrigger, Lenis et Swiper, vidéos en boucle
+
+## À réutiliser pour
+- lancement de collection capsule ou édition limitée
+- anniversaire de marque avec thème rétro
+- campagne e-commerce qui doit rester achetable
+
+## Limites
+- Beaucoup d'éléments décoratifs en mouvement qui distraient du produit
+- Les prix et noms de produits sont minuscules
+
+## Blocs remarquables
+- **hero** — Petit cadre vidéo centré entouré de formes Memphis, plutôt qu'une vidéo plein écran. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Titre condensé en capitales sur fond rose quadrillé, palmiers et soleil couchant qui entrent par les bords. ([capture](captures/desktop-03.jpg))
+- **section épinglée** — Grand titre fixe que des photos lookbook inclinées viennent recouvrir au scroll. ([capture](captures/desktop-06.jpg))
+- **fiche produit** — Bande de photos produits portés avec nom, prix et pastilles couleur au-dessus, sans fiche classique. ([capture](captures/desktop-08.jpg))
+- **équipe/à propos** — Présentation de l'artiste en titre empilé, avec photo inclinée sur un soleil orange rayé. ([capture](captures/desktop-11.jpg))
+- **navigation/menu** — Boutons jaunes contourés (menu, langue, boutique) qui reprennent la charte de la campagne. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Rive, ScrollTrigger, SplitText/SplitType, Swiper, Swup, Virtual scroll, WebGL, WordPress

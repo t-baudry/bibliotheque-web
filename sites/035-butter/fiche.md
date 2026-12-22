@@ -1,7 +1,7 @@
 # Butter
 
 - Site : [https://www.butter.video/](https://www.butter.video/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/035-butter.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : montage vidéo
+- Style : minimaliste, coloré/pop, 3D/WebGL
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Éditeur vidéo en ligne présenté comme un catalogue de blocs d'effets à collectionner, avec des objets 3D ludiques en accroche.
+
+**Ambiance :** Fond gris clair, typo DieGrotesk noire très grande, vignettes d'effets saturées comme des icônes d'app.
+
+**Hero :** Trousseau de porte-clés 3D en haut, titre géant centré, sous-titre d'une ligne et barre de navigation en pilule flottante.
+
+## Ce qui vaut la peine d'être repris
+- Les effets vidéo deviennent des tuiles colorées faciles à parcourir
+- Bandeau de logos clients juste après le hero
+- Process en quatre étapes illustrées par l'interface réelle
+- Bascule mensuel/annuel avec remise affichée sur la page tarifs
+
+## Comment c'est fait
+- Next.js et React avec contenu Prismic
+- React Three Fiber et moteur physique pour les objets 3D
+- Lenis, GSAP/ScrollTrigger et SplitText
+
+## À réutiliser pour
+- landing SaaS créatif
+- outil en ligne à forte composante visuelle
+- page de lancement de fonctionnalité
+
+## Limites
+- Bannière cookies très haute qui masque un tiers de chaque écran
+- Hero un peu vide en dehors de l'objet 3D
+
+## Blocs remarquables
+- **hero** — Objets 3D manipulables au-dessus d'un titre géant, nav en pilule flottante avec bouton d'essai noir. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Rangée de logos clients sobres sur fond blanc juste sous le hero. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Bibliothèque d'effets présentée en tuiles carrées vives avec nom en mono, comme un store. ([capture](captures/desktop-05.jpg))
+- **produit/fonctionnalités** — Capture d'interface du kit de marque en grand, avec texte court à gauche. ([capture](captures/desktop-08.jpg))
+- **process/étapes** — Quatre colonnes importer, éditer, enrichir, exporter, chacune avec une vignette d'interface. ([capture](captures/desktop-11.jpg))
+- **tarifs** — Titre de page tarifs avec bascule mensuel/annuel et badge de remise. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Prismic, GSAP, Lenis, Next.js, Rapier/Cannon (physique), React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, jQuery

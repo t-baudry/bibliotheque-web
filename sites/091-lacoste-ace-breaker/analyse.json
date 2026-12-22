@@ -1,0 +1,47 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "mode sport",
+ "style": [
+  "3D/WebGL",
+  "ludique/expérimental",
+  "coloré/pop"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 2,
+ "resume": "Mini-jeu de marque autour du tennis ; la capture n'a montré que l'écran d'accueil du jeu, identique sur toutes les vues.",
+ "ambiance": "Vert court de tennis sombre, jaune balle, logotype serif de la marque et Mona Sans en capitales.",
+ "hero": "Nom de marque et nom du jeu sur deux lignes, petite illustration raquette-balle, filet fin puis deux boutons : récompenses et jouer.",
+ "points_forts": [
+  "Deux actions seulement, hiérarchisées par la couleur",
+  "Couleurs du tennis reprises sans photo"
+ ],
+ "techniques": [
+  "Three.js pour le jeu",
+  "Vue avec transitions Barba.js"
+ ],
+ "a_reprendre_pour": [
+  "jeu concours de marque",
+  "activation avec lots à gagner"
+ ],
+ "limites": [
+  "Les captures sont toutes identiques : le jeu lui-même n'a pas pu être analysé",
+  "Aucune information produit en dehors du jeu"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran d'accueil de jeu avec un bouton principal jaune et un bouton secondaire en contour."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, le bouton jouer passe au-dessus du lien récompenses, aligné à droite."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-07.jpg",
+   "idee": "Illustration raquette-balle animée à côté du titre, seul mouvement de l'écran d'attente."
+  }
+ ]
+}

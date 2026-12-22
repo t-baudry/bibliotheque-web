@@ -1,7 +1,7 @@
 # Milledollars
 
 - Site : [https://milledollars.fr/](https://milledollars.fr/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/031-milledollars.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,43 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : production vidéo
+- Style : vidéo plein cadre, minimaliste, photographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Bureau de production vidéo parisien dont l'accueil est un enchaînement de films plein écran, chacun légendé par le nom du client à gauche et le titre du projet à droite. Le site s'efface derrière les images.
+
+**Ambiance :** Images de films saturées bord à bord, fin cadre blanc inséré dans l'écran, petites capitales grotesques Diatype, une serif Migra en appoint.
+
+**Hero :** Vidéo plein écran encadrée d'un filet fin, client à gauche et titre du film à droite sur la ligne médiane, logo coupé en deux coins opposés.
+
+## Ce qui vaut la peine d'être repris
+- Légende client/projet alignée sur l'axe horizontal de chaque plan, toujours au même endroit
+- Filet blanc inséré dans l'écran qui transforme chaque vidéo en cadre de projection
+- Logo scindé en deux mots aux deux coins supérieurs
+- Page à propos sur fond lilas en grandes capitales, rupture nette avec le noir des films
+
+## Comment c'est fait
+- Nuxt/Vue avec contenu Prismic
+- Lenis et GSAP ScrollTrigger pour passer d'un film à l'autre au scroll
+- Vidéos en lecture automatique en fond
+
+## À réutiliser pour
+- Société de production, réalisateur, photographe
+- Page de showreel d'une agence créative
+
+## Limites
+- Bandeau de cookies massif qui masque le bas de chaque écran
+- Aucun texte de service ni contact visible sur l'accueil
+- Poids des vidéos en arrivée
+
+## Blocs remarquables
+- **hero** — Vidéo plein cadre avec un filet blanc intérieur et la légende client/projet calée sur l'axe médian. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Chaque projet occupe tout l'écran et se remplace au scroll, la mise en page reste fixe et seule l'image change. ([capture](captures/desktop-03.jpg))
+- **équipe/à propos** — Page à propos sur aplat pastel avec une phrase de positionnement en grandes capitales et une seule image verticale. ([capture](captures/page2-01.jpg))
+- **liste/index** — Index des projets en colonne de cartes vidéo centrée, sobre, qui contraste avec l'accueil plein cadre. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Prismic, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Nuxt, ScrollTrigger, SplitText/SplitType, Virtual scroll, Vue, WebGL

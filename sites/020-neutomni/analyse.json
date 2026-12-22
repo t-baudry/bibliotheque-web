@@ -1,0 +1,63 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio web Webflow",
+ "style": [
+  "typographique",
+  "coloré/pop",
+  "éditorial"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Petit studio de design web polonais. Le site joue une seule couleur rouge, une serif italique mêlée à une grotesque, et transforme le process en graphique animé où un cercle roule sur des barres.",
+ "ambiance": "Blanc et rouge vif, grotesque droite mêlée de serif italique dans la même phrase, mono pour les métadonnées, rythme posé avec de grands blancs.",
+ "hero": "Logotype NEUTOMNI en capitales rouges sur toute la largeur, accroche en deux tons droit/italique, mini-vignettes de projets qui glissent, heure locale et statut disponible en pied.",
+ "points_forts": [
+  "Process en quatre colonnes rouges de hauteurs différentes qui montent au scroll",
+  "Un cercle roule de colonne en colonne, image simple du « chemin cabossé »",
+  "Accroches qui mélangent droit et italique pour mettre un mot en relief",
+  "Heure locale et pastille de disponibilité dans le hero",
+  "Liste des projets avec aperçu qui suit le survol"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger et SplitText",
+  "DrawSVG pour les tracés de cercles et lignes ondulées",
+  "Lenis et Swiper",
+  "Lottie pour les petits pictos"
+ ],
+ "a_reprendre_pour": [
+  "studio ou freelance web",
+  "agence qui doit expliquer sa méthode en quatre étapes",
+  "landing de service avec process"
+ ],
+ "limites": [
+  "Le rouge saturé sur de grandes surfaces fatigue vite",
+  "Pas de CTA détecté hors liens de nav : le contact reste discret"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logotype rouge pleine largeur et accroche droit/italique, avec heure locale et statut disponible."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-07.jpg",
+   "idee": "Quatre colonnes rouges en escalier qui se remplissent pendant qu'un cercle roule d'une étape à l'autre."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Phrase de positionnement avec la deuxième moitié en serif italique, photo de l'équipe insérée à côté."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Mosaïque de mises en situation (affiche de métro, réseaux sociaux) pour un même client."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-11.jpg",
+   "idee": "Liste numérotée des projets en italique rouge, aperçu de l'écran qui apparaît au survol."
+  }
+ ]
+}

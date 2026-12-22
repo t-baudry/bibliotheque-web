@@ -1,0 +1,66 @@
+{
+ "type": "portfolio",
+ "secteur": "design engineering, IA",
+ "style": [
+  "ludique/expérimental",
+  "3D/WebGL",
+  "coloré/pop"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Portfolio d'un designer-ingénieur : un hello 3D en verre gonflé sur fond bleu ciel, des autocollants qui volent, puis des projets éparpillés sur une grille. Une bascule de thème et de son et une ligne d'heure et de météo jouent avec l'interface.",
+ "ambiance": "Bleu ciel lumineux et blanc cassé quadrillé, rouge et bleu vif pour les pictos, grotesque noire en capitales et mono pour les détails.",
+ "hero": "Mot hello en 3D translucide derrière une promesse en capitales noires, curseur bleu géant, autocollants qui tombent, petite bio mono en haut.",
+ "points_forts": [
+  "Objet 3D translucide qui reste lisible derrière le titre",
+  "Projets posés librement sur une grille avec étiquettes année et type",
+  "Section manifeste qui bascule d'un fond clair à un tunnel de lignes sombre",
+  "Pages projet sobres en article avec téléchargements"
+ ],
+ "techniques": [
+  "Next.js, React Three Fiber et post-processing (Three.js r184)",
+  "Lenis et défilement virtuel",
+  "Polices mono et TikTok Sans, thème et son commutables dans l'en-tête"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de designer produit ou développeur",
+  "Studio tech qui veut un ton joueur",
+  "Page à propos d'un fondateur"
+ ],
+ "limites": [
+  "Fond quadrillé et éléments volants chargés pour une page de conversion",
+  "Pages projet en partie en chinois, accès difficile pour un public francophone"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Mot 3D en verre derrière une promesse en capitales, autocollants qui tombent et heure plus météo en pied d'écran."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-02.jpg",
+   "idee": "Portrait carré avec signature manuscrite fluo et phrase de positionnement en grand, liens soulignés vers les anciens employeurs."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Projets éparpillés sur une grille avec badge vert et étiquettes année, comme un bureau rangé à moitié."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Phrase manifeste qui passe d'un fond clair avec curseur géant à un tunnel de lignes néon sur fond noir."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile le hero garde l'objet 3D et la promesse, menu replié en deux traits."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page2-01.jpg",
+   "idee": "Page projet en article : titre, date, texte, bouton de téléchargement et visuels, sans effet."
+  }
+ ]
+}

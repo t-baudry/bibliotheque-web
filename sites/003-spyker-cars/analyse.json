@@ -1,0 +1,77 @@
+{
+ "type": "auto/mobilité",
+ "secteur": "voitures de sport",
+ "style": [
+  "photographique",
+  "éditorial",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Relance d'une marque néerlandaise de voitures de sport : un long récit vertical qui mêle lancement d'un modèle, héritage depuis 1880, boutique et actualités sur une seule page.",
+ "ambiance": "Noir et blanc tranchés, touches de cuivre et de cuir, titres en capitales condensées, textes courts en grotesque suisse, alternance de pleins cadres et de grands blancs.",
+ "hero": "Voiture dans une boîte de lumière en studio sombre, titre condensé centré en deux lignes et un seul bouton blanc vers le modèle.",
+ "points_forts": [
+  "Gros plans matière (grille cuivrée, feux) qui portent le discours produit sans texte long",
+  "Archives d'époque disposées en collage autour du titre héritage",
+  "Boutique et actualités intégrées à la home avec prix visibles",
+  "Page héritage ouverte par une date géante en guise de titre"
+ ],
+ "techniques": [
+  "Next.js et React",
+  "GSAP avec ScrollTrigger et SplitText pour les révélations de titres",
+  "Scroll lissé Lenis",
+  "Animations Lottie et curseur personnalisé"
+ ],
+ "a_reprendre_pour": [
+  "Marque patrimoniale qui lance un nouveau produit",
+  "Constructeur ou artisan haut de gamme avec boutique de produits dérivés",
+  "Site de marque où l'histoire doit précéder la vente"
+ ],
+ "limites": [
+  "Bandeau cookies massif qui masque le bas de chaque écran",
+  "Aucun appel à l'action commercial fort hors boutique et newsletter"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Produit éclairé comme en studio photo, titre condensé et un seul bouton : la sobriété fait le luxe."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-02.jpg",
+   "idee": "Paragraphe court face à un gros plan de détail technique pour raconter le savoir-faire."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Devise de marque en capitales condensées blanches sur un aplat noir, comme une respiration entre deux chapitres."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-06.jpg",
+   "idee": "Photos d'archives éparpillées à des tailles variées autour d'un titre central pour évoquer un album."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-08.jpg",
+   "idee": "Produits dérivés avec prix posés sur des photos d'archives, la boutique s'insère dans le récit."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "desktop-09.jpg",
+   "idee": "Trois cartes d'actualité à visuel haut, date et catégorie en micro-texte."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Logo signature seul sur un rideau blanc qui se lève sur le noir entre deux pages."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "page2-01.jpg",
+   "idee": "Année de fondation en chiffres géants comme titre de page, à côté d'un portrait d'archive."
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "mines souterraines",
+ "style": [
+  "photographique",
+  "corporate premium",
+  "swiss/grille"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Entrepreneur minier mexicain qui sort du site corporate standard : photos sombres de galeries, chiffres sobres et un sélecteur de minerais en 3D.",
+ "ambiance": "Nuit des galeries contre blanc et vert de gris, un orange sécurité en accent, grotesque nette et mono pour les étiquettes.",
+ "hero": "Photo sombre d'un engin dans une galerie, titre blanc en bas à gauche, deux vignettes cliquables en bas à droite vers les rubriques suivantes.",
+ "points_forts": [
+  "Vignettes de navigation dans le héros qui annoncent les pages sœurs",
+  "Grille de six chiffres clés avec icônes et légende mono",
+  "Carte de service qui passe en orange au survol",
+  "Minerais présentés par une roche qui tourne dans un cercle gradué"
+ ],
+ "techniques": [
+  "Webflow",
+  "GSAP ScrollTrigger et SplitText",
+  "Transitions Barba.js",
+  "Lenis, Swiper et Lottie"
+ ],
+ "a_reprendre_pour": [
+  "Industriel ou BTP qui veut un site sérieux mais moins austère",
+  "Entreprise de services techniques avec chiffres d'activité",
+  "Recrutement dans un secteur dur"
+ ],
+ "limites": [
+  "Peu d'appels au contact ou au devis",
+  "Photos très sombres qui écrasent les textes sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Deux vignettes-liens en bas du héros pour enchaîner vers services et technologie."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-02.jpg",
+   "idee": "Six chiffres en grille à côté d'une photo, chacun avec pictogramme et légende en mono."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Cartes de services où la carte survolée bascule en aplat orange avec sa description."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-06.jpg",
+   "idee": "Liste de minerais dont l'élément actif s'allume, avec la roche correspondante en rotation dans un cercle gradué."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page1-01.jpg",
+   "idee": "Pages internes en plein cadre photo, avec les autres rubriques en vignettes dans le coin."
+  }
+ ]
+}

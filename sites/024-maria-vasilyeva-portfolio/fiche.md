@@ -1,7 +1,7 @@
 # Maria Vasilyeva Portfolio
 
 - Site : [https://www.mariavasilyeva.com/](https://www.mariavasilyeva.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/024-maria-vasilyeva-portfolio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer interactive
+- Style : ludique/expérimental, éditorial, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio où tous les projets tiennent sur une bande horizontale de vignettes ; celle qui passe au centre explose en collage de captures. Notes manuscrites et bascules son et annotations encadrent la page.
+
+**Ambiance :** Blanc cassé, filets noirs verticaux sur les bords, serif fine et mono pour les légendes, flèches et ovales dessinés à la main, chargements en noir.
+
+**Hero :** Bande de minuscules vignettes au milieu de l'écran, un projet déployé en collage à gauche, ovale manuscrit en haut et note manuscrite vers le projet en bas.
+
+## Ce qui vaut la peine d'être repris
+- Bande horizontale qui sert à la fois de sommaire et de galerie
+- Collage de captures qui grandit autour du projet actif
+- Annotations manuscrites activables pour guider la lecture
+- Bascules son et annotations affichées en permanence dans le cadre
+
+## Comment c'est fait
+- Défilement horizontal piloté par la molette avec un repère central
+- Collage d'images positionnées qui s'étendent depuis la vignette active
+- Écran de chargement en texte serif qui se recompose ligne à ligne
+- Aucune librairie connue détectée : code sur mesure
+
+## À réutiliser pour
+- Portfolio de designer ou de studio avec beaucoup de projets
+- Page d'archives ou de références à feuilleter
+
+## Limites
+- Lecture difficile sans comprendre le geste de défilement
+- Textes minuscules sur les rails et dans les légendes
+- Pages projet capturées sur leur chargement ou vides
+
+## Blocs remarquables
+- **scroll horizontal** — Tous les projets en vignettes sur une ligne : on voit d'un coup l'étendue du travail et on avance à la molette. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Le projet au repère central se déploie en collage d'écrans et de visuels autour de sa vignette, sans changer de page. ([capture](captures/desktop-03.jpg))
+- **curseur/micro-interaction** — Ovale et flèche dessinés à la main pour indiquer quoi faire : un mode d'emploi qui garde un ton personnel. ([capture](captures/desktop-01.jpg))
+- **navigation/menu** — Barre basse avec bascules annotations et son, nom et menu en bandeau noir : les réglages de l'expérience restent visibles. ([capture](captures/mobile-06.jpg))
+- **loader/intro** — Chargement en phrases serif qui se recomposent en escalier, comme une liste de lecture qui s'écrit. ([capture](captures/page1-01.jpg))
+- **galerie/projets** — Section terrain de jeu en collage plus dense et plus coloré, pour séparer les essais des projets clients. ([capture](captures/desktop-04.jpg))
 
 ## Stack détectée
 CMS Sanity, WebGL

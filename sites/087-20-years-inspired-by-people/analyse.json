@@ -1,0 +1,56 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "anniversaire d'agence",
+ "style": [
+  "éditorial",
+  "dark tech",
+  "minimaliste"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 3,
+ "resume": "Site anniversaire des 20 ans d'une agence argentine, qui rassemble les inspirations confiées par des collègues, clients et amis. L'accueil tient en une phrase et un bouton vers l'archive, puis les cartes de témoignage surgissent au scroll.",
+ "ambiance": "Fond vert-bleu nuit brumeux, fines traînées lumineuses, serif Instrument en grand avec mots soulignés, DM Sans en petit, bouton turquoise vif.",
+ "hero": "Phrase serif centrée sur deux lignes avec deux mots soulignés, mention de l'année de création au-dessus, paragraphe court et bouton turquoise vers l'archive.",
+ "points_forts": [
+  "Accroche en serif avec mots-clés soulignés qui portent tout le message",
+  "Un seul bouton de couleur vive sur fond sombre, impossible à rater",
+  "Carte de témoignage avec portrait qui sort de la phrase quand on fait défiler",
+  "Bascule de langue et version anglaise à l'identique"
+ ],
+ "techniques": [
+  "Next.js/React avec React Three Fiber pour le fond animé",
+  "GSAP, ScrollTrigger et SplitText pour le flou et l'apparition des cartes",
+  "Rive et Lottie pour les petits motifs, Howler pour le son"
+ ],
+ "a_reprendre_pour": [
+  "Anniversaire ou rétrospective d'entreprise",
+  "Page de collecte ou d'affichage de témoignages",
+  "Landing à une seule action vers une archive ou un contenu"
+ ],
+ "limites": [
+  "Le texte d'accueil passe au flou dès les premiers scrolls, lecture interrompue",
+  "Contenu de l'archive non capturé (page restée blanche)"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Phrase serif centrée avec mots soulignés, ligne de contexte et un bouton turquoise unique sur fond brumeux."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-01.jpg",
+   "idee": "La phrase passe au flou et une carte de témoignage avec portrait surgit à côté du mot resté net."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Seul le mot-clé reste net pendant que le reste du titre se dissout, pour garder l'idée centrale à l'écran."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page1-01.jpg",
+   "idee": "Version anglaise qui reprend exactement la mise en page, un bon modèle de site bilingue sans rupture."
+  }
+ ]
+}

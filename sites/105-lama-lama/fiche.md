@@ -1,7 +1,7 @@
 # Lama Lama
 
 - Site : [https://lamalama.com/](https://lamalama.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/105-lama-lama.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : agence digitale
+- Style : dark tech, typographique, swiss/grille, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Agence digitale d'Amsterdam au ton franc, qui assume un univers sombre texturé et des visuels glitch tout en gardant une structure très claire : manifeste, projets en lignes, services en colonnes, clients, culture.
+
+**Ambiance :** Gris anthracite à motif de points et taches, grotesque Suisse très grasse en capitales, mono Sometype pour les étiquettes entre crochets, images en vignettes vives.
+
+**Hero :** Titre manifeste en capitales grasses en bas à gauche, phrase d'offre à droite, visuel glitch (squelette, statue) au centre et carte flottante Get in touch avec photo en haut à droite.
+
+## Ce qui vaut la peine d'être repris
+- Carte de contact flottante avec visage, toujours visible en haut à droite
+- Projets en lignes horizontales : nom, étiquettes de type, rangée de vignettes et bouton View
+- Services en trois colonnes de listes courtes précédées d'un TLDR en une ligne
+- Bandeau de logos clients en ligne simple sur fond sombre
+- Transition de page en mosaïque de pixels qui recompose le logo
+
+## Comment c'est fait
+- Swup pour les transitions de page en pixels
+- GSAP, ScrollTrigger, SplitText et Lenis
+- Vue, carrousels Swiper
+
+## À réutiliser pour
+- Agence ou studio qui veut un ton affirmé sans perdre la lisibilité
+- Page projets en liste plutôt qu'en grille
+- Site de service B2B avec offre détaillée en colonnes
+
+## Limites
+- Textes d'étiquettes très petits en mono gris
+- Fond texturé sombre qui fatigue sur les longues pages
+
+## Blocs remarquables
+- **hero** — Manifeste en capitales grasses en bas à gauche, offre à droite, visuel glitch au centre et carte contact flottante. ([capture](captures/desktop-01.jpg))
+- **liste/index** — Projets en lignes : nom, étiquettes de type et rangée de vignettes, une ligne par client. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Résumé TLDR en une ligne avec bouton, puis trois colonnes de prestations par métier. ([capture](captures/desktop-05.jpg))
+- **preuve sociale/logos** — Logos clients alignés sur une seule ligne, sans cadre, entre deux sections photo. ([capture](captures/desktop-06.jpg))
+- **équipe/à propos** — Paragraphe sur la culture d'équipe à gauche, grande photo de bureau à droite, petites vignettes en haut. ([capture](captures/desktop-07.jpg))
+- **transition de page** — Transition en mosaïque de carrés qui se remplit puis recompose le logo de l'agence. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swiper, Swup, Virtual scroll, Vue, WebGL, WordPress

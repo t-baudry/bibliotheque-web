@@ -24,7 +24,35 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Boc.Studio</h1>
 <li>Site : [<a href="https://boc.studio/](https://boc.studio/" target="_blank" rel="noopener">https://boc.studio/](https://boc.studio/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : studio/agence — secteur : studio de branding</li>
+<li>Style : 3D/WebGL, dark tech, coloré/pop</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Studio de marque barcelonais. Ouverture sur des rendus 3D abstraits barrés d&#x27;un bandeau orange défilant, puis un index de projets en rangées de vignettes sur fond anthracite.</p>
+<p><b>Ambiance :</b> Anthracite et orange vif, une seule grotesque PP Mori, rendus 3D vitreux et satinés, densité forte de vignettes.</p>
+<p><b>Hero :</b> Rendu 3D plein écran (bulles de verre, visage chromé) traversé à mi-hauteur par un bandeau orange défilant avec nom, accroche et coordonnées GPS.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Bandeau orange défilant qui porte toute l&#x27;identité au milieu du hero</li>
+<li>Index de projets : une rangée de vignettes par client avec nom et phrase d&#x27;angle</li>
+<li>Filtre de projets intégré au titre de la page</li>
+<li>Bandeau de cookies remplacé par une phrase qui explique qu&#x27;il n&#x27;y en a pas</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js et React avec CMS (Sanity, Contentful)</li>
+<li>Canvas WebGL pour les rendus 3D d&#x27;ouverture</li>
+<li>GSAP, ScrollTrigger, SplitText et Lenis</li>
+<li>Curseur personnalisé</li>
+<h2>À réutiliser pour</h2>
+<li>studio de branding ou agence créative</li>
+<li>portfolio avec beaucoup de visuels par projet</li>
+<h2>Limites</h2>
+<li>Le hero ne montre aucun projet ni service</li>
+<li>Page très lourde (plus de 400 images)</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Bandeau orange défilant qui traverse un rendu 3D plein écran et porte nom, accroche et coordonnées. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Une rangée de vignettes par projet, légendée par le client et une phrase, lue comme une planche contact. ([capture](captures/desktop-03.jpg))</li>
+<li><b>navigation/menu</b> — Barre orange fine en haut avec heure locale et bouton info, titre Work avec filtre accolé. ([capture](captures/desktop-02.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Bulle de cookies remplacée par une phrase honnête : pas de bandeau parce qu&#x27;il n&#x27;y a rien à accepter. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/044-boc-studio.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>CMS Contentful, CMS Sanity, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 8 (voir <code>shaders.glsl</code>)</p>

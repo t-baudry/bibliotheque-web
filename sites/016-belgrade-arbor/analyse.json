@@ -1,0 +1,68 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "programme immobilier neuf",
+ "style": [
+  "organique/doux",
+  "éditorial",
+  "3D/WebGL",
+  "luxe/raffiné"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site de commercialisation d'un complexe résidentiel et de bureaux à Belgrade, bâti autour de la façade en forme de canopée : vert profond, serif éditoriale et photos découpées en formes organiques, avec une visite 3D.",
+ "ambiance": "Vert forêt uni, crème et touches jaune citron, serif condensée façon presse en grand corps et Work Sans pour le reste, rythme posé avec une phrase par écran.",
+ "hero": "Rendu de la façade arborescente qui se révèle à travers un fondu nuageux, nom du programme en très grande serif capitale, barre de navigation en pilule centrée avec menu et bouton de demande.",
+ "points_forts": [
+  "Images découpées en formes irrégulières qui reprennent le motif de la façade",
+  "Une phrase de positionnement par écran, en serif de grand corps",
+  "Navigation en pilule flottante avec bouton de demande toujours visible",
+  "Formulaire de demande en deux colonnes avec photo floue, étapes en onglets"
+ ],
+ "techniques": [
+  "Next.js, Three.js / React Three Fiber pour l'expérience 3D",
+  "Lenis et GSAP ScrollTrigger pour les apparitions au scroll",
+  "Masques de forme (clip-path / SVG) sur les photos"
+ ],
+ "a_reprendre_pour": [
+  "promoteur immobilier, programme neuf",
+  "résidence de standing ou bureaux",
+  "marque qui a un motif architectural fort à décliner"
+ ],
+ "limites": [
+  "Plusieurs écrans quasi vides entre deux phrases : beaucoup de scroll pour peu d'information",
+  "Page très longue et LCP lent",
+  "Prix, typologies et surfaces absents de l'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Le bâtiment apparaît à travers un fondu nuageux avant que le nom ne s'affiche en grande serif."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Photos de façade et d'intérieur découpées dans des formes organiques qui rappellent l'architecture."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Une seule phrase de positionnement en serif, posée à côté de vignettes d'intérieur."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-10.jpg",
+   "idee": "Titre capitales sur deux lignes, court paragraphe et lien souligné vers les appartements."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page1-01.jpg",
+   "idee": "Formulaire de demande sur fond vert avec onglets d'étapes et photo floue d'un intérieur à gauche."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-04.jpg",
+   "idee": "Barre en pilule centrée : menu à gauche, logo au milieu, bouton de demande à droite."
+  }
+ ]
+}

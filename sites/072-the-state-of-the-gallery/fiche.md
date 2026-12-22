@@ -1,7 +1,7 @@
 # The state of the gallery
 
 - Site : [https://mesh3d.gallery/the-state-of-the-gallery](https://mesh3d.gallery/the-state-of-the-gallery) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/072-the-state-of-the-gallery.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,39 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : galerie de sites web
+- Style : dark tech, 3D/WebGL, minimaliste
+- Note d'inspiration : 2/5 — transposable sur un site client : 2/5
+
+## En bref
+Page d'accueil expérimentale d'une galerie de sites (mesh3d) restée bloquée sur son écran de chargement lors de la capture ; seule la galerie interne, une grille de cartes filtrables, a pu être vue.
+
+**Ambiance :** Noir bleuté avec trame de points, jaune citron en accent, grotesque fine en grand corps, rythme indéterminé puisque l'expérience 3D ne s'est pas lancée.
+
+**Hero :** Écran noir à trame de points avec un pourcentage de chargement géant en bas à gauche et une barre jaune qui progresse en haut.
+
+## Ce qui vaut la peine d'être repris
+- Compteur de chargement en très grand chiffre, sobre et lisible
+- Galerie interne propre : filtres en pilules, cartes avec badge, favori et bouton détails
+- Bouton jaune « soumettre un site » toujours visible dans la barre
+
+## Comment c'est fait
+- Next.js avec Three.js et un moteur physique (Rapier/Cannon) pour l'accueil
+- Lottie pour le loader, Contentful pour le contenu de la galerie
+
+## À réutiliser pour
+- annuaire ou galerie de références filtrable
+- écran de chargement pour une expérience 3D
+
+## Limites
+- Accueil bloqué au chargement lors de la capture : l'expérience 3D n'a pas pu être vue
+- Mettre l'entrée du site derrière un loader WebGL expose à un écran vide
+
+## Blocs remarquables
+- **loader/intro** — Pourcentage géant en bas à gauche et fine barre jaune en haut, sur trame de points. ([capture](captures/desktop-00-arrivee.jpg))
+- **liste/index** — Titre simple, barre de filtres en menus déroulants (type, thème, style, couleur) et grille de cartes. ([capture](captures/page1-01.jpg))
+- **galerie/projets** — Cartes de sites avec badge « Featured », favori, auteur, et bouton jaune « détails » au survol. ([capture](captures/page1-03.jpg))
 
 ## Stack détectée
 CMS Contentful, Lottie, Next.js, Rapier/Cannon (physique), React, ScrollTrigger, Svelte, Three.js, WebGL

@@ -1,7 +1,7 @@
 # Illoca
 
 - Site : [https://illoca.unseen.co/](https://illoca.unseen.co/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/059-illoca.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : logiciel d'architecture
+- Style : illustratif, 3D/WebGL, ludique/expérimental
+- Note d'inspiration : 5/5 — transposable sur un site client : 3/5
+
+## En bref
+Outil de conception architecturale assistée : la page est une scène 3D bichrome dans laquelle la caméra plonge jusqu'au croquis qui devient un plan.
+
+**Ambiance :** Bleu Klein et crème sur papier quadrillé, grotesque grasse, mono pour l'interface, annotations manuscrites autour des titres.
+
+**Hero :** Titre centré entouré d'annotations à la main, sous lequel une scène 3D en deux tons montre une architecte à sa table devant la fenêtre.
+
+## Ce qui vaut la peine d'être repris
+- Scène 3D en deux couleurs qui ressemble à une illustration
+- Caméra qui avance vers la table au fil du scroll
+- Croquis qui se transforme en plan pour démontrer la fonction
+- Bouton d'essai orange toujours visible dans la barre
+
+## Comment c'est fait
+- Nuxt et Vue
+- Three.js avec postprocessing
+- Theatre.js pour séquencer la caméra
+- GSAP ScrollTrigger, SplitText et Lenis
+
+## À réutiliser pour
+- SaaS créatif qui veut montrer un avant/après
+- Lancement produit avec démonstration narrative
+- Marque qui a une identité illustrée forte
+
+## Limites
+- Scène 3D lourde et longue avant le premier bénéfice
+- Sur mobile la scène se réduit à une image fixe
+
+## Blocs remarquables
+- **hero** — Titre annoté à la main au-dessus d'une scène 3D bichrome. ([capture](captures/desktop-00-arrivee.jpg))
+- **navigation/menu** — Barre centrale compacte avec trois liens et un bouton d'essai contrasté. ([capture](captures/desktop-01.jpg))
+- **section épinglée** — La caméra s'approche de la table pendant que la scène reste épinglée. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Le croquis sur la table devient un plan propre, titre de fonction et bouton démo à gauche. ([capture](captures/desktop-06.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Nuxt, Postprocessing, ScrollTrigger, SplitText/SplitType, Theatre.js, Three.js, Virtual scroll, Vue, WebGL

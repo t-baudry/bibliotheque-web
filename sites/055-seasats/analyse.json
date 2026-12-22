@@ -1,0 +1,67 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "drones maritimes",
+ "style": [
+  "vidéo plein cadre",
+  "organique/doux",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Constructeur de drones de surface qui raconte ses missions par une vidéo de mer continue et des images étiquetées qui surgissent au scroll.",
+ "ambiance": "Brume bleu-gris et pêche, serif fin seasonMix pour les titres, mono supplyMono pour les étiquettes, dégradés vert d'eau en bas de page.",
+ "hero": "Drone sur une mer d'huile en vidéo, titre serif centré en deux lignes, bouton produits en bas et menu latéral en pastilles de couleur.",
+ "points_forts": [
+  "Menu latéral coloré qui montre toute l'arborescence d'un coup",
+  "Liste de missions surlignée au scroll avec image étiquetée qui apparaît",
+  "Bandeau de quatre atouts en pied de vidéo plein cadre",
+  "Vue caméra embarquée avec surimpression de données"
+ ],
+ "techniques": [
+  "Next.js et React Three Fiber pour la scène de survol",
+  "Lenis et GSAP/ScrollTrigger pour la narration au scroll",
+  "SplitText pour la mise en avant ligne à ligne",
+  "Swiper pour les produits"
+ ],
+ "a_reprendre_pour": [
+  "industriel ou défense qui veut un ton calme",
+  "lancement de produit technique",
+  "site de start-up hardware"
+ ],
+ "limites": [
+  "Vidéos lourdes en continu",
+  "Texte clair sur brume parfois peu contrasté"
+ ],
+ "blocs": [
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Menu ouvert en colonne de pastilles colorées à droite, une teinte par rubrique."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-03.jpg",
+   "idee": "Liste de missions dont la ligne active s'éclaire, avec une photo étiquetée en mono qui surgit à côté."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-06.jpg",
+   "idee": "Phrase courte centrée sur une vue aérienne de flotte, puis fondu vers une brume claire."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-09.jpg",
+   "idee": "Quatre atouts avec pictogramme et deux lignes, posés en bas d'une vidéo d'atelier."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-10.jpg",
+   "idee": "Image de caméra embarquée avec chiffres en surimpression pour rendre le produit tangible."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, le titre serif s'empile en trois lignes et le bouton reste visible en bas."
+  }
+ ]
+}

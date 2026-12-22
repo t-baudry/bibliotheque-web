@@ -1,0 +1,68 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "collection capsule sport",
+ "style": [
+  "rétro/vintage",
+  "coloré/pop",
+  "illustratif",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Mini-site de campagne pour une collection capsule rétro d'une grande marque de sport : esthétique Memphis années 80-90, illustration d'un skateur rétro, photos lookbook et produits achetables directement.",
+ "ambiance": "Rose bonbon, vert, violet et jaune fluo sur blanc cassé, formes Memphis (éclairs, demi-cercles, soleil couchant), titres en grotesque condensée noire capitale, rythme rebondissant.",
+ "hero": "Vidéo lookbook en petit cadre centré sur fond clair, entourée de formes Memphis flottantes, logo au centre et deux boutons jaunes (menu, boutique) en haut.",
+ "points_forts": [
+  "Formes graphiques flottantes qui bougent au scroll autour des photos",
+  "Grand titre condensé avec photos qui passent par-dessus",
+  "Grille produits façon lookbook avec nom et prix en petit au-dessus de chaque photo",
+  "Section artiste qui présente l'illustratrice derrière la collection",
+  "Bouton boutique jaune toujours visible, y compris en mobile"
+ ],
+ "techniques": [
+  "WordPress avec Swup pour les transitions",
+  "Rive pour les animations de formes et d'illustration",
+  "GSAP ScrollTrigger, Lenis et Swiper, vidéos en boucle"
+ ],
+ "a_reprendre_pour": [
+  "lancement de collection capsule ou édition limitée",
+  "anniversaire de marque avec thème rétro",
+  "campagne e-commerce qui doit rester achetable"
+ ],
+ "limites": [
+  "Beaucoup d'éléments décoratifs en mouvement qui distraient du produit",
+  "Les prix et noms de produits sont minuscules"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Petit cadre vidéo centré entouré de formes Memphis, plutôt qu'une vidéo plein écran."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Titre condensé en capitales sur fond rose quadrillé, palmiers et soleil couchant qui entrent par les bords."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Grand titre fixe que des photos lookbook inclinées viennent recouvrir au scroll."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-08.jpg",
+   "idee": "Bande de photos produits portés avec nom, prix et pastilles couleur au-dessus, sans fiche classique."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-11.jpg",
+   "idee": "Présentation de l'artiste en titre empilé, avec photo inclinée sur un soleil orange rayé."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "mobile-01.jpg",
+   "idee": "Boutons jaunes contourés (menu, langue, boutique) qui reprennent la charte de la campagne."
+  }
+ ]
+}

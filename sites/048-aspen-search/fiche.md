@@ -1,7 +1,7 @@
 # Aspen Search
 
 - Site : [https://www.aspensearch.com/](https://www.aspensearch.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/048-aspen-search.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : recrutement finance quantitative
+- Style : swiss/grille, typographique, corporate premium
+- Note d'inspiration : 4/5 — transposable sur un site client : 5/5
+
+## En bref
+Cabinet de chasse de têtes pour la finance quantitative et la tech, présenté en grille stricte de blocs blancs, gris, noirs et vert menthe. Chiffres, clients, avis et équipe s'enchaînent sans détour.
+
+**Ambiance :** Grille de rectangles pleins, texture tramée façon gravure, accent vert menthe, Suisse Intl en très gros corps et Suisse Intl Mono pour les étiquettes.
+
+**Hero :** Nom en très grand dans une case blanche, image tramée en fond, case noire pour la promesse, case menthe avec logos des dernières embauches.
+
+## Ce qui vaut la peine d'être repris
+- Grille de cases qui structure tout, du hero à l'équipe
+- Logos des recrutements récents placés dans le hero
+- Chiffres clés en cases de tailles différentes
+- Clients en tableau sobre plutôt qu'en mur de logos
+- Heure locale de deux villes dans l'en-tête
+
+## Comment c'est fait
+- Next.js avec Sanity et Contentful
+- Three.js et React Three Fiber pour les icônes filaires des expertises
+- Lenis pour le défilement, Lottie pour des pictos
+
+## À réutiliser pour
+- Cabinet de conseil ou de recrutement
+- Société B2B premium qui vend de l'expertise
+- Landing de services avec preuves chiffrées
+
+## Limites
+- Texture tramée lourde sur une partie de l'écran
+- Corps de texte assez petit dans les cases de description
+
+## Blocs remarquables
+- **hero** — Hero découpé en cases : nom géant, promesse en noir, case menthe avec logos des dernières embauches et lien de contact. ([capture](captures/desktop-00-arrivee.jpg))
+- **chiffres clés** — Chiffres posés dans des cases de tailles et couleurs différentes, comme une grille de magazine. ([capture](captures/desktop-04.jpg))
+- **produit/fonctionnalités** — Chaque expertise en ligne avec un pictogramme filaire 3D et une liste mono de sous-spécialités. ([capture](captures/desktop-06.jpg))
+- **preuve sociale/logos** — Clients listés en tableau avec leur secteur en petites capitales : plus crédible qu'un bandeau de logos. ([capture](captures/desktop-08.jpg))
+- **témoignages/avis** — Avis en grand corps à côté du poste et de l'entreprise de la personne, navigation par flèches. ([capture](captures/desktop-09.jpg))
+- **équipe/à propos** — Portraits noir et blanc avec bandeau menthe portant le nom et une flèche vers la fiche. ([capture](captures/desktop-11.jpg))
+- **navigation/menu** — En-tête avec heure locale de New York et liens courts, bouton contact noir à droite. ([capture](captures/desktop-02.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, Lenis, Lottie, Next.js, Postprocessing, React, React Three Fiber, Three.js, Virtual scroll, WebGL

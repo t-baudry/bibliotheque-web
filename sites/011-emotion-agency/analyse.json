@@ -1,0 +1,48 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio digital",
+ "style": [
+  "minimaliste",
+  "typographique"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Site d'agence bloqué derrière un écran d'entrée avec ou sans son : la capture n'a jamais dépassé ce seuil.",
+ "ambiance": "Fond lilas pâle, logo en serif maison, accroche en IBM Plex Mono capitales, boutons en pilule violette.",
+ "hero": "Logo centré, une ligne mono en dessous, et en bas deux choix d'entrée : avec audio (pilule) ou sans audio (lien).",
+ "points_forts": [
+  "Écran d'entrée très épuré qui annonce une expérience sonore",
+  "Barre de chargement en mono avec pourcentage répartie sur toute la largeur"
+ ],
+ "techniques": [
+  "Three.js et Postprocessing pour la scène principale",
+  "Nuxt/Vue, contenu Storyblok",
+  "Lenis et GSAP/ScrollTrigger pour le scroll",
+  "Howler pour le son"
+ ],
+ "a_reprendre_pour": [
+  "écran d'entrée d'une expérience sonore",
+  "teaser d'agence avant ouverture"
+ ],
+ "limites": [
+  "La capture n'a montré que l'écran d'entrée : le site lui-même n'a pas pu être analysé",
+  "Un écran-portail avant tout contenu coûte des visiteurs en conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Choix explicite « avec ou sans son » présenté comme deux boutons hiérarchisés avant d'entrer."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page2-01.jpg",
+   "idee": "Barre de chargement mono sur toute la largeur, découpée en mots espacés avec pourcentage final."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "mobile-01.jpg",
+   "idee": "Même portail sur mobile, boutons agrandis et centrés en bas de l'écran."
+  }
+ ]
+}

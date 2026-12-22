@@ -1,7 +1,7 @@
 # Obys
 
 - Site : [https://obys.agency/](https://obys.agency/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/181-obys.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio de design
+- Style : minimaliste, monochrome, swiss/grille, typographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio de design ukrainien dont l'accueil est une bande verticale de projets en niveaux de gris qui défile au centre, le projet actif encadré par deux grandes parenthèses noires. Tout le reste est du petit texte aligné sur une grille.
+
+**Ambiance :** Fond blanc, images désaturées sauf la vignette active, une seule grotesque maison en noir, petites tailles partout sauf le logotype.
+
+**Hero :** Logotype en haut à gauche, colonne de vignettes au centre, projet actif entre deux parenthèses géantes, nom et disciplines sur la ligne médiane, liste des projets en gris à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Parenthèses géantes qui encadrent le projet actif, un repère de sélection fort et économe
+- Vignettes en gris et seul le projet actif en couleur
+- Ligne médiane qui aligne client, discipline, rôle et numéro
+- Choix de vue Vertical, Horizontal ou Grille en bas à gauche
+- Chargement réduit au symbole des parenthèses sur fond noir
+
+## Comment c'est fait
+- Défilement vertical piloté qui fait passer chaque vignette dans le cadre central
+- Filtre niveaux de gris levé sur l'élément actif
+- Police propriétaire unique, aucune librairie détectée dans data.json
+
+## À réutiliser pour
+- Portfolio de studio ou de freelance avec beaucoup de projets
+- Page références avec sélection d'un projet à la fois
+- Catalogue sobre où l'identité tient à un seul signe graphique
+
+## Limites
+- Textes très petits et gris, lecture difficile
+- Pas de phrase d'offre lisible ni de CTA en dehors du lien contact
+
+## Blocs remarquables
+- **hero** — Projet actif encadré par deux parenthèses géantes au milieu d'une colonne de vignettes grises. ([capture](captures/desktop-00-arrivee.jpg))
+- **liste/index** — Liste des projets en gris à gauche, le nom du projet actif passe en noir sur la ligne médiane. ([capture](captures/desktop-02.jpg))
+- **curseur/micro-interaction** — Seule la vignette dans le cadre reprend sa couleur, les autres restent en niveaux de gris. ([capture](captures/desktop-04.jpg))
+- **navigation/menu** — Sélecteur de vue Vertical, Horizontal, Grille discret en bas à gauche pour changer d'affichage. ([capture](captures/desktop-07.jpg))
+- **loader/intro** — Chargement en noir réduit au symbole des parenthèses et un compteur, cohérent avec le cadre de l'accueil. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 WebGL

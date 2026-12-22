@@ -1,0 +1,261 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MONOLOG</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>MONOLOG</h1>
+<li>Site : [<a href="https://bymonolog.com/](https://bymonolog.com/" target="_blank" rel="noopener">https://bymonolog.com/](https://bymonolog.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-07 — statut : ok</li>
+<li>Type : studio/agence — secteur : studio web B2B</li>
+<li>Style : typographique, éditorial, corporate premium</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 5/5</li>
+<h2>En bref</h2>
+<p>Studio de marque et de sites pour fondateurs B2B : un site d&#x27;agence construit comme une landing de conversion, chiffres de résultats et prise de rendez-vous intégrée.</p>
+<p><b>Ambiance :</b> Blanc cassé et noir, grotesque très grasse en grand, mono pour les légendes, photos de projets chaudes, alternance de sections claires et sombres.</p>
+<p><b>Hero :</b> Titre de promesse en grotesque grasse sur quatre lignes, intro et bouton d&#x27;appel à gauche, cartes de résultats chiffrés posées sur une photo en bas.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Résultats clients chiffrés dès le premier écran</li>
+<li>Logos clients en grille légendée</li>
+<li>Manifeste dont la fin s&#x27;estompe pour pousser à lire</li>
+<li>Cas clients avec pourcentage de gain à côté de chaque visuel</li>
+<li>Agenda de réservation directement dans la page contact</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Astro</li>
+<li>GSAP ScrollTrigger et SplitText</li>
+<li>Transitions Barba.js</li>
+<li>Lenis, Three.js et Howler pour le son</li>
+<h2>À réutiliser pour</h2>
+<li>Agence ou freelance qui vend à des dirigeants B2B</li>
+<li>Landing de service avec prise de rendez-vous</li>
+<li>Page de cas clients orientée résultats</li>
+<h2>Limites</h2>
+<li>Effets sonores et transitions qui peuvent gêner</li>
+<li>Sections sombres longues au milieu de la page</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Promesse en très gros, CTA d&#x27;appel à gauche et cartes de résultats clients chiffrés dès l&#x27;arrivée. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>preuve sociale/logos</b> — Logos clients en grille avec nom en légende mono. ([capture](captures/desktop-02.jpg))</li>
+<li><b>témoignages/avis</b> — Citation client en colonne étroite face à un manifeste en grand dont la fin s&#x27;estompe. ([capture](captures/desktop-03.jpg))</li>
+<li><b>texte animé</b> — Titre géant coupé par une image qui surgit entre les mots. ([capture](captures/desktop-05.jpg))</li>
+<li><b>galerie/projets</b> — Cas clients en rangées avec chiffre de résultat en gros à côté du visuel. ([capture](captures/desktop-07.jpg))</li>
+<li><b>liste/index</b> — Services en liste géante sur noir, l&#x27;élément actif en blanc avec vignette. ([capture](captures/desktop-11.jpg))</li>
+<li><b>équipe/à propos</b> — Présentation du fondateur dans un panneau qui glisse par-dessus la page. ([capture](captures/page1-01.jpg))</li>
+<li><b>formulaire/contact</b> — Calendrier de réservation intégré sous un titre court. ([capture](captures/page2-01.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/119-monolog.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Astro, Barba.js, CMS Contentful, GSAP, Howler (audio), Lenis, Locomotive Scroll, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 8 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#080807"></i>#080807</code> · <code><i class="dot" style="background:#e8e8e3"></i>#e8e8e3</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#181715"></i>#181715</code> · <code><i class="dot" style="background:#d1d1c7"></i>#d1d1c7</code> · <code><i class="dot" style="background:#524d47"></i>#524d47</code> · <code><i class="dot" style="background:#bfbfb1"></i>#bfbfb1</code> · <code><i class="dot" style="background:#938f8a"></i>#938f8a</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#938f8a"></i>#938f8a</code> · <code><i class="dot" style="background:#e8e8e3"></i>#e8e8e3</code> · <code><i class="dot" style="background:#6b645c"></i>#6b645c</code> · <code><i class="dot" style="background:#080807"></i>#080807</code> · <code><i class="dot" style="background:#524d47"></i>#524d47</code> · <code><i class="dot" style="background:#181715"></i>#181715</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Khteka-68c8c9f4c89c1113 · Suisse Mono-8fe3d4df0cbf3054 · Animo-e7d753fc234afb6e</p>
+<h3>Fichiers de police chargés</h3>
+<li>662ae18a158cfcd3.woff2</li>
+<li>a7d6036fed16b25d.woff2</li>
+<li>4aaaddf20a888a84.woff2</li>
+<li>9cd3e28145b5c5bf.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>139.5px</td><td>700</td><td>108.81px</td><td>-4.185px</td><td>none</td></tr>
+<tr><td>h2</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>23.75px</td><td>700</td><td>26.125px</td><td>-0.35625px</td><td>none</td></tr>
+<tr><td>h3</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>23.75px</td><td>500</td><td>26.125px</td><td>-0.35625px</td><td>none</td></tr>
+<tr><td>p</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>19.75px</td><td>500</td><td>24.6875px</td><td>-0.1975px</td><td>none</td></tr>
+<tr><td>a</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>15.75px</td><td>500</td><td>19.6875px</td><td>-0.1575px</td><td>none</td></tr>
+<tr><td>button</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>17.75px</td><td>500</td><td>22.1875px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>15.75px</td><td>500</td><td>19.6875px</td><td>-0.1575px</td><td>none</td></tr>
+<tr><td>body</td><td>Khteka-68c8c9f4c89c1113, &quot;Khteka-68c8c9f4c89c1113</td><td>17.75px</td><td>500</td><td>22.1875px</td><td>-0.1775px</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>53px (268) · 17.75px (79) · 23.75px (44) · 15.75px (36) · 11.8px (31) · 139.5px (31) · 10.3px (26) · 19.75px (21) · 94px (6) · 72.5px (5) · 8px (4) · 7.54375px (2) · 199.44px (1) · 45px (1)</p>
+<h3>Arrondis</h3>
+<p>2.4px · 1440px · 3000px · 5.6px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.16 0.65s ×57</li>
+<li>cubic-bezier(0.48 0.35s ×15</li>
+<li>ease 0.25s ×3</li>
+<li>cubic-bezier(0.31 0.3s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>48rem · 120rem · 30rem · 62rem · 90rem</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>grain-animation</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--font-khteka: Khteka-68c8c9f4c89c1113,&quot;Khteka-68c8c9f4c89c1113 fallback: Arial&quot;,&quot;Khteka-68c8c9f4c89c1113 fallback: Arial Bold&quot;,sans-serif;
+--font-animo: Animo-e7d753fc234afb6e,&quot;Animo-e7d753fc234afb6e fallback: Arial&quot;,sans-serif;
+--font-suisse-mono: &quot;Suisse Mono-8fe3d4df0cbf3054&quot;,&quot;Suisse Mono-8fe3d4df0cbf3054 fallback: Arial&quot;,sans-serif;
+--beige-50: #fafaf9;
+--beige-100: #e8e8e3;
+--beige-200: #ddddd5;
+--beige-300: #d1d1c7;
+--beige-400: #bfbfb1;
+--beige-600: #8c8c73;
+--black-50: #938f8a;
+--black-100: #6b645c;
+--black-200: #524d47;
+--black-300: #393632;
+--black-400: #080807;
+--card-bg: #181715;
+--brand-text: var(--beige-100);
+--brand-text-o20: color-mix(in srgb, var(--brand-text) 20%, transparent);
+--primary-family: var(--font-khteka,Arial, sans-serif);
+--primary-regular: 400;
+--primary-medium: 500;
+--primary-semibold: 600;
+--primary-bold: 700;
+--primary-trim-top: .38em;
+--primary-trim-bottom: .38em;
+--secondary-family: var(--font-animo,Arial, sans-serif);
+--secondary-regular: 400;
+--secondary-trim-top: .33em;
+--secondary-trim-bottom: .38em;
+--tertiary-family: var(--font-suisse-mono,Arial, sans-serif);
+--tertiary-medium: 500;
+--tertiary-trim-top: .33em;
+--tertiary-trim-bottom: .38em;
+--letter-spacing-tight: -.03em;
+--letter-spacing-snug: -.015em;
+--letter-spacing-subtle: -.01em;
+--letter-spacing-normal: 0em;
+--line-height-tight: .9;
+--line-height-small: 1;
+--line-height-medium: 1.1;
+--line-height-large: 1.25;
+--line-height-huge: 1.5;
+--border-width: .094rem;
+--focus-width: .125rem;
+--focus-offset: .1875rem;
+--focus-offset-inner: calc(var(--focus-width) * -1);
+--hover-duration: .2s;
+--hover-ease: ease;
+--open-duration: var(--hover-duration);
+--open-ease: var(--hover-ease);
+--animation-primary: cubic-bezier(.83, 0, .17, 1);
+--animation-secondary: cubic-bezier(.31, .75, .22, 1);
+--animation-expo-out: cubic-bezier(.2, 1, .36, 1);
+--duration-fast: .45s;
+--radius-small: .15rem;
+--radius-medium: .35rem;
+--radius-main: 1rem;
+--radius-round: 100vw;
+--viewport-min: 320;
+--viewport-max: 1600;
+--max-width-small: 100vw;
+--max-width-main: calc(var(--viewport-max) / 16 * 1rem);
+--max-width-full: 100%;
+--nav-height: 5rem;
+--display: clamp(var(--display-min) / 16 * 1rem, ((var(--display-min) - ((var(--display-max) - var(--display-min)) / (var(--viewport-max) - var(--viewp;
+--display-min: 80;
+--display-max: 148;
+--display-line-height: var(--line-height-tight);
+--display-letter-spacing: var(--letter-spacing-tight);
+--display-text-transform: uppercase;
+--display-margin-top: var(--space-7);
+--display-margin-bottom: var(--space-6);
+--display-font-family: var(--secondary-family);
+--display-font-weight: var(--secondary-regular);
+--display-text-wrap: balance;
+--display-font-feature-settings: &quot;ss01&quot; on, &quot;ss02&quot; on, &quot;ss07&quot; on;
+--h1: clamp(var(--h1-min) / 16 * 1rem, ((var(--h1-min) - ((var(--h1-max) - var(--h1-min)) / (var(--viewport-max) - var(--viewport-min)) * var(--vi;
+--h1-min: 80;
+--h1-max: 96;
+--h1-line-height: var(--line-height-tight);
+--h1-letter-spacing: var(--letter-spacing-tight);
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 14270 px — 1573 nœuds DOM — canvas 2, vidéos 10, images 47</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section .hero_home_wrap</td><td>1855</td><td>Websites and identities that reflect your ambition</td><td>12</td></tr>
+<tr><td>2</td><td>section .problems_home_wrap</td><td>910</td><td>Great B2B founders deserve a presence as powerful as what they&#x27;re building. Most</td><td>3</td></tr>
+<tr><td>3</td><td>section .gap_home_wrap</td><td>1800</td><td>We close‎‎‎‎‎ ‎</td><td>5</td></tr>
+<tr><td>4</td><td>section#work .works_home_wrap theme-light</td><td>3236</td><td>SUCCESS STORIES</td><td>12</td></tr>
+<tr><td>5</td><td>section#services .services_home_wrap</td><td>894</td><td>Brand Strategy</td><td>14</td></tr>
+<tr><td>6</td><td>section#process .process_home_wrap</td><td>1727</td><td>Project Process</td><td>3</td></tr>
+<tr><td>7</td><td>section#faqs .faq_home_wrap grid-site</td><td>857</td><td>Here&#x27;s what you need to consider before partnering with us.</td><td>1</td></tr>
+<tr><td>8</td><td>section .cta_home_wrap</td><td>1729</td><td>Ready to build an experience that moves people?</td><td>1</td></tr>
+<tr><td>9</td><td>footer .footer_wrap_main</td><td>1263</td><td></td><td>7</td></tr>
+</table>
+<p><b>Navigation :</b> (SOON)About · Work(SOON) · Services(SOON) · Process(SOON) · Start a project · Home→ · About→ · Work→ · Process→ · Services→ · Resources→ · Start a project→ · YouTube ↗ · Linkedin ↗ · Instagram ↗</p>
+<p><b>Boutons / CTA :</b> Close about modal · Closeescesc · Start a project · Schedule an intro call · Book a call with Huy · Tell us your story · Webflow certified partner page</p>
+<h2>SEO</h2>
+<li>Title : MONOLOG | Brand and Web Design Studio founded By Huy</li>
+<li>Description : We build brand identities and websites for ambitious B2B companies whose presence hasn’t caught up to their reputation. Trusted by Vinamilk, Shortscut, OH Architecture.</li>
+<li>Langue : en — canonical : <a href="https://bymonolog.com/" target="_blank" rel="noopener">https://bymonolog.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Organization, WebPage</li>
+<li>H1 : 1 — images sans alt : 21/47</li>
+<h3>Plan des titres</h3>
+<li>H2 Clients</li>
+<li>H2 Vinamilk</li>
+<li>H2 Moc Chau Creamery</li>
+<li>H2 Shortscut</li>
+<li>H2 OH Architecture</li>
+<li>H2 Supersolid Agency</li>
+<li>H2 Mammoth Murals</li>
+<li>H2 SLIK Agency</li>
+<li>H2 BlueBrown Partners</li>
+<li>H2 Backhouse</li>
+<li>H2 University of Sydney</li>
+<li>H2 Awards</li>
+<li>H2 Awwwards SOTD (x5)</li>
+<li>H2 FWA SOTD (x5)</li>
+<li>H2 CSSDA SOTD (x5)</li>
+<li>H2 Awwwards Honorable Mention (x8)</li>
+<li>H2 Awwwards Typography Honors (x2)</li>
+<li>H2 Awwwards Independent of The Year Nominee (x1)</li>
+<li>H2 Our principles</li>
+<li>H2 Outcomes first, taste second</li>
+<li>H2 All in or nothing</li>
+<li>H2 Human-first, always</li>
+<li>H2 Intention over speed</li>
+<li>H1 Websites and identities that reflect your ambition</li>
+<li>H2 Great B2B founders deserve a presence as powerful as what they&#x27;re building. Most founders </li>
+<li>H2 We close‎‎‎‎‎ ‎</li>
+<li>H2 That gap</li>
+<li>H2 SUCCESS STORIES</li>
+<li>H2 OH Architecture</li>
+<li>H3 21%</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 136 ms · LCP 1208 ms (IMG.image) · CLS 0 · load 516 ms</li>
+<li>81 requêtes · 9032 Ko transférés</li>
+<li>Par type : Document 1 req / 60 Ko, Stylesheet 5 req / 25 Ko, Image 41 req / 763 Ko, Font 4 req / 189 Ko, Script 4 req / 222 Ko, Fetch 2 req / 3 Ko, XHR 7 req / 61 Ko, Other 1 req / 1 Ko, Preflight 1 req / 0 Ko, Media 15 req / 7708 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>1412 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/Supersolid%20Thumbnail%20Compressed.mp4" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/Supersolid%20Thumbnail%20Compressed.mp4</a></li>
+<li>1350 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/SLIK-web.webm" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/SLIK-web.webm</a></li>
+<li>1282 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/Design%20FINAL%20compressed.webm" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/Design%20FINAL%20compressed.webm</a></li>
+<li>1103 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/OH%20Arch%20Compressed.webm" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/OH%20Arch%20Compressed.webm</a></li>
+<li>1017 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/Strategy%20Compressed.webm" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/Strategy%20Compressed.webm</a></li>
+<li>871 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/Development%20Final%20Compressed.webm" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/Development%20Final%20Compressed.webm</a></li>
+<li>573 Ko — Media — <a href="https://byhuy.b-cdn.net/WebM/HISS%20Reel%20Compressed.mp4" target="_blank" rel="noopener">https://byhuy.b-cdn.net/WebM/HISS%20Reel%20Compressed.mp4</a></li>
+<li>119 Ko — Image — <a href="https://bymonolog.com/_astro/heroImage.DnvAFTMj_Z2hdldj.avif" target="_blank" rel="noopener">https://bymonolog.com/_astro/heroImage.DnvAFTMj_Z2hdldj.avif</a></li>
+<li>Services tiers : cloud.umami.is, byhuy.b-cdn.net, gateway.umami.is</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;49.5312px&#x27;, &#x27;lineHeight&#x27;: &#x27;38.6344px&#x27;} · corps : 16.1094px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://bymonolog.com/about" target="_blank" rel="noopener">https://bymonolog.com/about</a></li>
+<li><a href="https://bymonolog.com/contact" target="_blank" rel="noopener">https://bymonolog.com/contact</a></li>
+<li><a href="https://bymonolog.com/work" target="_blank" rel="noopener">https://bymonolog.com/work</a></li></main></body></html>

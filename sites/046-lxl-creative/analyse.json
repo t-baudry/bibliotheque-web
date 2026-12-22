@@ -1,0 +1,68 @@
+{
+ "type": "studio/agence",
+ "secteur": "marketing de films et séries",
+ "style": [
+  "coloré/pop",
+  "typographique",
+  "photographique",
+  "éditorial"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Agence londonienne qui produit les campagnes de films et séries : fond brun chaud, gros titres en capitales larges mêlés à une écriture manuscrite orange, et un fil orange qui serpente entre les sections.",
+ "ambiance": "Brun chocolat, crème, orange vif et bleu pour la marque sœur ; grotesque très large en capitales, script manuscrit et Manrope ; rythme soutenu, image à chaque écran.",
+ "hero": "Photo de casting à gauche, logo géant mi-script mi-grotesque en bas sur toute la largeur, accroche en trois lignes dont une manuscrite.",
+ "points_forts": [
+  "Mélange capitales larges et mot manuscrit en couleur, repris à chaque titre",
+  "Ligne orange dessinée au scroll qui relie les sections",
+  "Services en section épinglée : le titre reste, les cartes visuelles défilent",
+  "Liste de projets filtrable par type de livrable",
+  "Marque sœur déclinée avec la même grammaire en bleu"
+ ],
+ "techniques": [
+  "Webflow avec GSAP, ScrollTrigger, SplitText et Flip",
+  "DrawSVG pour la ligne qui se trace au scroll",
+  "Barba.js et Lenis pour transitions et défilement"
+ ],
+ "a_reprendre_pour": [
+  "agence créative ou de production",
+  "marque qui veut une signature typographique forte",
+  "page services avec visuels qui défilent"
+ ],
+ "limites": [
+  "Boutons orange petits face aux images très présentes",
+  "Paragraphe manifeste très long en capitales, dur à lire"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo géant mi-manuscrit mi-grotesque posé en pied de hero sur une photo de casting."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Manifeste en capitales larges avec un mot manuscrit coloré au milieu, sur photo assombrie."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Titre de services fixe à gauche, cartes de livrables illustrées qui défilent à droite, reliées par une ligne orange."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-11.jpg",
+   "idee": "La ligne orange encercle une photo d'équipe avant de déboucher sur un bandeau de casting."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Page travaux avec filtres par livrable à gauche et grands visuels d'affiche à droite."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "page2-01.jpg",
+   "idee": "Fond bordeaux plein, accroche en trois temps dont une manuscrite, carte de service en dessous."
+  }
+ ]
+}

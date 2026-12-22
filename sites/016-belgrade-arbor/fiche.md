@@ -1,7 +1,7 @@
 # Belgrade Arbor
 
 - Site : [https://belgradearbor.rs/en](https://belgradearbor.rs/en) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/016-belgrade-arbor.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : programme immobilier neuf
+- Style : organique/doux, éditorial, 3D/WebGL, luxe/raffiné
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Site de commercialisation d'un complexe résidentiel et de bureaux à Belgrade, bâti autour de la façade en forme de canopée : vert profond, serif éditoriale et photos découpées en formes organiques, avec une visite 3D.
+
+**Ambiance :** Vert forêt uni, crème et touches jaune citron, serif condensée façon presse en grand corps et Work Sans pour le reste, rythme posé avec une phrase par écran.
+
+**Hero :** Rendu de la façade arborescente qui se révèle à travers un fondu nuageux, nom du programme en très grande serif capitale, barre de navigation en pilule centrée avec menu et bouton de demande.
+
+## Ce qui vaut la peine d'être repris
+- Images découpées en formes irrégulières qui reprennent le motif de la façade
+- Une phrase de positionnement par écran, en serif de grand corps
+- Navigation en pilule flottante avec bouton de demande toujours visible
+- Formulaire de demande en deux colonnes avec photo floue, étapes en onglets
+
+## Comment c'est fait
+- Next.js, Three.js / React Three Fiber pour l'expérience 3D
+- Lenis et GSAP ScrollTrigger pour les apparitions au scroll
+- Masques de forme (clip-path / SVG) sur les photos
+
+## À réutiliser pour
+- promoteur immobilier, programme neuf
+- résidence de standing ou bureaux
+- marque qui a un motif architectural fort à décliner
+
+## Limites
+- Plusieurs écrans quasi vides entre deux phrases : beaucoup de scroll pour peu d'information
+- Page très longue et LCP lent
+- Prix, typologies et surfaces absents de l'accueil
+
+## Blocs remarquables
+- **hero** — Le bâtiment apparaît à travers un fondu nuageux avant que le nom ne s'affiche en grande serif. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Photos de façade et d'intérieur découpées dans des formes organiques qui rappellent l'architecture. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Une seule phrase de positionnement en serif, posée à côté de vignettes d'intérieur. ([capture](captures/desktop-06.jpg))
+- **CTA final** — Titre capitales sur deux lignes, court paragraphe et lien souligné vers les appartements. ([capture](captures/desktop-10.jpg))
+- **formulaire/contact** — Formulaire de demande sur fond vert avec onglets d'étapes et photo floue d'un intérieur à gauche. ([capture](captures/page1-01.jpg))
+- **navigation/menu** — Barre en pilule centrée : menu à gauche, logo au milieu, bouton de demande à droite. ([capture](captures/desktop-04.jpg))
 
 ## Stack détectée
 Barba.js, DrawSVG/MorphSVG, GSAP, Keen slider, Lenis, Next.js, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL

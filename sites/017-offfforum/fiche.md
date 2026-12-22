@@ -1,7 +1,7 @@
 # OFFFForum
 
 - Site : [https://www.offforum.com/](https://www.offforum.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/017-offfforum.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : festival design
+- Style : typographique, photographique, éditorial
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Site d'un forum de design à Montréal : grandes photos de scène, logo géant et une seule action, prendre son billet.
+
+**Ambiance :** Photos de conférence sombres, logotype noir massif, serif condensé Forvm pour les accroches, Baikal pour le texte.
+
+**Hero :** Logo en haut à gauche, encadré de dates en tableau fin, photo plein cadre et accroche centrée en capitales serif avec le bouton billet dessous.
+
+## Ce qui vaut la peine d'être repris
+- Dates et lieux donnés dans un petit tableau encadré lisible d'emblée
+- Un seul CTA billet répété sous l'accroche
+- Inscription newsletter avec choix de l'événement suivi
+- Logotype géant en pied de page qui signe le site
+
+## Comment c'est fait
+- Nuxt/Vue
+- Lenis et GSAP/ScrollTrigger pour le défilement
+- SplitText pour les titres
+
+## À réutiliser pour
+- landing d'événement ou de conférence
+- billetterie de festival
+
+## Limites
+- Bannière cookies très présente sur toutes les vues
+- Peu de contenu programme visible sur la page d'accueil
+
+## Blocs remarquables
+- **hero** — Encadré de dates en mini-tableau posé sur la photo, accroche centrée et bouton billet juste en dessous. ([capture](captures/desktop-00-arrivee.jpg))
+- **formulaire/contact** — Newsletter avec deux cases pour choisir quel événement suivre, avant un logotype géant en pied. ([capture](captures/desktop-02.jpg))
+- **équipe/à propos** — Titre de page en étiquette noire inversée et grande phrase de positionnement en noir sur blanc. ([capture](captures/page2-01.jpg))
+- **hero** — Sur mobile, le tableau de dates encadré reste en tête, au-dessus de la photo. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Datocms, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Virtual scroll, Vue

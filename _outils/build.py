@@ -1,6 +1,7 @@
 # Génère fiche.md + fiche.html par site, bibliotheque.json et index.html (catalogue filtrable).
 # Usage : py -I build.py
-import json, os, html, re, pathlib, datetime
+import json, os, html, re, pathlib, datetime, sys
+sys.stdout.reconfigure(encoding="utf-8")
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 SITES = ROOT / 'sites'
@@ -34,6 +35,8 @@ def stack(d):
     if 'Next.js' in s: s.add('React')
     return sorted(s)
 
+SOURCES = {int(l.split('|')[0]): (l.split('|')[3].strip() if len(l.split('|')) > 3 else 'Awwwards SOTD') for l in (ROOT / '_outils' / 'sites.txt').read_text(encoding='utf8').splitlines() if l.strip()}
+
 def collect():
     out = []
     for dir_ in sorted(p for p in SITES.iterdir() if p.is_dir()):
@@ -53,7 +56,7 @@ def collect():
         if bgs:
             theme = 'sombre' if lum(bgs[0]['v']) < .2 else ('clair' if lum(bgs[0]['v']) > .6 else 'moyen')
         if (d.get('steps') or {}).get('fullPage') and isinstance(d['steps']['fullPage'], str) and theme is None: theme = None
-        out.append(dict(dir=dir_.name, d=d, a=a, shots=shots, thumb=thumb, palette=palette[:8], fonts=fonts, theme=theme, stack=stack(d)))
+        out.append(dict(dir=dir_.name, d=d, a=a, shots=shots, thumb=thumb, palette=palette[:8], fonts=fonts, theme=theme, stack=stack(d), source=SOURCES.get(int(dir_.name[:3]), 'Awwwards SOTD')))
     return out
 
 def li(xs): return '\n'.join(f'- {x}' for x in xs) if xs else '- (rien relevé)'
@@ -64,24 +67,24 @@ def video_url(s):
 
 def readme_md(all_):
     ok = [s for s in all_ if s['shots']]
-    L = ['# Bibliothèque web', '', f"{len(all_)} sites Awwwards « Site of the Day » capturés et décortiqués (mise à jour du {datetime.date.today():%d/%m/%Y}). Archive d'étude pour l'inspiration : les sites, textes, images et codes restent la propriété de leurs auteurs et ne sont pas à reprendre tels quels. Demande de retrait : ouvrir une issue.", '',
+    L = ['# Bibliothèque web', '', f"{len(all_)} sites remarquables ({', '.join(f'{k} {v}' for k, v in sorted(__import__('collections').Counter(s['source'] for s in all_).items(), key=lambda x: -x[1]))}) capturés et décortiqués (mise à jour du {datetime.date.today():%d/%m/%Y}). Archive d'étude pour l'inspiration : les sites, textes, images et codes restent la propriété de leurs auteurs et ne sont pas à reprendre tels quels. Demande de retrait : ouvrir une issue.", '',
          '> **Avant de commencer : lire [COMMENT-S-EN-INSPIRER.md](COMMENT-S-EN-INSPIRER.md)** (méthode, règles, prompts prêts à l\'emploi pour Claude).', '',
          '- **Catalogue filtrable** : cloner le dépôt puis ouvrir `index.html` (recherche, filtres type / style / stack / fond / note).',
-         '- **Synthèse transversale** : `SYNTHESE.md` (à venir : polices, librairies, patterns de hero, palettes les plus fréquents).',
-         '- **Une fiche par site** : `sites/NNN-nom/fiche.md` (design tokens, typo, structure, stack, SEO, perf, analyse) + `captures/`, `styles.css`, `scripts/`, `shaders.glsl`.',
+                  '- **Une fiche par site** : `sites/NNN-nom/fiche.md` (design tokens, typo, structure, stack, SEO, perf, analyse) + `captures/`, `styles.css`, `scripts/`, `shaders.glsl`.',
          '- **Vidéos de scroll** : dans la release [videos](../../releases/tag/videos).',
-         '- **Données agrégées** : `bibliotheque.json` (pour Claude ou un script).', '',
+         '- **Index par bloc** : [`BLOCS.md`](BLOCS.md) (hero, preuve sociale, tarifs, formulaire… : tous les sites qui traitent ce bloc, avec la capture).',
+         '- **Données agrégées** : `bibliotheque.json` (pour Claude ou un script).', '- **Piocher sans retomber sur les mêmes** : `py _outils/piocher.py hero --n 5` (tirage au hasard parmi les sites qui traitent le bloc).', '',
          '```', 'git clone https://github.com/t-baudry/bibliotheque-web.git', '```', '', '## Sites', '',
-         '| | Site | Type | Style | Stack | Note |', '|---|---|---|---|---|---|']
-    for s in sorted(all_, key=lambda s: (-(s['a'].get('note_inspiration') or 0), s['dir'])):
+         '| | Site | Type | Style | Stack | Inspiration | Transposable |', '|---|---|---|---|---|---|---|']
+    for s in sorted(all_, key=lambda s: s['dir']):
         a = s['a']; th = f'<img src="sites/{s["dir"]}/captures/{s["thumb"]}" width="180">' if s['thumb'] else ''
-        L.append(f"| {th} | [{s['d']['name']}](sites/{s['dir']}/fiche.md)<br>[site ↗]({s['d'].get('sourceUrl')}) {s['d'].get('status') if s['d'].get('status') != 'ok' else ''} | {a.get('type', '')} | {', '.join(a.get('style', []))} | {', '.join(s['stack'][:5])} | {'★' * int(a.get('note_inspiration') or 0)} |")
+        L.append(f"| {th} | [{s['d']['name']}](sites/{s['dir']}/fiche.md)<br>[site ↗]({s['d'].get('sourceUrl')}) {s['d'].get('status') if s['d'].get('status') != 'ok' else ''} | {a.get('type', '')} | {', '.join(a.get('style', []))} | {', '.join(s['stack'][:5])} | {'★' * int(a.get('note_inspiration') or 0)} | {'●' * int(a.get('note_transposable') or 0)} |")
     return '\n'.join(L) + '\n'
 
 def fiche_md(s):
     d, a = s['d'], s['a']; des = d.get('design') or {}; st = d.get('structure') or {}; seo = d.get('seo') or {}; perf = d.get('perf') or {}; net = d.get('network') or {}
     typo = des.get('typo') or {}
-    L = [f"# {d['name']}", '', f"- Site : [{d.get('sourceUrl')}]({d.get('sourceUrl')}) — [aperçu statique local](apercu.html)",f"- Capturé le : {d.get('capturedAt', '')[:10]} — statut : {d.get('status')}"]
+    L = [f"# {d['name']}", '', f"- Site : [{d.get('sourceUrl')}]({d.get('sourceUrl')}) — [aperçu statique local](apercu.html)",f"- Source : {s['source']} — capturé le : {d.get('capturedAt', '')[:10]} — statut : {d.get('status')}"]
     vurl = video_url(s)
     if vurl: L.append(f"- Vidéo de scroll : [▶ ouvrir]({vurl})")
     sh = s['shots']; img = lambda fs, w: ''.join(f'<a href="captures/{f}"><img src="captures/{f}" width="{w}" alt="{f}"></a> ' for f in fs)
@@ -90,10 +93,11 @@ def fiche_md(s):
               img([f for f in sh if f.startswith('desktop') and not f.startswith('desktop-00')], '32%'), '', img([f for f in sh if f.startswith('page')], '32%'), '',
               img([f for f in sh if f.startswith('mobile')], '15%'), '', '</details>', '']
     if a:
-        L += [f"- Type : {a.get('type', '')} — secteur : {a.get('secteur', '')}", f"- Style : {', '.join(a.get('style', []))}", f"- Note d'inspiration : {a.get('note_inspiration', '')}/5", '',
+        L += [f"- Type : {a.get('type', '')} — secteur : {a.get('secteur', '')}", f"- Style : {', '.join(a.get('style', []))}", f"- Note d'inspiration : {a.get('note_inspiration', '')}/5 — transposable sur un site client : {a.get('note_transposable', '')}/5", '',
               '## En bref', a.get('resume', ''), '', f"**Ambiance :** {a.get('ambiance', '')}", '', f"**Hero :** {a.get('hero', '')}", '',
               '## Ce qui vaut la peine d\'être repris', li(a.get('points_forts', [])), '', '## Comment c\'est fait', li(a.get('techniques', [])), '',
-              '## À réutiliser pour', li(a.get('a_reprendre_pour', [])), '', '## Limites', li(a.get('limites', [])), '']
+              '## À réutiliser pour', li(a.get('a_reprendre_pour', [])), '', '## Limites', li(a.get('limites', [])), '',
+              '## Blocs remarquables', li([f"**{b.get('categorie')}** — {b.get('idee')} ([capture](captures/{b.get('capture')}))" for b in a.get('blocs', [])]), '']
     L += ['## Stack détectée', ', '.join(s['stack']) or '(rien de détecté : JS bundlé ou statique)', '']
     lb = d.get('libs') or {}
     if lb.get('gsapVersion') or lb.get('threeRevision'): L += [f"Versions : GSAP {lb.get('gsapVersion') or '?'} · Three.js r{lb.get('threeRevision') or '?'}", '']
@@ -145,10 +149,10 @@ select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var
 def card(s):
     d, a = s['d'], s['a']
     tags = [f'<span class="s">{E(t)}</span>' for t in a.get('style', [])[:4]] + [f'<span>{E(t)}</span>' for t in s['stack'][:6]]
-    hay = ' '.join([d['name'], d.get('sourceUrl', ''), a.get('type', ''), a.get('secteur', ''), ' '.join(a.get('style', [])), ' '.join(s['stack']), ' '.join(s['fonts']), a.get('resume', ''), ' '.join(a.get('points_forts', [])), s['theme'] or '']).lower()
+    hay = ' '.join([d['name'], d.get('sourceUrl', ''), a.get('type', ''), a.get('secteur', ''), ' '.join(a.get('style', [])), ' '.join(s['stack']), ' '.join(s['fonts']), a.get('resume', ''), ' '.join(a.get('points_forts', [])), ' '.join(b.get('categorie', '') + ' ' + b.get('idee', '') for b in a.get('blocs', [])), s['theme'] or '']).lower()
     img = f'<img loading="lazy" src="sites/{s["dir"]}/captures/{s["thumb"]}" alt="">' if s['thumb'] else '<img alt="">'
     stars = '★' * int(a.get('note_inspiration', 0) or 0)
-    return (f'<a class="card" href="sites/{s["dir"]}/fiche.html" data-h="{E(hay)}" data-type="{E(a.get("type", ""))}" data-style="{E("|".join(a.get("style", [])))}" data-stack="{E("|".join(s["stack"]))}" data-theme="{E(s["theme"] or "")}" data-note="{a.get("note_inspiration", 0) or 0}" data-status="{E(d.get("status", ""))}">'
+    return (f'<a class="card" href="sites/{s["dir"]}/fiche.html" data-h="{E(hay)}" data-type="{E(a.get("type", ""))}" data-style="{E("|".join(a.get("style", [])))}" data-stack="{E("|".join(s["stack"]))}" data-theme="{E(s["theme"] or "")}" data-blocs="{E("|".join(sorted({b.get('categorie', '') for b in a.get('blocs', [])})))}" data-note="{a.get("note_inspiration", 0) or 0}" data-status="{E(d.get("status", ""))}">'
             f'{img}<div class="b"><h3>{E(d["name"])} <span class="stars">{stars}</span></h3><div class="mut" style="font-size:13px">{E(a.get("type", ""))}{" · " + E(a.get("secteur", "")) if a.get("secteur") else ""}</div>'
             f'<div class="sw">{"".join(f"<i style=background:{c}></i>" for c in s["palette"])}</div><div class="mut" style="font-size:12.5px">{E(" / ".join(s["fonts"][:3]))}</div><div class="tags">{"".join(tags)}</div></div></a>')
 
@@ -158,22 +162,23 @@ def index_html(all_):
     types = {s['a'].get('type') for s in all_ if s['a'].get('type')}
     styles = {t for s in all_ for t in s['a'].get('style', [])}
     stacks = {t for s in all_ for t in s['stack']}
+    blocs = {b.get('categorie') for s in all_ for b in s['a'].get('blocs', []) if b.get('categorie')}
     js = """
-const q=document.getElementById('q'),f={type:document.getElementById('ft'),style:document.getElementById('fs'),stack:document.getElementById('fk'),theme:document.getElementById('fh'),note:document.getElementById('fn')};
+const q=document.getElementById('q'),f={type:document.getElementById('ft'),style:document.getElementById('fs'),stack:document.getElementById('fk'),theme:document.getElementById('fh'),note:document.getElementById('fn'),bloc:document.getElementById('fb')};
 const cards=[...document.querySelectorAll('.card')];function run(){const t=q.value.toLowerCase().trim();let n=0;
 for(const c of cards){let ok=!t||t.split(/\\s+/).every(w=>c.dataset.h.includes(w));
 if(ok&&f.type.value)ok=c.dataset.type===f.type.value;if(ok&&f.style.value)ok=c.dataset.style.split('|').includes(f.style.value);
 if(ok&&f.stack.value)ok=c.dataset.stack.split('|').includes(f.stack.value);if(ok&&f.theme.value)ok=c.dataset.theme===f.theme.value;
-if(ok&&f.note.value)ok=Number(c.dataset.note)>=Number(f.note.value);c.style.display=ok?'':'none';if(ok)n++}document.getElementById('n').textContent=n+' sites'}
+if(ok&&f.bloc.value)ok=c.dataset.blocs.split('|').includes(f.bloc.value);if(ok&&f.note.value)ok=Number(c.dataset.note)>=Number(f.note.value);c.style.display=ok?'':'none';if(ok)n++}document.getElementById('n').textContent=n+' sites'}
 q.oninput=run;Object.values(f).forEach(s=>s.onchange=run);try{const v=localStorage.getItem('bq');if(v){q.value=v}}catch(e){}q.addEventListener('input',()=>{try{localStorage.setItem('bq',q.value)}catch(e){}});run();
 """
     return f"""<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Bibliothèque web</title><style>{CSS}</style></head><body>
-<header><h1>Bibliothèque web</h1><div class="mut">{len(all_)} sites Awwwards « Site of the Day » rétro-analysés le {datetime.date.today():%d/%m/%Y} · <a href="SYNTHESE.md">synthèse transversale</a> · chaque fiche existe en .md (pour Claude) et en .html</div></header>
+<header><h1>Bibliothèque web</h1><div class="mut">{len(all_)} sites rétro-analysés le {datetime.date.today():%d/%m/%Y} · <a href="BLOCS.md">index par bloc</a> · chaque fiche existe en .md (pour Claude) et en .html</div></header>
 <div class="bar"><div class="in"><input id="q" type="search" placeholder="Chercher : hero sombre, Lenis, serif, portfolio, luxe…">
 <select id="ft"><option value="">Tous types</option>{opts(types)}</select><select id="fs"><option value="">Tous styles</option>{opts(styles)}</select>
-<select id="fk"><option value="">Toute stack</option>{opts(stacks)}</select><select id="fh"><option value="">Fond</option><option>sombre</option><option>clair</option><option>moyen</option></select>
+<select id="fb"><option value="">Tous blocs</option>{opts(blocs)}</select><select id="fk"><option value="">Toute stack</option>{opts(stacks)}</select><select id="fh"><option value="">Fond</option><option>sombre</option><option>clair</option><option>moyen</option></select>
 <select id="fn"><option value="">Note</option><option value="3">3★ et +</option><option value="4">4★ et +</option><option value="5">5★</option></select><span id="n" class="mut count"></span></div></div>
-<div class="grid">{''.join(card(s) for s in sorted(all_, key=lambda s: (-(s['a'].get('note_inspiration') or 0), s['dir'])))}</div><script>{js}</script></body></html>"""
+<div class="grid">{''.join(card(s) for s in sorted(all_, key=lambda s: s['dir']))}</div><script>{js}</script></body></html>"""
 
 def md_to_html(md, s):
     # rendu Markdown minimal pour la fiche
@@ -226,6 +231,20 @@ def fiche_html(s, md):
     body = body.replace('<h2>Stack détectée</h2>', gal + '<h2>Stack détectée</h2>', 1)
     return f'<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{E(s["d"]["name"])}</title><style>{FCSS}</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p>{body}</main></body></html>'
 
+def blocs_md(all_):
+    by = {}
+    for s in all_:
+        for b in s['a'].get('blocs', []):
+            by.setdefault(b.get('categorie') or 'autre', []).append((s, b))
+    L = ['# Index par bloc', '', "Pour chaque type de bloc, tous les sites de la bibliothèque qui en proposent une version remarquable, par ordre de numéro (pas de classement : parcourir toute la liste, ou tirer au hasard avec `py _outils/piocher.py <bloc>`).", '',
+         'Blocs : ' + ' · '.join(f"[{k}](#{re.sub(r'[^a-z0-9à-ÿ -]', '', k.lower()).replace(' ', '-')}) ({len(v)})" for k, v in sorted(by.items())), '']
+    for k, v in sorted(by.items()):
+        L += [f'## {k}', '', '| Site | Idée | Capture | Insp. | Transp. |', '|---|---|---|---|---|']
+        for s, b in sorted(v, key=lambda x: x[0]['dir']):
+            a = s['a']; L.append(f"| [{s['d']['name']}](sites/{s['dir']}/fiche.md) · {a.get('type', '')} | {b.get('idee', '')} | [voir](sites/{s['dir']}/captures/{b.get('capture')}) | {a.get('note_inspiration', '')} | {a.get('note_transposable', '')} |")
+        L.append('')
+    return '\n'.join(L)
+
 def main():
     all_ = collect()
     for s in all_:
@@ -234,7 +253,8 @@ def main():
         (SITES / s['dir'] / 'fiche.html').write_text(fiche_html(s, md), encoding='utf8')
     (ROOT / 'index.html').write_text(index_html(all_), encoding='utf8')
     (ROOT / 'README.md').write_text(readme_md(all_), encoding='utf8')
-    agg = [dict(dossier=s['dir'], nom=s['d']['name'], url=s['d'].get('sourceUrl'), statut=s['d'].get('status'), stack=s['stack'], polices=s['fonts'], palette=s['palette'], fond=s['theme'], **{k: s['a'].get(k) for k in ('type', 'secteur', 'style', 'note_inspiration', 'resume', 'points_forts', 'a_reprendre_pour')}) for s in all_]
+    (ROOT / 'BLOCS.md').write_text(blocs_md(all_), encoding='utf8')
+    agg = [dict(dossier=s['dir'], nom=s['d']['name'], url=s['d'].get('sourceUrl'), source=s['source'], statut=s['d'].get('status'), stack=s['stack'], polices=s['fonts'], palette=s['palette'], fond=s['theme'], **{k: s['a'].get(k) for k in ('type', 'secteur', 'style', 'note_inspiration', 'note_transposable', 'resume', 'ambiance', 'hero', 'points_forts', 'a_reprendre_pour', 'limites', 'blocs')}) for s in all_]
     (ROOT / 'bibliotheque.json').write_text(json.dumps(agg, ensure_ascii=False, indent=1), encoding='utf8')
     print(len(all_), 'sites générés')
 

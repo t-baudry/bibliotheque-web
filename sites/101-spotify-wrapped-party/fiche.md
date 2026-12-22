@@ -1,7 +1,7 @@
 # Spotify Wrapped Party
 
 - Site : [https://wrapped-party.activetheory.dev/](https://wrapped-party.activetheory.dev/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/101-spotify-wrapped-party.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : événement musical
+- Style : minimaliste, ludique/expérimental
+- Note d'inspiration : 1/5 — transposable sur un site client : 1/5
+
+## En bref
+Site d'événement autour du bilan annuel d'une plateforme musicale ; la capture n'a rien rendu, aucun contenu n'est visible.
+
+**Ambiance :** Non évaluable : écrans crème uniformes sur desktop, page d'erreur sur mobile.
+
+**Hero :** Écran crème vide, aucun élément affiché au moment de la capture.
+
+## Ce qui vaut la peine d'être repris
+- Physique 2D (Matter.js) détectée dans le code, probablement des éléments qui tombent ou s'entrechoquent
+- Transitions de page Barba et animations Flip prévues
+- Rien de vérifiable visuellement : capture à refaire
+
+## Comment c'est fait
+- GSAP avec Flip et SplitText
+- Matter.js pour une physique 2D
+- Transitions Barba.js
+- Contenu géré dans Sanity
+
+## À réutiliser pour
+- À revoir après une nouvelle capture
+
+## Limites
+- Captures desktop vides (fond crème) et mobile en erreur 429 Too Many Requests
+- Aucune section ni CTA relevés dans data.json
+
+## Blocs remarquables
+- **hero** — Rien d'exploitable : écran crème vide à l'arrivée. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Même écran vide plus bas dans la page, le contenu ne s'est pas chargé. ([capture](captures/desktop-04.jpg))
+- **hero** — Page d'erreur 429 : le serveur a refusé la capture mobile. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 Barba.js, CMS Sanity, Flip (GSAP), GSAP, Matter.js, SplitText/SplitType, WebGL

@@ -1,7 +1,7 @@
 # Heron AI
 
 - Site : [https://heronaiapp.com/](https://heronaiapp.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/021-heron-ai.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : IA pour architectes
+- Style : illustratif, swiss/grille, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Agent IA qui travaille dans les logiciels de conception : le site emprunte le langage du dessin d'architecte, gravures au trait, plans et grille technique.
+
+**Ambiance :** Papier blanc cassé, noir de gravure, un seul accent orange vif, grotesque grasse en capitales et mono pour les légendes, cadre en filets avec repères.
+
+**Hero :** Gravure d'une maison brutaliste avec arbres, deux points orange, titre en capitales en bas à gauche, texte et lien en bas à droite dans une grille cadrée.
+
+## Ce qui vaut la peine d'être repris
+- Illustration au trait cohérente avec le métier de la cible
+- Un seul accent orange pour guider l'œil vers le CTA
+- Problème découpé en quatre colonnes avec icônes filaires isométriques
+- Plan d'étage qui se dessine au scroll
+- Pages produit qui montrent l'interface réelle (chat, tableau de bord)
+
+## Comment c'est fait
+- Webflow
+- GSAP ScrollTrigger et SplitText
+- Transitions Barba.js
+- Lenis et Swiper
+
+## À réutiliser pour
+- SaaS B2B pour un métier technique (architecture, ingénierie, BTP)
+- Landing produit qui doit paraître sérieuse sans photos stock
+- Outil métier qui veut une identité dessinée
+
+## Limites
+- Sections à phrase unique qui allongent le scroll sans information
+- Gris clair des textes secondaires peu contrasté
+
+## Blocs remarquables
+- **hero** — Gravure métier en héros, titre bas gauche et un accent de couleur unique. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Logos clients rangés dans une cellule de la grille, à côté d'une tour au trait barrée d'un disque orange. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Quatre colonnes de douleurs illustrées par des volumes filaires isométriques. ([capture](captures/desktop-03.jpg))
+- **section épinglée** — Phrase seule centrée, épinglée, qui marque une pause entre deux chapitres. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Plan d'étage tracé ligne à ligne pendant le scroll derrière un titre qui s'efface. ([capture](captures/desktop-07.jpg))
+- **produit/fonctionnalités** — Bâtiment filaire et fenêtre de chat superposés pour montrer l'agent dans l'outil. ([capture](captures/page2-01.jpg))
+- **produit/fonctionnalités** — Capture du tableau de bord en cartes posée sur une gravure de paysage. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 Barba.js, CMS Contentful, Framer, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swiper, Webflow, jQuery

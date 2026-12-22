@@ -1,7 +1,7 @@
 # Colonia Zacamil
 
 - Site : [https://coloniazacamil.com/](https://coloniazacamil.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/032-colonia-zacamil.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : documentaire urbain
+- Style : 3D/WebGL, typographique, éditorial
+- Note d'inspiration : 3/5 — transposable sur un site client : 1/5
+
+## En bref
+Expérience web sur un quartier d'habitat collectif de San Salvador : une maquette 3D du quartier qu'on survole, liée à une série vidéo. Seul l'écran d'accueil desktop a été capturé.
+
+**Ambiance :** Fond crème, très grande linéale condensée, mono pour les mentions, photo aérienne glissée dans le titre ; sur mobile, maquette 3D colorée.
+
+**Hero :** Titre en trois mots très condensés sur une ligne, avec une photo aérienne du quartier insérée entre les mots, bouton pilule noir et invitation à activer le son.
+
+## Ce qui vaut la peine d'être repris
+- Photo glissée à l'intérieur de la ligne de titre
+- Survol 3D d'une maquette isométrique du quartier aux façades peintes
+- Sélecteur de période en pilule en bas d'écran
+- Invitation explicite à activer le son avant d'entrer
+
+## Comment c'est fait
+- Nuxt et Vue avec Barba pour les transitions
+- Three.js pour la maquette 3D survolée
+- GSAP, ScrollTrigger et DrawSVG
+- Lenis pour le défilement
+
+## À réutiliser pour
+- projet culturel ou patrimonial
+- promotion immobilière qui veut montrer un quartier en 3D
+
+## Limites
+- Une seule capture desktop : le parcours 3D n'a pas pu être analysé
+- Expérience lourde, dépendante du son et de WebGL
+
+## Blocs remarquables
+- **hero** — Photo aérienne en bandeau insérée entre les mots du titre condensé. ([capture](captures/desktop-00-arrivee.jpg))
+- **carte/géographie** — Maquette isométrique 3D du quartier qu'on survole, façades peintes visibles. ([capture](captures/mobile-02.jpg))
+- **navigation/menu** — Sélecteur de période en pilule avec flèches et miniature, posé en bas d'écran. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 Barba.js, DrawSVG/MorphSVG, GSAP, Lenis, Nuxt, ScrollTrigger, Three.js, Virtual scroll, Vue, WebGL

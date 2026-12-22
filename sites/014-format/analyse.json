@@ -1,0 +1,69 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "projet expérimental de studio",
+ "style": [
+  "typographique",
+  "ludique/expérimental",
+  "monochrome",
+  "swiss/grille"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 1,
+ "resume": "Projet d'exploration du studio Obys sur les formats de mise en page : vertical, horizontal, cercle, triangle. Chaque forme devient un objet manipulable, avec cadrans, textes en rotation et physique.",
+ "ambiance": "Noir, blanc et gris, photos désaturées, une seule grotesque maison en gras serré, compositions centrées qui changent de forme à chaque section.",
+ "hero": "Logotype FORMAT géant pixelisé sur toute la largeur, fine barre d'infos dessous, puis une petite carte verticale centrée sur fond anthracite.",
+ "points_forts": [
+  "Chaque section adopte la forme qu'elle décrit : carte verticale, cadran circulaire, panneau triangulaire",
+  "Cadran rond avec repères et aiguille qui tourne au scroll",
+  "Texte qui s'enroule le long d'un cercle",
+  "Fragments noirs qui tombent dans un cercle grâce à un moteur physique",
+  "Listes d'usages qui défilent en boucle dans des cadres"
+ ],
+ "techniques": [
+  "GSAP, ScrollTrigger et SplitText pour les rotations et révélations",
+  "Matter.js pour les morceaux qui tombent et s'empilent",
+  "Lenis pour le défilement doux",
+  "Version mobile volontairement désactivée"
+ ],
+ "a_reprendre_pour": [
+  "site manifeste de studio créatif",
+  "campagne de lancement d'une identité visuelle",
+  "microsite pour une école de design"
+ ],
+ "limites": [
+  "Inaccessible sur mobile : un message renvoie vers l'ordinateur",
+  "Aucun CTA ni parcours de conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logotype bitmap qui occupe toute la largeur comme un bandeau de couverture."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-03.jpg",
+   "idee": "Cadran circulaire avec graduations et aiguille pilotée par le scroll."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-05.jpg",
+   "idee": "Phrase descriptive enroulée sur le bord d'un disque qui tourne."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Panneau triangulaire épinglé, texte en capitales qui rétrécit avec la pointe."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-09.jpg",
+   "idee": "Formes noires découpées qui tombent et s'empilent dans un cercle sous l'effet de la gravité."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-02.jpg",
+   "idee": "Liste d'usages en grande grotesque qui défile en boucle dans une carte."
+  }
+ ]
+}

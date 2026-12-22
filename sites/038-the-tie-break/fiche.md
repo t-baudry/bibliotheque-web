@@ -1,7 +1,7 @@
 # The Tie-break
 
 - Site : [https://thetiebreak.merci-michel.com/](https://thetiebreak.merci-michel.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/038-the-tie-break.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : mode et sport
+- Style : ludique/expérimental, luxe/raffiné, photographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Mini-jeu de tennis façon Pong pour la collaboration Miu Miu et New Balance : on joue un tie-break en 7 points sur un court tracé par-dessus des photos floues de la collection.
+
+**Ambiance :** Gris chaud et photo très floue, lignes de court blanches fines, serif italique pour les titres, gros chiffres de score en serif.
+
+**Hero :** Lignes d'un court de tennis dessinées sur une photo floue de chaussure, logos des deux marques, titre en serif italique et petit bouton de départ.
+
+## Ce qui vaut la peine d'être repris
+- Le court est tracé en filets blancs directement sur la photo produit
+- Règles données en trois écrans d'une ligne avant de jouer
+- Score en grands chiffres serif aux deux coins
+- Compte à rebours en chiffre italique au centre
+- Le fond change de photo à chaque point
+
+## Comment c'est fait
+- Vue avec un canvas Three.js pour la balle et les raquettes
+- Photos plein écran floutées en fond
+- Interface très légère (116 nœuds DOM)
+
+## À réutiliser pour
+- activation de marque mode ou sport
+- jeu concours sur une landing de lancement
+- collaboration entre deux marques
+
+## Limites
+- Aucune information produit ni lien d'achat visible
+- Jeu peu jouable au doigt sur mobile
+
+## Blocs remarquables
+- **hero** — Lignes de court en filets blancs posées sur une photo produit floue, titre en serif italique. ([capture](captures/desktop-00-arrivee.jpg))
+- **loader/intro** — Règles du jeu en une phrase par écran, avec un simple lien suivant. ([capture](captures/desktop-02.jpg))
+- **curseur/micro-interaction** — Partie de Pong où les raquettes sont deux traits verticaux sur les bords. ([capture](captures/desktop-03.jpg))
+- **chiffres clés** — Compte à rebours et score en grands chiffres serif, discrets mais lisibles sur la photo. ([capture](captures/desktop-04.jpg))
 
 ## Stack détectée
 Three.js, Vue, WebGL

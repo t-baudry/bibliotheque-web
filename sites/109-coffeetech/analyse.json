@@ -1,0 +1,77 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "torréfacteurs industriels",
+ "style": [
+  "corporate premium",
+  "photographique",
+  "minimaliste"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 5,
+ "resume": "Fabricant de torréfacteurs professionnels qui présente ses machines comme des objets de design, avec un parcours catalogue très clair.",
+ "ambiance": "Noir et beige clair en alternance, Inter partout, accent orange brique sur les boutons, photos produit détourées.",
+ "hero": "Machine en contre-jour sur fond noir, titre centré en deux lignes, nav avec bouton produits orange et contact en contour.",
+ "points_forts": [
+  "Mot du fondateur avec signature manuscrite",
+  "Catalogue en grille de fiches produit taguées",
+  "Spécialités en trois cartes photo",
+  "Témoignage avec compteur géant et flèches",
+  "Double CTA catalogue / contact avant le pied"
+ ],
+ "techniques": [
+  "GSAP avec ScrollTrigger et SplitText",
+  "Three.js et PlayCanvas pour les machines",
+  "Shopify pour le catalogue, Barba.js pour les transitions"
+ ],
+ "a_reprendre_pour": [
+  "fabricant B2B ou industriel",
+  "catalogue de machines",
+  "PME qui vend des équipements premium"
+ ],
+ "limites": [
+  "Bandeaux de texte défilant qui allongent la page",
+  "Petits labels entre crochets peu lisibles"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Produit phare en contre-jour sur noir, titre centré, deux boutons dans la nav."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-03.jpg",
+   "idee": "Portrait du fondateur, paragraphe et signature, puis grand bandeau de texte défilant."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-05.jpg",
+   "idee": "Machines détourées sur fond gris clair avec nom et étiquette de gamme."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-06.jpg",
+   "idee": "Trois cartes photo de matières premières avec flèche d'accès."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-07.jpg",
+   "idee": "Citation client avec compteur géant 01 et flèches de navigation."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-08.jpg",
+   "idee": "Approche en trois lignes cliquables à côté d'une photo de détail."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-10.jpg",
+   "idee": "Question courte et deux boutons catalogue / contact avant le pied."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Bandeau de contact en défilement géant au-dessus d'un pied de page complet."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Kononenko Architectural Bureau
 
 - Site : [https://kononenkogroup.com/](https://kononenkogroup.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/071-kononenko-architectural-bureau.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,49 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : architecte
+- Style : éditorial, photographique, minimaliste
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Bureau d'architecture qui associe rendus photoréalistes et croquis à la main pour raconter sa méthode, avec une grande serif éditoriale.
+
+**Ambiance :** Blanc presque total, noir texte, serif de labeur en grand corps, grotesque pour les titres, rendus de maisons dans des paysages verts.
+
+**Hero :** Rendu plein cadre d'un bâtiment industriel dans les herbes, nom du bureau en blanc en bas à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Fiche d'identité (fondation, fondateur, services) en trois colonnes nettes
+- Croquis à la main qui se dessinent pour illustrer le processus
+- Grande serif en paragraphe comme pièce maîtresse
+- Projets en grille décalée avec surface indiquée
+- Contact en grands caractères serif, sans formulaire
+
+## Comment c'est fait
+- Nuxt et Vue avec Prismic
+- Three.js pour les effets d'image
+- GSAP ScrollTrigger et SplitText
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Architecte, paysagiste ou bureau d'études
+- Promoteur haut de gamme
+- Cabinet qui veut montrer sa méthode
+
+## Limites
+- Aucun bouton de contact avant la fin
+- Textes très longs en corps fin
+
+## Blocs remarquables
+- **hero** — Rendu plein cadre et nom en bas à gauche, rien d'autre. ([capture](captures/desktop-00-arrivee.jpg))
+- **chiffres clés** — Fiche d'identité en trois colonnes de micro-texte à côté d'un paragraphe de présentation. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Tableau des bureaux avec la ligne survolée inversée en noir. ([capture](captures/desktop-05.jpg))
+- **process/étapes** — Croquis à main levée qui se trace au scroll sous un titre de méthode. ([capture](captures/desktop-06.jpg))
+- **texte animé** — Phrase de méthode en grande serif, détail en colonne étroite dessous. ([capture](captures/desktop-07.jpg))
+- **galerie/projets** — Projets en grille décalée, nom et surface sous chaque image. ([capture](captures/desktop-11.jpg))
+- **équipe/à propos** — Photo d'équipe plein cadre avec une phrase serif posée dessus. ([capture](captures/page2-01.jpg))
+- **formulaire/contact** — Contact réduit à des adresses e-mail et téléphones en grande serif. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 CMS Prismic, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Svelte, Three.js, Virtual scroll, Vue, WebGL

@@ -1,0 +1,68 @@
+{
+ "type": "studio/agence",
+ "secteur": "production créative",
+ "style": [
+  "coloré/pop",
+  "typographique",
+  "vidéo plein cadre"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Société de production et de création américaine. Ton joyeux assumé : stickers, grosses capitales, aplats bleu et jaune, objets 3D qui flottent entre les mots.",
+ "ambiance": "Bleu électrique, jaune citron et noir, Suisse Intl en gras serré, vidéos de campagnes saturées, ton léger.",
+ "hero": "Vidéo plein cadre d'une campagne avec bandeau de texte courbé en violet qui la traverse, phrase de positionnement en capitales en bas.",
+ "points_forts": [
+  "Mur de stickers de la marque en plein écran en guise de transition",
+  "Gros paragraphe jaune avec petits pictos insérés entre les mots",
+  "Liste de services en gras avec objet 3D qui tourne à côté",
+  "Page contact où les infos alternent avec des objets 3D (dé, cassette)",
+  "Fiche projet qui ouvre sur la vidéo et le nom du client en capitales"
+ ],
+ "techniques": [
+  "Next.js et React avec Storyblok",
+  "Nombreux canvas WebGL pour les objets 3D",
+  "Lenis pour le défilement",
+  "Vidéos en lecture automatique"
+ ],
+ "a_reprendre_pour": [
+  "boîte de production ou agence créative",
+  "marque grand public au ton décalé",
+  "site d'événement festif"
+ ],
+ "limites": [
+  "Contraste et densité épuisants sur une longue lecture",
+  "Beaucoup de vidéo et de 3D : performance mobile fragile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Vidéo de campagne traversée par un bandeau de texte courbé aux couleurs de la marque."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-01.jpg",
+   "idee": "Mur de stickers de la marque en plein écran entre deux sections."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Paragraphe géant sur fond jaune avec mini-pictos glissés entre les mots."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-07.jpg",
+   "idee": "Liste des services en gras empilés, objet 3D qui tourne à côté."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Mosaïque de projets en tailles variées sur fond noir, client et année en légende."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page3-01.jpg",
+   "idee": "Contact en lignes simples (mail, texto, villes, postes ouverts) ponctuées d'objets 3D."
+  }
+ ]
+}

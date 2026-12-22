@@ -24,7 +24,40 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>SSTR - Friction Reduction</h1>
 <li>Site : [<a href="https://sstr.tech/en/](https://sstr.tech/en/" target="_blank" rel="noopener">https://sstr.tech/en/](https://sstr.tech/en/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-03 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok</li>
+<li>Type : industrie/B2B — secteur : équipement de forage pétrolier</li>
+<li>Style : dark tech, 3D/WebGL, swiss/grille, corporate premium</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;un fabricant d&#x27;équipements anti-friction pour le forage, qui rend lisible un produit invisible : un train de tiges en 3D qu&#x27;on descend au scroll, chaque outil étant présenté à sa place, et des résultats chiffrés sur courbes réelles.</p>
+<p><b>Ambiance :</b> Anthracite à trame de points, gris clair pour les sections de preuve, orange vif réservé aux boutons et repères, grotesque Monument en capitales serrées, rythme d&#x27;ingénieur par écrans numérotés.</p>
+<p><b>Hero :</b> Gros plan 3D d&#x27;un outil métallique sur fond sombre, titre en capitales sur deux lignes à gauche, paragraphe court et bouton orange vers les études de cas.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Visite guidée du produit en 3D : la caméra longe le train de tiges et s&#x27;arrête sur chaque outil</li>
+<li>Chiffres de résultat énormes (−48 %, −23 t) accolés à la courbe de mesure qui les prouve</li>
+<li>Offre en trois colonnes illustrées au trait (équipement, ingénierie, terrain)</li>
+<li>Études de cas en fiches sobres sur fond clair</li>
+<li>Commandes « retour au début » et « passer » pendant la séquence 3D</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Astro avec Barba.js pour les transitions</li>
+<li>Three.js piloté par GSAP ScrollTrigger pour la caméra le long du modèle</li>
+<li>Lenis et SplitText pour le défilement et les titres</li>
+<h2>À réutiliser pour</h2>
+<li>industriel B2B dont le produit est technique ou caché</li>
+<li>fabricant de pièces ou de machines</li>
+<li>landing B2B qui doit prouver par les chiffres</li>
+<h2>Limites</h2>
+<li>Écran de chargement « ready » avant tout contenu</li>
+<li>Décalages de mise en page notables (CLS élevé)</li>
+<li>Longs paragraphes en capitales dans la séquence produit</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Gros plan 3D de la pièce, titre capitale court et un seul bouton orange vers les preuves. ([capture](captures/desktop-01.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Offre en trois colonnes à filets, chacune illustrée d&#x27;un pictogramme au trait. ([capture](captures/desktop-02.jpg))</li>
+<li><b>chiffres clés</b> — Un chiffre géant de résultat à gauche et la courbe de mesure qui le démontre à droite. ([capture](captures/desktop-03.jpg))</li>
+<li><b>section épinglée</b> — Modèle 3D du train de tiges que la caméra parcourt au scroll, avec texte explicatif à chaque arrêt. ([capture](captures/desktop-06.jpg))</li>
+<li><b>process/étapes</b> — Chaque outil présenté dans sa position réelle, avec étiquette orange et commandes passer / recommencer. ([capture](captures/desktop-09.jpg))</li>
+<li><b>liste/index</b> — Études de cas en fiches à filets sur fond clair, avec lieu et type de puits en en-tête. ([capture](captures/page1-01.jpg))</li>
+<li><b>loader/intro</b> — Écran sombre à trame de points avec un simple statut « prêt » et un carré orange. ([capture](captures/desktop-00-arrivee.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/078-sstr-friction-reduction.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>Astro, Barba.js, GSAP, Lenis, Lil-GUI/Tweakpane (debug), ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL</p>
 <p>Versions : GSAP 3.15.0 · Three.js r?</p>

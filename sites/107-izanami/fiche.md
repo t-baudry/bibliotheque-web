@@ -1,7 +1,7 @@
 # IZANAMI
 
 - Site : [https://izanami-official.com/](https://izanami-official.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/107-izanami.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,49 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : santé/bien-être — secteur : art de vivre japonais
+- Style : photographique, luxe/raffiné, organique/doux
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Maison qui diffuse l'esprit japonais par l'éducation, l'artisanat et des retraites : un récit lent dans la brume, de la forêt au pavillon de verre.
+
+**Ambiance :** Noir brun et brume vert-gris, serif fine (Playfair, mincho), textes minuscules espacés, photos de bonsaï, d'encens et d'eau.
+
+**Hero :** Écran noir puis forêt de conifères qui se dégage de la brume, une seule courte phrase en serif à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Entrée par la brume qui se dissipe au scroll
+- Passage de la forêt à l'intérieur d'un pavillon vitré
+- Collages d'images carrées qui flottent sur les photos d'architecture
+- Activités présentées en rangées texte et photo
+- Footer avec l'heure de deux villes
+
+## Comment c'est fait
+- Three.js pour les effets de brume
+- GSAP ScrollTrigger et SplitText
+- Transitions Swup et Alpine.js
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Spa, retraite ou lieu de bien-être haut de gamme
+- Marque d'artisanat ou de thé
+- Fondation culturelle
+
+## Limites
+- Textes minuscules et peu contrastés
+- Aucun CTA de réservation
+- Erreur de capture : page2-01 montre un autre site, sans rapport
+
+## Blocs remarquables
+- **loader/intro** — Écran noir avec une phrase unique avant que l'image n'apparaisse. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Forêt dans la brume en plein cadre, phrase courte en serif, repères discrets aux coins. ([capture](captures/desktop-01.jpg))
+- **transition de page** — On entre dans un pavillon vitré tandis que des vignettes carrées flottent par-dessus. ([capture](captures/desktop-03.jpg))
+- **section épinglée** — Texte serif à gauche, collage photo à droite, sur l'intérieur du pavillon qui reste fixe. ([capture](captures/desktop-04.jpg))
+- **liste/index** — Activités en rangées : titre serif, phrase, paragraphe, photo à droite. ([capture](captures/desktop-07.jpg))
+- **navigation/menu** — Nom de la rubrique écrit verticalement dans la marge gauche. ([capture](captures/desktop-08.jpg))
+- **footer** — Footer noir avec adresses et heure en direct de deux villes. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 Alpine.js, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swup, Three.js, Virtual scroll, WebGL

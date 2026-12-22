@@ -24,7 +24,32 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Spotify Wrapped Party</h1>
 <li>Site : [<a href="https://wrapped-party.activetheory.dev/](https://wrapped-party.activetheory.dev/" target="_blank" rel="noopener">https://wrapped-party.activetheory.dev/](https://wrapped-party.activetheory.dev/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-03 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok</li>
+<li>Type : campagne/expérience — secteur : événement musical</li>
+<li>Style : minimaliste, ludique/expérimental</li>
+<li>Note d&#x27;inspiration : 1/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;événement autour du bilan annuel d&#x27;une plateforme musicale ; la capture n&#x27;a rien rendu, aucun contenu n&#x27;est visible.</p>
+<p><b>Ambiance :</b> Non évaluable : écrans crème uniformes sur desktop, page d&#x27;erreur sur mobile.</p>
+<p><b>Hero :</b> Écran crème vide, aucun élément affiché au moment de la capture.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Physique 2D (Matter.js) détectée dans le code, probablement des éléments qui tombent ou s&#x27;entrechoquent</li>
+<li>Transitions de page Barba et animations Flip prévues</li>
+<li>Rien de vérifiable visuellement : capture à refaire</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>GSAP avec Flip et SplitText</li>
+<li>Matter.js pour une physique 2D</li>
+<li>Transitions Barba.js</li>
+<li>Contenu géré dans Sanity</li>
+<h2>À réutiliser pour</h2>
+<li>À revoir après une nouvelle capture</li>
+<h2>Limites</h2>
+<li>Captures desktop vides (fond crème) et mobile en erreur 429 Too Many Requests</li>
+<li>Aucune section ni CTA relevés dans data.json</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Rien d&#x27;exploitable : écran crème vide à l&#x27;arrivée. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Même écran vide plus bas dans la page, le contenu ne s&#x27;est pas chargé. ([capture](captures/desktop-04.jpg))</li>
+<li><b>hero</b> — Page d&#x27;erreur 429 : le serveur a refusé la capture mobile. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/101-spotify-wrapped-party.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>Barba.js, CMS Sanity, Flip (GSAP), GSAP, Matter.js, SplitText/SplitType, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 40 (voir <code>shaders.glsl</code>)</p>

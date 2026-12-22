@@ -1,0 +1,63 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "festival et label musical",
+ "style": [
+  "éditorial",
+  "photographique",
+  "swiss/grille"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Organisateur d'événements et label musical néerlandais qui tourne dans le monde. Le site réunit agenda, globe des villes, boutique de vêtements et catalogue de vinyles dans une mise en page mono très cadrée.",
+ "ambiance": "Blanc et noir, typo mono en capitales justifiées, logo manuscrit, affiches illustrées très colorées pour chaque date, photos de foule.",
+ "hero": "Vidéo aérienne d'un festival au bord de l'eau avec logo manuscrit, petite carte du prochain événement en bas à droite.",
+ "points_forts": [
+  "Prochaine date épinglée en vignette dans le coin du hero",
+  "Globe 3D qui pointe les villes passées et à venir",
+  "Affiches illustrées uniques par événement, présentées en cartes",
+  "Boutique intégrée avec photos de mannequins en coulisses",
+  "Carrousel de vinyles dont le disque sort de la pochette"
+ ],
+ "techniques": [
+  "Webflow avec Shopify pour la boutique",
+  "Three.js pour le globe",
+  "GSAP, ScrollTrigger, SplitText et Flip",
+  "Swiper et Lenis"
+ ],
+ "a_reprendre_pour": [
+  "festival ou organisateur de soirées",
+  "label ou salle de concert",
+  "marque qui mêle agenda et boutique"
+ ],
+ "limites": [
+  "Corps mono minuscule et justifié, pénible à lire",
+  "Plusieurs univers (agenda, shop, label) qui diluent l'action principale"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Vidéo aérienne du festival avec la prochaine date épinglée en vignette cliquable en bas à droite."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-04.jpg",
+   "idee": "Globe filaire qui pointe les villes de la tournée, coordonnées affichées à côté."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Événements à venir en cartes d'affiches illustrées, une identité par ville."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page2-01.jpg",
+   "idee": "Boutique de t-shirts photographiés en coulisses, prix et nom sous chaque photo."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "page3-01.jpg",
+   "idee": "Carrousel de vinyles où le disque central sort de sa pochette."
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "histoire spatiale",
+ "style": [
+  "3D/WebGL",
+  "dark tech",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 1,
+ "resume": "Récit interactif des 21 heures d'Apollo 11 sur la Lune : on atterrit sur un sol 3D et on explore des points d'intérêt.",
+ "ambiance": "Noir et gris lunaire, titre Futura géant en dégradé, labels AkkuratMono, cadre orange fin aux coins comme un viseur.",
+ "hero": "Titre géant dont le bas plonge derrière la courbure lunaire, phrase d'intention centrée, mission et année aux côtés, bouton pour atterrir.",
+ "points_forts": [
+  "Atterrissage en transition continue du titre au sol",
+  "Points d'intérêt typés (galerie, panorama, audio) posés sur le relief",
+  "Frise chronologique en bas d'écran",
+  "Cadre viseur aux coins qui donne le ton mission"
+ ],
+ "techniques": [
+  "Three.js (r159) pour le sol lunaire",
+  "Svelte avec GSAP et SplitText",
+  "Howler pour le son"
+ ],
+ "a_reprendre_pour": [
+  "exposition ou musée en ligne",
+  "récit historique interactif"
+ ],
+ "limites": [
+  "Les captures 04 à 14 sont identiques : l'exploration n'a pas été parcourue",
+  "Navigation par glisser, peu intuitive",
+  "Aucune orientation conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre géant à moitié caché derrière l'horizon lunaire, avec bouton d'atterrissage."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-02.jpg",
+   "idee": "Descente vers la surface en plein écran entre l'accueil et l'exploration."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-03.jpg",
+   "idee": "Surface 3D avec points d'intérêt pictogrammés et frise chronologique cliquable en bas."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Version mobile avec bouton « toucher pour atterrir » et cadre viseur conservé."
+  }
+ ]
+}

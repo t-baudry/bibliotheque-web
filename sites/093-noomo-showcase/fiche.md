@@ -1,7 +1,7 @@
 # Noomo Showcase
 
 - Site : [https://showcase.noomoagency.com/](https://showcase.noomoagency.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/093-noomo-showcase.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,42 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio 3D et WebGL
+- Style : dark tech, 3D/WebGL, typographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Vitrine annuelle d'un studio spécialisé en 3D web, ouverte sur un manifeste en capitales traversé par une structure de sphères chromées. La capture n'a saisi que cet écran d'ouverture.
+
+**Ambiance :** Noir étoilé et halo bleu électrique, grotesque Neue Montreal en capitales sur toute la largeur, mots clés en gras, mono GT America pour les libellés.
+
+**Hero :** Manifeste en cinq lignes justifiées sur toute la largeur, mots importants en gras ou surlignés de bleu, sculpture de sphères et de tubes en 3D au milieu du texte, bouton Get started en bas.
+
+## Ce qui vaut la peine d'être repris
+- Paragraphe-manifeste qui occupe tout l'écran comme un titre
+- Mots-clés mis en valeur par la graisse et un surlignage de couleur
+- Objet 3D qui s'imbrique dans le texte au lieu d'être posé à côté
+- Bouton d'entrée unique centré en pied d'écran
+
+## Comment c'est fait
+- Three.js pour la sculpture de sphères et le fond étoilé
+- GSAP et ScrollTrigger pour l'enchaînement
+- Nuxt/Vue
+
+## À réutiliser pour
+- Page d'accueil de studio créatif ou tech
+- Rétrospective annuelle d'une agence
+
+## Limites
+- Captures figées sur l'écran d'ouverture : les études de cas n'ont pas été vues
+- Texte en capitales sur toute la largeur, lecture lente
+- Scène 3D lourde en arrivée
+
+## Blocs remarquables
+- **hero** — Manifeste justifié pleine largeur avec mots surlignés en bleu et une sculpture 3D glissée entre les mots. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Le surlignage de couleur disparaît pour laisser le texte en blanc pur, l'accent se déplace au fil du temps. ([capture](captures/desktop-03.jpg))
+- **hero** — Sur mobile, le manifeste laisse place au nom du studio en très grand traversé par l'objet 3D, avec le bouton en bas. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 GSAP, Lil-GUI/Tweakpane (debug), Nuxt, ScrollTrigger, Three.js, Vue, WebGL

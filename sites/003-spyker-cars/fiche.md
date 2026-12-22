@@ -1,7 +1,7 @@
 # Spyker Cars
 
 - Site : [https://www.spykercars.com/](https://www.spykercars.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/003-spyker-cars.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : auto/mobilité — secteur : voitures de sport
+- Style : photographique, éditorial, luxe/raffiné
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Relance d'une marque néerlandaise de voitures de sport : un long récit vertical qui mêle lancement d'un modèle, héritage depuis 1880, boutique et actualités sur une seule page.
+
+**Ambiance :** Noir et blanc tranchés, touches de cuivre et de cuir, titres en capitales condensées, textes courts en grotesque suisse, alternance de pleins cadres et de grands blancs.
+
+**Hero :** Voiture dans une boîte de lumière en studio sombre, titre condensé centré en deux lignes et un seul bouton blanc vers le modèle.
+
+## Ce qui vaut la peine d'être repris
+- Gros plans matière (grille cuivrée, feux) qui portent le discours produit sans texte long
+- Archives d'époque disposées en collage autour du titre héritage
+- Boutique et actualités intégrées à la home avec prix visibles
+- Page héritage ouverte par une date géante en guise de titre
+
+## Comment c'est fait
+- Next.js et React
+- GSAP avec ScrollTrigger et SplitText pour les révélations de titres
+- Scroll lissé Lenis
+- Animations Lottie et curseur personnalisé
+
+## À réutiliser pour
+- Marque patrimoniale qui lance un nouveau produit
+- Constructeur ou artisan haut de gamme avec boutique de produits dérivés
+- Site de marque où l'histoire doit précéder la vente
+
+## Limites
+- Bandeau cookies massif qui masque le bas de chaque écran
+- Aucun appel à l'action commercial fort hors boutique et newsletter
+
+## Blocs remarquables
+- **hero** — Produit éclairé comme en studio photo, titre condensé et un seul bouton : la sobriété fait le luxe. ([capture](captures/desktop-00-arrivee.jpg))
+- **produit/fonctionnalités** — Paragraphe court face à un gros plan de détail technique pour raconter le savoir-faire. ([capture](captures/desktop-02.jpg))
+- **texte animé** — Devise de marque en capitales condensées blanches sur un aplat noir, comme une respiration entre deux chapitres. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Photos d'archives éparpillées à des tailles variées autour d'un titre central pour évoquer un album. ([capture](captures/desktop-06.jpg))
+- **fiche produit** — Produits dérivés avec prix posés sur des photos d'archives, la boutique s'insère dans le récit. ([capture](captures/desktop-08.jpg))
+- **blog/actualités** — Trois cartes d'actualité à visuel haut, date et catégorie en micro-texte. ([capture](captures/desktop-09.jpg))
+- **loader/intro** — Logo signature seul sur un rideau blanc qui se lève sur le noir entre deux pages. ([capture](captures/page1-01.jpg))
+- **chiffres clés** — Année de fondation en chiffres géants comme titre de page, à côté d'un portrait d'archive. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lottie, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll

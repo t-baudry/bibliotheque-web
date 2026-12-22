@@ -1,0 +1,168 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>RISK</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>RISK</h1>
+<li>Site : [<a href="https://www.risk.film/](https://www.risk.film/" target="_blank" rel="noopener">https://www.risk.film/](https://www.risk.film/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-05 — statut : ok</li>
+<li>Type : studio/agence — secteur : post-production vidéo</li>
+<li>Style : vidéo plein cadre, ludique/expérimental, dark tech</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Studio de post-production qui ouvre directement sur un film en plein cadre ; une notification de messagerie apparaît par-dessus comme si elle venait du téléphone de l&#x27;héroïne. Dégradés de couleur et glitchs servent de transitions.</p>
+<p><b>Ambiance :</b> Film aux tons bleu ciel et peau, dégradés feu et bleu nuit pour les écrans d&#x27;interface, capitales larges Syncopate, petit cadre d&#x27;interface façon tableau de bord.</p>
+<p><b>Hero :</b> Vidéo plein cadre d&#x27;une coureuse, logo en relief translucide sur le visage, bulle de message en haut à droite, cadre de commandes au centre bas.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Bulle de notification intégrée dans le récit du film</li>
+<li>Compteur de chargement géant sur un dégradé déformé</li>
+<li>Glitchs de logo qui découpent l&#x27;image</li>
+<li>Cadre de contrôle commun à toutes les pages</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>GSAP 3.13 avec ScrollTrigger, Lenis</li>
+<li>Curtains.js et Unicorn Studio pour les déformations d&#x27;image</li>
+<li>Three.js r170, jQuery</li>
+<h2>À réutiliser pour</h2>
+<li>Studio vidéo, réalisateur ou post-production</li>
+<li>Lancement d&#x27;un film ou d&#x27;une campagne vidéo</li>
+<h2>Limites</h2>
+<li>Aucune information sur les services sur l&#x27;accueil</li>
+<li>Page de 540 000 px de haut : défilement piloté, pas lisible</li>
+<li>Texte d&#x27;interface minuscule</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Compteur de 0 à 100 en grand dans un coin, sur un dégradé feu et bleu étiré, logo au centre. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Film plein cadre avec une fausse notification de message qui s&#x27;écrit, intégrée à l&#x27;histoire. ([capture](captures/desktop-01.jpg))</li>
+<li><b>navigation/menu</b> — Petit cadre central en bas regroupant logo, slogan et trois commandes, comme un lecteur vidéo. ([capture](captures/desktop-04.jpg))</li>
+<li><b>transition de page</b> — Le logo se fragmente en éclats glitch au-dessus de l&#x27;image pendant le changement de plan. ([capture](captures/desktop-09.jpg))</li>
+<li><b>galerie/projets</b> — Page des réalisations en bandeau de vignettes vidéo posé sur un grand dégradé coloré. ([capture](captures/page1-01.jpg))</li>
+<li><b>équipe/à propos</b> — Texte de présentation en colonne étroite à gauche, sur le même dégradé que le chargement. ([capture](captures/page2-01.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/110-risk.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Curtains.js, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Taxi.js, Three.js, Unicorn Studio, Virtual scroll, WebGL, Webflow, jQuery</p>
+<p>Versions : GSAP 3.13.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 32 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#e6d5bb"></i>#e6d5bb</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#e6d5bb"></i>#e6d5bb</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Syncopate · Redhatdisplay</p>
+<h3>Fichiers de police chargés</h3>
+<li>pe0pMIuPIYBCpEV5eFdKvtKqBP5v.woff2</li>
+<li>69d50ed187dd2a7f5cbec794_RedHatDisplay-Black.ttf</li>
+<li>pe0sMIuPIYBCpEV5eFdCBfe_.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Syncopate, sans-serif</td><td>12.6px</td><td>700</td><td>12.6px</td><td>-0.756px</td><td>uppercase</td></tr>
+<tr><td>h2</td><td>Syncopate, sans-serif</td><td>12.6px</td><td>700</td><td>13.23px</td><td>-0.756px</td><td>uppercase</td></tr>
+<tr><td>h3</td><td>Redhatdisplay, Arial, sans-serif</td><td>7.2px</td><td>900</td><td>7.92px</td><td>1.008px</td><td>uppercase</td></tr>
+<tr><td>a</td><td>Redhatdisplay, Arial, sans-serif</td><td>7.2px</td><td>900</td><td>7.2px</td><td>1.008px</td><td>uppercase</td></tr>
+<tr><td>body</td><td>Syncopate, sans-serif</td><td>14.4px</td><td>500</td><td>14.4px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>7.2px (47) · 12.6px (12) · 14.4px (4) · 5.4px (4)</p>
+<h3>Arrondis</h3>
+<p>aucun (angles droits)</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>ease 0.3s ×13</li>
+<h3>Points de rupture (media queries)</h3>
+<p>991px · 767px · 479px · 768px · 1750px · 992px · 1749px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--black: black;
+--beige: #e6d5bb;
+--color-neutral-300&lt;deleted|variable-1d6890ef-448c-9061-c4bf-c4a137eac590&gt;: #e3e1de;
+--white: white;
+--color-success&lt;deleted|variable-9f54a720-69d3-aab8-4e89-4762934afb98&gt;: #0ba954;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 540000 px — 1204 nœuds DOM — canvas 2, vidéos 6, images 0</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .page-wrapper</td><td>540000</td><td>Director</td><td>7</td></tr>
+<tr><td>2</td><td>canvas#glass-logo .</td><td>900</td><td></td><td>0</td></tr>
+</table>
+<p><b>Navigation :</b> works · about · contact</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : RISK FILM</li>
+<li>Description : RISK is a post-production studio crafting bold visual identities through storytelling, emotion and creative risk-taking for brands, agencies and artists.</li>
+<li>Langue : en — canonical : <a href="https://www.risk.film/" target="_blank" rel="noopener">https://www.risk.film/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 6 — images sans alt : 0/0</li>
+<h3>Plan des titres</h3>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 Florian Cuszacq</li>
+<li>H1 TF1</li>
+<li>H2 Lilou Ruel X Cateye&#x27;s</li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 Florian Cuszacq</li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 MARTIN RIVET</li>
+<li>H1 SPHERE PERFORMANCE</li>
+<li>H2 WE TOOK THE TIME</li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 MARTIN RIVET</li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 </li>
+<li>H1 HELLOFRESH</li>
+<li>H2 A TAAABLE</li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 </li>
+<li>H3 Director</li>
+<li>H3 :</li>
+<li>H3 Florian Cuszacq</li>
+<li>H1 IRUN X SALOMON</li>
+<li>H2 OFF-TRAIL DIVISION</li>
+<li>H3 Director</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 124 ms · LCP 7384 ms (DIV.load-nbr-w) · CLS 0.034 · load 3641 ms</li>
+<li>47 requêtes · 19541 Ko transférés</li>
+<li>Par type : Document 1 req / 22 Ko, Stylesheet 3 req / 1 Ko, Script 5 req / 449 Ko, Font 3 req / 75 Ko, Media 30 req / 18652 Ko, Fetch 2 req / 31 Ko, Image 2 req / 308 Ko, Other 1 req / 3 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>8439 Ko — Media — <a href="https://risk-film.b-cdn.net/HELLOFRESH/HF-SHORT_MUTED.mp4" target="_blank" rel="noopener">https://risk-film.b-cdn.net/HELLOFRESH/HF-SHORT_MUTED.mp4</a></li>
+<li>4095 Ko — Media — <a href="https://risk-film.b-cdn.net/Sphere%20performance/Sphere-Short-Muted.mp4" target="_blank" rel="noopener">https://risk-film.b-cdn.net/Sphere%20performance/Sphere-Short-Muted.mp4</a></li>
+<li>3061 Ko — Media — <a href="https://risk-film.b-cdn.net/OFF-TRAIL%20DIVISION/iRun-Short-Muted.mp4" target="_blank" rel="noopener">https://risk-film.b-cdn.net/OFF-TRAIL%20DIVISION/iRun-Short-Muted.mp4</a></li>
+<li>2704 Ko — Media — <a href="https://risk-film.b-cdn.net/Deezer/Deezer-Short-Muted.mp4" target="_blank" rel="noopener">https://risk-film.b-cdn.net/Deezer/Deezer-Short-Muted.mp4</a></li>
+<li>358 Ko — Script — <a href="https://risk-film.netlify.app/main.js" target="_blank" rel="noopener">https://risk-film.netlify.app/main.js</a></li>
+<li>321 Ko — Media — <a href="https://risk-film.b-cdn.net/Cateyes/202609301453.mp4" target="_blank" rel="noopener">https://risk-film.b-cdn.net/Cateyes/202609301453.mp4</a></li>
+<li>240 Ko — Image — <a href="https://assets.unicorn.studio/images/s1BzqjqNZnVCIWoOOGEuLZcRVRa2/Risk_Logo_Plein_Blanc_combined_1767863423686.png" target="_blank" rel="noopener">https://assets.unicorn.studio/images/s1BzqjqNZnVCIWoOOGEuLZcRVRa2/Risk_Logo_Plein_Blanc_combined_1767863423686.png</a></li>
+<li>68 Ko — Image — <a href="https://assets.unicorn.studio/images/s1BzqjqNZnVCIWoOOGEuLZcRVRa2/RISK-Grad-1.jpg" target="_blank" rel="noopener">https://assets.unicorn.studio/images/s1BzqjqNZnVCIWoOOGEuLZcRVRa2/RISK-Grad-1.jpg</a></li>
+<li>Services tiers : cdn.prod.website-files.com, ajax.googleapis.com, d3e54v103j8qbb.cloudfront.net, fonts.googleapis.com, fonts.gstatic.com, cdn.jsdelivr.net, risk-film.b-cdn.net, assets.unicorn.studio, risk-film.netlify.app</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;14px&#x27;, &#x27;lineHeight&#x27;: &#x27;14px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.risk.film/works" target="_blank" rel="noopener">https://www.risk.film/works</a></li>
+<li><a href="https://www.risk.film/about" target="_blank" rel="noopener">https://www.risk.film/about</a></li>
+<li><a href="https://www.risk.film/work/lilou-ruel-x-cateyes" target="_blank" rel="noopener">https://www.risk.film/work/lilou-ruel-x-cateyes</a></li></main></body></html>

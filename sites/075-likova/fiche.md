@@ -1,7 +1,7 @@
 # LIKOVA
 
 - Site : [https://likova.space/](https://likova.space/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/075-likova.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : bureaux tertiaires
+- Style : corporate premium, photographique, minimaliste, dark tech
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Site de commercialisation d'un centre d'affaires de classe A, porté par des rendus nocturnes du bâtiment. Il propose de choisir un bureau et de le garder en favori, comme un catalogue.
+
+**Ambiance :** Bleu nuit et blanc, rendus 3D éclairés au crépuscule, une seule grotesque TT Norms en capitales espacées, détails dorés de la façade.
+
+**Hero :** Logotype en capitales très espacées dans un cartouche blanc qui mord sur le rendu du bâtiment, courte promesse à droite dans le ciel.
+
+## Ce qui vaut la peine d'être repris
+- Cartouche blanc du logo qui découpe la photo et se réduit au scroll
+- Grande lettre de classe A encadrée, posée devant le bâtiment comme un label
+- Accès Choisir un bureau et Favoris en permanence dans la nav
+- Page Favoris pour retrouver les bureaux retenus avant de contacter
+
+## Comment c'est fait
+- Locomotive Scroll pour le défilement
+- Barba.js pour les transitions, Keen Slider pour les galeries
+- Three.js pour l'objet de verre en cubes
+
+## À réutiliser pour
+- Commercialisation de bureaux ou de locaux d'activité
+- Programme immobilier avec sélection de lots
+- Promoteur qui veut un parcours catalogue simple
+
+## Limites
+- Texte courant en petites capitales sur bleu sombre, peu lisible
+- Titres de sections mêlant anglais et russe dans le code (contenu pas finalisé)
+
+## Blocs remarquables
+- **hero** — Cartouche blanc du logotype qui mord sur le rendu, la photo semble découpée par la marque. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Classe du bâtiment affichée en grande lettre dans un cadre fin, comme un label de qualité. ([capture](captures/desktop-02.jpg))
+- **texte animé** — Manifeste en capitales blanches sur bleu nuit avec un objet de verre en 3D en dessous. ([capture](captures/desktop-05.jpg))
+- **galerie/projets** — Collage de détails de façade en grille serrée, plans rapprochés de la matière. ([capture](captures/desktop-07.jpg))
+- **fiche produit** — Page de favoris pour garder les bureaux repérés, avec bouton direct vers la sélection. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Barba.js, Highway, Keen slider, Lil-GUI/Tweakpane (debug), Locomotive Scroll, SplitText/SplitType, Three.js, WebGL, jQuery

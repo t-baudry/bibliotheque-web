@@ -1,0 +1,50 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "maroquinerie de luxe",
+ "style": [
+  "illustratif",
+  "rétro/vintage",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Expérience de marque autour d'un sac présenté comme un voyage en train à travers la Toscane, en chapitres à explorer avec un cadeau à la clé. La capture est restée bloquée sur l'écran d'entrée.",
+ "ambiance": "Compartiment de train rétro en bois et cuir sombre, grand panneau vert olive aux bords découpés, grotesque large en capitales blanches, invitation à activer le son.",
+ "hero": "Intérieur de wagon en 3D avec une valise sur la banquette, panneau vert façon étiquette de voyage au centre portant le titre, bouton Start now en forme de ticket.",
+ "points_forts": [
+  "Promesse claire dès l'entrée : explorer chaque chapitre pour recevoir un cadeau",
+  "Décor de wagon qui pose l'univers du voyage avant tout texte",
+  "Bouton de départ dessiné comme un billet, cohérent avec le thème",
+  "Invitation au son discrète en bas d'écran"
+ ],
+ "techniques": [
+  "Three.js pour le décor du wagon",
+  "GSAP, ScrollTrigger et Lottie pour les animations",
+  "Howler pour l'ambiance sonore, Vue côté interface"
+ ],
+ "a_reprendre_pour": [
+  "Lancement de produit en format jeu à chapitres avec récompense",
+  "Opération saisonnière d'une marque de mode ou d'accessoires"
+ ],
+ "limites": [
+  "Capture figée sur l'écran d'intro : les chapitres n'ont pas été vus",
+  "Tout passe par un clic d'entrée et le son, aucun contenu sans interaction"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran d'entrée dans un décor 3D avec une promesse de récompense et un seul bouton pour commencer."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "mobile-01.jpg",
+   "idee": "Panneau vertical aux bords découpés façon étiquette, titre, promesse et bouton billet empilés pour le pouce."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "mobile-02.jpg",
+   "idee": "Invitation à activer le son placée en tête d’écran avec une icône de casque, avant tout contenu."
+  }
+ ]
+}

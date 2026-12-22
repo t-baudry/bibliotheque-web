@@ -1,0 +1,66 @@
+{
+ "type": "studio/agence",
+ "secteur": "post-production vidéo",
+ "style": [
+  "vidéo plein cadre",
+  "ludique/expérimental",
+  "dark tech"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 1,
+ "resume": "Studio de post-production qui ouvre directement sur un film en plein cadre ; une notification de messagerie apparaît par-dessus comme si elle venait du téléphone de l'héroïne. Dégradés de couleur et glitchs servent de transitions.",
+ "ambiance": "Film aux tons bleu ciel et peau, dégradés feu et bleu nuit pour les écrans d'interface, capitales larges Syncopate, petit cadre d'interface façon tableau de bord.",
+ "hero": "Vidéo plein cadre d'une coureuse, logo en relief translucide sur le visage, bulle de message en haut à droite, cadre de commandes au centre bas.",
+ "points_forts": [
+  "Bulle de notification intégrée dans le récit du film",
+  "Compteur de chargement géant sur un dégradé déformé",
+  "Glitchs de logo qui découpent l'image",
+  "Cadre de contrôle commun à toutes les pages"
+ ],
+ "techniques": [
+  "GSAP 3.13 avec ScrollTrigger, Lenis",
+  "Curtains.js et Unicorn Studio pour les déformations d'image",
+  "Three.js r170, jQuery"
+ ],
+ "a_reprendre_pour": [
+  "Studio vidéo, réalisateur ou post-production",
+  "Lancement d'un film ou d'une campagne vidéo"
+ ],
+ "limites": [
+  "Aucune information sur les services sur l'accueil",
+  "Page de 540 000 px de haut : défilement piloté, pas lisible",
+  "Texte d'interface minuscule"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Compteur de 0 à 100 en grand dans un coin, sur un dégradé feu et bleu étiré, logo au centre."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Film plein cadre avec une fausse notification de message qui s'écrit, intégrée à l'histoire."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-04.jpg",
+   "idee": "Petit cadre central en bas regroupant logo, slogan et trois commandes, comme un lecteur vidéo."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-09.jpg",
+   "idee": "Le logo se fragmente en éclats glitch au-dessus de l'image pendant le changement de plan."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-01.jpg",
+   "idee": "Page des réalisations en bandeau de vignettes vidéo posé sur un grand dégradé coloré."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Texte de présentation en colonne étroite à gauche, sur le même dégradé que le chargement."
+  }
+ ]
+}

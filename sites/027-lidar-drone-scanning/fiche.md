@@ -1,7 +1,7 @@
 # Lidar Drone Scanning
 
 - Site : [https://drone.riotters.com/](https://drone.riotters.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/027-lidar-drone-scanning.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : drone d'inspection LiDAR
+- Style : minimaliste, 3D/WebGL, swiss/grille
+- Note d'inspiration : 3/5 — transposable sur un site client : 3/5
+
+## En bref
+Démo technique pour un drone d'inspection d'infrastructures : page unique très aérée où les caractéristiques se lisent sur un instrument circulaire animé.
+
+**Ambiance :** Blanc et bleu glacier, grotesque fine en très grand corps, légendes en mono entre crochets, aucun aplat de couleur.
+
+**Hero :** Nom de marque géant en verre dépoli sur un dégradé bleu pâle, accroche en deux lignes en bas à gauche, invitation à scroller à droite.
+
+## Ce qui vaut la peine d'être repris
+- Titre de section en corps énorme qui entre par le bas de l'écran
+- Phrase révélée mot à mot du gris au noir
+- Jauge en demi-cercle qui pivote vers la caractéristique active
+- Onglets par secteur avec photo pour les cas d'usage
+
+## Comment c'est fait
+- Next.js et React
+- Three.js via React Three Fiber avec postprocessing
+- Animations Rive
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Fiche produit industriel avec trois chiffres clés
+- Start-up hardware B2B
+- Présentation de spécifications techniques
+
+## Limites
+- Un seul CTA de contact sur toute la page
+- Beaucoup de vide entre les informations, lecture lente
+- Démo de studio plus que site commercial
+
+## Blocs remarquables
+- **hero** — Logotype géant en matière translucide sur dégradé froid, accroche discrète en bas. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Phrase de promesse qui se colore mot à mot au scroll. ([capture](captures/desktop-02.jpg))
+- **chiffres clés** — Trois caractéristiques sous une jauge en arc ; la valeur active passe en noir, les autres restent grises. ([capture](captures/desktop-06.jpg))
+- **section épinglée** — La jauge reste fixe et son index tourne d'une spécification à l'autre. ([capture](captures/desktop-08.jpg))
+- **produit/fonctionnalités** — Titre géant puis onglets de secteurs, texte à gauche et photo aérienne à droite. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 Lenis, Next.js, Postprocessing, React, React Three Fiber, Rive, Three.js, Virtual scroll, WebGL

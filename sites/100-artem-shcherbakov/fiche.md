@@ -1,7 +1,7 @@
 # Artem Shcherbakov
 
 - Site : [https://artemartemartem.com/](https://artemartemartem.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/100-artem-shcherbakov.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : réalisateur CGI
+- Style : typographique, vidéo plein cadre, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Portfolio d'un réalisateur qui mêle prise de vue réelle et 3D. Ton direct à la première personne, gribouillis verts sur les titres, vidéos traitées comme un vieil écran cathodique.
+
+**Ambiance :** Blanc ou vidéo plein cadre, grotesque ronde très grasse, griffonnages vert fluo, effet de lignes de balayage sur les images.
+
+**Hero :** « Hey » griffonné en vert sur le nom, vidéo dans une capsule au centre, courte bio à droite et petit personnage dessiné.
+
+## Ce qui vaut la peine d'être repris
+- Annotations manuscrites vert fluo sur les titres
+- Vidéo dans une capsule qui s'agrandit en plein écran au scroll
+- Liste de projets en très gros texte gris sur la vidéo, le projet survolé passe en blanc
+- Paragraphe-CV géant où les noms de clients s'enchaînent
+- Page travaux avec filtres en gros mots et bascule grille/liste
+
+## Comment c'est fait
+- Next.js et React Three Fiber
+- Postprocessing pour l'effet cathodique et les lignes de balayage
+- GSAP, ScrollTrigger et Lenis
+- Curseur personnalisé
+
+## À réutiliser pour
+- réalisateur ou motion designer
+- studio vidéo ou 3D
+- portfolio personnel au ton direct
+
+## Limites
+- Effet cathodique qui dégrade la lecture des images
+- Contact réduit à un lien en haut à droite
+
+## Blocs remarquables
+- **hero** — Mot d'accueil griffonné en vert sur le nom, vidéo en capsule et bio courte de part et d'autre. ([capture](captures/desktop-01.jpg))
+- **loader/intro** — Compteur de chargement seul au centre d'un écran blanc. ([capture](captures/desktop-00-arrivee.jpg))
+- **liste/index** — Projets en très gros texte gris empilés sur la vidéo, le projet actif en blanc et rayé au feutre. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Paragraphe-CV géant centré qui égrène les réalisations et clients. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Filtres de catégories en gros mots et bascule grille/liste en tête de la page travaux. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Next.js, Postprocessing, React, React Three Fiber, ScrollTrigger, Three.js, Virtual scroll, WebGL

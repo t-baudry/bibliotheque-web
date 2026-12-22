@@ -1,7 +1,7 @@
 # Realevate
 
 - Site : [https://realevate.agency/](https://realevate.agency/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/036-realevate.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : investissement immobilier
+- Style : typographique, coloré/pop, photographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Agence d'investissement immobilier à Chypre, au Monténégro et en Géorgie, qui range son offre en quatre collections de couleur. Chaque collection reprend le même gabarit recoloré.
+
+**Ambiance :** Blanc et bleu marine, puis un aplat par collection (marine, vert, prune, noir) ; sans-serif ronde (Google Sans) en très gros corps, logo en capitales larges (Monument Extended).
+
+**Hero :** Mot géant qui défile en boucle derrière une petite photo carrée centrée, accroche courte, badge de prix d'entrée et bouton de sélection en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Offre découpée en quatre collections nommées, chacune avec sa couleur
+- Prix d'entrée affiché dès le premier écran
+- Même gabarit recoloré par collection, facile à décliner
+- Cartes de collection lisibles sur mobile
+
+## Comment c'est fait
+- GSAP 3.12 avec ScrollTrigger et SplitText
+- Texte en défilement continu masqué par une image centrale
+- Pages collection générées sur un seul modèle de couleur
+
+## À réutiliser pour
+- Promoteur ou agence immobilière avec plusieurs gammes
+- Landing qui doit orienter vers trois ou quatre offres
+- Marque qui segmente par univers de couleur
+
+## Limites
+- Mot géant coupé par l'image, lecture du titre approximative
+- Très peu de contenu sous les cartes de collection
+
+## Blocs remarquables
+- **hero** — Mot géant en boucle qui passe derrière une petite photo centrale, avec prix d'entrée en badge sous l'accroche. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Quatre colonnes verticales de couleur avec titre pivoté à 90°, phrase de description et photo en bas : un sommaire d'offres en un écran. ([capture](captures/desktop-02.jpg))
+- **transition de page** — La page d'une collection reprend le hero de l'accueil dans sa couleur : on sait où l'on est sans lire. ([capture](captures/page1-01.jpg))
+- **liste/index** — Sur mobile les colonnes deviennent des cartes horizontales titre plus photo, empilées et lisibles. ([capture](captures/mobile-02.jpg))
+- **CTA final** — Bouton de sélection et icône de menu groupés en bas à droite sur chaque page, toujours au même endroit. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 GSAP, ScrollTrigger, SplitText/SplitType

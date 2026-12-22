@@ -1,7 +1,7 @@
 # bleibtgleich26
 
 - Site : [https://bleibtgleich.dev/](https://bleibtgleich.dev/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/041-bleibtgleich26.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : designer UX/UI
+- Style : typographique, monochrome, swiss/grille
+- Note d'inspiration : 5/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio d'un designer-développeur entièrement typographique, en noir sur blanc, avec une invention d'interface à chaque section.
+
+**Ambiance :** Akzidenz Grotesk noir très serré, blanc total, moitiés du pseudo en gris clair aux coins de l'écran, un seul avatar masqué comme signe.
+
+**Hero :** Avatar noir stylisé en haut, ligne verticale fine, nom et titre en bloc typographique décalé, deux moitiés du pseudo en gris aux coins bas.
+
+## Ce qui vaut la peine d'être repris
+- Mise en page typographique en escalier, très reconnaissable
+- Projets en orbite 3D de vignettes autour du titre
+- Tableau de prix serré et lisible
+- Contact sous forme de cadran de téléphone rotatif
+
+## Comment c'est fait
+- GSAP avec ScrollTrigger, SplitText et DrawSVG
+- Three.js (r128) pour les orbites de vignettes
+- Barba.js pour les transitions, Lenis pour le scroll
+
+## À réutiliser pour
+- portfolio de designer
+- site de studio indépendant
+- page manifeste typographique
+
+## Limites
+- Les idées de navigation demandent un temps d'apprentissage
+- Peu de visuels de projets sur la page d'accueil
+
+## Blocs remarquables
+- **hero** — Nom et titre composés en escalier le long d'un filet vertical, pseudo coupé en deux aux coins de l'écran. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Vignettes de projets qui tournent en anneau 3D autour du mot « Work » et des années. ([capture](captures/desktop-04.jpg))
+- **chiffres clés** — Prix listés en tableau très fin par année, avec une seule image de trophée en couleur. ([capture](captures/desktop-06.jpg))
+- **texte animé** — Phrase manifeste en escalier et compteur entre parenthèses qui défile en bas. ([capture](captures/desktop-07.jpg))
+- **formulaire/contact** — Liens de contact disposés sur un cadran de téléphone rotatif autour de l'avatar. ([capture](captures/page2-01.jpg))
+- **galerie/projets** — Expérimentations en cadres flottants dispersés autour d'un mot central. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 Barba.js, DrawSVG/MorphSVG, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL, Webflow, jQuery

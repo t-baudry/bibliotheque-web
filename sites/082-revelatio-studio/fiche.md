@@ -1,7 +1,7 @@
 # Revelatio Studio
 
 - Site : [https://revelatio.studio/](https://revelatio.studio/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/082-revelatio-studio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : branding et produit digital
+- Style : dark tech, corporate premium, swiss/grille
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Studio brésilien branding, design produit et développement. La photo d'équipe d'ouverture est rendue en grille de points lumineux façon écran LED, puis le site déroule projets, compétences et villes clientes.
+
+**Ambiance :** Noir et blanc, une seule grotesque Neue Haas en corps moyen, photos de projets colorées en contrepoint, mise en page sobre et dense.
+
+**Hero :** Photo de l'équipe convertie en matrice de points lumineux sur une surface courbe, phrase de positionnement en bas à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Photo d'équipe en matrice de points qui se précise au scroll jusqu'à la vraie photo
+- Liste des villes clientes en gros texte gris où une ville s'allume à la fois
+- Compétences listées en colonnes par pôle, très lisibles
+- Cartes projets avec tags et une phrase d'angle
+- CTA « parlons-en » en bouton discret toujours présent
+
+## Comment c'est fait
+- Webflow avec GSAP, ScrollTrigger et SplitText
+- Canvas WebGL Three.js pour l'effet de points
+- Swiper pour les carrousels
+- Lottie et curseur personnalisé
+
+## À réutiliser pour
+- agence ou ESN qui veut montrer son équipe
+- cabinet de conseil avec clients internationaux
+- studio produit digital
+
+## Limites
+- Hero sombre et peu lisible : on ne reconnaît l'équipe qu'au troisième écran
+- Liste de compétences longue et sans hiérarchie
+
+## Blocs remarquables
+- **hero** — Photo d'équipe rendue en points lumineux sur un écran courbe, accroche en bas à gauche. ([capture](captures/desktop-00-arrivee.jpg))
+- **équipe/à propos** — La matrice de points se resserre jusqu'à révéler la photo de groupe au scroll. ([capture](captures/desktop-03.jpg))
+- **preuve sociale/logos** — Villes clientes en texte gris, une ville passe en blanc à chaque pas de scroll. ([capture](captures/desktop-08.jpg))
+- **produit/fonctionnalités** — Compétences en colonnes par pôle sur fond blanc, lecture rapide. ([capture](captures/desktop-06.jpg))
+- **galerie/projets** — Cartes projets en grille irrégulière avec tags de service et phrase d'angle. ([capture](captures/desktop-05.jpg))
+- **équipe/à propos** — Page à propos qui finit sur une photo de groupe lumineuse et souriante en pleine largeur. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Lottie, React, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, WebGL, Webflow, jQuery

@@ -1,0 +1,51 @@
+{
+ "type": "luxe/mode",
+ "secteur": "joaillerie",
+ "style": [
+  "luxe/raffiné",
+  "minimaliste",
+  "photographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Expérience de marque Cartier autour des pierres de couleur, où l'on choisit une gemme pour entendre son histoire. La capture n'a quasiment rien saisi : modale de cookies sur desktop et accès refusé sur les pages internes.",
+ "ambiance": "Fond gris soyeux puis blanc nacré, serif de la maison en capitales et italiques mêlées, pierres saphir et émeraude comme seules couleurs.",
+ "hero": "Titre serif sur deux lignes décalées en bas de l'écran, mention de chapitre, bouton son en bas à droite ; sur mobile, deux pierres en gros plan au centre.",
+ "points_forts": [
+  "Titre composé en jeu de casse et de décalage, très typé maison de luxe",
+  "Pierres photographiées seules, en très gros plan, comme sujets uniques de l'écran",
+  "Halo coloré qui se diffuse autour de la pierre choisie (vu sur mobile)",
+  "Son et pause proposés dès l'arrivée"
+ ],
+ "techniques": [
+  "Nuxt/Vue avec GSAP, ScrollTrigger et SplitText selon data.json",
+  "Barba.js pour les transitions",
+  "Polices propriétaires Brilliant Cut et Fancy Cut"
+ ],
+ "a_reprendre_pour": [
+  "Lancement de collection pour une marque de bijoux ou de cosmétique",
+  "Page de choix d'un produit-héros parmi quelques variantes"
+ ],
+ "limites": [
+  "Capture inexploitable sur desktop : modale de cookies sur chaque écran, pages internes en Access Denied",
+  "Navigation et contenu réel non observés, analyse fondée surtout sur le mobile",
+  "Expérience sonore et narrative, sans parcours d'achat"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre serif en deux lignes décalées, mélange italique et capitales, posé bas dans le cadre sur fond soyeux."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "mobile-01.jpg",
+   "idee": "Deux pierres en très gros plan empilées avec une invite courte à choisir : un sélecteur de produit réduit à l'essentiel."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "mobile-02.jpg",
+   "idee": "Halo de couleur qui se diffuse autour du produit sélectionné pour confirmer le choix sans texte."
+  }
+ ]
+}

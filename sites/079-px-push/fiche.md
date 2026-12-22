@@ -1,7 +1,7 @@
 # PX PUSH
 
 - Site : [https://pxpush.com/](https://pxpush.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/079-px-push.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : design par abonnement
+- Style : rétro/vintage, coloré/pop, typographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Abonnement de design à prix fixe vendu avec une esthétique de télé des années 2000 : logo chromé, lignes de balayage, disquette 3D.
+
+**Ambiance :** Bleu ciel puis bleu électrique, gris écran, typo serrée SemiSqueezed en bandeaux défilants, mono pour les détails, vignettage CRT.
+
+**Hero :** Bandeau de texte défilant géant en haut, logo chromé au centre sur fond de ciel, petit encart vidéo en bas à gauche.
+
+## Ce qui vaut la peine d'être repris
+- Bandeaux défilants qui servent de titres de section
+- Avantages en liste avec photo à droite qui se replient en accordéon
+- Offres présentées sur une disquette 3D
+- Prix barré et liste de ce qui est inclus, très clair
+
+## Comment c'est fait
+- Three.js (r180) pour le logo chromé et la disquette
+- Nuxt/Vue avec contenu Contentful
+- Effets CSS de lignes de balayage, vignette et curseur maison
+- Lenis, GSAP/ScrollTrigger et SplitText
+
+## À réutiliser pour
+- offre de service par abonnement
+- landing de studio avec tarifs
+- marque qui assume une référence rétro
+
+## Limites
+- Effets CRT qui réduisent le contraste du texte
+- Démarrage via un formulaire Typeform externe
+
+## Blocs remarquables
+- **hero** — Logo chromé 3D sur ciel, titre en bandeau défilant coupé par les bords. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Nom de marque en bandeau défilant ponctué de points, sur écran gris vignetté. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Avantages en grands intitulés sur bleu électrique, chacun avec un paragraphe mono et une photo. ([capture](captures/desktop-06.jpg))
+- **section épinglée** — Les avantages se replient en liste compacte avec miniatures au fil du scroll. ([capture](captures/desktop-08.jpg))
+- **tarifs** — Formule avec prix barré, liste d'inclus en mono et bouton pleine largeur, disquette 3D à gauche. ([capture](captures/desktop-10.jpg))
+- **équipe/à propos** — Page À propos ouverte par le même bandeau défilant et le logo chromé. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, Vue, WebGL

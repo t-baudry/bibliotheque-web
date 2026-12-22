@@ -1,7 +1,7 @@
 # Mosbys Files
 
 - Site : [https://www.mosbyfiles.com/](https://www.mosbyfiles.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/081-mosbys-files.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : histoire de l'architecture
+- Style : éditorial, coloré/pop, typographique, rétro/vintage
+- Note d'inspiration : 5/5 — transposable sur un site client : 3/5
+
+## En bref
+Projet éditorial sur les architectes du modernisme américain, présenté comme un classeur à onglets colorés. Chaque architecte est un intercalaire qu'on tire pour ouvrir sa fiche.
+
+**Ambiance :** Fond noir, intercalaires bleu, vert, violet et rouge vifs, grotesque condensée noire très grasse pour les titres, serif Signifier pour les noms, mono IBM Plex pour les notes.
+
+**Hero :** Titre condensé blanc énorme centré, sous-titre en serif grise, puis une pile d'intercalaires colorés portant les noms d'architectes qui remonte en bas de l'écran.
+
+## Ce qui vaut la peine d'être repris
+- Navigation en onglets de classeur colorés : la métaphore du dossier rend l'index ludique
+- Chaque rangée d'onglets correspond à un courant, libellé à droite
+- Fiche architecte en carte de bibliothèque perforée avec photo, dates et lettrine
+- Article long en mise en page de magazine sur fond crème
+- Pied de page rouge avec pictogrammes dessinés
+
+## Comment c'est fait
+- Nuxt/Vue avec contenu Storyblok
+- GSAP, ScrollTrigger et SplitText pour la remontée des onglets
+- Lenis pour le défilement, Swiper pour les carrousels
+
+## À réutiliser pour
+- Site éditorial, revue, archive ou exposition en ligne
+- Annuaire ou équipe présentée en fiches
+- Base de connaissances avec catégories colorées
+
+## Limites
+- Texte mono minuscule sur rouge, contraste faible
+- Pas d'objectif de conversion, pensé pour la lecture
+
+## Blocs remarquables
+- **hero** — Titre condensé géant et pile d'intercalaires colorés aux noms des sujets, prêts à être tirés. ([capture](captures/desktop-00-arrivee.jpg))
+- **navigation/menu** — Index en onglets de classeur par rangée de couleur, chaque rangée étiquetée avec sa catégorie à droite. ([capture](captures/desktop-02.jpg))
+- **footer** — Pied de page en aplat rouge avec une rangée de pictogrammes dessinés et crédits en mono. ([capture](captures/desktop-03.jpg))
+- **blog/actualités** — Article en carte crème façon magazine : titre condensé, photo noir et blanc légendée, texte en colonne serif. ([capture](captures/page1-01.jpg))
+- **équipe/à propos** — Fiche personne en carte perforée avec photo, dates en mono, lettrine et onglet latéral vers la fiche suivante. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 CMS Storyblok, GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Vue

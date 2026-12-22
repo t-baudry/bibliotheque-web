@@ -24,7 +24,36 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Dont Look up game</h1>
 <li>Site : [<a href="https://www.dontlookup.app/](https://www.dontlookup.app/" target="_blank" rel="noopener">https://www.dontlookup.app/](https://www.dontlookup.app/</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-02 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok</li>
+<li>Type : campagne/expérience — secteur : jeu web satirique</li>
+<li>Style : illustratif, ludique/expérimental, monochrome, 3D/WebGL</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Petit jeu navigateur satirique : on incarne un géant debout sur une foule qu&#x27;il faut empêcher de lever les yeux. Tout le propos passe par la mécanique de jeu plutôt que par du texte.</p>
+<p><b>Ambiance :</b> Fond blanc cassé, trait noir façon dessin à l&#x27;encre, une seule touche de rouge pour la jauge, typo ronde Nunito et titre manuscrit épais.</p>
+<p><b>Hero :</b> Titre manuscrit géant à gauche, jambes du géant qui sortent du haut du cadre, foule de petits personnages en 3D éparpillés, deux boutons pilule Start et Tutorial.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Un tutoriel en cartes successives (illustration, jauge, texte court, Skip/Next) qui explique la règle en trois secondes</li>
+<li>Contraste d&#x27;échelle géant/foule qui raconte le propos sans un mot</li>
+<li>Palette réduite au noir et blanc, le rouge réservé à l&#x27;information critique</li>
+<li>Bandeau de consentement analytics rédigé en une phrase honnête, intégré au style</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Scène Three.js (r170) avec personnages low-poly et rendu en contours</li>
+<li>GSAP + SplitText pour les apparitions de texte</li>
+<li>Interface de jeu en DOM superposée au canvas</li>
+<h2>À réutiliser pour</h2>
+<li>Campagne de sensibilisation ou ONG qui veut faire comprendre un mécanisme par le jeu</li>
+<li>Onboarding produit en cartes pas à pas</li>
+<li>Mini-jeu promotionnel de marque</li>
+<h2>Limites</h2>
+<li>Aucun parcours vers une offre ou un contact</li>
+<li>Scène 3D lourde, expérience pensée pour l&#x27;interaction et non pour la lecture</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Écran titre de jeu : titre dessiné énorme, une phrase de contexte, deux boutons, le décor 3D déjà vivant derrière. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>process/étapes</b> — Tutoriel en carte modale numérotée avec illustration, jauge et Skip/Next : un modèle d&#x27;onboarding court et lisible. ([capture](captures/desktop-01.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Jauge à seuil rouge qui montre la limite à ne pas dépasser, une donnée rendue tangible par un seul trait de couleur. ([capture](captures/desktop-04.jpg))</li>
+<li><b>loader/intro</b> — Les jambes du géant traversent le cadre en premier plan : l&#x27;échelle sert de transition entre les étapes. ([capture](captures/desktop-07.jpg))</li>
+<li><b>formulaire/contact</b> — Bandeau de consentement analytics en une phrase franche avec deux boutons dans le même style dessiné que le jeu. ([capture](captures/mobile-01.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/001-dont-look-up-game.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
 <p>GSAP, ScrollTrigger, SplitText/SplitType, Three.js, WebGL</p>
 <p>Versions : GSAP 3.15.0 · Three.js r?</p>

@@ -1,7 +1,7 @@
 # Cerebrium
 
 - Site : [https://cerebrium.ai/](https://cerebrium.ai/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/053-cerebrium.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : infrastructure GPU IA
+- Style : dark tech, 3D/WebGL, corporate premium
+- Note d'inspiration : 4/5 — transposable sur un site client : 5/5
+
+## En bref
+Site d'une infrastructure GPU serverless pour l'IA temps réel, qui alterne scènes 3D magenta sur fond nocturne et sections claires très lisibles où chaque argument est prouvé par un mini-composant d'interface.
+
+**Ambiance :** Bleu nuit et magenta en 3D, puis gris bleuté très clair ; Suisse Intl en grand corps avec un mot clé en rose, Suisse Mono pour les labels techniques ; rythme alterné sombre / clair.
+
+**Hero :** Rubans 3D magenta qui s'enroulent sur fond étoilé, titre sur trois lignes avec la fin en rose, texte court et deux boutons (essai, démo) à droite, navigation complète avec connexion et inscription.
+
+## Ce qui vaut la peine d'être repris
+- Liste d'arguments épinglée à gauche, l'argument actif en noir, illustré à droite par un composant (carte, terminal, graphique)
+- Comparatif de temps de démarrage en barres face aux concurrents
+- Bandeau de logos clients sur la scène 3D dès le premier scroll
+- Section sécurité avec certifications et taux de disponibilité
+- Page tarifs avec grille de prix au GPU, lisible et directe
+
+## Comment c'est fait
+- Astro avec îlots React, Swup pour les transitions
+- Three.js et Postprocessing pour les rubans et la sphère 3D
+- Lenis, GSAP ScrollTrigger et SplitText pour la section épinglée
+- Lottie pour les micro-animations, Swiper pour les études de cas
+
+## À réutiliser pour
+- SaaS B2B technique ou API
+- landing produit tech avec démonstrations chiffrées
+- startup qui veut un effet wow sans sacrifier la lisibilité
+
+## Limites
+- Chargement lourd : la scène 3D retarde l'affichage du titre (LCP autour de 9 s)
+- La bannière cookies masque une partie des pages internes
+
+## Blocs remarquables
+- **hero** — Rubans 3D magenta, titre avec mot clé coloré et deux boutons essai / démo côte à côte. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Logos clients en blanc posés directement sur la scène 3D, juste sous le hero. ([capture](captures/desktop-02.jpg))
+- **section épinglée** — Liste d'arguments fixe à gauche ; chacun déclenche à droite une preuve visuelle (carte des régions, terminal, courbe). ([capture](captures/desktop-04.jpg))
+- **comparatif** — Barres horizontales de temps de démarrage contre les concurrents, dans une carte à onglets. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Exemples d'usage en cartes à onglets (voix, LLM…) posées sur une sphère 3D. ([capture](captures/desktop-08.jpg))
+- **tarifs** — Titre court à gauche, grille de prix unitaires par GPU dans une carte blanche à droite. ([capture](captures/page2-01.jpg))
+- **blog/actualités** — Article à la une en grand visuel 3D, liste compacte à droite, filtres par type en bas. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 Astro, CMS Datocms, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Locomotive Scroll, Lottie, Postprocessing, React, ScrollTrigger, SplitText/SplitType, Swiper, Swup, Three.js, Virtual scroll, WebGL

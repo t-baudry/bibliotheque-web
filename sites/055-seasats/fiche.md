@@ -1,7 +1,7 @@
 # Seasats
 
 - Site : [https://www.seasats.com/](https://www.seasats.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/055-seasats.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : industrie/B2B — secteur : drones maritimes
+- Style : vidéo plein cadre, organique/doux, 3D/WebGL
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Constructeur de drones de surface qui raconte ses missions par une vidéo de mer continue et des images étiquetées qui surgissent au scroll.
+
+**Ambiance :** Brume bleu-gris et pêche, serif fin seasonMix pour les titres, mono supplyMono pour les étiquettes, dégradés vert d'eau en bas de page.
+
+**Hero :** Drone sur une mer d'huile en vidéo, titre serif centré en deux lignes, bouton produits en bas et menu latéral en pastilles de couleur.
+
+## Ce qui vaut la peine d'être repris
+- Menu latéral coloré qui montre toute l'arborescence d'un coup
+- Liste de missions surlignée au scroll avec image étiquetée qui apparaît
+- Bandeau de quatre atouts en pied de vidéo plein cadre
+- Vue caméra embarquée avec surimpression de données
+
+## Comment c'est fait
+- Next.js et React Three Fiber pour la scène de survol
+- Lenis et GSAP/ScrollTrigger pour la narration au scroll
+- SplitText pour la mise en avant ligne à ligne
+- Swiper pour les produits
+
+## À réutiliser pour
+- industriel ou défense qui veut un ton calme
+- lancement de produit technique
+- site de start-up hardware
+
+## Limites
+- Vidéos lourdes en continu
+- Texte clair sur brume parfois peu contrasté
+
+## Blocs remarquables
+- **navigation/menu** — Menu ouvert en colonne de pastilles colorées à droite, une teinte par rubrique. ([capture](captures/desktop-00-arrivee.jpg))
+- **section épinglée** — Liste de missions dont la ligne active s'éclaire, avec une photo étiquetée en mono qui surgit à côté. ([capture](captures/desktop-03.jpg))
+- **hero** — Phrase courte centrée sur une vue aérienne de flotte, puis fondu vers une brume claire. ([capture](captures/desktop-06.jpg))
+- **produit/fonctionnalités** — Quatre atouts avec pictogramme et deux lignes, posés en bas d'une vidéo d'atelier. ([capture](captures/desktop-09.jpg))
+- **produit/fonctionnalités** — Image de caméra embarquée avec chiffres en surimpression pour rendre le produit tangible. ([capture](captures/desktop-10.jpg))
+- **hero** — Sur mobile, le titre serif s'empile en trois lignes et le bouton reste visible en bas. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Payloadcms, GSAP, Lenis, Next.js, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL

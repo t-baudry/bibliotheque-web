@@ -1,7 +1,7 @@
 # Brandon Yasin
 
 - Site : [https://brandonyasin.com/](https://brandonyasin.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/009-brandon-yasin.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : direction artistique
+- Style : minimaliste, photographique, éditorial
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Portfolio d'un directeur artistique réduit à une bande de projets qui défile à l'horizontale : aucune section de texte, les images font tout le travail.
+
+**Ambiance :** Fond brun-noir chaud, micro-typographie grotesque en capitales, photos de mode et de campagnes à fort contraste, rythme lent et continu.
+
+**Hero :** En-tête vide en quatre colonnes de micro-texte (nom, signature manuscrite, menu, heure locale) au-dessus d'une bande de visuels verticaux à mi-hauteur.
+
+## Ce qui vaut la peine d'être repris
+- Bande infinie de visuels qui glisse au scroll vertical
+- Chaque visuel porte seulement le nom du client en micro-texte
+- Signature manuscrite et heure locale comme seuls signes de personnalité
+- Page projet ultra dépouillée : un visuel, un titre en bas à gauche
+
+## Comment c'est fait
+- Nuxt et Vue
+- GSAP ScrollTrigger pour convertir le scroll vertical en défilement horizontal
+- Lenis et scroll virtuel
+- SplitText pour les titres de projets
+
+## À réutiliser pour
+- Portfolio de photographe ou de directeur artistique
+- Galerie de campagnes pour une marque mode
+
+## Limites
+- Aucun texte de présentation ni appel à l'action visible
+- Navigation peu explicite pour un visiteur pressé
+- Inexploitable pour une landing de conversion
+
+## Blocs remarquables
+- **hero** — Laisser deux tiers d'écran vide au-dessus d'une bande d'images pour faire du vide le cadre. ([capture](captures/desktop-00-arrivee.jpg))
+- **navigation/menu** — En-tête en colonnes de micro-texte avec heure locale et pastille ronde en guise de bouton. ([capture](captures/desktop-01.jpg))
+- **scroll horizontal** — Défilement horizontal infini de visuels de même hauteur, chacun légendé du seul nom client. ([capture](captures/desktop-04.jpg))
+- **galerie/projets** — Fiche projet : grand titre en bas à gauche, crédits en micro-texte, un seul visuel vertical. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Virtual scroll, Vue

@@ -1,0 +1,73 @@
+{
+ "type": "produit/marque",
+ "secteur": "mobilier",
+ "style": [
+  "coloré/pop",
+  "organique/doux",
+  "photographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Fabricant néo-zélandais de chaises : une page produit chaleureuse et complète, de la preuve écologique au quiz d'achat, avec des photos de gens sur fonds colorés.",
+ "ambiance": "Beige papier et taupe, photos à fonds pastel saturés, grotesque Switzer serrée, cartes arrondies, ton léger.",
+ "hero": "Titre en grand à gauche, damier de photos de personnes assises dans des postures inattendues sur fonds colorés à droite.",
+ "points_forts": [
+  "Vignettes insérées au milieu d'une phrase pour illustrer les matériaux",
+  "Fiches produit avec prix d'appel, pastilles de couleurs et deux boutons",
+  "Quiz de choix en quatre étapes à côté d'une question libre",
+  "Avis clients en cartes avec bouton rond qui suit le curseur",
+  "Sélecteur de consommation d'énergie du site sur mobile"
+ ],
+ "techniques": [
+  "Webflow",
+  "GSAP ScrollTrigger et SplitText",
+  "Lenis et carrousels Embla",
+  "OGL et Three.js pour les effets WebGL"
+ ],
+ "a_reprendre_pour": [
+  "E-commerce de produit de design",
+  "Marque DTC avec argument écologique",
+  "Landing produit avec quiz d'orientation"
+ ],
+ "limites": [
+  "Petits textes gris sur beige peu contrastés",
+  "Beaucoup de sections avant d'atteindre l'achat"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Damier de portraits sur fonds de couleur qui donne de la personnalité à un produit simple."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Phrase sur les matériaux ponctuée de mini-photos insérées entre les mots."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-03.jpg",
+   "idee": "Deux produits côte à côte, prix « à partir de », pastilles de coloris et boutons en savoir plus / acheter."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-04.jpg",
+   "idee": "Trois cartes beige avec un chiffre d'engagement chacune et une étiquette."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-06.jpg",
+   "idee": "Avis en cartes avec étoiles et pastille sombre qui suit le pointeur."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "desktop-07.jpg",
+   "idee": "Quiz d'orientation par étapes avec réponses en boutons, à côté d'un onglet pour poser une question."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "mobile-01.jpg",
+   "idee": "Sélecteur de niveau de consommation du site dans l'en-tête mobile."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Hearst Exhibit 2026
 
 - Site : [https://www.hollywoodexhibit2026.com/](https://www.hollywoodexhibit2026.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/092-hearst-exhibit-2026.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,41 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : exposition photo presse
+- Style : photographique, 3D/WebGL, luxe/raffiné
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Exposition en ligne de photos de célébrités tirées de deux magazines. Après une intro où les clichés tourbillonnent, le visiteur choisit l'une des deux couvertures pour entrer dans sa galerie.
+
+**Ambiance :** Noir intégral, serif de magazine pour le titre, couvertures en couleur comme seuls points lumineux.
+
+**Hero :** Titre empilé en serif gris sur noir, mention discrète du lieu d'exposition en bas.
+
+## Ce qui vaut la peine d'être repris
+- Intro où les photos tournent en spirale avant de se poser
+- Choix binaire entre deux couvertures pour entrer
+- Couvertures réelles comme boutons, aucune interface autour
+
+## Comment c'est fait
+- Next.js, React Three Fiber (Three.js r182)
+- GSAP, ScrollTrigger, SplitText
+- Lenis pour le défilement
+
+## À réutiliser pour
+- Exposition ou événement culturel en ligne
+- Page d'entrée qui oriente vers deux univers ou deux offres
+
+## Limites
+- Rien sur les dates, le lieu ou l'accès hormis une ligne
+- Les galeries elles-mêmes ne sont pas capturées
+
+## Blocs remarquables
+- **loader/intro** — Titre serif empilé qui apparaît dans le noir, comme un générique. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Les photos de l'expo tournent en spirale autour d'un point puis s'écartent, pour amener vers le choix. ([capture](captures/desktop-01.jpg))
+- **comparatif** — Deux couvertures côte à côte sous une question courte : un aiguillage visuel entre deux galeries. ([capture](captures/desktop-03.jpg))
+- **hero** — Sur mobile le titre passe en blanc plein et un indicateur de chargement tourne dessous. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, Next.js, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Three.js, WebGL

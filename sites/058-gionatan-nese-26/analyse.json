@@ -1,0 +1,51 @@
+{
+ "type": "portfolio",
+ "secteur": "designer multidisciplinaire",
+ "style": [
+  "minimaliste",
+  "3D/WebGL",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 1,
+ "resume": "Portfolio d'un designer : sur fond blanc, une vingtaine de vignettes de projets flottent en nuage et tournent lentement dans un espace 3D. Une page à propos tient en une phrase et un objet chromé.",
+ "ambiance": "Blanc presque vide, vignettes minuscules, grotesque et serif en tout petit corps, beaucoup de silence.",
+ "hero": "Nuage circulaire de petites vignettes flottantes au centre d'un écran blanc, nav en minuscule en haut au centre.",
+ "points_forts": [
+  "Projets disposés en sphère qui tourne et se recompose",
+  "Nav réduite à un nom et trois numéros d'espace",
+  "Page à propos d'une phrase en serif avec un objet chromé déformé par-dessus",
+  "Version mobile qui garde le nuage en plus serré"
+ ],
+ "techniques": [
+  "Next.js et React Three Fiber via Three.js",
+  "Postprocessing pour l'objet chromé",
+  "GSAP, ScrollTrigger et SplitText",
+  "Contenu dans Sanity"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de designer ou directeur artistique",
+  "page galerie d'un studio photo"
+ ],
+ "limites": [
+  "Vignettes trop petites pour juger un projet",
+  "Aucun texte d'explication ni contact visible"
+ ],
+ "blocs": [
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-01.jpg",
+   "idee": "Vignettes de projets disposées en sphère 3D qui tourne lentement sur fond blanc."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Une seule vignette au centre qui annonce l'arrivée du nuage."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Présentation en une phrase serif centrée, traversée par un objet chromé 3D."
+  }
+ ]
+}

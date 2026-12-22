@@ -1,0 +1,57 @@
+{
+ "type": "portfolio",
+ "secteur": "développeur créatif",
+ "style": [
+  "3D/WebGL",
+  "minimaliste",
+  "monochrome"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 1,
+ "resume": "Portfolio d'un développeur interactif réduit à une seule forme 3D en fil de fer sur fond noir, autour de laquelle tournent les projets.",
+ "ambiance": "Noir profond, trait blanc fin, Neue Montreal en tout petit corps, aucun autre élément décoratif.",
+ "hero": "Un contour ovale tracé en ligne claire occupe le centre, le nom en haut à gauche, un lien « About » et un bouton son.",
+ "points_forts": [
+  "Une seule forme sert de fil rouge à toutes les vues",
+  "Page À propos résumée en une liste de distinctions datées très lisible",
+  "Navigation projet par simples flèches latérales",
+  "Sobriété qui met le WebGL au premier plan"
+ ],
+ "techniques": [
+  "Three.js (r185) pour la forme et ses déformations",
+  "Nuxt/Vue avec contenu Contentful",
+  "Howler pour l'ambiance sonore",
+  "GSAP et SplitText pour les apparitions de texte"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de développeur ou de créatif",
+  "page vitrine d'un objet unique"
+ ],
+ "limites": [
+  "Presque aucun contenu visible au premier écran",
+  "Aucun appel à l'action ni contact mis en avant",
+  "Texte en très petit corps, peu lisible sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Une forme 3D unique en trait fin comme seul visuel d'accueil, qui sert ensuite de cadre aux projets."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page1-01.jpg",
+   "idee": "Bio de trois lignes suivie d'une liste de prix datés en colonne : crédibilité en un coup d'œil."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page2-01.jpg",
+   "idee": "Projet présenté par un court texte en bas à gauche et deux flèches latérales pour passer au suivant."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "mobile-06.jpg",
+   "idee": "Sur mobile, une fenêtre de navigateur miniature apparaît dans la forme pour montrer le site du projet."
+  }
+ ]
+}

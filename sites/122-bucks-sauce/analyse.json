@@ -1,0 +1,76 @@
+{
+ "type": "food/boisson",
+ "secteur": "sauce barbecue artisanale",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Boutique d'une sauce barbecue artisanale au ton insolent : mascottes fruits, étiquettes d'arguments qui s'empilent, gamme en cartes colorées et pack de trois à composer. Chaque section reste orientée achat.",
+ "ambiance": "Brun très sombre et crème, orange et rouge piment par produit, condensée Peperoncino en capitales, Inter Tight pour le texte, fruits détourés qui flottent.",
+ "hero": "Accroche en capitales crème sur trois lignes, bouteille au centre avec un fruit mascotte, flèches pour changer de saveur.",
+ "points_forts": [
+  "Arguments sans additifs en étiquettes qui s'empilent au défilement",
+  "Une couleur par saveur dans les cartes produit",
+  "Module pack de trois avec économie affichée",
+  "Étapes de fabrication numérotées sur un arc avec mascotte",
+  "Bouton d'achat en permanence dans l'en-tête"
+ ],
+ "techniques": [
+  "Next.js avec Prismic et Contentful",
+  "GSAP, ScrollTrigger, SplitText, Lenis",
+  "Lottie pour les mascottes, React Three Fiber"
+ ],
+ "a_reprendre_pour": [
+  "Marque alimentaire ou de boisson en vente directe",
+  "E-commerce avec peu de références",
+  "Landing produit qui doit lever des objections"
+ ],
+ "limites": [
+  "Fruits flottants qui alourdissent la page sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Carrousel de bouteilles sous une accroche provocante, chaque saveur avec son fruit mascotte et des flèches pour passer à la suivante."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-04.jpg",
+   "idee": "Chaque argument (sans sirop, sans huile, etc.) est une étiquette perforée qui se pose sur la précédente avec son pictogramme."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Titre de gamme en capitales pleines au-dessus d'un mot géant en contour seul."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "desktop-07.jpg",
+   "idee": "Cartes produit d'une couleur par saveur ; au survol, prix, ajout au panier et lien fiche apparaissent."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "desktop-08.jpg",
+   "idee": "Constructeur de pack de trois avec économie annoncée, cases vides qui se remplissent et bouton qui compte les produits restants."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "desktop-10.jpg",
+   "idee": "Étapes numérotées en chiffres contour géants posés sur un arc, mascotte qui suit le défilement."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Page revendeurs ouverte par une question directe et des photos de rayons réels."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "mobile-02.jpg",
+   "idee": "Sur mobile, bouton d'achat, panier et menu en trois blocs fixes en haut."
+  }
+ ]
+}

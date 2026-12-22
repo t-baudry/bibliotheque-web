@@ -1,7 +1,7 @@
 # twks
 
 - Site : [https://twks.ch/en](https://twks.ch/en) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/026-twks.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : agence de communication
+- Style : swiss/grille, vidéo plein cadre, typographique
+- Note d'inspiration : 3/5 — transposable sur un site client : 4/5
+
+## En bref
+Agence créative genevoise. Ouverture en vidéos macro de matières naturelles, puis une grille de cas clients très colorés et un pied de page noir animé par un nuage de points.
+
+**Ambiance :** Noir et blanc, une seule grotesque GT Standard, couleur apportée uniquement par les projets, mise en page suisse stricte.
+
+**Hero :** Vidéo plein écran de textures (mousse, roche) avec la nav posée en ligne au milieu de l'image, puis un paragraphe d'introduction en grand corps avec un smiley inséré dans le texte.
+
+## Ce qui vaut la peine d'être repris
+- Vidéos macro de matières qui changent au fil du scroll comme fond d'ouverture
+- Paragraphe d'intro en grand corps avec un pictogramme glissé dans la phrase
+- Grille de cas en deux colonnes avec nom du client et phrase d'angle
+- Pied de page noir avec animal en nuage de particules
+- Bloc publications en quatre cartes carrées
+
+## Comment c'est fait
+- GSAP, ScrollTrigger et Lenis
+- Alpine.js pour les interactions légères
+- React Three Fiber pour le nuage de points du pied de page
+- Vidéos en boucle en fond
+
+## À réutiliser pour
+- agence de communication régionale
+- studio de branding qui veut une vitrine sobre
+- cabinet qui publie des articles
+
+## Limites
+- Le hero ne dit pas ce que fait l'agence avant le second écran
+- Contact relégué au pied de page
+
+## Blocs remarquables
+- **hero** — Vidéo macro de matière naturelle en plein cadre, nav en ligne posée au milieu de l'image. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Intro en très grand corps avec un pictogramme inséré entre deux mots. ([capture](captures/desktop-02.jpg))
+- **galerie/projets** — Grille de cas en deux colonnes, visuels saturés sur fond blanc, légende en deux lignes. ([capture](captures/desktop-03.jpg))
+- **blog/actualités** — Quatre articles en vignettes carrées avec titre court, alignés sur la grille. ([capture](captures/desktop-06.jpg))
+- **footer** — Pied de page noir où un animal en points lumineux traverse l'écran. ([capture](captures/desktop-08.jpg))
+- **liste/index** — Page projets avec compteur en exposant et filtres services et secteurs en deux colonnes. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 Alpine.js, GSAP, Lenis, Lottie, React Three Fiber, ScrollTrigger, Virtual scroll

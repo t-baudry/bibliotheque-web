@@ -1,7 +1,7 @@
 # Made With Gsap
 
 - Site : [https://madewithgsap.com/](https://madewithgsap.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/096-made-with-gsap.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : SaaS/tech — secteur : bibliothèque d'effets web
+- Style : dark tech, minimaliste, ludique/expérimental
+- Note d'inspiration : 3/5 — transposable sur un site client : 5/5
+
+## En bref
+Landing d'une bibliothèque payante d'effets d'animation web : chaque section démontre un effet en direct, avec une structure de vente classique (bénéfices, logos, tarif unique, FAQ) très bien exécutée.
+
+**Ambiance :** Noir profond et blanc, vert pomme pour les boutons et une carte, pastels pour les cartes d'arguments, LayGrotesk en grand corps centré, mono pour les labels, rythme démonstratif.
+
+**Hero :** Titre scindé aux deux bords de l'écran avec une vignette d'effet animé au centre qu'on peut faire glisser, navigation en pilule avec bouton vert d'adhésion.
+
+## Ce qui vaut la peine d'être repris
+- Le site sert de démonstration : chaque section est un effet de la collection
+- Arguments en cartes colorées numérotées qui se déploient en éventail au scroll
+- Chiffre clé révélé lettre à lettre en très grand texte
+- Offre unique avec bascule trimestriel / annuel et liste de ce qui est inclus
+- Bandeau de logos clients et avatars d'utilisateurs juste sous la promesse
+
+## Comment c'est fait
+- GSAP avec ScrollTrigger et SplitText, Lenis pour le défilement
+- Vidéos courtes en boucle pour montrer chaque effet
+- Pop-up de mise en avant d'un nouvel effet en bas à gauche
+
+## À réutiliser pour
+- landing SaaS ou produit numérique à abonnement
+- vente de templates, cours ou ressources créatives
+- page tarifs avec une offre unique
+
+## Limites
+- Pop-up promotionnel collé en bas à gauche sur tous les écrans
+- Le texte qui se révèle lettre à lettre est illisible pendant l'animation
+
+## Blocs remarquables
+- **hero** — Titre coupé en deux aux bords de l'écran, démonstration interactive glissable au centre. ([capture](captures/desktop-00-arrivee.jpg))
+- **preuve sociale/logos** — Avatars empilés, compteur d'utilisateurs et logos clients en grille serrée sous un bouton. ([capture](captures/desktop-03.jpg))
+- **texte animé** — Promesse chiffrée en très grand texte centré dont les lettres apparaissent au scroll. ([capture](captures/desktop-06.jpg))
+- **produit/fonctionnalités** — Quatre arguments en cartes pastel numérotées qui se déploient en éventail. ([capture](captures/desktop-10.jpg))
+- **tarifs** — Une seule carte de prix avec bascule de période, et la liste de ce qui est inclus à côté. ([capture](captures/page2-01.jpg))
+- **FAQ** — Grand titre centré, filtres de thèmes en pilules et questions en accordéon. ([capture](captures/page3-01.jpg))
+- **liste/index** — Catalogue avec titre et compteur aux deux bords, filtres par type d'interaction et cartes datées. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType

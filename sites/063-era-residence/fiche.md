@@ -1,7 +1,7 @@
 # ERA Residence
 
 - Site : [https://www.era-residence.com/](https://www.era-residence.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/063-era-residence.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : immobilier/architecture — secteur : promotion résidentielle
+- Style : luxe/raffiné, photographique, éditorial, typographique
+- Note d'inspiration : 4/5 — transposable sur un site client : 4/5
+
+## En bref
+Site de commercialisation d'une résidence fermée de 25 logements sur la Costa del Sol. Il vend un art de vivre méditerranéen par la photo, une typographie condensée très affirmée et des touches de bougainvillier.
+
+**Ambiance :** Ciel bleu profond, bleu pâle et crème, bordeaux pour le chargement, serif condensée haute en capitales, script cursive pour le nom de la ville, fleurs roses en bord de cadre.
+
+**Hero :** Nom de la résidence en serif condensée géante au centre du ciel, nom de la ville en script par-dessus, rendu 3D de la piscine et des terrasses en dessous, phrase coupée de part et d'autre.
+
+## Ce qui vaut la peine d'être repris
+- Titre en serif condensée associé à une script manuscrite, très typé immobilier de prestige
+- Demi-cercle bleu avec texte courbe qui introduit les trois raisons de choisir
+- Fleurs de bougainvillier qui débordent dans les coins et relient les sections
+- Bloc contact avec plan d'accès stylisé, adresse du bureau de vente et horaires
+- Accès direct Choisir un appartement et Prendre rendez-vous en haut à droite
+
+## Comment c'est fait
+- GSAP, ScrollTrigger et SplitText pour les titres
+- Barba.js pour les transitions et un chargement bordeaux à chaque page
+- Lenis pour le défilement, Swiper pour les galeries, Lottie pour l'emblème
+
+## À réutiliser pour
+- Programme immobilier neuf ou résidence de standing
+- Hôtel ou maison d'hôtes méditerranéenne
+- Landing de commercialisation avec prise de rendez-vous
+
+## Limites
+- Panneau de cookies volumineux qui masque le coin bas droit de chaque écran
+- Écran de chargement répété à chaque changement de page
+
+## Blocs remarquables
+- **loader/intro** — Chargement sur aplat bordeaux avec logotype et localisation répartie de chaque côté. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Nom du programme en serif condensée géante dans le ciel, ville en script superposée, phrase scindée de part et d'autre. ([capture](captures/desktop-01.jpg))
+- **texte animé** — Demi-cercle de couleur qui monte sur la photo avec un titre écrit en arc le long de sa courbe. ([capture](captures/desktop-05.jpg))
+- **carte/géographie** — Section emplacement avec grand titre condensé, une vignette photo et un compteur de diapositives. ([capture](captures/desktop-06.jpg))
+- **témoignages/avis** — Citation des architectes posée en capitales sur la photo de la piscine, avec signature. ([capture](captures/desktop-08.jpg))
+- **formulaire/contact** — Page contact en trois colonnes (écrire, bureau de vente, appeler) au-dessus d'un plan d'accès dessiné. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery

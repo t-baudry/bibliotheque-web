@@ -1,0 +1,57 @@
+{
+ "type": "portfolio",
+ "secteur": "direction artistique",
+ "style": [
+  "minimaliste",
+  "photographique",
+  "éditorial"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 2,
+ "resume": "Portfolio d'un directeur artistique réduit à une bande de projets qui défile à l'horizontale : aucune section de texte, les images font tout le travail.",
+ "ambiance": "Fond brun-noir chaud, micro-typographie grotesque en capitales, photos de mode et de campagnes à fort contraste, rythme lent et continu.",
+ "hero": "En-tête vide en quatre colonnes de micro-texte (nom, signature manuscrite, menu, heure locale) au-dessus d'une bande de visuels verticaux à mi-hauteur.",
+ "points_forts": [
+  "Bande infinie de visuels qui glisse au scroll vertical",
+  "Chaque visuel porte seulement le nom du client en micro-texte",
+  "Signature manuscrite et heure locale comme seuls signes de personnalité",
+  "Page projet ultra dépouillée : un visuel, un titre en bas à gauche"
+ ],
+ "techniques": [
+  "Nuxt et Vue",
+  "GSAP ScrollTrigger pour convertir le scroll vertical en défilement horizontal",
+  "Lenis et scroll virtuel",
+  "SplitText pour les titres de projets"
+ ],
+ "a_reprendre_pour": [
+  "Portfolio de photographe ou de directeur artistique",
+  "Galerie de campagnes pour une marque mode"
+ ],
+ "limites": [
+  "Aucun texte de présentation ni appel à l'action visible",
+  "Navigation peu explicite pour un visiteur pressé",
+  "Inexploitable pour une landing de conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Laisser deux tiers d'écran vide au-dessus d'une bande d'images pour faire du vide le cadre."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-01.jpg",
+   "idee": "En-tête en colonnes de micro-texte avec heure locale et pastille ronde en guise de bouton."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-04.jpg",
+   "idee": "Défilement horizontal infini de visuels de même hauteur, chacun légendé du seul nom client."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-01.jpg",
+   "idee": "Fiche projet : grand titre en bas à gauche, crédits en micro-texte, un seul visuel vertical."
+  }
+ ]
+}

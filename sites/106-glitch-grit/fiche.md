@@ -1,7 +1,7 @@
 # Glitch&Grit
 
 - Site : [https://glitchandgrit.com/](https://glitchandgrit.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/106-glitch-grit.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio créatif
+- Style : typographique, vidéo plein cadre, coloré/pop
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio créatif californien. La page d'accueil est un défilé de projets où chaque nom en grandes capitales colorées se coupe en deux et glisse pendant que l'écran se partage entre deux vidéos.
+
+**Ambiance :** Noir, couleurs pastel acides par projet (vert, bleu, mauve, jaune), grotesque Elza très grasse et serrée, vidéos documentaires.
+
+**Hero :** Nom du premier projet en capitales vert tendre sur une forme organique grise, vignettes vidéo qui apparaissent autour.
+
+## Ce qui vaut la peine d'être repris
+- Écran partagé en deux vidéos, le nom du projet coupé à la jonction
+- Transition où l'ancien et le nouveau nom se chevauchent avant de se remplacer
+- Une couleur de titre par projet
+- Fiche projet avec colonne d'infos client, secteur, lieu, prestations
+- Formulaire de contact court à côté d'une grande photo
+
+## Comment c'est fait
+- Webflow avec Barba pour les transitions
+- GSAP, ScrollTrigger, Flip et SplitText
+- 28 vidéos en lecture automatique
+- Lenis et Swiper
+
+## À réutiliser pour
+- studio vidéo ou agence de contenu
+- portfolio avec projets vidéo
+- marque qui veut un défilé de campagnes
+
+## Limites
+- Titres qui se chevauchent pendant la transition, illisibles un instant
+- Poids vidéo très élevé sur mobile
+
+## Blocs remarquables
+- **hero** — Nom du projet en capitales colorées posé sur une forme organique, vignettes vidéo autour. ([capture](captures/desktop-00-arrivee.jpg))
+- **transition de page** — Deux vidéos côte à côte, le nom du projet coupé à la jonction et décalé. ([capture](captures/desktop-04.jpg))
+- **texte animé** — Ancien et nouveau nom de projet qui se chevauchent pendant le changement. ([capture](captures/desktop-08.jpg))
+- **galerie/projets** — Fiche projet avec colonne d'infos (client, secteur, lieu, prestations) à gauche du visuel. ([capture](captures/page1-01.jpg))
+- **formulaire/contact** — Phrase d'invitation en gros suivie de quatre champs seulement, photo pleine hauteur à côté. ([capture](captures/page3-01.jpg))
 
 ## Stack détectée
 Barba.js, Flip (GSAP), GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery

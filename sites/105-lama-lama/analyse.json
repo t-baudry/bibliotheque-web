@@ -1,0 +1,68 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence digitale",
+ "style": [
+  "dark tech",
+  "typographique",
+  "swiss/grille",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Agence digitale d'Amsterdam au ton franc, qui assume un univers sombre texturé et des visuels glitch tout en gardant une structure très claire : manifeste, projets en lignes, services en colonnes, clients, culture.",
+ "ambiance": "Gris anthracite à motif de points et taches, grotesque Suisse très grasse en capitales, mono Sometype pour les étiquettes entre crochets, images en vignettes vives.",
+ "hero": "Titre manifeste en capitales grasses en bas à gauche, phrase d'offre à droite, visuel glitch (squelette, statue) au centre et carte flottante Get in touch avec photo en haut à droite.",
+ "points_forts": [
+  "Carte de contact flottante avec visage, toujours visible en haut à droite",
+  "Projets en lignes horizontales : nom, étiquettes de type, rangée de vignettes et bouton View",
+  "Services en trois colonnes de listes courtes précédées d'un TLDR en une ligne",
+  "Bandeau de logos clients en ligne simple sur fond sombre",
+  "Transition de page en mosaïque de pixels qui recompose le logo"
+ ],
+ "techniques": [
+  "Swup pour les transitions de page en pixels",
+  "GSAP, ScrollTrigger, SplitText et Lenis",
+  "Vue, carrousels Swiper"
+ ],
+ "a_reprendre_pour": [
+  "Agence ou studio qui veut un ton affirmé sans perdre la lisibilité",
+  "Page projets en liste plutôt qu'en grille",
+  "Site de service B2B avec offre détaillée en colonnes"
+ ],
+ "limites": [
+  "Textes d'étiquettes très petits en mono gris",
+  "Fond texturé sombre qui fatigue sur les longues pages"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Manifeste en capitales grasses en bas à gauche, offre à droite, visuel glitch au centre et carte contact flottante."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-03.jpg",
+   "idee": "Projets en lignes : nom, étiquettes de type et rangée de vignettes, une ligne par client."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Résumé TLDR en une ligne avec bouton, puis trois colonnes de prestations par métier."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-06.jpg",
+   "idee": "Logos clients alignés sur une seule ligne, sans cadre, entre deux sections photo."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-07.jpg",
+   "idee": "Paragraphe sur la culture d'équipe à gauche, grande photo de bureau à droite, petites vignettes en haut."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "page1-01.jpg",
+   "idee": "Transition en mosaïque de carrés qui se remplit puis recompose le logo de l'agence."
+  }
+ ]
+}

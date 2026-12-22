@@ -1,7 +1,7 @@
 # HOBRO DIGITAL
 
 - Site : [https://hobro.digital/](https://hobro.digital/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/065-hobro-digital.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,48 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : agence digitale
+- Style : typographique, ludique/expérimental, swiss/grille
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Agence canadienne qui empile les jeux typographiques et les rendus 3D, avec un aimant à prospects (deck de présentation) proposé dès la barre de navigation.
+
+**Ambiance :** Blanc et noir francs, vert fluo en pointe, grotesque très grasse croisée avec une serif italique en contour, rendus 3D colorés pour les projets.
+
+**Hero :** Nom de l'agence en blanc géant sur des rendus 3D qui s'enchaînent, avec un encart pour recevoir le deck en bas à droite.
+
+## Ce qui vaut la peine d'être repris
+- Deck de présentation proposé en continu dans la barre de navigation
+- Mot italique en contour superposé à un mot gras pour les titres
+- Liste de services où la ligne survolée devient une barre noire
+- Matrice de points interactive au survol
+- Appel au contact géant avec ondes de part et d'autre
+
+## Comment c'est fait
+- Payload CMS
+- GSAP ScrollTrigger, SplitText et DrawSVG
+- Lenis et Lottie
+- Howler pour le son
+
+## À réutiliser pour
+- Agence ou studio qui veut capter des leads avec un document
+- Page services à hiérarchie forte
+- Portfolio dense de projets
+
+## Limites
+- Pages internes bloquées par une vérification anti-robot à la capture
+- Accumulation d'effets qui ralentit la lecture
+
+## Blocs remarquables
+- **hero** — Nom d'agence en très grand sur rendu 3D et encart d'offre de deck en coin. ([capture](captures/desktop-00-arrivee.jpg))
+- **CTA final** — Accroche courte puis appel au contact géant entre parenthèses courbes. ([capture](captures/desktop-02.jpg))
+- **texte animé** — Titre qui superpose un mot serif italique en contour et un mot grotesque très gras, services en quatre colonnes dessous. ([capture](captures/desktop-03.jpg))
+- **curseur/micro-interaction** — Matrice de points qui réagit au survol avec une étiquette au pointeur. ([capture](captures/desktop-04.jpg))
+- **liste/index** — Services numérotés en liste centrée, ligne active en barre noire avec mots clés. ([capture](captures/desktop-05.jpg))
+- **galerie/projets** — Projets en vignettes de tailles différentes posées en quinconce. ([capture](captures/desktop-08.jpg))
+- **CTA final** — Appel à écrire géant encadré d'ondes, curseur qui devient bouton. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 CMS Contentful, DrawSVG/MorphSVG, GSAP, Howler (audio), Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Virtual scroll, jQuery

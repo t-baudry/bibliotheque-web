@@ -1,0 +1,57 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "mode et sport",
+ "style": [
+  "ludique/expérimental",
+  "luxe/raffiné",
+  "photographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Mini-jeu de tennis façon Pong pour la collaboration Miu Miu et New Balance : on joue un tie-break en 7 points sur un court tracé par-dessus des photos floues de la collection.",
+ "ambiance": "Gris chaud et photo très floue, lignes de court blanches fines, serif italique pour les titres, gros chiffres de score en serif.",
+ "hero": "Lignes d'un court de tennis dessinées sur une photo floue de chaussure, logos des deux marques, titre en serif italique et petit bouton de départ.",
+ "points_forts": [
+  "Le court est tracé en filets blancs directement sur la photo produit",
+  "Règles données en trois écrans d'une ligne avant de jouer",
+  "Score en grands chiffres serif aux deux coins",
+  "Compte à rebours en chiffre italique au centre",
+  "Le fond change de photo à chaque point"
+ ],
+ "techniques": [
+  "Vue avec un canvas Three.js pour la balle et les raquettes",
+  "Photos plein écran floutées en fond",
+  "Interface très légère (116 nœuds DOM)"
+ ],
+ "a_reprendre_pour": [
+  "activation de marque mode ou sport",
+  "jeu concours sur une landing de lancement",
+  "collaboration entre deux marques"
+ ],
+ "limites": [
+  "Aucune information produit ni lien d'achat visible",
+  "Jeu peu jouable au doigt sur mobile"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Lignes de court en filets blancs posées sur une photo produit floue, titre en serif italique."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-02.jpg",
+   "idee": "Règles du jeu en une phrase par écran, avec un simple lien suivant."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-03.jpg",
+   "idee": "Partie de Pong où les raquettes sont deux traits verticaux sur les bords."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-04.jpg",
+   "idee": "Compte à rebours et score en grands chiffres serif, discrets mais lisibles sur la photo."
+  }
+ ]
+}

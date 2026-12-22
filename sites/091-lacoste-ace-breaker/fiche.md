@@ -1,7 +1,7 @@
 # Lacoste Ace Breaker
 
 - Site : [https://members-play.lacoste.com/ace-breaker-rg](https://members-play.lacoste.com/ace-breaker-rg) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/091-lacoste-ace-breaker.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,38 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : mode sport
+- Style : 3D/WebGL, ludique/expérimental, coloré/pop
+- Note d'inspiration : 2/5 — transposable sur un site client : 2/5
+
+## En bref
+Mini-jeu de marque autour du tennis ; la capture n'a montré que l'écran d'accueil du jeu, identique sur toutes les vues.
+
+**Ambiance :** Vert court de tennis sombre, jaune balle, logotype serif de la marque et Mona Sans en capitales.
+
+**Hero :** Nom de marque et nom du jeu sur deux lignes, petite illustration raquette-balle, filet fin puis deux boutons : récompenses et jouer.
+
+## Ce qui vaut la peine d'être repris
+- Deux actions seulement, hiérarchisées par la couleur
+- Couleurs du tennis reprises sans photo
+
+## Comment c'est fait
+- Three.js pour le jeu
+- Vue avec transitions Barba.js
+
+## À réutiliser pour
+- jeu concours de marque
+- activation avec lots à gagner
+
+## Limites
+- Les captures sont toutes identiques : le jeu lui-même n'a pas pu être analysé
+- Aucune information produit en dehors du jeu
+
+## Blocs remarquables
+- **hero** — Écran d'accueil de jeu avec un bouton principal jaune et un bouton secondaire en contour. ([capture](captures/desktop-00-arrivee.jpg))
+- **CTA final** — Sur mobile, le bouton jouer passe au-dessus du lien récompenses, aligné à droite. ([capture](captures/mobile-01.jpg))
+- **loader/intro** — Illustration raquette-balle animée à côté du titre, seul mouvement de l'écran d'attente. ([capture](captures/desktop-07.jpg))
 
 ## Stack détectée
 Barba.js, Three.js, Vue, WebGL

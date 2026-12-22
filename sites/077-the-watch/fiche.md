@@ -1,7 +1,7 @@
 # The Watch
 
 - Site : [https://thewatch.60fps.fr/](https://thewatch.60fps.fr/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/077-the-watch.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,47 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : produit/marque — secteur : horlogerie
+- Style : 3D/WebGL, monochrome, typographique
+- Note d'inspiration : 5/5 — transposable sur un site client : 2/5
+
+## En bref
+Page de présentation d'une montre automatique entièrement en 3D : la montre tourne, traverse les titres puis se démonte pièce par pièce.
+
+**Ambiance :** Gris acier et blanc, noir en fin de parcours, grotesque large en très grand corps, quelques lignes de texte technique en petit.
+
+**Hero :** Après un loader circulaire, la montre en 3D passe devant un titre empilé sur quatre lignes, les mots alternant noir et gris clair.
+
+## Ce qui vaut la peine d'être repris
+- Montre en 3D qui pivote selon le scroll et change d'angle à chaque section
+- Référence produit en lettres géantes verticales derrière l'objet
+- Vue éclatée du mouvement avec pièces légendées et exploration au clic
+- Fin sur le calibre seul sur fond noir
+
+## Comment c'est fait
+- SvelteKit
+- Three.js pour le modèle 3D
+- GSAP ScrollTrigger et SplitText
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Lancement d'un produit physique premium
+- Objet technique dont on veut montrer l'intérieur
+- Page de précommande à forte mise en scène
+
+## Limites
+- Aucun prix ni bouton d'achat
+- Tout repose sur le WebGL, peu de contenu texte indexable
+- Difficile à produire sans modèle 3D de qualité
+
+## Blocs remarquables
+- **loader/intro** — Cercle fin au centre d'un écran vide pendant le chargement du modèle. ([capture](captures/desktop-00-arrivee.jpg))
+- **hero** — Objet 3D qui traverse un titre empilé aux mots alternés noir et gris. ([capture](captures/desktop-02.jpg))
+- **produit/fonctionnalités** — Montre de face à droite, colonne de caractéristiques à gauche, navigation par pastilles. ([capture](captures/desktop-05.jpg))
+- **texte animé** — Nom du modèle en lettres verticales géantes qui défilent derrière l'objet. ([capture](captures/desktop-06.jpg))
+- **produit/fonctionnalités** — Vue éclatée du mouvement, chaque pièce légendée sous l'axe. ([capture](captures/desktop-09.jpg))
+- **section épinglée** — Gros plan final sur le calibre isolé dans un dégradé noir. ([capture](captures/desktop-11.jpg))
 
 ## Stack détectée
 GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Svelte, Three.js, WebGL

@@ -1,7 +1,7 @@
 # Paul Kalkbrenner
 
 - Site : [https://www.paulkalkbrenner.net/](https://www.paulkalkbrenner.net/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/061-paul-kalkbrenner.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : musicien électro
+- Style : typographique, swiss/grille, coloré/pop
+- Note d'inspiration : 4/5 — transposable sur un site client : 3/5
+
+## En bref
+Site officiel d'un artiste électro en grille suisse, avec des aplats vert et orange qui rythment discographie, dates et newsletter.
+
+**Ambiance :** Diatype Plus noir sur blanc, photos noir et blanc, aplats vert pomme et orange vif, petits carrés noirs comme repères de section.
+
+**Hero :** Nom de l'artiste en très grand avec une petite photo glissée entre prénom et nom, lecteur « en écoute » en bas à gauche, son coupé à droite.
+
+## Ce qui vaut la peine d'être repris
+- Photo incrustée entre deux mots du titre
+- Révélation des images en pixels carrés
+- Dates de tournée en tableau sur aplat vert
+- Newsletter sur aplat orange avec bandeau de vignettes
+
+## Comment c'est fait
+- GSAP avec ScrollTrigger, Flip et SplitText
+- Barba.js pour les transitions, Lenis pour le scroll
+- Lottie pour les icônes animées
+- jQuery
+
+## À réutiliser pour
+- site d'artiste ou de label
+- événement avec agenda de dates
+- marque culturelle à forte identité
+
+## Limites
+- Beaucoup de sections avant les dates de tournée
+- Textes de corps très petits
+
+## Blocs remarquables
+- **hero** — Nom géant avec une photo glissée dans l'espace entre les mots, lecteur discret en bas. ([capture](captures/desktop-00-arrivee.jpg))
+- **texte animé** — Titre ponctué de gros points noirs sur une grille, suivi d'une rangée de logos de plateformes d'écoute. ([capture](captures/desktop-02.jpg))
+- **transition de page** — Photo qui se révèle par carrés de pixels au scroll. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Dates de tournée en tableau date, lieu, ville sur aplat vert avec bouton pleine largeur. ([capture](captures/desktop-05.jpg))
+- **galerie/projets** — Archives vidéo avec compteur géant 01/08 et vignettes en pellicule dessous. ([capture](captures/desktop-08.jpg))
+- **formulaire/contact** — Newsletter sur aplat orange avec champs en cases et frise de photos. ([capture](captures/desktop-10.jpg))
 
 ## Stack détectée
 Barba.js, Flip (GSAP), GSAP, Lenis, Lottie, ScrollTrigger, SplitText/SplitType, Virtual scroll, Webflow, jQuery

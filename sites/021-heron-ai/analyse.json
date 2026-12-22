@@ -1,0 +1,73 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "IA pour architectes",
+ "style": [
+  "illustratif",
+  "swiss/grille",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Agent IA qui travaille dans les logiciels de conception : le site emprunte le langage du dessin d'architecte, gravures au trait, plans et grille technique.",
+ "ambiance": "Papier blanc cassé, noir de gravure, un seul accent orange vif, grotesque grasse en capitales et mono pour les légendes, cadre en filets avec repères.",
+ "hero": "Gravure d'une maison brutaliste avec arbres, deux points orange, titre en capitales en bas à gauche, texte et lien en bas à droite dans une grille cadrée.",
+ "points_forts": [
+  "Illustration au trait cohérente avec le métier de la cible",
+  "Un seul accent orange pour guider l'œil vers le CTA",
+  "Problème découpé en quatre colonnes avec icônes filaires isométriques",
+  "Plan d'étage qui se dessine au scroll",
+  "Pages produit qui montrent l'interface réelle (chat, tableau de bord)"
+ ],
+ "techniques": [
+  "Webflow",
+  "GSAP ScrollTrigger et SplitText",
+  "Transitions Barba.js",
+  "Lenis et Swiper"
+ ],
+ "a_reprendre_pour": [
+  "SaaS B2B pour un métier technique (architecture, ingénierie, BTP)",
+  "Landing produit qui doit paraître sérieuse sans photos stock",
+  "Outil métier qui veut une identité dessinée"
+ ],
+ "limites": [
+  "Sections à phrase unique qui allongent le scroll sans information",
+  "Gris clair des textes secondaires peu contrasté"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Gravure métier en héros, titre bas gauche et un accent de couleur unique."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Logos clients rangés dans une cellule de la grille, à côté d'une tour au trait barrée d'un disque orange."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-03.jpg",
+   "idee": "Quatre colonnes de douleurs illustrées par des volumes filaires isométriques."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-04.jpg",
+   "idee": "Phrase seule centrée, épinglée, qui marque une pause entre deux chapitres."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Plan d'étage tracé ligne à ligne pendant le scroll derrière un titre qui s'efface."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "page2-01.jpg",
+   "idee": "Bâtiment filaire et fenêtre de chat superposés pour montrer l'agent dans l'outil."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "page3-01.jpg",
+   "idee": "Capture du tableau de bord en cartes posée sur une gravure de paysage."
+  }
+ ]
+}

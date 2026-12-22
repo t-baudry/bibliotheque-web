@@ -1,7 +1,7 @@
 # The Tuscan Journey Begins
 
 - Site : [https://weekend-mm-2026-pasticcino-bag-master.monogrid.io/en/](https://weekend-mm-2026-pasticcino-bag-master.monogrid.io/en/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/050-the-tuscan-journey-begins.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,41 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : campagne/expérience — secteur : maroquinerie de luxe
+- Style : illustratif, rétro/vintage, 3D/WebGL
+- Note d'inspiration : 3/5 — transposable sur un site client : 2/5
+
+## En bref
+Expérience de marque autour d'un sac présenté comme un voyage en train à travers la Toscane, en chapitres à explorer avec un cadeau à la clé. La capture est restée bloquée sur l'écran d'entrée.
+
+**Ambiance :** Compartiment de train rétro en bois et cuir sombre, grand panneau vert olive aux bords découpés, grotesque large en capitales blanches, invitation à activer le son.
+
+**Hero :** Intérieur de wagon en 3D avec une valise sur la banquette, panneau vert façon étiquette de voyage au centre portant le titre, bouton Start now en forme de ticket.
+
+## Ce qui vaut la peine d'être repris
+- Promesse claire dès l'entrée : explorer chaque chapitre pour recevoir un cadeau
+- Décor de wagon qui pose l'univers du voyage avant tout texte
+- Bouton de départ dessiné comme un billet, cohérent avec le thème
+- Invitation au son discrète en bas d'écran
+
+## Comment c'est fait
+- Three.js pour le décor du wagon
+- GSAP, ScrollTrigger et Lottie pour les animations
+- Howler pour l'ambiance sonore, Vue côté interface
+
+## À réutiliser pour
+- Lancement de produit en format jeu à chapitres avec récompense
+- Opération saisonnière d'une marque de mode ou d'accessoires
+
+## Limites
+- Capture figée sur l'écran d'intro : les chapitres n'ont pas été vus
+- Tout passe par un clic d'entrée et le son, aucun contenu sans interaction
+
+## Blocs remarquables
+- **loader/intro** — Écran d'entrée dans un décor 3D avec une promesse de récompense et un seul bouton pour commencer. ([capture](captures/desktop-00-arrivee.jpg))
+- **CTA final** — Panneau vertical aux bords découpés façon étiquette, titre, promesse et bouton billet empilés pour le pouce. ([capture](captures/mobile-01.jpg))
+- **curseur/micro-interaction** — Invitation à activer le son placée en tête d’écran avec une icône de casque, avant tout contenu. ([capture](captures/mobile-02.jpg))
 
 ## Stack détectée
 CMS Contentful, GSAP, Howler (audio), Lottie, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL, jQuery

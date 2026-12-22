@@ -1,0 +1,72 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio digital",
+ "style": [
+  "dark tech",
+  "3D/WebGL",
+  "typographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 3,
+ "resume": "Studio de design et développement indien : scène 3D d'éclats lumineux, manifeste qui se révèle au défilement, chiffres clés en cartes inclinées et projets en défilement horizontal. Un parcours complet d'agence, plus classique qu'il n'y paraît.",
+ "ambiance": "Noir puis gris clair et blanc, éclats orange dans la 3D, grotesques Familjen et Neue Haas, mono Martian pour les étiquettes.",
+ "hero": "Éclats de verre sombres qui flottent, accroche en grand en haut à gauche, invitation à maintenir le clic pour faire exploser la scène, pastille d'ancienneté en bas.",
+ "points_forts": [
+  "Interaction maintenir pour exploser sur la scène du hero",
+  "Paragraphe manifeste qui s'éclaire mot à mot",
+  "Chiffres clés en cartes 3D inclinées",
+  "Projets en défilement horizontal avec description et lien",
+  "Bouton de prise de rendez-vous visible dans l'en-tête"
+ ],
+ "techniques": [
+  "Next.js, Three.js r128 pour la scène d'éclats",
+  "GSAP, ScrollTrigger, SplitText, DrawSVG/MorphSVG",
+  "Lenis et défilement virtuel, Swiper"
+ ],
+ "a_reprendre_pour": [
+  "Agence web ou studio de design",
+  "Prestataire tech qui veut un hero interactif",
+  "Page de références avec chiffres et logos"
+ ],
+ "limites": [
+  "Pages internes capturées sur leur chargement",
+  "Long défilement avant le premier projet"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Scène d'éclats 3D avec consigne de maintenir le clic pour la faire exploser : le visiteur déclenche lui-même l'animation."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Paragraphe de présentation dont les mots passent du gris au blanc au fil du défilement."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Bandeau de trois mots-valeurs géants qui défilent en boucle, séparés par des croix."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-06.jpg",
+   "idee": "Trois cartes inclinées en perspective, chacune avec un chiffre, une image et une légende."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-07.jpg",
+   "idee": "Logos partenaires en ligne sous les chiffres, sur fond blanc dégradé."
+  },
+  {
+   "categorie": "scroll horizontal",
+   "capture": "desktop-08.jpg",
+   "idee": "Projets en cartes qui glissent de côté, titre de section géant coupé à gauche."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Chargement réduit au logo dans un cadre gris qui se resserre."
+  }
+ ]
+}

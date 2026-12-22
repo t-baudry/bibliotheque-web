@@ -1,0 +1,67 @@
+{
+ "type": "studio/agence",
+ "secteur": "design par abonnement",
+ "style": [
+  "rétro/vintage",
+  "coloré/pop",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Abonnement de design à prix fixe vendu avec une esthétique de télé des années 2000 : logo chromé, lignes de balayage, disquette 3D.",
+ "ambiance": "Bleu ciel puis bleu électrique, gris écran, typo serrée SemiSqueezed en bandeaux défilants, mono pour les détails, vignettage CRT.",
+ "hero": "Bandeau de texte défilant géant en haut, logo chromé au centre sur fond de ciel, petit encart vidéo en bas à gauche.",
+ "points_forts": [
+  "Bandeaux défilants qui servent de titres de section",
+  "Avantages en liste avec photo à droite qui se replient en accordéon",
+  "Offres présentées sur une disquette 3D",
+  "Prix barré et liste de ce qui est inclus, très clair"
+ ],
+ "techniques": [
+  "Three.js (r180) pour le logo chromé et la disquette",
+  "Nuxt/Vue avec contenu Contentful",
+  "Effets CSS de lignes de balayage, vignette et curseur maison",
+  "Lenis, GSAP/ScrollTrigger et SplitText"
+ ],
+ "a_reprendre_pour": [
+  "offre de service par abonnement",
+  "landing de studio avec tarifs",
+  "marque qui assume une référence rétro"
+ ],
+ "limites": [
+  "Effets CRT qui réduisent le contraste du texte",
+  "Démarrage via un formulaire Typeform externe"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo chromé 3D sur ciel, titre en bandeau défilant coupé par les bords."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Nom de marque en bandeau défilant ponctué de points, sur écran gris vignetté."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-06.jpg",
+   "idee": "Avantages en grands intitulés sur bleu électrique, chacun avec un paragraphe mono et une photo."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-08.jpg",
+   "idee": "Les avantages se replient en liste compacte avec miniatures au fil du scroll."
+  },
+  {
+   "categorie": "tarifs",
+   "capture": "desktop-10.jpg",
+   "idee": "Formule avec prix barré, liste d'inclus en mono et bouton pleine largeur, disquette 3D à gauche."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page1-01.jpg",
+   "idee": "Page À propos ouverte par le même bandeau défilant et le logo chromé."
+  }
+ ]
+}

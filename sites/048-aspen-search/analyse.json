@@ -1,0 +1,72 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "recrutement finance quantitative",
+ "style": [
+  "swiss/grille",
+  "typographique",
+  "corporate premium"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Cabinet de chasse de têtes pour la finance quantitative et la tech, présenté en grille stricte de blocs blancs, gris, noirs et vert menthe. Chiffres, clients, avis et équipe s'enchaînent sans détour.",
+ "ambiance": "Grille de rectangles pleins, texture tramée façon gravure, accent vert menthe, Suisse Intl en très gros corps et Suisse Intl Mono pour les étiquettes.",
+ "hero": "Nom en très grand dans une case blanche, image tramée en fond, case noire pour la promesse, case menthe avec logos des dernières embauches.",
+ "points_forts": [
+  "Grille de cases qui structure tout, du hero à l'équipe",
+  "Logos des recrutements récents placés dans le hero",
+  "Chiffres clés en cases de tailles différentes",
+  "Clients en tableau sobre plutôt qu'en mur de logos",
+  "Heure locale de deux villes dans l'en-tête"
+ ],
+ "techniques": [
+  "Next.js avec Sanity et Contentful",
+  "Three.js et React Three Fiber pour les icônes filaires des expertises",
+  "Lenis pour le défilement, Lottie pour des pictos"
+ ],
+ "a_reprendre_pour": [
+  "Cabinet de conseil ou de recrutement",
+  "Société B2B premium qui vend de l'expertise",
+  "Landing de services avec preuves chiffrées"
+ ],
+ "limites": [
+  "Texture tramée lourde sur une partie de l'écran",
+  "Corps de texte assez petit dans les cases de description"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Hero découpé en cases : nom géant, promesse en noir, case menthe avec logos des dernières embauches et lien de contact."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-04.jpg",
+   "idee": "Chiffres posés dans des cases de tailles et couleurs différentes, comme une grille de magazine."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-06.jpg",
+   "idee": "Chaque expertise en ligne avec un pictogramme filaire 3D et une liste mono de sous-spécialités."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-08.jpg",
+   "idee": "Clients listés en tableau avec leur secteur en petites capitales : plus crédible qu'un bandeau de logos."
+  },
+  {
+   "categorie": "témoignages/avis",
+   "capture": "desktop-09.jpg",
+   "idee": "Avis en grand corps à côté du poste et de l'entreprise de la personne, navigation par flèches."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-11.jpg",
+   "idee": "Portraits noir et blanc avec bandeau menthe portant le nom et une flèche vers la fiche."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-02.jpg",
+   "idee": "En-tête avec heure locale de New York et liens courts, bouton contact noir à droite."
+  }
+ ]
+}

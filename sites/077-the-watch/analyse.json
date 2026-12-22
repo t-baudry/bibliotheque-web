@@ -1,0 +1,68 @@
+{
+ "type": "produit/marque",
+ "secteur": "horlogerie",
+ "style": [
+  "3D/WebGL",
+  "monochrome",
+  "typographique"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 2,
+ "resume": "Page de présentation d'une montre automatique entièrement en 3D : la montre tourne, traverse les titres puis se démonte pièce par pièce.",
+ "ambiance": "Gris acier et blanc, noir en fin de parcours, grotesque large en très grand corps, quelques lignes de texte technique en petit.",
+ "hero": "Après un loader circulaire, la montre en 3D passe devant un titre empilé sur quatre lignes, les mots alternant noir et gris clair.",
+ "points_forts": [
+  "Montre en 3D qui pivote selon le scroll et change d'angle à chaque section",
+  "Référence produit en lettres géantes verticales derrière l'objet",
+  "Vue éclatée du mouvement avec pièces légendées et exploration au clic",
+  "Fin sur le calibre seul sur fond noir"
+ ],
+ "techniques": [
+  "SvelteKit",
+  "Three.js pour le modèle 3D",
+  "GSAP ScrollTrigger et SplitText",
+  "Scroll lissé Lenis"
+ ],
+ "a_reprendre_pour": [
+  "Lancement d'un produit physique premium",
+  "Objet technique dont on veut montrer l'intérieur",
+  "Page de précommande à forte mise en scène"
+ ],
+ "limites": [
+  "Aucun prix ni bouton d'achat",
+  "Tout repose sur le WebGL, peu de contenu texte indexable",
+  "Difficile à produire sans modèle 3D de qualité"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Cercle fin au centre d'un écran vide pendant le chargement du modèle."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-02.jpg",
+   "idee": "Objet 3D qui traverse un titre empilé aux mots alternés noir et gris."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Montre de face à droite, colonne de caractéristiques à gauche, navigation par pastilles."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Nom du modèle en lettres verticales géantes qui défilent derrière l'objet."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-09.jpg",
+   "idee": "Vue éclatée du mouvement, chaque pièce légendée sous l'axe."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-11.jpg",
+   "idee": "Gros plan final sur le calibre isolé dans un dégradé noir."
+  }
+ ]
+}

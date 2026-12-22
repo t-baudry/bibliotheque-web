@@ -1,0 +1,47 @@
+{
+ "type": "food/boisson",
+ "secteur": "spiritueux",
+ "style": [
+  "minimaliste",
+  "monochrome"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Site de marque de spiritueux qui, lors de la capture, n'affichait qu'un écran « navigateur non supporté » avec le logo. Le contenu réel n'a pas pu être vu.",
+ "ambiance": "Fond gris anthracite, logo au trait blanc avec médaillon gravé et une serif fantaisie en capitales, aucun rythme puisque tout tient sur un écran.",
+ "hero": "Logo centré (médaillon illustré et signature manuscrite) et message d'incompatibilité du navigateur, identique sur desktop et mobile.",
+ "points_forts": [
+  "Logo au trait finement gravé, cohérent avec l'univers spiritueux",
+  "Même un écran d'erreur reste dans la charte (couleurs, typo)",
+  "Page légère et instantanée"
+ ],
+ "techniques": [
+  "Détection du navigateur qui bloque l'accès (le site cible probablement WebGL ou une fonction absente du navigateur de capture)",
+  "Traces de ScrollTrigger, SplitText, Lottie et Sanity dans les scripts, non exécutés"
+ ],
+ "a_reprendre_pour": [
+  "contre-exemple : ne jamais bloquer l'accès sur un critère de navigateur",
+  "écran d'erreur ou de maintenance aux couleurs de la marque"
+ ],
+ "limites": [
+  "Site inaccessible à la capture : écran « browser not supported » sur desktop et mobile, analyse impossible",
+  "Bloquer un visiteur revient à perdre 100 % du trafic payant concerné"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Seul écran visible : logo gravé et message d'incompatibilité, sans lien de repli."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-03.jpg",
+   "idee": "Écran d'erreur qui garde la charte, à reprendre seulement comme page de maintenance."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Même blocage en mobile : à éviter absolument."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Boc.Studio
 
 - Site : [https://boc.studio/](https://boc.studio/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/044-boc-studio.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,43 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : studio de branding
+- Style : 3D/WebGL, dark tech, coloré/pop
+- Note d'inspiration : 3/5 — transposable sur un site client : 3/5
+
+## En bref
+Studio de marque barcelonais. Ouverture sur des rendus 3D abstraits barrés d'un bandeau orange défilant, puis un index de projets en rangées de vignettes sur fond anthracite.
+
+**Ambiance :** Anthracite et orange vif, une seule grotesque PP Mori, rendus 3D vitreux et satinés, densité forte de vignettes.
+
+**Hero :** Rendu 3D plein écran (bulles de verre, visage chromé) traversé à mi-hauteur par un bandeau orange défilant avec nom, accroche et coordonnées GPS.
+
+## Ce qui vaut la peine d'être repris
+- Bandeau orange défilant qui porte toute l'identité au milieu du hero
+- Index de projets : une rangée de vignettes par client avec nom et phrase d'angle
+- Filtre de projets intégré au titre de la page
+- Bandeau de cookies remplacé par une phrase qui explique qu'il n'y en a pas
+
+## Comment c'est fait
+- Next.js et React avec CMS (Sanity, Contentful)
+- Canvas WebGL pour les rendus 3D d'ouverture
+- GSAP, ScrollTrigger, SplitText et Lenis
+- Curseur personnalisé
+
+## À réutiliser pour
+- studio de branding ou agence créative
+- portfolio avec beaucoup de visuels par projet
+
+## Limites
+- Le hero ne montre aucun projet ni service
+- Page très lourde (plus de 400 images)
+
+## Blocs remarquables
+- **hero** — Bandeau orange défilant qui traverse un rendu 3D plein écran et porte nom, accroche et coordonnées. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Une rangée de vignettes par projet, légendée par le client et une phrase, lue comme une planche contact. ([capture](captures/desktop-03.jpg))
+- **navigation/menu** — Barre orange fine en haut avec heure locale et bouton info, titre Work avec filtre accolé. ([capture](captures/desktop-02.jpg))
+- **curseur/micro-interaction** — Bulle de cookies remplacée par une phrase honnête : pas de bandeau parce qu'il n'y a rien à accepter. ([capture](captures/mobile-01.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Sanity, GSAP, Lenis, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll, WebGL

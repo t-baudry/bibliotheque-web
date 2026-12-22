@@ -1,0 +1,215 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>PP Neue Montreal</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>PP Neue Montreal</h1>
+<li>Site : [<a href="https://neuemontreal.com/](https://neuemontreal.com/" target="_blank" rel="noopener">https://neuemontreal.com/](https://neuemontreal.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-05 — statut : ok</li>
+<li>Type : produit/marque — secteur : fonderie typographique</li>
+<li>Style : typographique, rétro/vintage, coloré/pop, éditorial</li>
+<li>Note d&#x27;inspiration : 5/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site de présentation d&#x27;une police de Pangram Pangram mise en scène comme un guide de voyage de Montréal : cartes postales, photos d&#x27;Expo 67, timeline, graisses en bandes colorées.</p>
+<p><b>Ambiance :</b> Rouge corail, crème et noir, photos d&#x27;archives saturées, la police elle-même en très grand, palette arc-en-ciel pour les graisses.</p>
+<p><b>Hero :</b> Couverture de guide de voyage sur fond corail : titre de rubrique en haut, nom de la police géant en bas, photo d&#x27;archive à droite, tampon circulaire.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Fil narratif du guide de voyage qui rend une police concrète</li>
+<li>Cartes postales manuscrites et timbres en vignettes</li>
+<li>Paragraphe dont la graisse change à chaque pas de scroll sur une vidéo aérienne</li>
+<li>Graisses présentées en bandes verticales colorées</li>
+<li>Comparaison texte et display par deux « a » géants</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Framer avec Lenis</li>
+<li>Lottie pour les petits éléments animés</li>
+<li>Vidéo de fond sur la section des graisses</li>
+<li>Police variable pilotée au scroll</li>
+<h2>À réutiliser pour</h2>
+<li>lancement de produit avec un récit</li>
+<li>marque qui veut raconter son origine locale</li>
+<li>landing produit B2B à présenter de façon ludique</li>
+<h2>Limites</h2>
+<li>Récit long : le bouton d&#x27;achat ne vit que dans la nav</li>
+<li>Pas de version mobile complète du spécimen</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Couverture façon guide touristique : nom géant, photo d&#x27;archive, tampon circulaire, fond corail. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Cartes postales manuscrites et photos rétro qui servent de spécimen. ([capture](captures/desktop-02.jpg))</li>
+<li><b>process/étapes</b> — Timeline des versions par année, accompagnée d&#x27;affiches et autocollants épars. ([capture](captures/desktop-04.jpg))</li>
+<li><b>section épinglée</b> — Paragraphe épinglé sur vidéo aérienne dont la graisse change à chaque pas de scroll. ([capture](captures/desktop-07.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Graisses en bandes verticales de couleurs différentes, nom écrit dans chaque bande. ([capture](captures/desktop-09.jpg))</li>
+<li><b>comparatif</b> — Deux lettres géantes côte à côte pour montrer la différence entre version texte et display. ([capture](captures/desktop-11.jpg))</li>
+<h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/112-pp-neue-montreal.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Contentful, Framer, Lenis, Lottie, React, Three.js, jQuery</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#1a1a1a"></i>#1a1a1a</code> · <code><i class="dot" style="background:#f0e7d4"></i>#f0e7d4</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ff6e3e"></i>#ff6e3e</code> · <code><i class="dot" style="background:#b5b5b5"></i>#b5b5b5</code> · <code><i class="dot" style="background:#6157bd"></i>#6157bd</code> · <code><i class="dot" style="background:#d82f2f"></i>#d82f2f</code> · <code><i class="dot" style="background:#18bc42"></i>#18bc42</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#252525"></i>#252525</code> · <code><i class="dot" style="background:#1a1a1a"></i>#1a1a1a</code> · <code><i class="dot" style="background:#f0e7d4"></i>#f0e7d4</code> · <code><i class="dot" style="background:#ebebeb"></i>#ebebeb</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ff4000"></i>#ff4000</code> · <code><i class="dot" style="background:#18bc42"></i>#18bc42</code> · <code><i class="dot" style="background:#4365ff"></i>#4365ff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>PP Neue Montreal Text Regular · PP Neue Montreal Text Variable Variable Regular · PP Neue Montreal Bold · PP Neue Montreal Regular · PP Neue Montreal Text Semibold · PP Neue Montreal Black · PP Neue Montreal Variable Variable Regular · PP Neue Montreal Extrabold</p>
+<h3>Fichiers de police chargés</h3>
+<li>cuoUqQL2k3KIMjgKQxaXJgsoqQc.woff2</li>
+<li>G23Z1NvcFV2GCJwR9IcHneL3XA.woff2</li>
+<li>XUtbNgA5P82wRrVYZV84nDtqlzw.woff2</li>
+<li>lcgkpj6c0iLb01iTrdNIDTFkKnE.woff2</li>
+<li>tiel9wX1IMjjA6w51srecBjjal4.woff2</li>
+<li>pxTfHA8dyBBNm9Hio4DNM.woff2</li>
+<li>R4iDzhShtJN7YYYvAerboHpVyQ.woff2</li>
+<li>ewIY9t60d8NcNg8zQvLZLlFu6E.woff2</li>
+<li>z0eTcBea6DsgAU99g2ltrQ11GoA.woff2</li>
+<li>iRygIqB2qB08r9Xy2mom27YaOlU.woff2</li>
+<li>p1yWwC91ZO8UJUupHtAUhdrJzHk.woff2</li>
+<li>P9JXOrUdoLjj1NJPyhjVz51AeEg.woff2</li>
+<li>GfAMFHsPdA6UiPACi7ZYrF1lMg.woff2</li>
+<li>98uwqenvw41mlyM65G5EKhuHZ7s.woff2</li>
+<li>yAKLww45ptUufDdWKMAgLIlOHE.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>&quot;PP Neue Montreal Text Regular&quot;, &quot;PP Neue Montreal</td><td>24px</td><td>400</td><td>24px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>h2</td><td>&quot;PP Neue Montreal Bold&quot;, &quot;PP Neue Montreal Bold Pl</td><td>74.08px</td><td>700</td><td>66.672px</td><td>normal</td><td>none</td></tr>
+<tr><td>h3</td><td>&quot;PP Neue Montreal Text Regular&quot;, &quot;PP Neue Montreal</td><td>24px</td><td>400</td><td>24px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>h4</td><td>&quot;PP Neue Montreal Text Regular&quot;, &quot;PP Neue Montreal</td><td>24px</td><td>400</td><td>24px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>p</td><td>&quot;PP Neue Montreal Text Regular&quot;, &quot;PP Neue Montreal</td><td>24px</td><td>400</td><td>24px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>a</td><td>sans-serif</td><td>12px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>sans-serif</td><td>12px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>sans-serif</td><td>12px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>24px (406) · 16px (246) · 74.08px (56) · 19.2px (43) · 14px (34) · 197px (23) · 80px (19) · 40px (15) · 48px (11) · 12px (9) · 144px (9) · 64px (6) · 96px (5) · 111px (4) · 14.08px (4) · 240px (3)</p>
+<h3>Arrondis</h3>
+<p>1000px · 10px · 6px · 999px · 100px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.76 0.4s ×40</li>
+<li>ease-out 0.2s ×2</li>
+<li>ease-out 0.25s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>810px · 1439px · 809px · 809.98px · 1199.98px · 2000px · 1439.98px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>wavetext, __framer-editorbar-spinner-spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--token-175c2ec0-a149-4db3-9475-5f4a02daf87f: #d82f2f;
+--token-c0d6b02d-18ab-4691-8c6e-48d05710013d: #ebebeb;
+--token-cde9a156-da63-41e4-8568-37aae883dfe3: #dc3c84;
+--token-6a306414-1c9b-4503-8d2a-1c89c8ec9028: #1a1a1a;
+--token-18c9b52b-48fe-4e48-934d-b69f790f1226: #f0e7d4;
+--token-144e5044-bd4f-4748-babc-97c995f6e250: #18bc42;
+--token-ab685df3-d705-408a-b941-8f76c288b9c1: #b5b5b5;
+--token-99212508-1fd9-4663-801c-e7928d1fa639: #efc21e;
+--token-f20ccbef-2f1b-4bb3-a10c-16fc4446f0f1: #4365ff;
+--token-ce9f3733-4f5c-4d1c-b282-51511bd73e97: #bdd116;
+--token-b00d0b12-1e65-4b2e-8b08-40732d6d3c68: #ff4000;
+--token-f412a905-ec1a-412b-9dc3-3340dde2c014: #ff6e3e;
+--token-1e39b5c4-f6b3-418d-8d7f-79063e34a74f: #ebe23e;
+--token-ae20aa7d-2e87-4f7b-89f7-c990b0733108: #6157bd;
+--token-5d4f20f2-2cef-46c4-9e11-166a709b6988: #dfdfdf;
+--token-edc42816-2bfe-4efc-ab78-5a87e94f5282: #a26ed6;
+--token-298b2351-8e60-4c7c-9722-21a879d7fbaa: #f66bc8;
+--token-d9526b7c-e865-4b9d-9c14-47db142d6ecc: #b76745;
+--token-478aa8c2-1eb0-44d9-ac25-97de5f0cbd59: #00ff40;
+--framer-will-change-override: transform;
+--framer-will-change-filter-override: filter;
+--overflow-clip-fallback: hidden;
+--one-if-corner-shape-supported: 1;
+--framer-aspect-ratio-supported: auto;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 22676 px — 1975 nœuds DOM — canvas 0, vidéos 1, images 49</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>header#header .framer-1n3qyoq</td><td>900</td><td>Official Travel Guide</td><td>3</td></tr>
+<tr><td>2</td><td>div#enveloppe .framer-17m5fbo</td><td>900</td><td>Refined,Reworked,Reintroduced.</td><td>4</td></tr>
+<tr><td>3</td><td>div#story .framer-9o3c5u</td><td>474</td><td>Story</td><td>0</td></tr>
+<tr><td>4</td><td>div#ligne-du-temps .framer-f8pc03</td><td>282</td><td>Typeface Evolution</td><td>0</td></tr>
+<tr><td>5</td><td>div#caroussel-circulaire .framer-1smotgw</td><td>1385</td><td>The</td><td>0</td></tr>
+<tr><td>6</td><td>div#graisses-scroll .framer-10bxsus</td><td>2988</td><td>Black</td><td>1</td></tr>
+<tr><td>7</td><td>div#coulers-attractions .framer-kr91r8</td><td>765</td><td>Must-seeAttractions</td><td>22</td></tr>
+<tr><td>8</td><td>div#letter-weights .framer-1kog527</td><td>1033</td><td>Text</td><td>0</td></tr>
+<tr><td>9</td><td>div#scroll-split-caracters .framer-89gg41-container</td><td>3641</td><td></td><td>0</td></tr>
+<tr><td>10</td><td>div#ligatures-circles .framer-j6j6s2</td><td>704</td><td>The Art of Letters Coming Together</td><td>3</td></tr>
+<tr><td>11</td><td>div#weights_charts .framer-9h5tkh</td><td>858</td><td>Weights Chart</td><td>0</td></tr>
+<tr><td>12</td><td>div#languages .framer-1rf55r3</td><td>1800</td><td>Languages</td><td>2</td></tr>
+<tr><td>13</td><td>div#accents-bandeaux .framer-fozoyp</td><td>1642</td><td>Accents &amp; Diacritics</td><td>0</td></tr>
+<tr><td>14</td><td>div#tickets .framer-4cwwqd</td><td>900</td><td>Take your ticket</td><td>5</td></tr>
+<tr><td>15</td><td>div#point-circle-and-square .framer-r8va2u</td><td>893</td><td>Get fromone point,to another!</td><td>4</td></tr>
+<tr><td>16</td><td>div#pamphlet .framer-1vv5mqx</td><td>1350</td><td>Born from the bold visual language of Expo 67</td><td>0</td></tr>
+<tr><td>17</td><td>div#alternatives-versions .framer-1d3njnk</td><td>1350</td><td>One f</td><td>4</td></tr>
+</table>
+<p><b>Navigation :</b> Story · In use · Weights · Ligatures · Languages · Accents · Variants · GGeett PPPP NNeeuuee MMoonnttrreeaall</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : PP Neue Montreal – Grotesque Font by Pangram Pangram</li>
+<li>Description : Discover PP Neue Montreal, the timeless grotesque sans serif by Pangram Pangram. Built for branding, UI &amp; editorial design with multiple weights.</li>
+<li>Langue : en-CA — canonical : <a href="https://neuemontreal.com/" target="_blank" rel="noopener">https://neuemontreal.com/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 49/49</li>
+<h3>Plan des titres</h3>
+<li>H2 Official Travel Guide</li>
+<li>H1 Everything you need to know to experience PP Neue Montreal to its fullest.</li>
+<li>H2 Refined,Reworked,Reintroduced.</li>
+<li>H3 Story</li>
+<li>H3 Typeface Evolution</li>
+<li>H2 The</li>
+<li>H2 Universal</li>
+<li>H2 Font.</li>
+<li>H3 Black</li>
+<li>H2 From Vieux-Montreal</li>
+<li>H2 to Neue-Montreal</li>
+<li>H2 Must-seeAttractions</li>
+<li>H2 Mont‑Royal</li>
+<li>H2 Plateau Mont‑Royal</li>
+<li>H2 Musée des Beaux‑Arts</li>
+<li>H2 Quartier des Spectacles</li>
+<li>H2 Vieux‑Montréal</li>
+<li>H2 Marché Jean‑Talon</li>
+<li>H2 Basilique Notre‑Dame</li>
+<li>H2 Biosphère</li>
+<li>H2 Île Sainte‑Hélène</li>
+<li>H2 Stade Olympique</li>
+<li>H2 Saint‑Laurent</li>
+<li>H3 Text</li>
+<li>H3 Display</li>
+<li>H2 The Art of Letters Coming Together</li>
+<li>H2 Weights Chart</li>
+<li>H3 Languages</li>
+<li>H3 Language Support(506)</li>
+<li>H3 Accents &amp; Diacritics</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 237 ms · LCP 420 ms (IMG.framer-qpaRE) · CLS 0.006 · load 630 ms</li>
+<li>108 requêtes · 9477 Ko transférés</li>
+<li>Par type : Document 3 req / 104 Ko, Image 65 req / 4278 Ko, Script 12 req / 501 Ko, Font 20 req / 2007 Ko, Other 1 req / 2 Ko, Fetch 5 req / 569 Ko, Media 1 req / 2015 Ko, Ping 1 req / 0 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>2015 Ko — Media — <a href="https://framerusercontent.com/assets/XFVX6jaxToykdjjsmM3uRB9CnPw.mp4" target="_blank" rel="noopener">https://framerusercontent.com/assets/XFVX6jaxToykdjjsmM3uRB9CnPw.mp4</a></li>
+<li>701 Ko — Image — <a href="https://framerusercontent.com/images/jI8oSl6yO9xCiWvqWHfdyRu20dI.webp?width=1668&amp;height=1144" target="_blank" rel="noopener">https://framerusercontent.com/images/jI8oSl6yO9xCiWvqWHfdyRu20dI.webp?width=1668&amp;height=1144</a></li>
+<li>611 Ko — Image — <a href="https://framerusercontent.com/images/UWG5S7Wz0BhLSGJdn7LWTjdPsPE.webp?width=1656&amp;height=1144" target="_blank" rel="noopener">https://framerusercontent.com/images/UWG5S7Wz0BhLSGJdn7LWTjdPsPE.webp?width=1656&amp;height=1144</a></li>
+<li>418 Ko — Fetch — <a href="https://framerusercontent.com/assets/8UMWSwr2TYlb75wfloukEZy48PU.json" target="_blank" rel="noopener">https://framerusercontent.com/assets/8UMWSwr2TYlb75wfloukEZy48PU.json</a></li>
+<li>350 Ko — Image — <a href="https://framerusercontent.com/images/slQMDKHDf5fe6fPUFo5edbXL5Y.webp?width=1530&amp;height=1913" target="_blank" rel="noopener">https://framerusercontent.com/images/slQMDKHDf5fe6fPUFo5edbXL5Y.webp?width=1530&amp;height=1913</a></li>
+<li>317 Ko — Image — <a href="https://framerusercontent.com/images/f35laR342UJLl84ZF264wbdT0.webp?width=1080&amp;height=1350" target="_blank" rel="noopener">https://framerusercontent.com/images/f35laR342UJLl84ZF264wbdT0.webp?width=1080&amp;height=1350</a></li>
+<li>312 Ko — Font — <a href="https://framerusercontent.com/assets/TAIgyrgprwInaHVfMnvbHGtZ4.woff2" target="_blank" rel="noopener">https://framerusercontent.com/assets/TAIgyrgprwInaHVfMnvbHGtZ4.woff2</a></li>
+<li>285 Ko — Image — <a href="https://framerusercontent.com/images/BRaz9GQzb8qpsV2UVlU59USnTts.jpg?scale-down-to=2048&amp;width=3240&amp;height=2160" target="_blank" rel="noopener">https://framerusercontent.com/images/BRaz9GQzb8qpsV2UVlU59USnTts.jpg?scale-down-to=2048&amp;width=3240&amp;height=2160</a></li>
+<li>Services tiers : framerusercontent.com, events.framer.com, framer.com, cdnjs.cloudflare.com, app.framerstatic.com, vimeo.com, i.vimeocdn.com, player.vimeo.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;15px&#x27;, &#x27;lineHeight&#x27;: &#x27;15px&#x27;} · corps : 12px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li></main></body></html>

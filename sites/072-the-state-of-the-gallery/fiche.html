@@ -24,7 +24,31 @@ pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radi
 .gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
 </style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>The state of the gallery</h1>
 <li>Site : [<a href="https://mesh3d.gallery/the-state-of-the-gallery](https://mesh3d.gallery/the-state-of-the-gallery" target="_blank" rel="noopener">https://mesh3d.gallery/the-state-of-the-gallery](https://mesh3d.gallery/the-state-of-the-gallery</a>) — [aperçu statique local](apercu.html)</li>
-<li>Capturé le : 2026-11-03 — statut : ok</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok</li>
+<li>Type : culture/média/événement — secteur : galerie de sites web</li>
+<li>Style : dark tech, 3D/WebGL, minimaliste</li>
+<li>Note d&#x27;inspiration : 2/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Page d&#x27;accueil expérimentale d&#x27;une galerie de sites (mesh3d) restée bloquée sur son écran de chargement lors de la capture ; seule la galerie interne, une grille de cartes filtrables, a pu être vue.</p>
+<p><b>Ambiance :</b> Noir bleuté avec trame de points, jaune citron en accent, grotesque fine en grand corps, rythme indéterminé puisque l&#x27;expérience 3D ne s&#x27;est pas lancée.</p>
+<p><b>Hero :</b> Écran noir à trame de points avec un pourcentage de chargement géant en bas à gauche et une barre jaune qui progresse en haut.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Compteur de chargement en très grand chiffre, sobre et lisible</li>
+<li>Galerie interne propre : filtres en pilules, cartes avec badge, favori et bouton détails</li>
+<li>Bouton jaune « soumettre un site » toujours visible dans la barre</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js avec Three.js et un moteur physique (Rapier/Cannon) pour l&#x27;accueil</li>
+<li>Lottie pour le loader, Contentful pour le contenu de la galerie</li>
+<h2>À réutiliser pour</h2>
+<li>annuaire ou galerie de références filtrable</li>
+<li>écran de chargement pour une expérience 3D</li>
+<h2>Limites</h2>
+<li>Accueil bloqué au chargement lors de la capture : l&#x27;expérience 3D n&#x27;a pas pu être vue</li>
+<li>Mettre l&#x27;entrée du site derrière un loader WebGL expose à un écran vide</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Pourcentage géant en bas à gauche et fine barre jaune en haut, sur trame de points. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>liste/index</b> — Titre simple, barre de filtres en menus déroulants (type, thème, style, couleur) et grille de cartes. ([capture](captures/page1-01.jpg))</li>
+<li><b>galerie/projets</b> — Cartes de sites avec badge « Featured », favori, auteur, et bouton jaune « détails » au survol. ([capture](captures/page1-03.jpg))</li>
 <h2>Captures desktop</h2><p><a href="https://github.com/t-baudry/bibliotheque-web/releases/download/videos/072-the-state-of-the-gallery.webm" target="_blank">▶ Vidéo de scroll (GitHub)</a></p><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a></div><h2>Stack détectée</h2>
 <p>CMS Contentful, Lottie, Next.js, Rapier/Cannon (physique), React, ScrollTrigger, Svelte, Three.js, WebGL</p>
 <p>Shaders GLSL personnalisés extraits : 39 (voir <code>shaders.glsl</code>)</p>

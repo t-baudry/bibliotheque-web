@@ -1,0 +1,55 @@
+{
+ "type": "studio/agence",
+ "secteur": "studio digital",
+ "style": [
+  "typographique",
+  "monochrome",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 1,
+ "resume": "Archive des projets non publiés d'un studio, présentée comme un nuage 3D de couvertures puis un carrousel légendé en très grand.",
+ "ambiance": "Blanc, grotesque maison noire en capitales serrées, vignettes en niveaux de gris, une seule vignette active en noir.",
+ "hero": "Titre empilé en trois lignes en haut, nuage de vignettes inclinées en perspective dessous, mentions de date aux coins.",
+ "points_forts": [
+  "Passage d'un nuage 3D à une rangée alignée",
+  "Légende géante nom / année sous la vignette active",
+  "Choix de dispositions (anneau, fleur, sphère, cylindre) en bas d'écran"
+ ],
+ "techniques": [
+  "Three.js (r170) pour la disposition 3D",
+  "GSAP et SplitText",
+  "Webflow avec jQuery"
+ ],
+ "a_reprendre_pour": [
+  "archive de projets d'agence",
+  "galerie de recherches graphiques"
+ ],
+ "limites": [
+  "Mobile bloqué par un message « conçu pour desktop »",
+  "La page interne a renvoyé une erreur 403",
+  "Aucun contact ni CTA"
+ ],
+ "blocs": [
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Vignettes de projets en nuage 3D sous un titre typographique empilé."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Carrousel de vignettes grises, la vignette active en noir et sa légende en très grand dessous."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-06.jpg",
+   "idee": "Légende projet / année qui change au survol, centrée en bas de l'écran."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Message sobre sur fond noir qui renvoie vers un écran plus large au lieu d'une version dégradée."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Studio K95
 
 - Site : [https://k95.it/](https://k95.it/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/083-studio-k95.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,44 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : studio/agence — secteur : branding
+- Style : 3D/WebGL, coloré/pop, ludique/expérimental
+- Note d'inspiration : 4/5 — transposable sur un site client : 1/5
+
+## En bref
+Studio de marque italien dont la home est une seule scène 3D : une sculpture en voxels chromés entourée de projets en orbite.
+
+**Ambiance :** Bleu électrique uni sur grille fine, chrome argenté, visuels de projets très colorés, interface blanche minuscule.
+
+**Hero :** Sculpture de fleur en cubes chromés au centre, une vingtaine de cartes de projets qui flottent en profondeur sur fond bleu vif.
+
+## Ce qui vaut la peine d'être repris
+- Projets disposés en anneau 3D autour d'un objet central
+- Bascule entre deux dispositions (anneaux ou spirale)
+- Compteur de projets sélectionnés en pied d'écran
+- Page travaux avec bascule grille ou liste
+
+## Comment c'est fait
+- Nuxt et Vue
+- Three.js pour la scène et les cartes
+- GSAP ScrollTrigger
+- Scroll lissé Lenis
+
+## À réutiliser pour
+- Studio de création qui veut une home-vitrine
+- Page galerie d'un artiste ou d'un festival
+
+## Limites
+- Aucun texte de présentation ni offre lisible
+- Bandeau cookies qui couvre un coin de la scène
+- Inutilisable pour une landing de conversion
+
+## Blocs remarquables
+- **hero** — Objet 3D signature au centre et projets en cartes flottantes autour. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Cartes de projets en orbite qui tournent au scroll autour de l'objet. ([capture](captures/desktop-01.jpg))
+- **navigation/menu** — Interrupteur anneaux/spirale qui réorganise la scène, carte survolée agrandie avec date. ([capture](captures/desktop-03.jpg))
+- **galerie/projets** — Vue grille des travaux avec bascule grille/liste et filtre. ([capture](captures/page1-01.jpg))
 
 ## Stack détectée
 CMS Strapi, GSAP, Lenis, Nuxt, ScrollTrigger, Three.js, Virtual scroll, Vue, WebGL

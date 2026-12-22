@@ -1,0 +1,62 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "immobilier de luxe Dubaï",
+ "style": [
+  "luxe/raffiné",
+  "éditorial",
+  "photographique",
+  "monochrome"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Vitrine d'une collection de villas et penthouses à Dubaï, organisée en chapitres comme un livre d'art : ruban noir 3D en ouverture, photos d'intérieurs en mosaïque blanche et carte 3D de localisation.",
+ "ambiance": "Noir laqué et blanc galerie, serif fine en capitales mêlée à une cursive anglaise, photos d'intérieurs crème et or, rythme lent par chapitres.",
+ "hero": "Ruban noir brillant en mouvement sur fond noir, titre centré mêlant cursive et capitales serif, vignette « carte 3D » cliquable en bas à droite.",
+ "points_forts": [
+  "Menu présenté en chapitres numérotés comme une table des matières",
+  "Titres en capitales serif croisés avec une cursive pour signer le luxe",
+  "Mosaïque de photos d'intérieurs à tailles variées sur blanc",
+  "Raccourci permanent vers une carte 3D des adresses"
+ ],
+ "techniques": [
+  "Locomotive Scroll et SplitText pour les apparitions de texte",
+  "Barba.js pour les transitions entre chapitres",
+  "Vidéos en boucle (ruban noir, ambiances) et carte 3D en Three.js"
+ ],
+ "a_reprendre_pour": [
+  "promoteur ou agence immobilière haut de gamme",
+  "hôtel ou résidence de prestige",
+  "marque de luxe qui veut une narration en chapitres"
+ ],
+ "limites": [
+  "Aucun appel à l'action ni formulaire visible sur l'accueil",
+  "Peu d'informations concrètes (prix, surfaces, disponibilités)"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Ruban noir 3D en vidéo, titre en cursive et capitales serif, accès carte 3D en vignette."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Trois photos d'intérieur de tailles différentes, la centrale verticale et dominante."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Grand texte en capitales serif sur fond blanc, signé d'une ligne en cursive qui chevauche une photo."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-07.jpg",
+   "idee": "Retour au ruban noir entre deux chapitres, avec une photo qui remonte par-dessus."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "page1-01.jpg",
+   "idee": "Carte aérienne en niveaux de gris de Dubaï avec un seul mot en grand au centre."
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 # Michael Gatt
 
 - Site : [https://michaelgatt.com/](https://michaelgatt.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/076-michael-gatt.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,40 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : portfolio — secteur : compositeur de musique de film
+- Style : dark tech, minimaliste
+- Note d'inspiration : 1/5 — transposable sur un site client : 1/5
+
+## En bref
+Site d'un compositeur pour le cinéma et la télévision. Toutes les captures restent bloquées sur l'écran noir qui demande d'activer le son : le site lui-même n'a pas été vu.
+
+**Ambiance :** Noir total, petite humaniste en capitales disposée en escalier, lien de sortie souligné en bas.
+
+**Hero :** Écran noir avec la consigne d'activer le son écrite en escalier, mot par mot, et un lien pour entrer sans le son.
+
+## Ce qui vaut la peine d'être repris
+- Consigne d'activation du son mise en page en escalier, comme une partition
+- Option claire pour entrer sans son
+- Fond noir et typographie seule : chargement immédiat pendant que la scène 3D se prépare
+
+## Comment c'est fait
+- Nuxt et Vue avec Prismic
+- Three.js et postprocessing annoncés par data.json
+- Audio et curseur personnalisé
+- Captures bloquées par l'écran d'entrée
+
+## À réutiliser pour
+- musicien ou studio son
+
+## Limites
+- Site non analysable : desktop et mobile restent sur l'écran d'activation du son
+- Un écran obligatoire avant tout contenu nuit à la conversion
+
+## Blocs remarquables
+- **loader/intro** — Consigne d'activer le son écrite mot par mot en escalier sur fond noir. ([capture](captures/desktop-00-arrivee.jpg))
+- **loader/intro** — Version tactile avec lien « entrer sans son » bien visible en bas. ([capture](captures/mobile-01.jpg))
+- **curseur/micro-interaction** — Tout l'écran sert de bouton : un clic n'importe où active le son et ouvre le site. ([capture](captures/desktop-04.jpg))
 
 ## Stack détectée
 CMS Contentful, CMS Prismic, GSAP, Lenis, Nuxt, Postprocessing, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, Vue, WebGL

@@ -1,7 +1,7 @@
 # Squarespace Foundations
 
 - Site : [https://brand.squarespace.com/](https://brand.squarespace.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-03 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-03 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/062-squarespace-foundations.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,45 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : produit/marque — secteur : charte de marque
+- Style : 3D/WebGL, typographique, dark tech
+- Note d'inspiration : 4/5 — transposable sur un site client : 2/5
+
+## En bref
+Site de charte de marque de Squarespace qui présente logo, typographie, photo, campagne et motion comme des chapitres numérotés, chacun ouvert par une mise en scène différente.
+
+**Ambiance :** Noir profond, blanc pur pour le logo, typo d'affichage Clarkson, chapitres annoncés en petits libellés entre parenthèses.
+
+**Hero :** Fragments du logo et vignettes de campagne flottant en 3D autour d'une phrase centrée sur fond noir.
+
+## Ce qui vaut la peine d'être repris
+- Chaque chapitre a sa propre mise en scène visuelle
+- Glyphe géant avec ses points de Bézier pour la typographie
+- Anneau de lumière 3D pour la photographie
+- Navigation par numéro, nom de chapitre et flèches en bas
+
+## Comment c'est fait
+- Nuxt / Vue avec Three.js r180
+- GSAP, ScrollTrigger, SplitText, Lenis
+- Rive pour des animations vectorielles, Barba pour les transitions
+
+## À réutiliser pour
+- Charte graphique en ligne d'une marque
+- Présentation d'identité visuelle à un client
+- Page de lancement de rebranding
+
+## Limites
+- Contenu de la charte peu visible sur l'accueil, surtout de la mise en scène
+- Navigation chapitre par chapitre lente pour retrouver une règle
+
+## Blocs remarquables
+- **loader/intro** — Fragments du logo et images de campagne en 3D qui flottent autour d'une phrase d'introduction. ([capture](captures/desktop-00-arrivee.jpg))
+- **navigation/menu** — Bas d'écran avec numéro de chapitre, nom entre parenthèses et flèches : on feuillette la charte comme un diaporama. ([capture](captures/desktop-02.jpg))
+- **hero** — Lettre géante avec ses points de contrôle visibles pour ouvrir le chapitre typographie. ([capture](captures/desktop-02.jpg))
+- **galerie/projets** — Chapitre motion en pile de visuels de campagne qui se chevauchent au centre. ([capture](captures/desktop-03.jpg))
+- **produit/fonctionnalités** — Chapitre photo ouvert par un anneau de lumière 3D autour d'une sphère, comme un studio de prise de vue. ([capture](captures/desktop-05.jpg))
+- **hero** — Chapitre campagne en vidéo plein cadre avec une barre de recherche de domaine incrustée par-dessus. ([capture](captures/desktop-01.jpg))
 
 ## Stack détectée
 Barba.js, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Nuxt, Rive, ScrollTrigger, Shopify, SplitText/SplitType, Squarespace, Three.js, Virtual scroll, Vue, WebGL

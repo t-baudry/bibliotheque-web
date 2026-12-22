@@ -1,7 +1,7 @@
 # A24
 
 - Site : [https://a24.raviklaassens.com/](https://a24.raviklaassens.com/) — [aperçu statique local](apercu.html)
-- Capturé le : 2026-11-02 — statut : ok
+- Source : Awwwards SOTD — capturé le : 2026-11-02 — statut : ok
 - Vidéo de scroll : [▶ ouvrir](https://github.com/t-baudry/bibliotheque-web/releases/download/videos/007-a24.webm)
 
 <a href="captures/desktop-00-arrivee.jpg"><img src="captures/desktop-00-arrivee.jpg" width="100%" alt="desktop-00-arrivee.jpg"></a> 
@@ -15,6 +15,46 @@
 <a href="captures/mobile-01.jpg"><img src="captures/mobile-01.jpg" width="15%" alt="mobile-01.jpg"></a> <a href="captures/mobile-02.jpg"><img src="captures/mobile-02.jpg" width="15%" alt="mobile-02.jpg"></a> <a href="captures/mobile-03.jpg"><img src="captures/mobile-03.jpg" width="15%" alt="mobile-03.jpg"></a> <a href="captures/mobile-04.jpg"><img src="captures/mobile-04.jpg" width="15%" alt="mobile-04.jpg"></a> <a href="captures/mobile-05.jpg"><img src="captures/mobile-05.jpg" width="15%" alt="mobile-05.jpg"></a> <a href="captures/mobile-06.jpg"><img src="captures/mobile-06.jpg" width="15%" alt="mobile-06.jpg"></a> 
 
 </details>
+
+- Type : culture/média/événement — secteur : studio de cinéma
+- Style : 3D/WebGL, éditorial, minimaliste, luxe/raffiné
+- Note d'inspiration : 5/5 — transposable sur un site client : 2/5
+
+## En bref
+Catalogue de films du distributeur A24 présenté comme une pile de disques qui défilent et tournent en 3D. Chaque disque porte l'affiche du film, avec fiche technique et citations de presse autour.
+
+**Ambiance :** Fond gris très clair, serif fine en capitales pour les titres, grotesque minuscule pour les crédits, toute la couleur vient des visuels des disques.
+
+**Hero :** Un compteur en grand chiffre serif et un seul disque incliné au centre, nav minuscule en haut, presque rien d'autre.
+
+## Ce qui vaut la peine d'être repris
+- Métaphore physique forte : le catalogue devient une collection de disques à feuilleter
+- Fiche film en haut à gauche façon générique (réalisateur, année, casting) en tableau fin
+- Citations de presse étoilées sous les disques, preuve sociale intégrée sans encart
+- Page film qui bascule sur une grande typo serif et deux CTA soulignés (voir en ligne, acheter le Blu-ray)
+
+## Comment c'est fait
+- Three.js (r178) pour les disques texturés et leur rotation
+- GSAP, ScrollTrigger, SplitText et Lenis pour le défilement piloté
+- Barba.js pour les transitions entre catalogue et fiche
+- Contenu servi par Contentful
+
+## À réutiliser pour
+- Catalogue de produits culturels (label, éditeur, festival)
+- Marque qui veut une métaphore objet forte pour sa collection
+- Page d'archives ou de rétrospective
+
+## Limites
+- Navigation par défilement d'objets 3D peu efficace pour trouver un titre précis
+- Très peu de texte et aucun CTA visible sur la page d'accueil
+
+## Blocs remarquables
+- **loader/intro** — Compteur chiffré serif et un disque seul au centre : un chargement qui présente déjà l'objet du site. ([capture](captures/desktop-00-arrivee.jpg))
+- **galerie/projets** — Collection affichée comme des disques qui se chevauchent et tournent au scroll, chaque visuel devient un objet à manipuler. ([capture](captures/desktop-02.jpg))
+- **preuve sociale/logos** — Deux citations de presse avec étoiles et source, posées sous l'objet en serif capitale, en guise de preuve. ([capture](captures/desktop-03.jpg))
+- **liste/index** — Bloc de crédits en haut à gauche, lignes fines et libellés minuscules, qui change avec l'objet au centre. ([capture](captures/desktop-04.jpg))
+- **transition de page** — Le disque reste à l'écran pendant le changement de page et sert de liant entre deux vues. ([capture](captures/page1-01.jpg))
+- **fiche produit** — Fiche film en grand titre serif centré, tableau de métadonnées en filets et deux CTA soulignés côte à côte. ([capture](captures/page2-01.jpg))
 
 ## Stack détectée
 Astro, Barba.js, CMS Contentful, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL

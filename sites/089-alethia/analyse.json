@@ -1,0 +1,73 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "données carbone",
+ "style": [
+  "photographique",
+  "dark tech",
+  "organique/doux"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Plateforme de mesure carbone qui oppose rochers moussus et capteurs scientifiques : nature en rendu photoréaliste, preuve technique sur fond noir.",
+ "ambiance": "Vert mousse profond, noir, blanc cassé, accent vert fluo en étiquettes mono, grotesque Geist, brume et matières naturelles.",
+ "hero": "Rocher couvert de mousse qui flotte avec deux pierres, titre blanc à gauche sur trois lignes et bouton de contact discret.",
+ "points_forts": [
+  "Visuel nature en rendu qui ancre un sujet abstrait",
+  "Zoom dans le rocher pour introduire la promesse",
+  "Carte de données en verre dépoli sur photo de brume",
+  "Capteurs en 3D sur fond noir avec étiquettes vert fluo",
+  "Formulaire où l'on choisit d'abord un motif en pastilles"
+ ],
+ "techniques": [
+  "Framer",
+  "Lottie pour les animations d'interface",
+  "Scroll lissé Lenis",
+  "Vidéos et rendus précalculés"
+ ],
+ "a_reprendre_pour": [
+  "Climate tech ou greentech B2B",
+  "SaaS de données qui doit rassurer sur la rigueur",
+  "Landing qui mêle émotion et preuve technique"
+ ],
+ "limites": [
+  "Longues séquences sombres sans information",
+  "Petits textes peu contrastés sur photos"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Le rocher émerge lentement du noir avant l'apparition du titre."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Objet naturel flottant à droite, titre à gauche, CTA en petit bouton cadré."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Plongée dans la matière du rocher avec la promesse centrée par-dessus."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-03.jpg",
+   "idee": "Carte de données translucide et liste de capacités posées sur une photo de brume."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-07.jpg",
+   "idee": "Capteur isolé sur noir, titre centré et étiquettes mono vert fluo."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-11.jpg",
+   "idee": "Cartes d'interface et chiffres flottants autour d'un titre sur fond clair."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page2-01.jpg",
+   "idee": "Motif de contact en pastilles cliquables puis champs alignés sur une grille."
+  }
+ ]
+}

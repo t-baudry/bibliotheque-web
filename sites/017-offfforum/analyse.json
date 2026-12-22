@@ -1,0 +1,55 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "festival design",
+ "style": [
+  "typographique",
+  "photographique",
+  "éditorial"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 4,
+ "resume": "Site d'un forum de design à Montréal : grandes photos de scène, logo géant et une seule action, prendre son billet.",
+ "ambiance": "Photos de conférence sombres, logotype noir massif, serif condensé Forvm pour les accroches, Baikal pour le texte.",
+ "hero": "Logo en haut à gauche, encadré de dates en tableau fin, photo plein cadre et accroche centrée en capitales serif avec le bouton billet dessous.",
+ "points_forts": [
+  "Dates et lieux donnés dans un petit tableau encadré lisible d'emblée",
+  "Un seul CTA billet répété sous l'accroche",
+  "Inscription newsletter avec choix de l'événement suivi",
+  "Logotype géant en pied de page qui signe le site"
+ ],
+ "techniques": [
+  "Nuxt/Vue",
+  "Lenis et GSAP/ScrollTrigger pour le défilement",
+  "SplitText pour les titres"
+ ],
+ "a_reprendre_pour": [
+  "landing d'événement ou de conférence",
+  "billetterie de festival"
+ ],
+ "limites": [
+  "Bannière cookies très présente sur toutes les vues",
+  "Peu de contenu programme visible sur la page d'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Encadré de dates en mini-tableau posé sur la photo, accroche centrée et bouton billet juste en dessous."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "desktop-02.jpg",
+   "idee": "Newsletter avec deux cases pour choisir quel événement suivre, avant un logotype géant en pied."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Titre de page en étiquette noire inversée et grande phrase de positionnement en noir sur blanc."
+  },
+  {
+   "categorie": "hero",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, le tableau de dates encadré reste en tête, au-dessus de la photo."
+  }
+ ]
+}

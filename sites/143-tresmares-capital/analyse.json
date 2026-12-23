@@ -1,0 +1,74 @@
+{
+ "type": "finance/crypto",
+ "secteur": "private equity",
+ "style": [
+  "swiss/grille",
+  "corporate premium",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'un fonds d'investissement pour PME qui sort du registre bancaire attendu : photos de plantes en noir et blanc traversées de formes géométriques rouges, une par stratégie d'investissement.",
+ "ambiance": "Blanc et gris clair, noir pour le texte, rouge vif en accent unique ; PP Neue Montreal serrée pour les titres, PP Fragment Serif rouge pour les chiffres ; beaucoup d'air.",
+ "hero": "Montagne en noir et blanc dans la brume sur fond blanc, titre noir sur trois lignes en escalier à gauche, petit texte et lien vers les solutions en bas à droite.",
+ "points_forts": [
+  "Chaque stratégie a sa forme rouge (croix, demi-cercles, maison) mêlée à une plante en niveaux de gris",
+  "Chiffres clés en serif rouge dans une grille de cellules filetées",
+  "Phrases dont la fin s'éclaircit progressivement, révélée au défilement",
+  "Frise chronologique avec une année géante en serif rouge",
+  "Équipe en portraits noir et blanc alignés sur fond gris"
+ ],
+ "techniques": [
+  "WordPress sur thème sur mesure, jQuery",
+  "GSAP ScrollTrigger et SplitText pour les révélations de texte",
+  "Three.js pour le fond de nuages en WebGL du hero",
+  "Barba.js pour les transitions de page, Lenis pour le défilement"
+ ],
+ "a_reprendre_pour": [
+  "fonds d'investissement, cabinet de conseil ou banque d'affaires",
+  "site institutionnel B2B qui veut une identité forte avec une seule couleur",
+  "présentation de plusieurs offres avec un visuel signature par offre"
+ ],
+ "limites": [
+  "Aucun appel à l'action visible hors du portail investisseurs",
+  "Bannière cookies sombre en bas de tous les écrans de la capture",
+  "Textes très petits sur les fiches stratégies"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Paysage noir et blanc estompé, titre en escalier et sous-texte décalé en bas à droite."
+  },
+  {
+   "categorie": "chiffres clés",
+   "capture": "desktop-03.jpg",
+   "idee": "Grille de cellules filetées avec des chiffres serif rouges et une légende minuscule."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-06.jpg",
+   "idee": "Une offre par écran : nom en grand, forme rouge et plante photographiée en superposition, données clés à droite."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-10.jpg",
+   "idee": "Carte d'Europe grisée avec photos de villes en arc de cercle au-dessus."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-12.jpg",
+   "idee": "Portraits noir et blanc en colonnes, nom et rôle affichés au survol."
+  },
+  {
+   "categorie": "process/étapes",
+   "capture": "page1-01.jpg",
+   "idee": "Année de création en serif rouge géant coupée par une photo au centre."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page3-01.jpg",
+   "idee": "Portefeuille en grille de logos avec filtres par stratégie, état, géographie et secteur."
+  }
+ ]
+}

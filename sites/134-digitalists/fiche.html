@@ -1,0 +1,245 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>digitalists</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>digitalists</h1>
+<li>Site : [<a href="https://digitalists.at/](https://digitalists.at/" target="_blank" rel="noopener">https://digitalists.at/](https://digitalists.at/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : studio/agence — secteur : agence web WordPress</li>
+<li>Style : typographique, dark tech, coloré/pop</li>
+<li>Note d&#x27;inspiration : 2/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Agence web autrichienne (WordPress, e-commerce, marque) au thème jaune citron et noir ; la capture est entièrement masquée par la fenêtre de consentement cookies.</p>
+<p><b>Ambiance :</b> Jaune citron #F1E500, noir et blanc, PP Neue Montreal en grand corps et PP Fraktion Mono pour les labels ; on devine une photo sombre plein cadre derrière le texte d&#x27;accroche.</p>
+<p><b>Hero :</b> Photo sombre plein écran avec la phrase de promesse en gros caractères gris en bas à gauche, navigation fine en haut ; tout est recouvert par la modale de consentement.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Charte réduite à un jaune vif et du noir, très reconnaissable</li>
+<li>Accroche en phrase longue et grand corps plutôt qu&#x27;un slogan</li>
+<li>Page Lösungen organisée en liste numérotée de besoins clients</li>
+<li>Page « Wir sind » avec pavés de couleur pleine à côté du titre</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Thème WordPress sur mesure avec Vue pour les composants</li>
+<li>GSAP 3 + ScrollTrigger, Lenis et Barba.js pour les transitions de page</li>
+<li>Three.js chargé dans le bundle principal</li>
+<li>Borlabs Cookie pour la modale de consentement</li>
+<h2>À réutiliser pour</h2>
+<li>Agence locale qui veut une charte forte en deux couleurs</li>
+<li>Site de services organisé par problème client</li>
+<h2>Limites</h2>
+<li>Capture cassée : la modale cookies Borlabs couvre toutes les vues desktop, mobiles et internes</li>
+<li>Impossible de juger les animations, les transitions ni la plupart des sections</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Promesse en phrase longue, grand corps gris, posée en bas à gauche d&#x27;une photo sombre (visible derrière la modale). ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>liste/index</b> — Solutions classées en liste numérotée par besoin client sous un grand titre. ([capture](captures/page1-01.jpg))</li>
+<li><b>équipe/à propos</b> — Titre géant « nous sommes » avec pavés de couleur vive en guise d&#x27;illustration. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Barba.js, GSAP, Lenis, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL, WordPress, jQuery</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 36 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#f1e500"></i>#f1e500</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#fafafa"></i>#fafafa</code> · <code><i class="dot" style="background:#e5e7eb"></i>#e5e7eb</code> · <code><i class="dot" style="background:#d9d9d9"></i>#d9d9d9</code> · <code><i class="dot" style="background:#ff5c02"></i>#ff5c02</code> · <code><i class="dot" style="background:#06ff0a"></i>#06ff0a</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#e6e4c7"></i>#e6e4c7</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#f1e500"></i>#f1e500</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>PP Neue Montreal · wasted · PP Fraktion Mono</p>
+<h3>Fichiers de police chargés</h3>
+<li>PPFraktionMono-Regular.woff2</li>
+<li>PPNeueMontreal-Variable.woff2</li>
+<li>wastedyear-webfont.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>&quot;PP Neue Montreal&quot;</td><td>64.8px</td><td>700</td><td>71.28px</td><td>normal</td><td>none</td></tr>
+<tr><td>h2</td><td>&quot;PP Fraktion Mono&quot;</td><td>13px</td><td>400</td><td>14.3px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>h3</td><td>&quot;PP Neue Montreal&quot;</td><td>25.2px</td><td>700</td><td>27.72px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>&quot;PP Neue Montreal&quot;</td><td>17.28px</td><td>400</td><td>22.464px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;PP Neue Montreal&quot;</td><td>13px</td><td>400</td><td>16.9px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>&quot;PP Neue Montreal&quot;</td><td>17.28px</td><td>700</td><td>19.872px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>&quot;PP Neue Montreal&quot;</td><td>13px</td><td>400</td><td>16.9px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;PP Neue Montreal&quot;</td><td>17.28px</td><td>400</td><td>22.464px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>17.28px (131) · 15.552px (50) · 93.6px (46) · 14px (43) · 13px (35) · 15px (28) · 16px (21) · 20px (21) · 43.2px (16) · 12.25px (15) · 12px (14) · 21.6px (8) · 13.824px (6) · 154.8px (3) · 28px (3) · 36px (2)</p>
+<h3>Arrondis</h3>
+<p>7px · 2px · 40px · 50% · 20px · 9999px · 5px · 10px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.075 0.6s ×36</li>
+<li>cubic-bezier(0.175 0.4s ×15</li>
+<li>cubic-bezier(0.175 0.6s ×10</li>
+<li>cubic-bezier(0.175 0.8s ×8</li>
+<li>cubic-bezier(0.4 0.4s ×8</li>
+<li>cubic-bezier(0.165 0.6s ×3</li>
+<li>cubic-bezier(0.075 1s ×1</li>
+<li>ease 0.3s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>767px · 1023px · 1260px · 768px · 640px · 500px · 1024px · 682px · 600px · 399px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>fpFadeInDown, play-arrow, play-line, play-scribble, play-face, play-kritzel, play-plus, play-call, play-circle, shake, swing, scale, brlbs-cmpnt-spin, fadeIn, fadeOut, play-loading</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--wp--preset--aspect-ratio--square: 1;
+--wp--preset--aspect-ratio--4-3: 4/3;
+--wp--preset--aspect-ratio--3-4: 3/4;
+--wp--preset--aspect-ratio--3-2: 3/2;
+--wp--preset--aspect-ratio--2-3: 2/3;
+--wp--preset--aspect-ratio--16-9: 16/9;
+--wp--preset--aspect-ratio--9-16: 9/16;
+--wp--preset--color--black: #000000;
+--wp--preset--color--cyan-bluish-gray: #abb8c3;
+--wp--preset--color--white: #ffffff;
+--wp--preset--color--pale-pink: #f78da7;
+--wp--preset--color--vivid-red: #cf2e2e;
+--wp--preset--color--luminous-vivid-orange: #ff6900;
+--wp--preset--color--luminous-vivid-amber: #fcb900;
+--wp--preset--color--light-green-cyan: #7bdcb5;
+--wp--preset--color--vivid-green-cyan: #00d084;
+--wp--preset--color--pale-cyan-blue: #8ed1fc;
+--wp--preset--color--vivid-cyan-blue: #0693e3;
+--wp--preset--color--vivid-purple: #9b51e0;
+--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);
+--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);
+--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);
+--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);
+--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);
+--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 1;
+--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);
+--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);
+--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);
+--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);
+--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);
+--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);
+--wp--preset--font-size--small: 13px;
+--wp--preset--font-size--medium: 20px;
+--wp--preset--font-size--large: 36px;
+--wp--preset--font-size--x-large: 42px;
+--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);
+--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);
+--wp--preset--spacing--20: 0.44rem;
+--wp--preset--spacing--30: 0.67rem;
+--wp--preset--spacing--40: 1rem;
+--wp--preset--spacing--50: 1.5rem;
+--wp--preset--spacing--60: 2.25rem;
+--wp--preset--spacing--70: 3.38rem;
+--wp--preset--spacing--80: 5.06rem;
+--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);
+--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+--brlbs-tw-ring-inset: ;
+--brlbs-tw-ring-offset-width: 0px;
+--brlbs-tw-ring-offset-color: #fff;
+--brlbs-tw-ring-color: rgba(59,130,246,.5);
+--brlbs-tw-ring-offset-shadow: var(--brlbs-tw-ring-inset) 0 0 0 var(--brlbs-tw-ring-offset-width) var(--brlbs-tw-ring-offset-color);
+--brlbs-tw-ring-shadow: var(--brlbs-tw-ring-inset) 0 0 0 calc(2px + var(--brlbs-tw-ring-offset-width)) var(--brlbs-tw-ring-color);
+--brlbs-tw-border-spacing-x: 0;
+--brlbs-tw-border-spacing-y: 0;
+--brlbs-tw-translate-x: 0;
+--brlbs-tw-translate-y: 0;
+--brlbs-tw-rotate: 0;
+--brlbs-tw-skew-x: 0;
+--brlbs-tw-skew-y: 0;
+--brlbs-tw-scale-x: 1;
+--brlbs-tw-scale-y: 1;
+--brlbs-tw-pan-x: ;
+--brlbs-tw-pan-y: ;
+--brlbs-tw-pinch-zoom: ;
+--brlbs-tw-scroll-snap-strictness: proximity;
+--brlbs-tw-gradient-from-position: ;
+--brlbs-tw-gradient-via-position: ;
+--brlbs-tw-gradient-to-position: ;
+--brlbs-tw-ordinal: ;
+--brlbs-tw-slashed-zero: ;
+--brlbs-tw-numeric-figure: ;
+--brlbs-tw-numeric-spacing: ;
+--brlbs-tw-numeric-fraction: ;
+--brlbs-tw-shadow: 0 0 #0000;
+--brlbs-tw-shadow-colored: 0 0 #0000;
+--brlbs-tw-blur: ;
+--brlbs-tw-brightness: ;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 9811 px — 1598 nœuds DOM — canvas 3, vidéos 0, images 45</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .transition page-transition</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>2</td><td>div .reference-transition</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>3</td><td>div#page .</td><td>9811</td><td>Agentur</td><td>46</td></tr>
+</table>
+<p><b>Navigation :</b> Home · Lösungen · Website modernisieren · Onlineshop optimieren · Mehr Anfragen &amp; Leads generieren · Online Rechtssicher werden · Marketing-Ergebnisse messbar machen · Online sichtbar werden · Marke aufbauen · KI für Unternehmen · Website Relaunch für e-dialog · Online Erbrechner für UNICEF · AK OÖ Fair Fashion Blog · Marken Webseite für Stolichnaya · +43 660 499 63 40 · Über uns · Blog · FAQs · Leistungen · Branding &amp; Design · Websites &amp; E-Commerce · Online Marketing · Plattformen &amp; Entwicklung · KI &amp; Automatisierung · Strategie &amp; Betreuung · Tracking &amp; Analyse · Print &amp; Cross-Media · Website Relaunch für e-dialog · Online Erbrechner für UNICEF · AK OÖ Fair Fashion Blog</p>
+<p><b>Boutons / CTA :</b> Zum Inhalt springen (Strg+0) · Jetzt anfragen · Mehr zu Branding &amp; Design · Mehr zum Websites &amp; Shops · Mehr zum Online Marketing · Mehr zu Plattformen · Mehr zu KI · Mehr zu Strategie · Mehr zu Tracking · Mehr zu Print Produkten · Alle Cases · Jetzt anrufen · Abschicken · Anmelden</p>
+<h2>SEO</h2>
+<li>Title : digitalists | WordPress Agentur &amp; Webdesign Wien, NÖ &amp; Burgenland</li>
+<li>Description : digitalists GmbH entwickelt starke Marken, moderne WordPress-Websites &amp; erfolgreiche Online-Shops – für Unternehmen in Wien, NÖ &amp; Burgenland.</li>
+<li>Langue : de — canonical : <a href="https://digitalists.at/" target="_blank" rel="noopener">https://digitalists.at/</a></li>
+<li>Open Graph : oui — JSON-LD : Place, LocalBusiness, Organization, WebSite, ImageObject, WebPage</li>
+<li>H1 : 1 — images sans alt : 34/45</li>
+<h3>Plan des titres</h3>
+<li>H1 Agentur</li>
+<li>H2 Leistungen</li>
+<li>H2 Branding &amp; Design</li>
+<li>H2 Websites &amp; E-Commerce</li>
+<li>H2 Online Marketing</li>
+<li>H2 Plattformen &amp; Entwicklung</li>
+<li>H2 KI &amp; Automatisierung</li>
+<li>H2 Strategie &amp; Betreuung</li>
+<li>H2 Tracking &amp; Analyse</li>
+<li>H2 Print</li>
+<li>H2 Let’s worktogether!</li>
+<li>H3 Schreibe uns eine Nachricht</li>
+<li>H2 Agentur Insights: Trends, Tipps und echte Erfolgsgeschichten.</li>
+<li>H2 Wer sind wir?</li>
+<li>H2 Welche Leistungen biten wir an?</li>
+<li>H3 Design &amp; Print</li>
+<li>H3 Online Solutions</li>
+<li>H3 Online Marketing</li>
+<li>H3 Beratung</li>
+<li>H2 Welche Lösungen biten wir an?</li>
+<li>H2 Für wen durften wir bereits arbeiten?</li>
+<li>H2 Schreib uns eine Nachricht</li>
+<li>H2 Schreib uns eine Nachricht</li>
+<li>H2 Datenschutz-Präferenz</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 217 ms · LCP 744 ms (DIV.site-loading__xoxo) · CLS 0.002 · load 928 ms</li>
+<li>69 requêtes · 2870 Ko transférés</li>
+<li>Par type : Document 1 req / 30 Ko, Stylesheet 4 req / 42 Ko, Image 43 req / 1039 Ko, Script 11 req / 430 Ko, Other 3 req / 22 Ko, Font 3 req / 328 Ko, Fetch 4 req / 978 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>879 Ko — Fetch — <a href="https://digitalists.at/wp-content/themes/digitalists/3D/digitalists.glb" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/3D/digitalists.glb</a></li>
+<li>345 Ko — Script — <a href="https://digitalists.at/wp-content/themes/digitalists/dist/js/main.dist.js?ver=2.54" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/dist/js/main.dist.js?ver=2.54</a></li>
+<li>175 Ko — Image — <a href="https://digitalists.at/wp-content/uploads/2026/04/hero-background.jpg" target="_blank" rel="noopener">https://digitalists.at/wp-content/uploads/2026/04/hero-background.jpg</a></li>
+<li>153 Ko — Font — <a href="https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/PPNeueMontreal-Variable.woff2" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/PPNeueMontreal-Variable.woff2</a></li>
+<li>140 Ko — Font — <a href="https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/wastedyear-webfont.woff2" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/wastedyear-webfont.woff2</a></li>
+<li>136 Ko — Image — <a href="https://digitalists.at/wp-content/themes/digitalists/3D/head.avif" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/3D/head.avif</a></li>
+<li>130 Ko — Image — <a href="https://digitalists.at/wp-content/themes/digitalists/dist/3c8da08622f7c56f8a3f.avif" target="_blank" rel="noopener">https://digitalists.at/wp-content/themes/digitalists/dist/3c8da08622f7c56f8a3f.avif</a></li>
+<li>87 Ko — Fetch — <a href="https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.wasm" target="_blank" rel="noopener">https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.wasm</a></li>
+<li>Services tiers : www.gstatic.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;48px&#x27;, &#x27;lineHeight&#x27;: &#x27;52.8px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://digitalists.at/loesungen/" target="_blank" rel="noopener">https://digitalists.at/loesungen/</a></li>
+<li><a href="https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/" target="_blank" rel="noopener">https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/</a></li>
+<li><a href="https://digitalists.at/ueber-uns" target="_blank" rel="noopener">https://digitalists.at/ueber-uns</a></li></main></body></html>

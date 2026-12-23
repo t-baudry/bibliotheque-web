@@ -1,0 +1,112 @@
+[
+ {
+  "file": "001-3969-8d0fe00e9bb590de.js",
+  "url": "https://apechain.com/_next/static/chunks/3969-8d0fe00e9bb590de.js",
+  "kb": 29
+ },
+ {
+  "file": "002-5384-71eed4963bfa3ba7.js",
+  "url": "https://apechain.com/_next/static/chunks/5384-71eed4963bfa3ba7.js",
+  "kb": 38
+ },
+ {
+  "file": "003-7e0b69db-445ccd2a51127c42.js",
+  "url": "https://apechain.com/_next/static/chunks/7e0b69db-445ccd2a51127c42.js",
+  "kb": 68
+ },
+ {
+  "file": "004-8336-559269330dfb36c4.js",
+  "url": "https://apechain.com/_next/static/chunks/8336-559269330dfb36c4.js",
+  "kb": 28
+ },
+ {
+  "file": "005-2853-d56044a39456f23a.js",
+  "url": "https://apechain.com/_next/static/chunks/2853-d56044a39456f23a.js",
+  "kb": 12
+ },
+ {
+  "file": "006-946-8b63b12917812263.js",
+  "url": "https://apechain.com/_next/static/chunks/946-8b63b12917812263.js",
+  "kb": 157
+ },
+ {
+  "file": "007-2431-403fa48c1c96fa31.js",
+  "url": "https://apechain.com/_next/static/chunks/2431-403fa48c1c96fa31.js",
+  "kb": 36
+ },
+ {
+  "file": "008-layout-29982dbc9fac4e54.js",
+  "url": "https://apechain.com/_next/static/chunks/app/layout-29982dbc9fac4e54.js",
+  "kb": 53
+ },
+ {
+  "file": "009-main-app-61d6ee84b8a63604.js",
+  "url": "https://apechain.com/_next/static/chunks/main-app-61d6ee84b8a63604.js",
+  "kb": 1
+ },
+ {
+  "file": "010-3168-13f0b719c82279c5.js",
+  "url": "https://apechain.com/_next/static/chunks/3168-13f0b719c82279c5.js",
+  "kb": 15
+ },
+ {
+  "file": "011-b5e947a6-9b57196af8dd9fc1.js",
+  "url": "https://apechain.com/_next/static/chunks/b5e947a6-9b57196af8dd9fc1.js",
+  "kb": 50
+ },
+ {
+  "file": "012-9965-e48bd744a4419a7c.js",
+  "url": "https://apechain.com/_next/static/chunks/9965-e48bd744a4419a7c.js",
+  "kb": 46
+ },
+ {
+  "file": "013-8598-42d24f0903423e51.js",
+  "url": "https://apechain.com/_next/static/chunks/8598-42d24f0903423e51.js",
+  "kb": 8
+ },
+ {
+  "file": "014-script.js",
+  "url": "https://plausible.io/js/script.js",
+  "kb": 3
+ },
+ {
+  "file": "015-page-5227d6537c86b6f2.js",
+  "url": "https://apechain.com/_next/static/chunks/app/page-5227d6537c86b6f2.js",
+  "kb": 54
+ },
+ {
+  "file": "016-3284-da949e118c246e50.js",
+  "url": "https://apechain.com/_next/static/chunks/3284-da949e118c246e50.js",
+  "kb": 45
+ },
+ {
+  "file": "017-136-46e7bed8e74799ad.js",
+  "url": "https://apechain.com/_next/static/chunks/136-46e7bed8e74799ad.js",
+  "kb": 170
+ },
+ {
+  "file": "018-webpack-5eea72d34d97ad5d.js",
+  "url": "https://apechain.com/_next/static/chunks/webpack-5eea72d34d97ad5d.js",
+  "kb": 9
+ },
+ {
+  "file": "019-5807-8ff6b50c04cc5897.js",
+  "url": "https://apechain.com/_next/static/chunks/5807-8ff6b50c04cc5897.js",
+  "kb": 112
+ },
+ {
+  "file": "020-ebab9d21-67a79c8aaeb80c9a.js",
+  "url": "https://apechain.com/_next/static/chunks/ebab9d21-67a79c8aaeb80c9a.js",
+  "kb": 169
+ },
+ {
+  "file": "021-8c0dcd8cb77afaf9fa89340da.js",
+  "url": "https://chimpstatic.com/mcjs-connected/js/users/37a7c09d50853301f85e8ee39/8c0dcd8cb77afaf9fa89340da.js",
+  "kb": 2
+ },
+ {
+  "file": "022-pixel.js",
+  "url": "https://www.redditstatic.com/ads/pixel.js",
+  "kb": 96
+ }
+]

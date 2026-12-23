@@ -1,0 +1,51 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence web WordPress",
+ "style": [
+  "typographique",
+  "dark tech",
+  "coloré/pop"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 2,
+ "resume": "Agence web autrichienne (WordPress, e-commerce, marque) au thème jaune citron et noir ; la capture est entièrement masquée par la fenêtre de consentement cookies.",
+ "ambiance": "Jaune citron #F1E500, noir et blanc, PP Neue Montreal en grand corps et PP Fraktion Mono pour les labels ; on devine une photo sombre plein cadre derrière le texte d'accroche.",
+ "hero": "Photo sombre plein écran avec la phrase de promesse en gros caractères gris en bas à gauche, navigation fine en haut ; tout est recouvert par la modale de consentement.",
+ "points_forts": [
+  "Charte réduite à un jaune vif et du noir, très reconnaissable",
+  "Accroche en phrase longue et grand corps plutôt qu'un slogan",
+  "Page Lösungen organisée en liste numérotée de besoins clients",
+  "Page « Wir sind » avec pavés de couleur pleine à côté du titre"
+ ],
+ "techniques": [
+  "Thème WordPress sur mesure avec Vue pour les composants",
+  "GSAP 3 + ScrollTrigger, Lenis et Barba.js pour les transitions de page",
+  "Three.js chargé dans le bundle principal",
+  "Borlabs Cookie pour la modale de consentement"
+ ],
+ "a_reprendre_pour": [
+  "Agence locale qui veut une charte forte en deux couleurs",
+  "Site de services organisé par problème client"
+ ],
+ "limites": [
+  "Capture cassée : la modale cookies Borlabs couvre toutes les vues desktop, mobiles et internes",
+  "Impossible de juger les animations, les transitions ni la plupart des sections"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Promesse en phrase longue, grand corps gris, posée en bas à gauche d'une photo sombre (visible derrière la modale)."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page1-01.jpg",
+   "idee": "Solutions classées en liste numérotée par besoin client sous un grand titre."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page3-01.jpg",
+   "idee": "Titre géant « nous sommes » avec pavés de couleur vive en guise d'illustration."
+  }
+ ]
+}

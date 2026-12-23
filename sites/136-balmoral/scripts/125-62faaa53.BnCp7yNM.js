@@ -1,0 +1,1 @@
+import{Bt as e,Xt as t,qt as n}from"./630ba094.oR3-58cj.js";import{bj as r}from"./6ec9a0fa.Cfjk8gKZ.js";function i(i){let{checkout:{negotiator:a}}=r(),{paymentSelectorMethodCounts:o}=a.context,s=t({}).current;n(()=>{let t=e=>{let t=new Map(o.value);e===void 0?t.delete(s):t.set(s,e),o.value=t};return t(i),()=>e(()=>t())},[o,s,i])}export{i as t};

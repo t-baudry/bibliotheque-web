@@ -1,0 +1,253 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wolverine Worldwide</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Wolverine Worldwide</h1>
+<li>Site : [<a href="https://www.wolverineworldwide.com/](https://www.wolverineworldwide.com/" target="_blank" rel="noopener">https://www.wolverineworldwide.com/](https://www.wolverineworldwide.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : industrie/B2B — secteur : groupe de chaussures</li>
+<li>Style : corporate premium, photographique, typographique</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 5/5</li>
+<h2>En bref</h2>
+<p>Site corporate d&#x27;un groupe de marques de chaussures, qui rend une home institutionnelle (marques, rapport annuel, cours de bourse, carrières) vivante grâce à de la vidéo plein cadre et une galerie de vignettes flottantes.</p>
+<p><b>Ambiance :</b> Noir et blanc tranchés, photos de terrain chaudes ; ABC Diatype en très grand corps serré, Diatype Mono pour les petites étiquettes ; sections bien espacées.</p>
+<p><b>Hero :</b> Vidéo plein cadre (chaussure en gros plan), signature en trois lignes géantes en bas à gauche, carte « rapport d&#x27;impact » en bas à droite, navigation légère en haut.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Signature de marque en trois mots empilés, réutilisée sur les pages internes</li>
+<li>Titre des marques entouré de vignettes produits qui flottent et apparaissent au scroll</li>
+<li>Carte rapport annuel avec photo et lien PDF bien mise en avant</li>
+<li>Bloc cours de bourse en grand chiffre, propre et lisible</li>
+<li>Footer noir avec liste des marques et logotype géant sur photo</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Swup pour les transitions de page, Lenis pour le scroll</li>
+<li>GSAP ScrollTrigger et SplitText pour les titres</li>
+<li>Composants web personnalisés (hero, galaxie d&#x27;images, carrousel)</li>
+<li>Curseur personnalisé, LCP sous 2 s sur la vidéo</li>
+<h2>À réutiliser pour</h2>
+<li>site corporate de groupe multimarque</li>
+<li>page investisseurs ou rapport annuel</li>
+<li>marque de sport ou lifestyle qui veut un site institutionnel vivant</li>
+<h2>Limites</h2>
+<li>Bannière cookies qui couvre une partie des captures internes</li>
+<li>Peu de place pour une conversion directe : le site sert l&#x27;image et le recrutement</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Vidéo plein cadre, signature géante en trois lignes et carte d&#x27;actualité en bas à droite. ([capture](captures/desktop-01.jpg))</li>
+<li><b>texte animé</b> — Paragraphe de mission en colonne étroite décalée à droite, avec un seul bouton discret. ([capture](captures/desktop-02.jpg))</li>
+<li><b>galerie/projets</b> — Titre central entouré de petites vignettes produits qui flottent à des profondeurs différentes. ([capture](captures/desktop-03.jpg))</li>
+<li><b>blog/actualités</b> — Carte rapport annuel : photo à gauche, titre et lien de téléchargement sur fond noir. ([capture](captures/desktop-04.jpg))</li>
+<li><b>chiffres clés</b> — Cours de bourse en très grand chiffre, détails de séance en ligne fine en dessous. ([capture](captures/desktop-06.jpg))</li>
+<li><b>CTA final</b> — Appel au recrutement en titre centré sur vidéo de coureurs, bouton blanc unique. ([capture](captures/desktop-08.jpg))</li>
+<li><b>footer</b> — Logotype pleine largeur posé sur une photo de rue, mentions légales en mono au-dessus. ([capture](captures/desktop-10.jpg))</li>
+<li><b>hero</b> — Page à propos : signature répartie en trois mots sur une vue aérienne de côte. ([capture](captures/page1-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, Lenis, Locomotive Scroll, ScrollTrigger, SplitText/SplitType, Swup, Virtual scroll</p>
+<p>Versions : GSAP 3.14.2 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#010101"></i>#010101</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#757575"></i>#757575</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#010101"></i>#010101</code> · <code><i class="dot" style="background:#9d9d9d"></i>#9d9d9d</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>ABCDiatype · ABCDiatype-Mono</p>
+<h3>Fichiers de police chargés</h3>
+<li>ABCDiatype-Medium.woff2</li>
+<li>ABCDiatype-Mono.woff2</li>
+<li>ABCDiatype-Bold.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>ABCDiatype, sans-serif</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>h2</td><td>ABCDiatype, sans-serif</td><td>128px</td><td>700</td><td>101.12px</td><td>-6.4px</td><td>none</td></tr>
+<tr><td>h3</td><td>ABCDiatype, sans-serif</td><td>15px</td><td>400</td><td>18px</td><td>-0.3px</td><td>none</td></tr>
+<tr><td>p</td><td>ABCDiatype, sans-serif</td><td>33px</td><td>700</td><td>33px</td><td>-0.99px</td><td>none</td></tr>
+<tr><td>a</td><td>ABCDiatype, sans-serif</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>ABCDiatype, sans-serif</td><td>15px</td><td>400</td><td>18px</td><td>-0.3px</td><td>none</td></tr>
+<tr><td>li</td><td>ABCDiatype, sans-serif</td><td>15px</td><td>400</td><td>18px</td><td>-0.3px</td><td>none</td></tr>
+<tr><td>body</td><td>ABCDiatype, sans-serif</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>15px (53) · 11px (25) · 19px (18) · 16px (16) · 33px (14) · 128px (11) · 26px (5) · 168px (3) · 13.12px (3) · 24px (2) · 57px (1) · 16.8px (1) · 14.4px (1) · 12.8px (1)</p>
+<h3>Arrondis</h3>
+<p>12px · 20px · 8px · 16px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.215 0.2s ×29</li>
+<li>cubic-bezier(0.39 0.2s ×13</li>
+<li>cubic-bezier(0.23 0.6s ×12</li>
+<li>cubic-bezier(0.19 0.6s ×11</li>
+<li>cubic-bezier(0.215 0.4s ×4</li>
+<li>cubic-bezier(0.23 0.2s ×3</li>
+<li>cubic-bezier(0.19 0.2s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>700px · 1000px · 1200px · 1400px · 340px · 500px · 1600px · 1800px · 2000px · 2400px · 640px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>(aucune)</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--cc-font-family: -apple-system,BlinkMacSystemFont,&quot;Segoe UI&quot;,Roboto,Helvetica,Arial,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;;
+--cc-modal-border-radius: .5rem;
+--cc-btn-border-radius: .4rem;
+--cc-modal-transition-duration: .25s;
+--cc-link-color: var(--cc-btn-primary-bg);
+--cc-modal-margin: 1rem;
+--cc-z-index: 2147483647;
+--cc-bg: #fff;
+--cc-primary-color: #2c2f31;
+--cc-secondary-color: #5e6266;
+--cc-btn-primary-bg: #30363c;
+--cc-btn-primary-color: #fff;
+--cc-btn-primary-border-color: var(--cc-btn-primary-bg);
+--cc-btn-primary-hover-bg: #000;
+--cc-btn-primary-hover-color: #fff;
+--cc-btn-primary-hover-border-color: var(--cc-btn-primary-hover-bg);
+--cc-btn-secondary-bg: #eaeff2;
+--cc-btn-secondary-color: var(--cc-primary-color);
+--cc-btn-secondary-border-color: var(--cc-btn-secondary-bg);
+--cc-btn-secondary-hover-bg: #d4dae0;
+--cc-btn-secondary-hover-color: #000;
+--cc-btn-secondary-hover-border-color: #d4dae0;
+--cc-separator-border-color: #f0f4f7;
+--cc-toggle-on-bg: var(--cc-btn-primary-bg);
+--cc-toggle-off-bg: #667481;
+--cc-toggle-on-knob-bg: #fff;
+--cc-toggle-off-knob-bg: var(--cc-toggle-on-knob-bg);
+--cc-toggle-enabled-icon-color: var(--cc-bg);
+--cc-toggle-disabled-icon-color: var(--cc-bg);
+--cc-toggle-readonly-bg: #d5dee2;
+--cc-toggle-readonly-knob-bg: #fff;
+--cc-toggle-readonly-knob-icon-color: var(--cc-toggle-readonly-bg);
+--cc-section-category-border: var(--cc-cookie-category-block-bg);
+--cc-cookie-category-block-bg: #f0f4f7;
+--cc-cookie-category-block-border: #f0f4f7;
+--cc-cookie-category-block-hover-bg: #e9eff4;
+--cc-cookie-category-block-hover-border: #e9eff4;
+--cc-cookie-category-expanded-block-bg: transparent;
+--cc-cookie-category-expanded-block-hover-bg: #dee4e9;
+--cc-overlay-bg: rgba(0,0,0,.65);
+--cc-webkit-scrollbar-bg: var(--cc-section-category-border);
+--cc-webkit-scrollbar-hover-bg: var(--cc-btn-primary-hover-bg);
+--cc-footer-bg: var(--cc-btn-secondary-bg);
+--cc-footer-color: var(--cc-secondary-color);
+--cc-footer-border-color: #e4eaed;
+--cc-pm-toggle-border-radius: 4em;
+--font-sans: &quot;ABCDiatype&quot;,sans-serif;
+--font-mono: &quot;ABCDiatype-Mono&quot;,monospace;
+--color-black: #010101;
+--color-white: #fff;
+--spacing: .25rem;
+--font-weight-bold: 700;
+--radius-xs: 6px;
+--radius-sm: 8px;
+--radius-md: 10px;
+--radius-lg: 12px;
+--radius-xl: 16px;
+--radius-2xl: 20px;
+--default-transition-duration: .15s;
+--default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+--default-font-family: var(--font-sans);
+--default-mono-font-family: var(--font-mono);
+--text-display-xl: clamp(6.25rem, 4.7717rem + 7.3913vw, 10.5rem);
+--text-display-lg: clamp(2.75rem, .9239rem + 9.1304vw, 8rem);
+--text-display-md: clamp(3.75rem, 2.9239rem + 4.1304vw, 6.125rem);
+--text-heading-lg: clamp(2rem, 1.0652rem + 4.6739vw, 4.6875rem);
+--text-heading-md: clamp(1.5rem, .7826rem + 3.587vw, 3.5625rem);
+--text-heading-sm: clamp(1.25rem, .7283rem + 2.6087vw, 2.75rem);
+--text-heading-xs: clamp(1.25rem, .9674rem + 1.413vw, 2.0625rem);
+--text-heading-2xs: clamp(1.5rem, 1.5rem + 0vw, 1.5rem);
+--text-body-lg: clamp(1.0625rem, .8668rem + .9783vw, 1.625rem);
+--text-body-md: clamp(.875rem, .7663rem + .5435vw, 1.1875rem);
+--text-body-sm: clamp(.875rem, .8533rem + .1087vw, .9375rem);
+--text-label: clamp(.625rem, .6033rem + .1087vw, .6875rem);
+--color-gray-800: #4d4d4d;
+--color-gray-600: #757575;
+--color-gray-500: #737373;
+--color-gray-400: #9d9d9d;
+--color-gray-200: #ccc;
+--spacing-unit-sm: var(--unit-sm);
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 7942 px — 1001 nœuds DOM — canvas 0, vidéos 1, images 82</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>c-hero-home#herohome-4 .c-hero-home</td><td></td><td>block h-full w-full md:px</td><td>908</td><td>Make. Every Day. Better.</td><td>2</td></tr>
+<tr><td>2</td><td>div .c-text-two-columns container flex flex-c</td><td>379</td><td></td><td>0</td></tr>
+<tr><td>3</td><td>c-standout-image-galaxy#standoutimagegalaxy-6 .c-standout-image-galaxy</td><td>1125</td><td>A portfolio built for every step.</td><td>62</td></tr>
+<tr><td>4</td><td>div .c-large-card</td><td></td><td>sm:container my-fluid-2x</td><td>659</td><td>2025 Annual Report</td><td>1</td></tr>
+<tr><td>5</td><td>div .c-text-two-columns container flex flex-c</td><td>280</td><td>Many brands, one shared culture, limitless innovation.</td><td>0</td></tr>
+<tr><td>6</td><td>div .c-market-snapshot</td><td></td><td>my-fluid-3xl</td><td>518</td><td>Market Snapshot</td><td>0</td></tr>
+<tr><td>7</td><td>c-carousel#carousel-7 .</td><td>626</td><td>Latest News</td><td>13</td></tr>
+<tr><td>8</td><td>div .c-push relative pt-6 sm:pt-4 pb-32 sm:pb</td><td>1010</td><td>Creating Your Future With Us</td><td>1</td></tr>
+</table>
+<p><b>Navigation :</b> Home · About · Brands · Careers · Investors · → View → · Purpose · Planet · Product · About · Brands · Careers · → View → · → Purpose → · → Planet → · → Product → · Investors · Merrell · Saucony · Wolverine · Sweaty Betty · CAT Footwear · Chaco · Hush Puppies · Stride Rite · HYTEST · Harley-Davidson · Bates · About</p>
+<p><b>Boutons / CTA :</b> Accept all · Reject all · Preferences</p>
+<h2>SEO</h2>
+<li>Title : Home | Wolverine Worldwide</li>
+<li>Description : The story of a company that was founded on the simple desire to create good products for good people, whose own footprint can be found in approximately 200 countries and territories throughout the world.</li>
+<li>Langue : en — canonical : <a href="https://wolverineworldwide.com/" target="_blank" rel="noopener">https://wolverineworldwide.com/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 82/82</li>
+<h3>Plan des titres</h3>
+<li>H1 Make. Every Day. Better.</li>
+<li>H2 A portfolio built for every step.</li>
+<li>H2 2025 Annual Report</li>
+<li>H2 Many brands, one shared culture, limitless innovation.</li>
+<li>H2 Market Snapshot</li>
+<li>H3 Wolverine World Wide, Inc. (WWW)</li>
+<li>H2 Latest News</li>
+<li>H3 Wolverine Worldwide ranked #26 within the Textiles, Clothing, and Luxury Goods category. T</li>
+<li>H3 The sold-out race gathered 12,000 runners and raised over £110,000 for charitable causes.</li>
+<li>H3 This is the second-consecutive year the Company has received this distinction.</li>
+<li>H3 The outlet mentions: &quot;The MTL SpeedARC Peak is chock-full of Merrell’s tech specs, built t</li>
+<li>H3 This marks the Company&#x27;s fourth time receiving the recognition over the past five years.</li>
+<li>H3 96% of employees said they feel welcomed when they join the Company. 95% say they care abo</li>
+<li>H3 Footwear News&#x27; June 2026 Milestone Issue explores Merrell&#x27;s 45th anniversary and how the b</li>
+<li>H3 Saucony&#x27;s Endorphin Pro 5 wins &quot;Best Racing Shoe&quot; and Endorphin Azura wins &quot;Best Training </li>
+<li>H3 The MUSE Creative Awards is a leading international creative awards program recognizing ex</li>
+<li>H3 The daily running Azura shoe returns to Saucony&#x27;s Endorphin collection. Lighweight, intens</li>
+<li>H3 The brand&#x27;s latest trail runner that grips, flexes, and cushions so nothing breaks your fl</li>
+<li>H3 The iconic work boot brand joins season two of Paramount+&#x27;s &quot;Landman&quot; to celebrate the gri</li>
+<li>H3 WWW was awarded Company of the Year for its &quot;new, more-focused brand-building model&quot; at th</li>
+<li>H2 Creating Your Future With Us</li>
+<li>H2 Cookies - Wolverine Worldwide</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 962 ms · LCP 1756 ms (VIDEO.absolute) · CLS 0 · load 1820 ms</li>
+<li>67 requêtes · 11768 Ko transférés</li>
+<li>Par type : Document 1 req / 14 Ko, Image 41 req / 11304 Ko, Stylesheet 2 req / 26 Ko, Script 17 req / 214 Ko, Media 1 req / 0 Ko, Font 3 req / 185 Ko, Other 2 req / 25 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>4544 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/Homepage-Fallback-Image.png" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/Homepage-Fallback-Image.png</a></li>
+<li>1380 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/push/_1920xAUTO_crop_center-center_100_none/679/push-3.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/push/_1920xAUTO_crop_center-center_100_none/679/push-3.webp</a></li>
+<li>365 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/footer/_1920x1080_crop_center-center_none/2685/SB_OG_Campaign_Live_Outfit1_01_FINAL_26x9_Flora-1.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/footer/_1920x1080_crop_center-center_none/2685/SB_OG_Campaign_Live_Outfit1_01_FINAL_26x9_Flora-1.webp</a></li>
+<li>227 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2466/SAU_SS26_Lifestyle_001.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2466/SAU_SS26_Lifestyle_001.webp</a></li>
+<li>222 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/responsibility/_400xAUTO_crop_center-center_100_none/2699/SB_OG_Campaign_Run_Outfit2_03_FINAL_RGB.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/responsibility/_400xAUTO_crop_center-center_100_none/2699/SB_OG_Campaign_Run_Outfit2_03_FINAL_RGB.webp</a></li>
+<li>202 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2715/MRL-1H26-GetGoing-J60787-02_2026-04-07-120752_iemy.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2715/MRL-1H26-GetGoing-J60787-02_2026-04-07-120752_iemy.webp</a></li>
+<li>201 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2700/2H26-Chaco-GBC-outside13995-RT.webp" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2700/2H26-Chaco-GBC-outside13995-RT.webp</a></li>
+<li>194 Ko — Image — <a href="https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2720/Intruder-Lightning-Mesh_2H25-WOMENS-17_2026-04-07-120830_prg" target="_blank" rel="noopener">https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2720/Intruder-Lightning-Mesh_2H25-WOMENS-17_2026-04-07-120830_prg</a></li>
+<li>Services tiers : d3ql15awrosklt.cloudfront.net, www.googletagmanager.com, download-video-ak.vimeocdn.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;16px&#x27;, &#x27;lineHeight&#x27;: &#x27;24px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://wolverineworldwide.com/about-us" target="_blank" rel="noopener">https://wolverineworldwide.com/about-us</a></li>
+<li><a href="https://wolverineworldwide.com/brands" target="_blank" rel="noopener">https://wolverineworldwide.com/brands</a></li>
+<li><a href="https://wolverineworldwide.com/careers" target="_blank" rel="noopener">https://wolverineworldwide.com/careers</a></li></main></body></html>

@@ -1,0 +1,67 @@
+{
+ "type": "auto/mobilité",
+ "secteur": "robots de livraison",
+ "style": [
+  "minimaliste",
+  "photographique",
+  "organique/doux"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'une entreprise de robots de livraison autonomes qui fait des « yeux » du robot le fil conducteur : deux anneaux verts lumineux qui deviennent motif, transition et cadre des titres.",
+ "ambiance": "Blanc, vert forêt et vert menthe lumineux, jaune en touche ; Roobert en graisse légère ; rythme calme avec de grands blancs et le robot détouré.",
+ "hero": "Vidéo plein cadre du robot dans la rue avec son nom sur le flanc, titre blanc en bas à gauche, petite étiquette au-dessus et navigation en pilule blanche en haut.",
+ "points_forts": [
+  "Les deux yeux du robot isolés en anneaux flous servent de transition après le hero",
+  "Robot détouré qui se déplace d'une section à l'autre au défilement",
+  "Bande de logos partenaires en cellules sobres",
+  "Valeurs présentées une à une avec une photo à droite et une ligne de progression à gauche",
+  "Footer vert foncé précédé d'un bandeau jaune de feedback"
+ ],
+ "techniques": [
+  "React avec contenu Sanity",
+  "Lenis pour le défilement, Embla pour les carrousels",
+  "Vidéos en arrière-plan et canvas pour les anneaux lumineux"
+ ],
+ "a_reprendre_pour": [
+  "startup hardware ou robotique",
+  "produit physique avec une forme ou un détail iconique à exploiter",
+  "mobilité urbaine ou logistique du dernier kilomètre"
+ ],
+ "limites": [
+  "Longs écrans presque vides entre les sections (page de près de 20 000 px)",
+  "Peu d'appels à l'action sur l'accueil, un seul bouton discret"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Vidéo plein cadre du produit en situation réelle, titre court en bas à gauche."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Deux anneaux lumineux reprenant un détail du produit derrière une phrase centrée."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-08.jpg",
+   "idee": "Produit détouré à gauche, phrase d'argument et bouton menthe à droite sur fond blanc."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-10.jpg",
+   "idee": "Logos partenaires en couleur dans une rangée de cellules filetées."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-12.jpg",
+   "idee": "Valeurs qui défilent à gauche avec une barre de progression verticale, photo changeante à droite."
+  },
+  {
+   "categorie": "footer",
+   "capture": "page3-02.jpg",
+   "idee": "Bandeau jaune de feedback avec bouton, puis footer vert foncé en colonnes."
+  }
+ ]
+}

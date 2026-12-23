@@ -1,0 +1,581 @@
+{
+ "id": 140,
+ "name": "Elva",
+ "sourceUrl": "https://elva-labs.com/",
+ "capturedAt": "2026-12-22T21:25:45.000Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 2514,
+  "subpages": [
+   {
+    "url": "https://elvalabs.ai/about",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://elvalabs.ai/terms-of-use.html",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://elvalabs.ai/privacy-policy.html",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://elvalabs.ai/",
+ "title": "Elva",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Elva - Your personal AI director, turning everyday videos into emotional stories.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": null,
+  "ogImage": null,
+  "twitterCard": null,
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [
+   "H2 Get the Elva app",
+   "H2 Elva is your personal AI director, turning everyday videos into emotional stories.",
+   "H2 Your personal AI agent for video",
+   "H2 Every video holds a feeling. But it gets lost in raw clips that never get seen.",
+   "H2 Elva picks the clips and finds what makes the moment matter",
+   "H2 You click a button and Elva creates best stories for you",
+   "H2 Finally, your videos look as good as the moment felt.",
+   "H2 Start with the videos you already have",
+   "H2 Tell Elva what you want — the mood, the pace, the vibe",
+   "H2 Elva finishes the edit with music, captions, and voiceover.",
+   "H2 Pick the edit that feels right.",
+   "H2 Upload your videos and photos.",
+   "H2 Describe what you want — pacing, mood, transitions.",
+   "H2 Elva syncs your moments to music, adds clean captions.",
+   "H2 Pick a story. Share the feeling.",
+   "H2 Pose Mirror",
+   "H2 Real-time Guidance",
+   "H2 Flow Arcs",
+   "H2 Lighting Spot",
+   "H2 Scene Sense",
+   "H2 Meet Elva.A filmmaking crew in your phone.",
+   "H2 Just shoot. Elva turns your footage into stories you’ll actually want to share."
+  ],
+  "imgs": 14,
+  "imgNoAlt": 13,
+  "favicon": "https://elvalabs.ai/favicon.ico",
+  "themeColor": "#131313"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ffffff",
+    "w": 14140
+   },
+   {
+    "v": "#9e9e9e",
+    "w": 24
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 1459
+   },
+   {
+    "v": "#000000",
+    "w": 160
+   },
+   {
+    "v": "#b3b3b3",
+    "w": 104
+   },
+   {
+    "v": "#0000ee",
+    "w": 5
+   }
+  ],
+  "border": [
+   {
+    "v": "#ffffff",
+    "w": 4
+   },
+   {
+    "v": "#000000",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "Neue Haas Grotesk Display Pro",
+    "w": 1728
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 66
+   },
+   {
+    "v": "42px",
+    "w": 36
+   },
+   {
+    "v": "13px",
+    "w": 14
+   },
+   {
+    "v": "43px",
+    "w": 10
+   },
+   {
+    "v": "24px",
+    "w": 5
+   },
+   {
+    "v": "115.2px",
+    "w": 5
+   },
+   {
+    "v": "14px",
+    "w": 3
+   },
+   {
+    "v": "116px",
+    "w": 2
+   },
+   {
+    "v": "104px",
+    "w": 2
+   },
+   {
+    "v": "28px",
+    "w": 2
+   },
+   {
+    "v": "36px",
+    "w": 1
+   },
+   {
+    "v": "100.8px",
+    "w": 1
+   },
+   {
+    "v": "121.68px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "16px",
+    "w": 7
+   },
+   {
+    "v": "31px",
+    "w": 5
+   },
+   {
+    "v": "15px",
+    "w": 2
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.65 0.4s",
+    "w": 5
+   },
+   {
+    "v": "linear 0.3s",
+    "w": 3
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 3
+   }
+  ],
+  "typo": {
+   "h2": {
+    "family": "\"Neue Haas Grotesk Display Pro\", sans-serif",
+    "size": "36px",
+    "weight": "400",
+    "lineHeight": "37.8px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Get the Elva app"
+   },
+   "p": {
+    "family": "\"Neue Haas Grotesk Display Pro\", sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lineHeight": "19.6px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Scan the QR code to download the app"
+   },
+   "a": {
+    "family": "\"Neue Haas Grotesk Display Pro\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "52px",
+    "letterSpacing": "normal",
+    "transform": "capitalize",
+    "color": "#ffffff",
+    "sample": "About us"
+   },
+   "li": {
+    "family": "\"Neue Haas Grotesk Display Pro\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20.8px",
+    "letterSpacing": "normal",
+    "transform": "capitalize",
+    "color": "#b3b3b3",
+    "sample": "slow moments"
+   },
+   "body": {
+    "family": "\"Neue Haas Grotesk Display Pro\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "100% loading loading 100% Menu About us try yourself Get the Elva app Scan the Q"
+   }
+  },
+  "cssVars": {
+   "--angle": "45deg",
+   "--opacity": ".5"
+  },
+  "fontFaces": [
+   {
+    "family": "Neue Haas Grotesk Display Pro",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"/assets/NeueHaasDisplay-Roman-BFi43h7R.woff2\") format(\"woff2\"), url(\"/assets/NeueHaasDisplay-Roman-m9XnWHDc.woff\") format(\"woff\")"
+   }
+  ],
+  "keyframes": [
+   "btn-draw"
+  ],
+  "breakpoints": [
+   {
+    "v": "480px",
+    "w": 22
+   },
+   {
+    "v": "824px",
+    "w": 13
+   },
+   {
+    "v": "1024px",
+    "w": 12
+   },
+   {
+    "v": "768px",
+    "w": 7
+   },
+   {
+    "v": "1280px",
+    "w": 5
+   },
+   {
+    "v": "526px",
+    "w": 5
+   },
+   {
+    "v": "389px",
+    "w": 1
+   },
+   {
+    "v": "628px",
+    "w": 1
+   },
+   {
+    "v": "640px",
+    "w": 1
+   },
+   {
+    "v": "901px",
+    "w": 1
+   },
+   {
+    "v": "900px",
+    "w": 1
+   },
+   {
+    "v": "560px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 690,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "loader loaded",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "download",
+    "h": 900,
+    "top": 0,
+    "title": "Get the Elva app",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": "container",
+    "cls": "",
+    "h": 900,
+    "top": 0,
+    "title": "Meet Elva.A filmmaking crew in your phone.",
+    "media": 7
+   }
+  ],
+  "navLinks": [],
+  "ctas": [
+   "About us",
+   "try yourself"
+  ],
+  "pageHeight": 2514,
+  "counts": {
+   "canvas": 1,
+   "videos": 11,
+   "imgs": 14,
+   "svgs": 10,
+   "iframes": 0,
+   "domNodes": 434
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "182",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://elvalabs.ai/assets/main-DndLvdZk.js",
+  "https://elvalabs.ai/funnel-link.js"
+ ],
+ "internal": [
+  "https://elvalabs.ai/about",
+  "https://elvalabs.ai/terms-of-use.html",
+  "https://elvalabs.ai/privacy-policy.html"
+ ],
+ "perf": {
+  "ttfb": 342,
+  "dcl": 1435,
+  "load": 3192,
+  "lcp": 932,
+  "lcpEl": "H2",
+  "cls": 0.651
+ },
+ "libs": {
+  "detected": [
+   "Three.js",
+   "GSAP",
+   "ScrollTrigger"
+  ],
+  "where": {
+   "Three.js": [
+    "004-main-DndLvdZk.js",
+    "006-GravityBalls-DtKp1hyK.js",
+    "007-NeueHaasDisplay-XXThin-B_GJ8Mxd.js",
+    "008-three.module-CzdsL6Qv.js"
+   ],
+   "GSAP": [
+    "005-menu-CAk8UIz8.js"
+   ],
+   "ScrollTrigger": [
+    "005-menu-CAk8UIz8.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 26,
+  "scripts": 16
+ },
+ "network": {
+  "requests": 43,
+  "totalKb": 19669,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 28
+   },
+   "Image": {
+    "n": 14,
+    "kb": 3051
+   },
+   "Script": {
+    "n": 8,
+    "kb": 955
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 54
+   },
+   "Media": {
+    "n": 16,
+    "kb": 15247
+   },
+   "Font": {
+    "n": 1,
+    "kb": 25
+   },
+   "Other": {
+    "n": 1,
+    "kb": 10
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 298
+   }
+  },
+  "thirdPartyHosts": [
+   "elvalabs.ai"
+  ],
+  "fontFiles": [
+   "https://elvalabs.ai/assets/NeueHaasDisplay-Roman-BFi43h7R.woff2",
+   "https://elvalabs.ai/assets/NeueHaasDisplay-XXThin-Co6Ee8-s.ttf",
+   "https://cdn.jsdelivr.net/gh/lojjic/unicode-font-resolver@v1.0.1/packages/data/font-files/latin/sans-serif.normal.400.woff"
+  ],
+  "biggest": [
+   {
+    "url": "https://elvalabs.ai/casesprite.mp4",
+    "kb": 6948,
+    "type": "Media"
+   },
+   {
+    "url": "https://elvalabs.ai/girl.mp4",
+    "kb": 4129,
+    "type": "Media"
+   },
+   {
+    "url": "https://elvalabs.ai/mainflow/1_1_m.mp4",
+    "kb": 3079,
+    "type": "Media"
+   },
+   {
+    "url": "https://elvalabs.ai/flow_fixed_m.mp4",
+    "kb": 960,
+    "type": "Media"
+   },
+   {
+    "url": "https://elvalabs.ai/features/2.png",
+    "kb": 645,
+    "type": "Image"
+   },
+   {
+    "url": "https://elvalabs.ai/features/0.png",
+    "kb": 645,
+    "type": "Image"
+   },
+   {
+    "url": "https://elvalabs.ai/features/1.png",
+    "kb": 557,
+    "type": "Image"
+   },
+   {
+    "url": "https://elvalabs.ai/features/4.png",
+    "kb": 543,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 499
+}

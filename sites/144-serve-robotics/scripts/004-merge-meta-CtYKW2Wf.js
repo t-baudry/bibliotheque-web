@@ -1,0 +1,1 @@
+const a=["charSet","title"];function i(t,o,r){const s=r in t&&r in o,e=t[r]===o[r];return a.includes(r)?s:s&&e}function l(t,o){const r=o.filter(e=>Object.values(e).every(c=>!!c)),s=t.matches.filter(e=>!!e).flatMap(({meta:e})=>e).reverse();for(const e of s)r.some(n=>i(n,e,"charSet")||i(n,e,"name")||i(n,e,"property")||i(n,e,"title"))||r.push(e);return r}export{l as m};

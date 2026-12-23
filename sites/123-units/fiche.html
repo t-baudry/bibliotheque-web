@@ -1,0 +1,223 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Units</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Units</h1>
+<li>Site : [<a href="https://units.gr/en/homepage/](https://units.gr/en/homepage/" target="_blank" rel="noopener">https://units.gr/en/homepage/](https://units.gr/en/homepage/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : immobilier/architecture — secteur : résidences étudiantes</li>
+<li>Style : coloré/pop, ludique/expérimental, photographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site de résidences étudiantes à Athènes qui transforme une offre de logement en univers pop : cartes arrondies aux couleurs primaires, photos d&#x27;intérieurs très colorés et pixel art, avec la réservation toujours à un clic.</p>
+<p><b>Ambiance :</b> Fond gris clair, aplats bleu, orange, rouge, jaune, vert et violet ; grotesque Aeonik Pro et titres en Bunch très gras ; grille de cartes serrée au rythme rapide.</p>
+<p><b>Hero :</b> Grande photo d&#x27;espace commun multicolore dans une carte arrondie, titre blanc centré sur deux lignes, sous-titre et bouton noir de réservation ; à gauche, une colonne de navigation en pavés de couleur numérotés.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Navigation latérale en pavés colorés numérotés qui sert aussi de code couleur des rubriques</li>
+<li>Grille de cartes mêlant photos et listes d&#x27;équipements (sécurité, support, espaces communs) très scannable</li>
+<li>Carte Mapbox restylée en orange et jaune pour situer les résidences</li>
+<li>Bandeaux défilants d&#x27;avantages entre les sections</li>
+<li>Formulaire de réservation dédié, simple et ancré dans la même charte</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>WordPress avec Barba.js pour les transitions entre pages</li>
+<li>GSAP (ScrollTrigger, SplitText, Flip, DrawSVG) et Lenis pour le scroll</li>
+<li>Mapbox GL pour la carte stylisée</li>
+<li>Three.js et Lottie pour le couloir en perspective et les pictos animés</li>
+<h2>À réutiliser pour</h2>
+<li>logement étudiant, coliving ou coworking</li>
+<li>marque jeune qui veut une identité très colorée sans perdre en lisibilité</li>
+<li>landing avec liste d&#x27;équipements et réservation</li>
+<h2>Limites</h2>
+<li>Chargement très lourd : LCP autour de 25 s et décalages de mise en page (CLS 0,25)</li>
+<li>La bannière cookies reste affichée sur les pages internes capturées</li>
+<li>Aucun H1 : la structure SEO repose sur des titres non balisés</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Photo d&#x27;intérieur coloré en carte arrondie, titre centré et bouton noir unique de réservation. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>navigation/menu</b> — Colonne latérale de pavés colorés numérotés, un par rubrique, avec le bouton de réservation en violet. ([capture](captures/desktop-01.jpg))</li>
+<li><b>carte/géographie</b> — Carte de la ville restylée aux couleurs de la marque, à côté d&#x27;une carte texte sur la localisation. ([capture](captures/desktop-02.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Mosaïque de cartes photo et de cartes listes d&#x27;équipements, chacune avec sa couleur. ([capture](captures/desktop-05.jpg))</li>
+<li><b>liste/index</b> — Présentation des résidences avec icônes d&#x27;équipements et couloir en perspective colorée. ([capture](captures/desktop-08.jpg))</li>
+<li><b>équipe/à propos</b> — Valeurs de la marque en trois cartes bleues illustrées de pixel art. ([capture](captures/desktop-09.jpg))</li>
+<li><b>footer</b> — Inscription newsletter en pilules colorées puis logo géant sur une grille pixel. ([capture](captures/desktop-11.jpg))</li>
+<li><b>formulaire/contact</b> — Page de réservation pleine couleur avec un formulaire blanc en une colonne. ([capture](captures/page2-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Alpine.js, Barba.js, DrawSVG/MorphSVG, Flip (GSAP), GSAP, Lenis, Lottie, React, ScrollTrigger, SplitText/SplitType, Svelte, Swiper, Three.js, WebGL, WordPress, jQuery</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 40 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#eef1f5"></i>#eef1f5</code> · <code><i class="dot" style="background:#0072e3"></i>#0072e3</code> · <code><i class="dot" style="background:#ff5c38"></i>#ff5c38</code> · <code><i class="dot" style="background:#ea3737"></i>#ea3737</code> · <code><i class="dot" style="background:#ffb200"></i>#ffb200</code> · <code><i class="dot" style="background:#1be349"></i>#1be349</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffdb08"></i>#ffdb08</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#ffb200"></i>#ffb200</code> · <code><i class="dot" style="background:#1be349"></i>#1be349</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Aeonik Pro · Bunch · Helvetica Neue</p>
+<h3>Fichiers de police chargés</h3>
+<li>aeonikpro-bold.woff2</li>
+<li>Bunch-ExtraBold.woff</li>
+<li>aeonikpro-regular.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>p</td><td>&quot;Aeonik Pro&quot;, arial</td><td>15.0048px</td><td>400</td><td>18.0058px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;Aeonik Pro&quot;, arial</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>&quot;Aeonik Pro&quot;, arial</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>&quot;Aeonik Pro&quot;, arial</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;Aeonik Pro&quot;, arial</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>16px (54) · 14px (53) · 15.0048px (30) · 12px (24) · 33.0048px (7) · 22px (6) · 25.5024px (4) · 26px (2) · 72px (1) · 24.0048px (1)</p>
+<h3>Arrondis</h3>
+<p>37.4976px · 4px · 100px · 30px · 10px · 20px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.19 0.7s ×16</li>
+<li>cubic-bezier(0.19 0.4s ×7</li>
+<li>cubic-bezier(0.19 0.6s ×4</li>
+<li>cubic-bezier(0.19 1s ×3</li>
+<li>ease 0.2s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>1023px · 1024px · 549px · 640px · 1280px · 1281px · 2500px · 550px · 768px · 767px · 881px · 880px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>mapboxgl-spin, mapboxgl-user-location-dot-pulse, check, google-consent-fade-up, swiper-preloader-spin, f-spinner-rotate, f-spinner-dash, f-throwOutUp, f-throwOutDown, f-zoomInUp, f-zoomOutDown, f-fadeIn, f-fadeOut, f-fadeFastIn, f-fadeFastOut, f-fadeSlowIn, f-fadeSlowOut, f-crossfadeIn, f-crossfadeOut, f-slideInPrev, f-slideInNext, f-slideOutNext, f-slideOutPrev, f-classicInNext, f-classicInPrev, f-classicOutNext, f-classicOutPrev, plyr-progress, plyr-popup, plyr-fade-in, stopped, playing, nudge-left, nudge-right, shimmer, brandlist-hover, arrow-hover, bounce, bounce-l, bounce-u, bounce-ur, bounce-dr, fade-in, fade-out, blinker, underlineBgHover, inavii-admin-notice-enter, inavii-preview-skeleton-shimmer, svelte-pskpuk-check, svelte-1oj098l-check, svelte-1oj098l-radioBounce, svelte-1oj098l-spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--wp-block-synced-color: #7a00df;
+--wp-block-synced-color--rgb: 122,0,223;
+--wp-bound-block-color: var(--wp-block-synced-color);
+--wp-editor-canvas-background: #ddd;
+--wp-admin-theme-color: #007cba;
+--wp-admin-theme-color--rgb: 0,124,186;
+--wp-admin-theme-color-darker-10: #006ba1;
+--wp-admin-theme-color-darker-10--rgb: 0,107,160.5;
+--wp-admin-theme-color-darker-20: #005a87;
+--wp-admin-theme-color-darker-20--rgb: 0,90,135;
+--wp-admin-border-width-focus: 1.5px;
+--wp--preset--font-size--normal: 16px;
+--wp--preset--font-size--huge: 42px;
+--wp-admin--admin-bar--position-offset: 0px;
+--wp--preset--aspect-ratio--square: 1;
+--wp--preset--aspect-ratio--4-3: 4/3;
+--wp--preset--aspect-ratio--3-4: 3/4;
+--wp--preset--aspect-ratio--3-2: 3/2;
+--wp--preset--aspect-ratio--2-3: 2/3;
+--wp--preset--aspect-ratio--16-9: 16/9;
+--wp--preset--aspect-ratio--9-16: 9/16;
+--wp--preset--color--black: #000000;
+--wp--preset--color--cyan-bluish-gray: #abb8c3;
+--wp--preset--color--white: #ffffff;
+--wp--preset--color--pale-pink: #f78da7;
+--wp--preset--color--vivid-red: #cf2e2e;
+--wp--preset--color--luminous-vivid-orange: #ff6900;
+--wp--preset--color--luminous-vivid-amber: #fcb900;
+--wp--preset--color--light-green-cyan: #7bdcb5;
+--wp--preset--color--vivid-green-cyan: #00d084;
+--wp--preset--color--pale-cyan-blue: #8ed1fc;
+--wp--preset--color--vivid-cyan-blue: #0693e3;
+--wp--preset--color--vivid-purple: #9b51e0;
+--wp--preset--color--primary: #525ddc;
+--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple: linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%);
+--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan: linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%);
+--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange: linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%);
+--wp--preset--gradient--luminous-vivid-orange-to-vivid-red: linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%);
+--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray: linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%);
+--wp--preset--gradient--cool-to-warm-spectrum: linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 1;
+--wp--preset--gradient--blush-light-purple: linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%);
+--wp--preset--gradient--blush-bordeaux: linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%);
+--wp--preset--gradient--luminous-dusk: linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%);
+--wp--preset--gradient--pale-ocean: linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%);
+--wp--preset--gradient--electric-grass: linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%);
+--wp--preset--gradient--midnight: linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%);
+--wp--preset--font-size--small: 13px;
+--wp--preset--font-size--medium: 20px;
+--wp--preset--font-size--large: 36px;
+--wp--preset--font-size--x-large: 42px;
+--wp--preset--text-shadow--light: 0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3);
+--wp--preset--text-shadow--strong: 0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5);
+--wp--preset--spacing--20: 0.44rem;
+--wp--preset--spacing--30: 0.67rem;
+--wp--preset--spacing--40: 1rem;
+--wp--preset--spacing--50: 1.5rem;
+--wp--preset--spacing--60: 2.25rem;
+--wp--preset--spacing--70: 3.38rem;
+--wp--preset--spacing--80: 5.06rem;
+--wp--preset--shadow--natural: 6px 6px 9px rgba(0, 0, 0, 0.2);
+--wp--preset--shadow--deep: 12px 12px 50px rgba(0, 0, 0, 0.4);
+--wp--preset--shadow--sharp: 6px 6px 0px rgba(0, 0, 0, 0.2);
+--wp--preset--shadow--outlined: 6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0);
+--wp--preset--shadow--crisp: 6px 6px 0px rgb(0, 0, 0);
+--font-Alfabet: Bunch,arial;
+--font-AlfabetExtraBold: Bunch,arial;
+--box-padding: 30px 25px;
+--label-padding: 8px 21px;
+--label-radius: 100px;
+--border-radius: 30px;
+--gap: clamp(10px,1.563vw,30px);
+--color-1: #fff;
+--color-1-rgb: 255,255,255;
+--color-2: #000;
+--color-2-rgb: 0,0,0;
+--swiper-theme-color: #007aff;
+--swiper-navigation-size: 44px;
+--f-spinner-width: 36px;
+--f-spinner-height: 36px;
+--f-spinner-color-1: rgba(0,0,0,.1);
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 8602 px — 1400 nœuds DOM — canvas 2, vidéos 0, images 32</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .barba-container</td><td>7920</td><td></td><td>29</td></tr>
+<tr><td>2</td><td>footer .position-relative</td><td>630</td><td></td><td>0</td></tr>
+</table>
+<p><b>Navigation :</b> Student Homes · Athens · Units Parkside · Piraeus · Units Theatro · Our way of living · Community · Contact · Book your Unit · English · Ελληνικά · Book your Unit · English · Ελληνικά</p>
+<p><b>Boutons / CTA :</b> Student Homes · Athens · Units Parkside · Piraeus · Units Theatro · Our way of living · Community · Contact · Book your Unit · Ελληνικά · Check out our Units · Join our community</p>
+<h2>SEO</h2>
+<li>Title : HomePage - Units</li>
+<li>Description : None</li>
+<li>Langue : en-US — canonical : <a href="https://units.gr/en/homepage/" target="_blank" rel="noopener">https://units.gr/en/homepage/</a></li>
+<li>Open Graph : oui — JSON-LD : WebPage, ImageObject, BreadcrumbList, WebSite</li>
+<li>H1 : 0 — images sans alt : 24/32</li>
+<h3>Plan des titres</h3>
+<li>H2 We use Cookies!</li>
+<li>H2 Cookie Preferences</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 831 ms · LCP 25356 ms (SPAN.title) · CLS 0.254 · load 23117 ms</li>
+<li>157 requêtes · 4159 Ko transférés</li>
+<li>Par type : Document 1 req / 59 Ko, Script 35 req / 2046 Ko, Stylesheet 1 req / 40 Ko, Image 85 req / 1478 Ko, Fetch 24 req / 259 Ko, Font 3 req / 188 Ko, XHR 5 req / 87 Ko, Preflight 1 req / 0 Ko, Other 1 req / 0 Ko, Ping 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>697 Ko — Script — <a href="https://units.gr/wp-content/themes/units/public/dist/scripts/main.js?v=4.4f211d21" target="_blank" rel="noopener">https://units.gr/wp-content/themes/units/public/dist/scripts/main.js?v=4.4f211d21</a></li>
+<li>201 Ko — Script — <a href="https://www.googletagmanager.com/gtm.js?id=GTM-5WCQ23QH" target="_blank" rel="noopener">https://www.googletagmanager.com/gtm.js?id=GTM-5WCQ23QH</a></li>
+<li>198 Ko — Script — <a href="https://www.googletagmanager.com/gtag/js?id=GT-WB2RGD39" target="_blank" rel="noopener">https://www.googletagmanager.com/gtag/js?id=GT-WB2RGD39</a></li>
+<li>167 Ko — Script — <a href="https://www.googletagmanager.com/gtag/js?id=AW-17794039057&amp;cx=c&amp;gtm=4e6cg1" target="_blank" rel="noopener">https://www.googletagmanager.com/gtag/js?id=AW-17794039057&amp;cx=c&amp;gtm=4e6cg1</a></li>
+<li>136 Ko — Image — <a href="https://units.gr/wp-content/uploads/2026/04/1__Community_Living_Spaces-1536x1024.jpg" target="_blank" rel="noopener">https://units.gr/wp-content/uploads/2026/04/1__Community_Living_Spaces-1536x1024.jpg</a></li>
+<li>132 Ko — Image — <a href="https://units.gr/wp-content/uploads/2026/05/Community_2-1536x1536.jpg" target="_blank" rel="noopener">https://units.gr/wp-content/uploads/2026/05/Community_2-1536x1536.jpg</a></li>
+<li>128 Ko — Image — <a href="https://units.gr/wp-content/uploads/2026/05/Lounge-Area-1536x1025.jpg" target="_blank" rel="noopener">https://units.gr/wp-content/uploads/2026/05/Lounge-Area-1536x1025.jpg</a></li>
+<li>128 Ko — Script — <a href="https://connect.facebook.net/signals/config/1364883158079193?v=2.9.451&amp;r=stable&amp;domain=units.gr&amp;optin_meta_enabled_capi=true&amp;hme=2bce2dea3ba0746c8e86d56d719d9d4" target="_blank" rel="noopener">https://connect.facebook.net/signals/config/1364883158079193?v=2.9.451&amp;r=stable&amp;domain=units.gr&amp;optin_meta_enabled_capi=true&amp;hme=2bce2dea3ba0746c8e86d56d719d9d4</a></li>
+<li>Services tiers : cdnjs.cloudflare.com, cdn.jsdelivr.net, www.googletagmanager.com, pagead2.googlesyndication.com, region1.google-analytics.com, api.monday.com, api.mapbox.com, events.mapbox.com, connect.facebook.net, www.facebook.com, fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws, region1.analytics.google.com, googleads.g.doubleclick.net, www.google.fr, ad.doubleclick.net, www.google.com, stats.g.doubleclick.net</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 16px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://units.gr/en/unit/units-parkside/" target="_blank" rel="noopener">https://units.gr/en/unit/units-parkside/</a></li>
+<li><a href="https://units.gr/book" target="_blank" rel="noopener">https://units.gr/book</a></li></main></body></html>

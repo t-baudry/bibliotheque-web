@@ -1,0 +1,244 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>sakazuki</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>sakazuki</h1>
+<li>Site : [<a href="https://sakazuki.io/](https://sakazuki.io/" target="_blank" rel="noopener">https://sakazuki.io/](https://sakazuki.io/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : autre — secteur : club privé culture japonaise</li>
+<li>Style : luxe/raffiné, photographique, éditorial</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Club d&#x27;adhésion Web3 adossé à un groupe de spiritueux japonais, qui alterne photos sombres chaudes et pages beige éditoriales numérotées pour raconter artisans et expériences rares.</p>
+<p><b>Ambiance :</b> Ambre, noir, rouge laque #C30D23 et beige papier ; Hagrid en très grand corps, petits textes centrés, horloge « Japan » et liens réseaux entre parenthèses en pied d&#x27;écran.</p>
+<p><b>Hero :</b> Photo floue de whisky ambré plein écran, nom en grande grotesque au centre encadré de deux petits blocs de texte, flèche-logo en haut et bouton « Mint » fléché en bas à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Cadre d&#x27;interface fixe : menu en haut, réseaux, heure du Japon et CTA en bas</li>
+<li>Titre où un pictogramme remplace une lettre</li>
+<li>Sections numérotées 01, 02 avec mot-clé entre parenthèses, photo verticale et phrase en grand</li>
+<li>Boutique filtrée par pastilles et fiche œuvre éditoriale</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js (Turbopack) avec Lenis</li>
+<li>31 shaders pour les déformations d&#x27;images (visibles sur mobile)</li>
+<li>Privy et WalletConnect pour la connexion du portefeuille</li>
+<li>Polices Typekit</li>
+<h2>À réutiliser pour</h2>
+<li>Marque de spiritueux ou d&#x27;artisanat haut de gamme</li>
+<li>Club ou programme d&#x27;adhésion premium</li>
+<li>Récit de marque en chapitres numérotés</li>
+<h2>Limites</h2>
+<li>LCP autour de 5 s à cause du logo image du hero</li>
+<li>Vocabulaire Web3 (mint, wallet) qui coupe le grand public</li>
+<li>Petits textes centrés peu lisibles sur photo</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Photo ambrée floue, nom géant centré flanqué de deux micro-textes, CTA fléché en bas. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>texte animé</b> — Titre sur trois lignes où un pictogramme de la marque remplace une lettre. ([capture](captures/desktop-03.jpg))</li>
+<li><b>équipe/à propos</b> — Manifeste en paragraphe centré sur gros plan de nature dans le noir. ([capture](captures/desktop-05.jpg))</li>
+<li><b>section épinglée</b> — Chapitres numérotés en très grand, mot-clé entre parenthèses, photo verticale au centre. ([capture](captures/desktop-08.jpg))</li>
+<li><b>navigation/menu</b> — Cadre fixe : réseaux entre parenthèses, heure locale et bouton d&#x27;action en pied d&#x27;écran. ([capture](captures/desktop-10.jpg))</li>
+<li><b>liste/index</b> — Boutique avec titre géant et filtres en pastilles, produits en cartes blanches. ([capture](captures/page2-01.jpg))</li>
+<li><b>fiche produit</b> — Fiche d&#x27;œuvre en carte papier : titre, tag, image et récit historique en colonne. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Lenis, Next.js, React, Swup, Virtual scroll, WebGL, jQuery</p>
+<p>Shaders GLSL personnalisés extraits : 31 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#c30d23"></i>#c30d23</code> · <code><i class="dot" style="background:#e1d6ce"></i>#e1d6ce</code> · <code><i class="dot" style="background:#f3eae4"></i>#f3eae4</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#e1d6ce"></i>#e1d6ce</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>hagrid-text · hagrid</p>
+<h3>Fichiers de police chargés</h3>
+<li>l</li>
+<li>l</li>
+<li>l</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h2</td><td>hagrid, serif</td><td>127.059px</td><td>400</td><td>127.059px</td><td>1.27059px</td><td>none</td></tr>
+<tr><td>h3</td><td>hagrid, serif</td><td>63.5294px</td><td>400</td><td>63.5294px</td><td>normal</td><td>none</td></tr>
+<tr><td>h4</td><td>hagrid, serif</td><td>63.5294px</td><td>400</td><td>63.5294px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>hagrid, serif</td><td>30.24px</td><td>400</td><td>30.24px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>hagrid-text, serif</td><td>15.2471px</td><td>400</td><td>21.3459px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>hagrid-text, serif</td><td>15.2471px</td><td>400</td><td>21.3459px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>hagrid-text, serif</td><td>16.9412px</td><td>400</td><td>23.7176px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>148.235px (1376) · 16.9412px (85) · 31.7647px (32) · 13.7647px (17) · 21.1765px (14) · 63.5294px (14) · 15.2471px (12) · 42.3529px (10) · 11.0118px (9) · 10.5882px (9) · 30.24px (6) · 127.059px (4) · 316.8px (4) · 216px (4) · 14.8235px (4) · 52.9412px (3)</p>
+<h3>Arrondis</h3>
+<p>50% · 31.7647px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.23 0.6s ×44</li>
+<li>cubic-bezier(0.23 1.2s ×8</li>
+<li>ease-out 0.4s ×3</li>
+<li>cubic-bezier(0.23 0.15s ×2</li>
+<li>cubic-bezier(0.23 0.45s ×2</li>
+<li>cubic-bezier(0.23 0.28s ×1</li>
+<li>ease-in-out 0.2s ×1</li>
+<li>cubic-bezier(0.23 0.18s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>768px · 1024px · 1280px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>Header-module__30pftW__bottomMintIconMarqueeRight, Header-module__30pftW__logoSpin3d, page-module__ybLxdG__spin, MainVisual-module__wV-4Ma__flyingLogoAttachShake, MainVisual-module__wV-4Ma__flyingLogoInCompositionAttachShake, lineRevealUp, lineRevealFade, HeartsRow-module__JzUzKq__heartsScrollLeft, HeartsRow-module__JzUzKq__heartsScrollRight, MintButton-module__if3Zha__mintIconMarqueeRight, Benefit-module__1oh8-W__benefitLogoAttachShake, Founder-module__hjMVta__memberScrollLeft, Founder-module__hjMVta__memberScrollRight, Journey-module__BCU27a__viewDetailIconMarqueeRight, TabiMotion-module__5TUxcG__tabiFlowRight, SakeMotion-module__rSuFfa__sakeFlowLeft, SakeMotion-module__rSuFfa__sakeSpin, SakeMotion-module__rSuFfa__sakeSpinRotated, rotation</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--primary-color: #c30d23;
+--secondary-color: #000;
+--third-color: #e1d6ce;
+--light-color: #f3eae4;
+--input-color: #f5f1ea;
+--black: #000;
+--white: #fff;
+--error-color: #e53e3e;
+--placeholder-color: #aca8a8;
+--border-color: #afafaf;
+--ease-quint-out: cubic-bezier(.23,1,.32,1);
+--ease-out-cubic: var(--ease-quint-out);
+--hover-duration: .6s;
+--hover-translate-y: -100%;
+--hover-transition: transform var(--hover-duration)var(--ease-quint-out);
+--font-hagrid: &quot;hagrid&quot;,serif;
+--font-hagrid-text: &quot;hagrid-text&quot;,serif;
+--size: 1360;
+--container-padding: 1.625rem;
+--container-padding-md: .9375rem;
+--container-width: 45.5rem;
+--container-width-md: 59.125rem;
+--container-max-width: none;
+--content-max-width: 67.75rem;
+--animatedDefaultStart: .18s;
+--animatedDefaultDiff: .14s;
+--animatedFirstViewStart: .4s;
+--animatedFirstViewDiff: .14s;
+--first-view-bg-expand-duration: 1s;
+--ease-in-out-cubic: cubic-bezier(.645,.045,.355,1);
+--benefit-sticky-track: 140dvh;
+--privy-color-background: #FFFFFF;
+--privy-color-background-2: #F1F2F9;
+--privy-color-background-3: #5B4FFF;
+--privy-color-foreground: #040217;
+--privy-color-foreground-2: #64668B;
+--privy-color-foreground-3: #9498B8;
+--privy-color-foreground-4: #E2E3F0;
+--privy-color-foreground-accent: hsl(0, 0%, 97%);
+--privy-color-accent: hsl(326, 46%, 35%);
+--privy-color-accent-light: hsl(326, 46%, 50%);
+--privy-color-accent-hover: hsl(326, 46%, 65%);
+--privy-color-accent-dark: hsl(326, 46%, 29%);
+--privy-color-accent-darkest: hsl(0, 0%, 0%);
+--privy-color-success: #DCFCE7;
+--privy-color-success-dark: #135638;
+--privy-color-success-light: #DCFCE7;
+--privy-color-success-bg: #DCFCE7;
+--privy-color-error: #991B1B;
+--privy-color-error-light: #FEE2E2;
+--privy-color-error-bg: #FEE2E2;
+--privy-color-error-bg-hover: #FECACA;
+--privy-color-warn: #FEF3C7;
+--privy-color-warn-light: #FEF3C7;
+--privy-color-warn-bg: #FEF3C7;
+--privy-color-warning-dark: #906218;
+--privy-color-error-dark: #991B1B;
+--privy-color-info-bg: #E0E7FF;
+--privy-color-info-bg-hover: #EEF2FF;
+--privy-color-border-default: #E2E3F0;
+--privy-color-border-hover: #E2E3F0;
+--privy-color-border-focus: #949DF9;
+--privy-color-border-error: #F69393;
+--privy-color-border-success: #87D7B7;
+--privy-color-border-warning: #FACD63;
+--privy-color-border-info: #F1F2F9;
+--privy-color-border-interactive: #5B4FFF;
+--privy-color-border-interactive-hover: #5B4FFF;
+--privy-color-background-hover: #F8F9FC;
+--privy-color-background-clicked: #F1F2F9;
+--privy-color-background-disabled: #FFFFFF;
+--privy-color-background-interactive: #5B4FFF;
+--privy-color-background-interactive-hover: #4F46E5;
+--privy-color-background-interactive-clicked: #4338CA;
+--privy-color-background-interactive-disabled: #F1F2F9;
+--privy-color-foreground-hover: #040217;
+--privy-color-foreground-clicked: #040217;
+--privy-color-foreground-disabled: #CBCDE1;
+--privy-color-foreground-interactive: #5B4FFF;
+--privy-color-foreground-interactive-hover: #5B4FFF;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 25254 px — 4967 nœuds DOM — canvas 1, vidéos 0, images 1431</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .MainVisual-module__wV-4Ma__wrapper</td><td>2700</td><td></td><td>5</td></tr>
+<tr><td>2</td><td>section#philosophySection .Philosophy-module__4CkupG__section</td><td>3302</td><td>SAKAZUKI bringspeoplecloser.</td><td>1</td></tr>
+<tr><td>3</td><td>section#collective .Collective-module__13twRG__collective</td><td>3707</td><td>A-MASHIRO</td><td>2</td></tr>
+<tr><td>4</td><td>section#benefits .Benefit-module__1oh8-W__benefit</td><td>5588</td><td>BENEFITS</td><td>8</td></tr>
+<tr><td>5</td><td>section#founder .Founder-module__hjMVta__founder</td><td>4855</td><td>FOUNDER</td><td>1381</td></tr>
+<tr><td>6</td><td>section#journey .Journey-module__BCU27a__journey</td><td>2198</td><td>TABI</td><td>20</td></tr>
+<tr><td>7</td><td>section#faq .FAQ-module__bhDtCW__faq</td><td>2516</td><td>FAQ</td><td>9</td></tr>
+</table>
+<p><b>Navigation :</b> PHILOSOPHYPHILOSOPHY · COLLECTIVECOLLECTIVE · BENEFITSBENEFITS · FOUNDERFOUNDER · FAQFAQ · (X)(X) · (IG)(IG) · (OS)(OS) · SHOPSHOP · PHILOSOPHYPHILOSOPHY · COLLECTIVECOLLECTIVE · BENEFITSBENEFITS · FOUNDERFOUNDER · SHOPSHOP · FAQFAQ</p>
+<p><b>Boutons / CTA :</b> MINT · PHILOSOPHYPHILOSOPHY · COLLECTIVECOLLECTIVE · BENEFITSBENEFITS · FOUNDERFOUNDER · SHOPSHOP · Privacy PolicyPrivacy Policy · Terms of UseTerms of Use</p>
+<h2>SEO</h2>
+<li>Title : SAKAZUKI - Unlocking Japan&#x27;s Hidden Gems</li>
+<li>Description : Share a sakazuki, share your heart. Discover Japan&#x27;s hidden artisans, rare cultural experiences, and meaningful connections through this exclusive membership guided by Suntory&#x27;s 120-year tradition.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 37/1431</li>
+<h3>Plan des titres</h3>
+<li>H1 </li>
+<li>H2 THE HEARTOFSAKAZUKI</li>
+<li>H2 Philosophy</li>
+<li>H3 SAKAZUKI bringspeoplecloser.</li>
+<li>H2 A-MASHIRO</li>
+<li>H2 BENEFITS</li>
+<li>H3 Collect Rare Creations</li>
+<li>H3 Acquire Japan Experience Pass</li>
+<li>H3 Exclusive Global Gatherings</li>
+<li>H2 FOUNDER</li>
+<li>H3 FAMILY</li>
+<li>H3 MEMBER</li>
+<li>H3 TABI</li>
+<li>H3 RARE CREATIONS</li>
+<li>H2 FAQ</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 201 ms · LCP 5248 ms (IMG.MainVisual-module__wV-4Ma__heroLogo) · CLS 0.002 · load 933 ms</li>
+<li>128 requêtes · 10468 Ko transférés</li>
+<li>Par type : Document 2 req / 19 Ko, Image 42 req / 8923 Ko, Stylesheet 9 req / 32 Ko, Script 29 req / 1094 Ko, Font 3 req / 177 Ko, Other 1 req / 1 Ko, Fetch 37 req / 221 Ko, Preflight 5 req / 0 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>1278 Ko — Image — <a href="https://sakazuki.io/images/pp_05.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/pp_05.jpg</a></li>
+<li>1170 Ko — Image — <a href="https://sakazuki.io/images/pp_01.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/pp_01.jpg</a></li>
+<li>876 Ko — Image — <a href="https://sakazuki.io/images/phil_02.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/phil_02.jpg</a></li>
+<li>803 Ko — Image — <a href="https://sakazuki.io/images/mv_01.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/mv_01.jpg</a></li>
+<li>789 Ko — Image — <a href="https://sakazuki.io/images/pp_04.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/pp_04.jpg</a></li>
+<li>654 Ko — Image — <a href="https://sakazuki.io/images/pp_02.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/pp_02.jpg</a></li>
+<li>651 Ko — Image — <a href="https://sakazuki.io/images/pp_03.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/pp_03.jpg</a></li>
+<li>626 Ko — Image — <a href="https://sakazuki.io/images/phil_03.jpg" target="_blank" rel="noopener">https://sakazuki.io/images/phil_03.jpg</a></li>
+<li>Services tiers : use.typekit.net, p.typekit.net, auth.privy.io, explorer-api.walletconnect.com, eth-mainnet.g.alchemy.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;14px&#x27;, &#x27;lineHeight&#x27;: &#x27;14px&#x27;} · corps : 14px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://sakazuki.io/mypage" target="_blank" rel="noopener">https://sakazuki.io/mypage</a></li>
+<li><a href="https://sakazuki.io/shop" target="_blank" rel="noopener">https://sakazuki.io/shop</a></li>
+<li><a href="https://sakazuki.io/mint/asitflows" target="_blank" rel="noopener">https://sakazuki.io/mint/asitflows</a></li></main></body></html>

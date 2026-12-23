@@ -1,0 +1,566 @@
+{
+ "id": 146,
+ "name": "Pacome Pertant Portfolio",
+ "sourceUrl": "https://pacomepertant.com/",
+ "capturedAt": "2026-12-22T21:56:03.858Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://pacomepertant.com/about",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://pacomepertant.com/",
+ "title": "Pacôme Pertant ✲ Portfolio",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "I’m Pacome Pertant, motion and sound designer based in Paris. I move shapes and sound  to create emotional content. Always playing with rhythm, sound and visual narrative on a 2D and/or 3D canvas. Clean at times, experimental at others.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": null,
+  "ogImage": null,
+  "twitterCard": null,
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [],
+  "imgs": 1,
+  "imgNoAlt": 0,
+  "favicon": "https://pacomepertant.com/favicon-96x96.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#0a0a0a",
+    "w": 1305252
+   },
+   {
+    "v": "#fafafa",
+    "w": 14012
+   }
+  ],
+  "text": [
+   {
+    "v": "#fafafa",
+    "w": 136
+   },
+   {
+    "v": "#0a0a0a",
+    "w": 35
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Indivisible Variable",
+    "w": 171
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "18px",
+    "w": 95
+   },
+   {
+    "v": "80px",
+    "w": 3
+   },
+   {
+    "v": "24px",
+    "w": 2
+   },
+   {
+    "v": "16px",
+    "w": 1
+   },
+   {
+    "v": "14px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "w": 7
+   },
+   {
+    "v": "24px",
+    "w": 2
+   },
+   {
+    "v": "100px",
+    "w": 1
+   },
+   {
+    "v": "20px",
+    "w": 1
+   },
+   {
+    "v": "50px",
+    "w": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.2) 0px 4px 8px 0px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "ease-out 0.3s",
+    "w": 4
+   },
+   {
+    "v": "ease 0.3s",
+    "w": 4
+   },
+   {
+    "v": "linear(0 0% 0.3s",
+    "w": 3
+   },
+   {
+    "v": "ease-out 0.5s",
+    "w": 2
+   },
+   {
+    "v": "linear(0 0% 0.9s",
+    "w": 2
+   },
+   {
+    "v": "ease-out 0.2s",
+    "w": 1
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 1
+   },
+   {
+    "v": "linear(0 0% 0.8s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "p": {
+    "family": "\"Indivisible Variable\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "24px",
+    "weight": "500",
+    "lineHeight": "24px",
+    "letterSpacing": "-0.72px",
+    "transform": "none",
+    "color": "#fafafa",
+    "sample": "motion & sound designer based in paris"
+   },
+   "a": {
+    "family": "\"Indivisible Variable\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "80px",
+    "weight": "500",
+    "lineHeight": "80px",
+    "letterSpacing": "-4px",
+    "transform": "none",
+    "color": "#0a0a0a",
+    "sample": "works"
+   },
+   "button": {
+    "family": "\"Indivisible Variable\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "18px",
+    "weight": "500",
+    "lineHeight": "18px",
+    "letterSpacing": "-0.72px",
+    "transform": "none",
+    "color": "#fafafa",
+    "sample": "spiralspiral"
+   },
+   "body": {
+    "family": "\"Indivisible Variable\", \"Helvetica Neue\", Arial, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "-0.72px",
+    "transform": "none",
+    "color": "#fafafa",
+    "sample": "spiralspirallistlistmenucloseworksaboutcontactpertantpacome@gmail.comshowreel • "
+   }
+  },
+  "cssVars": {
+   "--vw": "100vw",
+   "--vh": "100vh",
+   "--ivh": "100dvh",
+   "--rem": "1px",
+   "--main-font-name": "\"Indivisible Variable\"",
+   "--display-font-name": "\"Indivisible Variable\"",
+   "--main-font": "var(--main-font-name),\"Helvetica Neue\",\"Arial\",sans-serif",
+   "--display-font": "var(--display-font-name),\"Helvetica Neue\",\"Arial\",sans-serif",
+   "--color-black": "#0a0a0a",
+   "--color-white": "#fafafa",
+   "--color-white20": "#fafafa20",
+   "--color-bg-dark": "#0a0a0a",
+   "--color-bg-dark20": "#0a0a0a20",
+   "--color-bg-dark40": "#0a0a0a40",
+   "--color-bg-dark60": "#0a0a0a60",
+   "--color-bg-dark-transparent": "#0a0a0a00",
+   "--color-bg-grey": "#171717",
+   "--color-pop-green": "#21ffc0",
+   "--color-grey": "#e6e6e6",
+   "--grid-margin": "15rem",
+   "--grid-gutter": "10rem",
+   "--grid-column": "calc(var(--vw)/6 - var(--grid-gutter)*5/6 - var(--grid-margin)*2/6)",
+   "--gap-xs": "10rem",
+   "--gap-s": "15rem",
+   "--gap-m": "30rem",
+   "--gap-l": "60rem",
+   "--gap-xl": "90rem",
+   "--gap-xxl": "120rem",
+   "--gap-xxxl": "180rem",
+   "--gap-20": "20rem",
+   "--gap-45": "45rem",
+   "--radius-xs": "4rem",
+   "--radius-s": "8rem",
+   "--radius-m": "12rem",
+   "--radius-l": "16rem",
+   "--radius-xl": "20rem",
+   "--radius-full": "9999px",
+   "--padding": "8rem",
+   "--ease-spring": "linear(0,.0014,.0055 1.03%,.0239,.053 3.44%,.0961 4.81%,.1957 7.39%,.4354 12.88%,.5484,.6494,.7362,.8083 23.88%,.8696,.9168 29.72%,.9368,.95",
+   "--ease-quad-in-out": "cubic-bezier(.455,.03,.515,.955)",
+   "--ease-expo-out": "cubic-bezier(.19,1,.22,1)",
+   "--width-reference": "394",
+   "--button-height": "38rem",
+   "--border-size": "1rem",
+   "--vertical-padding": "8rem"
+  },
+  "fontFaces": [
+   {
+    "family": "Indivisible",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"./Indivisible-Regular.DGbWVM74.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "moveAlong-447240ac",
+   "fadeInScale-e208648f"
+  ],
+  "breakpoints": [
+   {
+    "v": "900px",
+    "w": 12
+   },
+   {
+    "v": "1400px",
+    "w": 6
+   },
+   {
+    "v": "1024px",
+    "w": 6
+   },
+   {
+    "v": "420px",
+    "w": 2
+   }
+  ],
+  "rulesCount": 386,
+  "crossOriginSheets": 1
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "lottie-animation-container lottie lottie",
+    "h": 304,
+    "top": 223,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "works",
+    "href": "https://pacomepertant.com/"
+   },
+   {
+    "t": "about",
+    "href": "https://pacomepertant.com/about"
+   },
+   {
+    "t": "contact",
+    "href": "mailto:pertantpacome@gmail.com"
+   },
+   {
+    "t": "pertantpacome@gmail.com",
+    "href": "mailto:pertantpacome@gmail.com"
+   },
+   {
+    "t": "",
+    "href": "https://www.instagram.com/"
+   },
+   {
+    "t": "",
+    "href": "https://www.x.com/pacomepertant"
+   },
+   {
+    "t": "",
+    "href": "https://www.behance.net/pacomepertant"
+   },
+   {
+    "t": "",
+    "href": "https://www.linkedin.com/in/pac%C3%B4me-pertant-b4437126b/"
+   }
+  ],
+  "ctas": [
+   "enter with soundenter with sound"
+  ],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 1,
+   "svgs": 11,
+   "iframes": 0,
+   "domNodes": 479
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "180",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": true,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": true,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [
+   "sanity"
+  ],
+  "analytics": [],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://pacomepertant.com/_nuxt/rgzkqdZW.js"
+ ],
+ "internal": [
+  "https://pacomepertant.com/about"
+ ],
+ "perf": {
+  "ttfb": 246,
+  "dcl": 725,
+  "load": 725,
+  "lcp": 3060,
+  "lcpEl": null,
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Lenis",
+   "Lottie",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Postprocessing",
+   "Howler (audio)",
+   "Swup",
+   "React",
+   "Vue",
+   "Nuxt",
+   "Virtual scroll",
+   "Sanity"
+  ],
+  "where": {
+   "Lenis": [
+    "001-BBsoHOxw.js",
+    "002-rgzkqdZW.js",
+    "styles.css"
+   ],
+   "Lottie": [
+    "001-BBsoHOxw.js",
+    "002-rgzkqdZW.js"
+   ],
+   "GSAP": [
+    "002-rgzkqdZW.js"
+   ],
+   "ScrollTrigger": [
+    "002-rgzkqdZW.js"
+   ],
+   "SplitText/SplitType": [
+    "002-rgzkqdZW.js"
+   ],
+   "Three.js": [
+    "002-rgzkqdZW.js"
+   ],
+   "Postprocessing": [
+    "002-rgzkqdZW.js"
+   ],
+   "Howler (audio)": [
+    "002-rgzkqdZW.js"
+   ],
+   "Swup": [
+    "002-rgzkqdZW.js"
+   ],
+   "React": [
+    "002-rgzkqdZW.js"
+   ],
+   "Vue": [
+    "002-rgzkqdZW.js"
+   ],
+   "Nuxt": [
+    "002-rgzkqdZW.js"
+   ],
+   "Virtual scroll": [
+    "002-rgzkqdZW.js"
+   ],
+   "Sanity": [
+    "002-rgzkqdZW.js"
+   ]
+  },
+  "gsapVersion": "3.13.0",
+  "threeRevision": "180",
+  "shaders": 12,
+  "scripts": 2
+ },
+ "network": {
+  "requests": 45,
+  "totalKb": 2842,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 17
+   },
+   "Stylesheet": {
+    "n": 4,
+    "kb": 7
+   },
+   "Other": {
+    "n": 10,
+    "kb": 567
+   },
+   "Image": {
+    "n": 13,
+    "kb": 79
+   },
+   "Script": {
+    "n": 2,
+    "kb": 741
+   },
+   "Media": {
+    "n": 15,
+    "kb": 1430
+   }
+  },
+  "thirdPartyHosts": [
+   "use.typekit.net",
+   "p.typekit.net",
+   "cdn.sanity.io"
+  ],
+  "fontFiles": [],
+  "biggest": [
+   {
+    "url": "https://pacomepertant.com/sounds/ambient.ogg",
+    "kb": 1143,
+    "type": "Media"
+   },
+   {
+    "url": "https://pacomepertant.com/_nuxt/rgzkqdZW.js",
+    "kb": 739,
+    "type": "Script"
+   },
+   {
+    "url": "https://pacomepertant.com/_nuxt/BWUVe7QB.js",
+    "kb": 221,
+    "type": "Other"
+   },
+   {
+    "url": "https://pacomepertant.com/_nuxt/logo-big.elJIbpew.png",
+    "kb": 183,
+    "type": "Other"
+   },
+   {
+    "url": "https://pacomepertant.com/_nuxt/reel-thumbnail.Cx_2hmdl.png",
+    "kb": 116,
+    "type": "Other"
+   },
+   {
+    "url": "https://pacomepertant.com/sounds/spiral.ogg",
+    "kb": 38,
+    "type": "Media"
+   },
+   {
+    "url": "https://pacomepertant.com/sounds/list.ogg",
+    "kb": 37,
+    "type": "Media"
+   },
+   {
+    "url": "https://pacomepertant.com/sounds/switch.ogg",
+    "kb": 36,
+    "type": "Media"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "19px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 95
+}

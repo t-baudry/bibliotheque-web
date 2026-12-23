@@ -1,0 +1,2 @@
+import{c as s,l as t,s as r}from"./chunk.utils_DutSSBUO.esm.js";var a=new WeakSet,e=class extends t{constructor(...t){var r,e;super(...t),s(r=this,e=a),e.add(r)}counter(s){super.counter(s),r(a,this,c).call(this)}gauge(s){super.gauge(s),r(a,this,c).call(this)}histogram(s){super.histogram(s),r(a,this,c).call(this)}log(s){try{super.log(s),this.exportLogs().catch((()=>{}))}catch(s){}}};function c(){this.exportMetrics().catch((()=>{}))}export{e as t};
+//# sourceMappingURL=chunk.SendImmediatelyOpenTelemetryClient_DOsY-iRc.esm.js.map

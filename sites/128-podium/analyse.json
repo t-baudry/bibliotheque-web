@@ -1,0 +1,43 @@
+{
+ "type": "studio/agence",
+ "secteur": "production vidéo sport",
+ "style": ["vidéo plein cadre", "ludique/expérimental", "typographique"],
+ "note_inspiration": 5,
+ "note_transposable": 3,
+ "resume": "Studio de création et de production vidéo pour marques de sport, dont la home passe d'une tache d'encre qui laisse voir des images à un nuage de vidéos flottantes, puis à une grille de projets très dense.",
+ "ambiance": "Noir et blanc francs, photos et vidéos terreuses, capitales Futura grasses et Univers Condensed en petits labels ; grille en pointillés et pierre 3D comme mascotte.",
+ "hero": "Écran blanc où une tache noire grossit et se déforme, révélant des images à l'intérieur, avec la phrase de positionnement en petites capitales en bas à gauche.",
+ "points_forts": [
+  "Tache d'encre organique qui sert de masque vidéo et de transition vers le noir",
+  "Nuage de vidéos flottantes autour d'une pierre 3D gravée",
+  "Grille de projets en vignettes de tailles variées avec titre, client et année",
+  "Section clients et athlètes en listes compactes sur une grille en pointillés",
+  "CTA final centré sur la pierre 3D, souligné et en capitales"
+ ],
+ "techniques": [
+  "Next.js avec React Three Fiber pour la tache et la pierre en WebGL",
+  "GSAP (ScrollTrigger, SplitText, Flip) et Lenis",
+  "30 vidéos chargées à la demande, aperçu au survol des projets",
+  "Curseur personnalisé, très bonnes performances (LCP sous la seconde)"
+ ],
+ "a_reprendre_pour": [
+  "studio vidéo, production ou agence créative",
+  "marque sport outdoor ou running",
+  "portfolio qui veut montrer beaucoup de vidéos sans menu lourd"
+ ],
+ "limites": [
+  "Positionnement écrit en très petit dans le hero, l'animation prend toute l'attention",
+  "Corps de texte à 10 px en mobile",
+  "Aucun formulaire : le contact passe par un lien en fin de page"
+ ],
+ "blocs": [
+  {"categorie": "loader/intro", "capture": "desktop-00-arrivee.jpg", "idee": "Une tache noire apparaît au centre d'un écran blanc avant de grandir."},
+  {"categorie": "hero", "capture": "desktop-01.jpg", "idee": "Tache d'encre déformée qui sert de masque à des images, phrase de positionnement en bas à gauche."},
+  {"categorie": "transition de page", "capture": "desktop-02.jpg", "idee": "Le noir envahit l'écran par une forme ronde pendant que les vidéos apparaissent."},
+  {"categorie": "galerie/projets", "capture": "desktop-04.jpg", "idee": "Vignettes de projets de tailles variées sur fond noir, titre, marque et année en petites capitales."},
+  {"categorie": "texte animé", "capture": "desktop-06.jpg", "idee": "Manifeste en capitales justifiées puis bande de photos de tournage."},
+  {"categorie": "preuve sociale/logos", "capture": "desktop-08.jpg", "idee": "Services, marques et athlètes en listes de texte dans des cartes grises sur grille pointillée."},
+  {"categorie": "CTA final", "capture": "desktop-09.jpg", "idee": "Pierre 3D gravée au centre, appel à collaborer souligné en dessous."},
+  {"categorie": "fiche produit", "capture": "page1-01.jpg", "idee": "Page projet ouverte sur une image sombre plein cadre et le titre en capitales géantes."}
+ ]
+}

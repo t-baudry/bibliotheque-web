@@ -2,7 +2,7 @@
 
 Pour chaque type de bloc, tous les sites de la bibliothèque qui en proposent une version remarquable, par ordre de numéro (pas de classement : parcourir toute la liste, ou tirer au hasard avec `py _outils/piocher.py <bloc>`).
 
-Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#blogactualités) (13) · [carte/géographie](#cartegéographie) (8) · [chiffres clés](#chiffres-clés) (20) · [comparatif](#comparatif) (4) · [curseur/micro-interaction](#curseurmicro-interaction) (18) · [fiche produit](#fiche-produit) (14) · [footer](#footer) (12) · [formulaire/contact](#formulairecontact) (22) · [galerie/projets](#galerieprojets) (65) · [hero](#hero) (130) · [liste/index](#listeindex) (33) · [loader/intro](#loaderintro) (43) · [navigation/menu](#navigationmenu) (27) · [preuve sociale/logos](#preuve-socialelogos) (20) · [process/étapes](#processétapes) (12) · [produit/fonctionnalités](#produitfonctionnalités) (36) · [scroll horizontal](#scroll-horizontal) (7) · [section épinglée](#section-épinglée) (25) · [tarifs](#tarifs) (7) · [texte animé](#texte-animé) (56) · [transition de page](#transition-de-page) (23) · [témoignages/avis](#témoignagesavis) (9) · [équipe/à propos](#équipeà-propos) (27)
+Blocs : [CTA final](#cta-final) (23) · [FAQ](#faq) (6) · [blog/actualités](#blogactualités) (17) · [carte/géographie](#cartegéographie) (13) · [chiffres clés](#chiffres-clés) (22) · [comparatif](#comparatif) (4) · [curseur/micro-interaction](#curseurmicro-interaction) (20) · [fiche produit](#fiche-produit) (19) · [footer](#footer) (19) · [formulaire/contact](#formulairecontact) (26) · [galerie/projets](#galerieprojets) (79) · [hero](#hero) (156) · [liste/index](#listeindex) (37) · [loader/intro](#loaderintro) (61) · [navigation/menu](#navigationmenu) (32) · [preuve sociale/logos](#preuve-socialelogos) (24) · [process/étapes](#processétapes) (15) · [produit/fonctionnalités](#produitfonctionnalités) (45) · [scroll horizontal](#scroll-horizontal) (7) · [section épinglée](#section-épinglée) (30) · [tarifs](#tarifs) (7) · [texte animé](#texte-animé) (71) · [transition de page](#transition-de-page) (27) · [témoignages/avis](#témoignagesavis) (9) · [équipe/à propos](#équipeà-propos) (35)
 
 ## CTA final
 
@@ -24,6 +24,13 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [CoffeeTech](sites/109-coffeetech/fiche.md) · industrie/B2B | Question courte et deux boutons catalogue / contact avant le pied. | [voir](sites/109-coffeetech/captures/desktop-10.jpg) | 3 | 5 |
 | [Vectr](sites/114-vectr/fiche.md) · industrie/B2B | Titre court sur les candidats, une phrase et un bouton noir pour postuler. | [voir](sites/114-vectr/captures/page3-01.jpg) | 3 | 4 |
 | [Hilden & Kaira](sites/120-hilden-kaira/fiche.md) · studio/agence | Deux cartes au choix : « on vous rappelle » (vert, téléphone) ou « contact » (gris, enveloppe). | [voir](sites/120-hilden-kaira/captures/desktop-11.jpg) | 4 | 5 |
+| [NRG Build Your Data Center](sites/125-nrg-build-your-data-center/fiche.md) · industrie/B2B | Grand titre d'appel et pilule avec jauge verte pour passer à la phase 1. | [voir](sites/125-nrg-build-your-data-center/captures/desktop-05.jpg) | 3 | 3 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Pierre 3D gravée au centre, appel à collaborer souligné en dessous. | [voir](sites/128-podium/captures/desktop-09.jpg) | 5 | 3 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Appel au recrutement en titre centré sur vidéo de coureurs, bouton blanc unique. | [voir](sites/131-wolverine-worldwide/captures/desktop-08.jpg) | 3 | 5 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Titre produit sur deux lignes, texte court et deux boutons bleus posés sur des plaques 3D. | [voir](sites/132-sui/captures/page3-01.jpg) | 4 | 4 |
+| [Indigo Laboratory](sites/137-indigo-laboratory/fiche.md) · luxe/mode | Sur mobile, même porte d'entrée avec bouton encadré et lien sans son en pied d'écran. | [voir](sites/137-indigo-laboratory/captures/mobile-01.jpg) | 2 | 1 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Grand titre, illustration de mascotte et photo client côte à côte avec un bouton commande rouge. | [voir](sites/142-crav-burgers/captures/desktop-12.jpg) | 4 | 4 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Invitation courte en grand, deux boutons pilules et un objet 3D à droite. | [voir](sites/148-sohub/captures/desktop-08.jpg) | 4 | 3 |
 
 ## FAQ
 
@@ -53,6 +60,10 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Produx Design](sites/085-produx-design/fiche.md) · studio/agence | Page lab : side projects et ressources gratuites en cartes illustrées. | [voir](sites/085-produx-design/captures/page3-01.jpg) | 4 | 3 |
 | [Dragonfly Redux](sites/103-dragonfly-redux/fiche.md) · finance/crypto | Articles en liste avec filtres par type, la ligne survolée en bandeau orange. | [voir](sites/103-dragonfly-redux/captures/desktop-05.jpg) | 4 | 3 |
 | [House of Honey](sites/111-house-of-honey/fiche.md) · immobilier/architecture | Rubrique conseils façon chronique avec titre serif, script en fond, numéro et date. | [voir](sites/111-house-of-honey/captures/desktop-07.jpg) | 5 | 4 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Carte rapport annuel : photo à gauche, titre et lien de téléchargement sur fond noir. | [voir](sites/131-wolverine-worldwide/captures/desktop-04.jpg) | 3 | 5 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Articles en vignettes alignées sur une ligne, titre de rubrique en lavande. | [voir](sites/135-rpa-comunicacion/captures/page2-01.jpg) | 4 | 3 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Article à la une en image arrondie avec tag, date et bouton « Read more ». | [voir](sites/139-fauna-robotics/captures/page3-01.jpg) | 4 | 5 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Article suivant en titre serif capitales avec photo et lien, fond sable. | [voir](sites/150-son-daven/captures/page2-04.jpg) | 5 | 3 |
 
 ## carte/géographie
 
@@ -66,6 +77,11 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [ERA Residence](sites/063-era-residence/fiche.md) · immobilier/architecture | Section emplacement avec grand titre condensé, une vignette photo et un compteur de diapositives. | [voir](sites/063-era-residence/captures/desktop-06.jpg) | 4 | 4 |
 | [No Art](sites/088-no-art/fiche.md) · culture/média/événement | Globe filaire qui pointe les villes de la tournée, coordonnées affichées à côté. | [voir](sites/088-no-art/captures/desktop-04.jpg) | 4 | 4 |
 | [21 Hrs On The Moon](sites/115-21-hrs-on-the-moon/fiche.md) · campagne/expérience | Surface 3D avec points d'intérêt pictogrammés et frise chronologique cliquable en bas. | [voir](sites/115-21-hrs-on-the-moon/captures/desktop-03.jpg) | 4 | 1 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Carte de la ville restylée aux couleurs de la marque, à côté d'une carte texte sur la localisation. | [voir](sites/123-units/captures/desktop-02.jpg) | 4 | 4 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Chemin pointillé avec un avion qui relie des photos de clients étiquetées par ville. | [voir](sites/142-crav-burgers/captures/desktop-09.jpg) | 4 | 4 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Carte d'Europe grisée avec photos de villes en arc de cercle au-dessus. | [voir](sites/143-tresmares-capital/captures/desktop-10.jpg) | 4 | 4 |
+| [Hubtown](sites/145-hubtown/fiche.md) · immobilier/architecture | Carte 3D sombre précédée d'un mode d'emploi en trois gestes et d'un bouton d'entrée. | [voir](sites/145-hubtown/captures/page2-03.jpg) | 3 | 1 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Carte en traits fins et carte « 5 min » à pied vers un lieu, avec photo et flèches. | [voir](sites/150-son-daven/captures/desktop-12.jpg) | 5 | 3 |
 
 ## chiffres clés
 
@@ -91,6 +107,8 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Alethia](sites/089-alethia/fiche.md) · SaaS/tech | Cartes d'interface et chiffres flottants autour d'un titre sur fond clair. | [voir](sites/089-alethia/captures/desktop-11.jpg) | 4 | 4 |
 | [TRIONN](sites/098-trionn/fiche.md) · studio/agence | Trois cartes inclinées en perspective, chacune avec un chiffre, une image et une légende. | [voir](sites/098-trionn/captures/desktop-06.jpg) | 3 | 3 |
 | [Hilden & Kaira](sites/120-hilden-kaira/fiche.md) · studio/agence | Cas client : titre serif, chiffres de portée géants sur aplats, vidéos en éventail à droite. | [voir](sites/120-hilden-kaira/captures/desktop-03.jpg) | 4 | 5 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Cours de bourse en très grand chiffre, détails de séance en ligne fine en dessous. | [voir](sites/131-wolverine-worldwide/captures/desktop-06.jpg) | 3 | 5 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Grille de cellules filetées avec des chiffres serif rouges et une légende minuscule. | [voir](sites/143-tresmares-capital/captures/desktop-03.jpg) | 4 | 4 |
 
 ## comparatif
 
@@ -122,6 +140,8 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Michael Gatt](sites/076-michael-gatt/fiche.md) · portfolio | Tout l'écran sert de bouton : un clic n'importe où active le son et ouvre le site. | [voir](sites/076-michael-gatt/captures/desktop-04.jpg) | 1 | 1 |
 | [Partizan](sites/099-partizan/fiche.md) · studio/agence | Au survol, nom du réalisateur et du projet en serif fine directement sur la vidéo. | [voir](sites/099-partizan/captures/desktop-01.jpg) | 4 | 3 |
 | [Partizan](sites/099-partizan/fiche.md) · studio/agence | Liseré coloré autour de la grille qui reprend la couleur dominante du film survolé. | [voir](sites/099-partizan/captures/desktop-06.jpg) | 4 | 3 |
+| [EverSwap](sites/133-everswap/fiche.md) · finance/crypto | Traînée de lumière qui suit la rivière et relie les sections pendant le survol. | [voir](sites/133-everswap/captures/desktop-07.jpg) | 4 | 2 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Pastilles de compétences colorées qui tombent et s'entassent dans un cadre sombre. | [voir](sites/148-sohub/captures/page2-04.jpg) | 4 | 3 |
 | [Obys](sites/181-obys/fiche.md) · studio/agence | Seule la vignette dans le cadre reprend sa couleur, les autres restent en niveaux de gris. | [voir](sites/181-obys/captures/desktop-04.jpg) | 4 | 3 |
 
 ## fiche produit
@@ -142,6 +162,11 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Longbow](sites/113-longbow/fiche.md) · auto/mobilité | Encart flottant avec vignette, prix de réservation et bouton, posé sur la photo. | [voir](sites/113-longbow/captures/desktop-02.jpg) | 4 | 3 |
 | [Radian](sites/121-radian/fiche.md) · auto/mobilité | Fiche du modèle en tableau compact posé sur la photo en situation. | [voir](sites/121-radian/captures/page1-01.jpg) | 4 | 5 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Cartes produit d'une couleur par saveur ; au survol, prix, ajout au panier et lien fiche apparaissent. | [voir](sites/122-bucks-sauce/captures/desktop-07.jpg) | 4 | 5 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Page projet avec titre en serif incliné à gauche et image géante qui déborde à droite. | [voir](sites/126-meech213/captures/page1-01.jpg) | 4 | 2 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Page projet ouverte sur une image sombre plein cadre et le titre en capitales géantes. | [voir](sites/128-podium/captures/page1-01.jpg) | 5 | 3 |
+| [IL CAPO PRODUCTION](sites/130-il-capo-production/fiche.md) · studio/agence | Page projet ouverte en vidéo plein cadre avec un bouton play rouge centré. | [voir](sites/130-il-capo-production/captures/page1-01.jpg) | 4 | 2 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Fiche d'œuvre en carte papier : titre, tag, image et récit historique en colonne. | [voir](sites/141-sakazuki/captures/page3-01.jpg) | 4 | 3 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Grille de cartes produit avec prix, survol révélant la fiche nutritionnelle. | [voir](sites/142-crav-burgers/captures/page1-03.jpg) | 4 | 4 |
 
 ## footer
 
@@ -159,6 +184,13 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [IZANAMI](sites/107-izanami/fiche.md) · santé/bien-être | Footer noir avec adresses et heure en direct de deux villes. | [voir](sites/107-izanami/captures/desktop-11.jpg) | 4 | 3 |
 | [CoffeeTech](sites/109-coffeetech/fiche.md) · industrie/B2B | Bandeau de contact en défilement géant au-dessus d'un pied de page complet. | [voir](sites/109-coffeetech/captures/desktop-11.jpg) | 3 | 5 |
 | [House of Honey](sites/111-house-of-honey/fiche.md) · immobilier/architecture | Pied de page construit en formes géométriques (arc, rectangle) avec deux adresses et liens rangés en colonnes. | [voir](sites/111-house-of-honey/captures/desktop-11.jpg) | 5 | 4 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Inscription newsletter en pilules colorées puis logo géant sur une grille pixel. | [voir](sites/123-units/captures/desktop-11.jpg) | 4 | 4 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Logotype pleine largeur posé sur une photo de rue, mentions légales en mono au-dessus. | [voir](sites/131-wolverine-worldwide/captures/desktop-10.jpg) | 3 | 5 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Personnages composés des formes de la charte au-dessus du pied de page. | [voir](sites/139-fauna-robotics/captures/desktop-11.jpg) | 4 | 5 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Logo bombé géant en bas de page avec des ingrédients qui flottent autour. | [voir](sites/142-crav-burgers/captures/desktop-13.jpg) | 4 | 4 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Bandeau jaune de feedback avec bouton, puis footer vert foncé en colonnes. | [voir](sites/144-serve-robotics/captures/page3-02.jpg) | 4 | 4 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Carte sombre arrondie avec objet 3D, nom de l'agence et liens en pilules fléchées. | [voir](sites/148-sohub/captures/desktop-10.jpg) | 4 | 3 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Nom de marque géant sur toute la largeur, colonnes de liens au-dessus. | [voir](sites/149-apechain/captures/desktop-06.jpg) | 3 | 3 |
 
 ## formulaire/contact
 
@@ -186,6 +218,10 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Calendrier de réservation intégré sous un titre court. | [voir](sites/119-monolog/captures/page2-01.jpg) | 4 | 5 |
 | [Hilden & Kaira](sites/120-hilden-kaira/fiche.md) · studio/agence | Formulaire court à gauche et portraits des associés avec téléphone et e-mail à droite. | [voir](sites/120-hilden-kaira/captures/page2-01.jpg) | 4 | 5 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Page revendeurs ouverte par une question directe et des photos de rayons réels. | [voir](sites/122-bucks-sauce/captures/page2-01.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Page de réservation pleine couleur avec un formulaire blanc en une colonne. | [voir](sites/123-units/captures/page2-01.jpg) | 4 | 4 |
+| [Gucci Mystery Unfolds](sites/138-gucci-mystery-unfolds/fiche.md) · campagne/expérience | Écran de connexion mobile cadré sur la grille du manoir, bouton blanc bien détaché. | [voir](sites/138-gucci-mystery-unfolds/captures/mobile-02.jpg) | 2 | 1 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Formulaire minimal sur fond rouge plein encadré de deux stickers mascottes. | [voir](sites/142-crav-burgers/captures/page3-01.jpg) | 4 | 4 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Message d'accueil contextualisé (heure, ville) et trois boutons d'intention au lieu d'un formulaire. | [voir](sites/148-sohub/captures/page1-02.jpg) | 4 | 3 |
 
 ## galerie/projets
 
@@ -256,6 +292,20 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Julien Calot](sites/117-julien-calot/fiche.md) · portfolio | Série présentée comme des toiles accrochées sur un mur gris qui défilent à l'horizontale. | [voir](sites/117-julien-calot/captures/desktop-05.jpg) | 4 | 3 |
 | [Depo Luxe](sites/118-depo-luxe/fiche.md) · studio/agence | Défilé de films où chaque écran porte un numéro romain à gauche et la marque à droite. | [voir](sites/118-depo-luxe/captures/desktop-05.jpg) | 3 | 2 |
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Cas clients en rangées avec chiffre de résultat en gros à côté du visuel. | [voir](sites/119-monolog/captures/desktop-07.jpg) | 4 | 5 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Photos et couvertures inclinées qui flottent et se chevauchent au défilement. | [voir](sites/126-meech213/captures/desktop-03.jpg) | 4 | 2 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Mélange de portraits noir et blanc et de couvertures couleur pour casser la monotonie. | [voir](sites/126-meech213/captures/desktop-06.jpg) | 4 | 2 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Vidéo verticale centrée avec contrôles minimes et liens précédent / suivant sur les bords. | [voir](sites/126-meech213/captures/page2-01.jpg) | 4 | 2 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Vignettes de projets de tailles variées sur fond noir, titre, marque et année en petites capitales. | [voir](sites/128-podium/captures/desktop-04.jpg) | 5 | 3 |
+| [IL CAPO PRODUCTION](sites/130-il-capo-production/fiche.md) · studio/agence | Film suivant cadré dans une fenêtre sur fond noir, marque cliente et titre en serif rouge. | [voir](sites/130-il-capo-production/captures/desktop-02.jpg) | 4 | 2 |
+| [IL CAPO PRODUCTION](sites/130-il-capo-production/fiche.md) · studio/agence | Gros plan détourné de la marque cliente avec bouton play rouge minuscule au centre. | [voir](sites/130-il-capo-production/captures/desktop-05.jpg) | 4 | 2 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Titre central entouré de petites vignettes produits qui flottent à des profondeurs différentes. | [voir](sites/131-wolverine-worldwide/captures/desktop-03.jpg) | 3 | 5 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Showreel vidéo plein cadre avec curseur en forme de logo. | [voir](sites/135-rpa-comunicacion/captures/desktop-04.jpg) | 4 | 3 |
+| [Balmoral](sites/136-balmoral/fiche.md) · e-commerce | Rangées de produits par famille sur fond gris, cadrage identique pour tous les mannequins. | [voir](sites/136-balmoral/captures/desktop-01.jpg) | 2 | 3 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Bandeau de vidéos verticales en accéléré avec mention x8, CTA juste dessous. | [voir](sites/139-fauna-robotics/captures/desktop-10.jpg) | 4 | 5 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Portefeuille en grille de logos avec filtres par stratégie, état, géographie et secteur. | [voir](sites/143-tresmares-capital/captures/page3-01.jpg) | 4 | 4 |
+| [Pacome Pertant Portfolio](sites/146-pacome-pertant-portfolio/fiche.md) · portfolio | Vignettes de projets inclinées qui pointent depuis le coin bas gauche. | [voir](sites/146-pacome-pertant-portfolio/captures/page1-02.jpg) | 2 | 1 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Grille 2 colonnes de vignettes projet arrondies avec le nom en blanc en bas. | [voir](sites/148-sohub/captures/desktop-03.jpg) | 4 | 3 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Rangée de cartes d'applications étiquetées par catégorie avec lien « tout voir ». | [voir](sites/149-apechain/captures/desktop-03.jpg) | 3 | 3 |
 
 ## hero
 
@@ -390,6 +440,32 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Hilden & Kaira](sites/120-hilden-kaira/fiche.md) · studio/agence | Logo serif géant à esperluette chromée, accroche provocante et deux boutons contrastés. | [voir](sites/120-hilden-kaira/captures/desktop-00-arrivee.jpg) | 4 | 5 |
 | [Radian](sites/121-radian/fiche.md) · auto/mobilité | Produit en gros plan, titre et double CTA à gauche, vignette vidéo de lancement à droite. | [voir](sites/121-radian/captures/desktop-00-arrivee.jpg) | 4 | 5 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Carrousel de bouteilles sous une accroche provocante, chaque saveur avec son fruit mascotte et des flèches pour passer à la suivante. | [voir](sites/122-bucks-sauce/captures/desktop-00-arrivee.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Photo d'intérieur coloré en carte arrondie, titre centré et bouton noir unique de réservation. | [voir](sites/123-units/captures/desktop-00-arrivee.jpg) | 4 | 4 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Logo filaire pleine largeur au-dessus d'objets 3D translucides sur fond glacé. | [voir](sites/124-wembi/captures/desktop-00-arrivee.jpg) | 4 | 3 |
+| [NRG Build Your Data Center](sites/125-nrg-build-your-data-center/fiche.md) · industrie/B2B | Titre en capitales géantes sur fond clair, accroche courte à droite et vidéo qui monte en carte arrondie. | [voir](sites/125-nrg-build-your-data-center/captures/desktop-01.jpg) | 3 | 3 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Vignettes en arc sur fond crème vide, comme une planche contact posée. | [voir](sites/126-meech213/captures/desktop-00-arrivee.jpg) | 4 | 2 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Tache d'encre déformée qui sert de masque à des images, phrase de positionnement en bas à gauche. | [voir](sites/128-podium/captures/desktop-01.jpg) | 5 | 3 |
+| [IL CAPO PRODUCTION](sites/130-il-capo-production/fiche.md) · studio/agence | Vidéo en gros plan, emblème rouge en haut et logotype rouge pleine largeur en bas. | [voir](sites/130-il-capo-production/captures/desktop-00-arrivee.jpg) | 4 | 2 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Vidéo plein cadre, signature géante en trois lignes et carte d'actualité en bas à droite. | [voir](sites/131-wolverine-worldwide/captures/desktop-01.jpg) | 3 | 5 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Page à propos : signature répartie en trois mots sur une vue aérienne de côte. | [voir](sites/131-wolverine-worldwide/captures/page1-01.jpg) | 3 | 5 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Tunnel de rayons bleus en mouvement, titre court centré et deux boutons accolés. | [voir](sites/132-sui/captures/desktop-00-arrivee.jpg) | 4 | 4 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Page thématique ouverte sur un couloir lumineux bleu avec titre blanc centré. | [voir](sites/132-sui/captures/page1-01.jpg) | 4 | 4 |
+| [EverSwap](sites/133-everswap/fiche.md) · finance/crypto | Nom de marque en serif géant semi-transparent posé sur un sommet peint. | [voir](sites/133-everswap/captures/desktop-03.jpg) | 4 | 2 |
+| [digitalists](sites/134-digitalists/fiche.md) · studio/agence | Promesse en phrase longue, grand corps gris, posée en bas à gauche d'une photo sombre (visible derrière la modale). | [voir](sites/134-digitalists/captures/desktop-00-arrivee.jpg) | 2 | 2 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Forme polygonale qui masque une vidéo d'événement, mots de la signature autour. | [voir](sites/135-rpa-comunicacion/captures/desktop-01.jpg) | 4 | 3 |
+| [Balmoral](sites/136-balmoral/fiche.md) · e-commerce | Photo de campagne plein écran, nom de collection en bas à gauche. | [voir](sites/136-balmoral/captures/desktop-00-arrivee.jpg) | 2 | 3 |
+| [Indigo Laboratory](sites/137-indigo-laboratory/fiche.md) · luxe/mode | Porte d'entrée floutée qui laisse deviner la collection derrière le bouton. | [voir](sites/137-indigo-laboratory/captures/desktop-01.jpg) | 2 | 1 |
+| [Gucci Mystery Unfolds](sites/138-gucci-mystery-unfolds/fiche.md) · campagne/expérience | Décor illustré nocturne, titre serif crème et un seul bouton de connexion. | [voir](sites/138-gucci-mystery-unfolds/captures/desktop-01.jpg) | 2 | 1 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Titre centré court et grande vidéo produit en carte arrondie, CTA orange dans la navigation. | [voir](sites/139-fauna-robotics/captures/desktop-00-arrivee.jpg) | 4 | 5 |
+| [Elva](sites/140-elva/fiche.md) · SaaS/tech | Téléphone centré comme fenêtre sur un portrait, titre dedans et texte géant flouté derrière. | [voir](sites/140-elva/captures/desktop-02.jpg) | 4 | 3 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Photo ambrée floue, nom géant centré flanqué de deux micro-textes, CTA fléché en bas. | [voir](sites/141-sakazuki/captures/desktop-00-arrivee.jpg) | 4 | 3 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Titre plein cadre avec le produit détouré posé dessus et des étiquettes inclinées en guise d'accroches. | [voir](sites/142-crav-burgers/captures/desktop-00-arrivee.jpg) | 4 | 4 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Paysage noir et blanc estompé, titre en escalier et sous-texte décalé en bas à droite. | [voir](sites/143-tresmares-capital/captures/desktop-00-arrivee.jpg) | 4 | 4 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Vidéo plein cadre du produit en situation réelle, titre court en bas à gauche. | [voir](sites/144-serve-robotics/captures/desktop-00-arrivee.jpg) | 4 | 4 |
+| [Hubtown](sites/145-hubtown/fiche.md) · immobilier/architecture | Titre capitales centré posé sur des flux de lumière en courbe. | [voir](sites/145-hubtown/captures/page1-04.jpg) | 3 | 1 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Mot géant coupé par le bord de l'écran avec un objet 3D planté dans les lettres. | [voir](sites/148-sohub/captures/desktop-00-arrivee.jpg) | 4 | 3 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Projet vedette en grande carte inclinée, titre capitales, badges et bouton, autres projets en vignettes. | [voir](sites/149-apechain/captures/desktop-01.jpg) | 3 | 3 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Rendu du bâtiment au coucher du soleil, rendements chiffrés en haut et bouton de consultation. | [voir](sites/150-son-daven/captures/desktop-03.jpg) | 5 | 3 |
 | [Obys](sites/181-obys/fiche.md) · studio/agence | Projet actif encadré par deux parenthèses géantes au milieu d'une colonne de vignettes grises. | [voir](sites/181-obys/captures/desktop-00-arrivee.jpg) | 4 | 3 |
 
 ## liste/index
@@ -428,6 +504,10 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [CoffeeTech](sites/109-coffeetech/fiche.md) · industrie/B2B | Approche en trois lignes cliquables à côté d'une photo de détail. | [voir](sites/109-coffeetech/captures/desktop-08.jpg) | 3 | 5 |
 | [Depo Luxe](sites/118-depo-luxe/fiche.md) · studio/agence | Archive en liste numérotée en chiffres romains, posée en surimpression sur le film en cours. | [voir](sites/118-depo-luxe/captures/page1-01.jpg) | 3 | 2 |
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Services en liste géante sur noir, l'élément actif en blanc avec vignette. | [voir](sites/119-monolog/captures/desktop-11.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Présentation des résidences avec icônes d'équipements et couloir en perspective colorée. | [voir](sites/123-units/captures/desktop-08.jpg) | 4 | 4 |
+| [digitalists](sites/134-digitalists/fiche.md) · studio/agence | Solutions classées en liste numérotée par besoin client sous un grand titre. | [voir](sites/134-digitalists/captures/page1-01.jpg) | 2 | 2 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Secteurs d'usage représentés par des formes géométriques colorées qui s'emboîtent. | [voir](sites/139-fauna-robotics/captures/desktop-06.jpg) | 4 | 5 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Boutique avec titre géant et filtres en pastilles, produits en cartes blanches. | [voir](sites/141-sakazuki/captures/page2-01.jpg) | 4 | 3 |
 | [Obys](sites/181-obys/fiche.md) · studio/agence | Liste des projets en gris à gauche, le nom du projet actif passe en noir sur la ligne médiane. | [voir](sites/181-obys/captures/desktop-02.jpg) | 4 | 3 |
 
 ## loader/intro
@@ -476,6 +556,24 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [RISK](sites/110-risk/fiche.md) · studio/agence | Compteur de 0 à 100 en grand dans un coin, sur un dégradé feu et bleu étiré, logo au centre. | [voir](sites/110-risk/captures/desktop-00-arrivee.jpg) | 4 | 1 |
 | [Vectr](sites/114-vectr/fiche.md) · industrie/B2B | Logo en pointillés sur des ellipses fines, puis le titre qui émerge en perspective. | [voir](sites/114-vectr/captures/desktop-00-arrivee.jpg) | 3 | 4 |
 | [Depo Luxe](sites/118-depo-luxe/fiche.md) · studio/agence | Écran de transition blanc avec deux initiales espacées en serif. | [voir](sites/118-depo-luxe/captures/page2-01.jpg) | 3 | 2 |
+| [NRG Build Your Data Center](sites/125-nrg-build-your-data-center/fiche.md) · industrie/B2B | Écran sombre avec logo et un seul bouton jaune pour entrer dans l'expérience. | [voir](sites/125-nrg-build-your-data-center/captures/desktop-00-arrivee.jpg) | 3 | 3 |
+| [IVRESS SPIN A TALE](sites/127-ivress-spin-a-tale/fiche.md) · luxe/mode | Mascotte au trait fin centrée sur fond noir, compteur de chargement en chiffres étroits. | [voir](sites/127-ivress-spin-a-tale/captures/desktop-00-arrivee.jpg) | 2 | 1 |
+| [IVRESS SPIN A TALE](sites/127-ivress-spin-a-tale/fiche.md) · luxe/mode | Même loader agrandi en mobile, le personnage occupe le centre de l'écran. | [voir](sites/127-ivress-spin-a-tale/captures/mobile-01.jpg) | 2 | 1 |
+| [IVRESS SPIN A TALE](sites/127-ivress-spin-a-tale/fiche.md) · luxe/mode | La version anglaise reprend le même écran d'attente, preuve que tout passe par la scène 3D. | [voir](sites/127-ivress-spin-a-tale/captures/page1-01.jpg) | 2 | 1 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Une tache noire apparaît au centre d'un écran blanc avant de grandir. | [voir](sites/128-podium/captures/desktop-00-arrivee.jpg) | 5 | 3 |
+| [Ten Years Away](sites/129-ten-years-away/fiche.md) · culture/média/événement | Chiffres de l'année qui roulent comme un compteur mécanique au centre de l'écran. | [voir](sites/129-ten-years-away/captures/desktop-00-arrivee.jpg) | 2 | 1 |
+| [Ten Years Away](sites/129-ten-years-away/fiche.md) · culture/média/événement | Année arrêtée sur 2025 avec deux boutons fins pour entrer avec ou sans son. | [voir](sites/129-ten-years-away/captures/desktop-01.jpg) | 2 | 1 |
+| [EverSwap](sites/133-everswap/fiche.md) · finance/crypto | Logo dans un losange fin et pourcentage de chargement sur aplat vert sapin. | [voir](sites/133-everswap/captures/desktop-00-arrivee.jpg) | 4 | 2 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Nom de l'agence répété en motif plein écran comme transition entre pages. | [voir](sites/135-rpa-comunicacion/captures/page1-01.jpg) | 4 | 3 |
+| [Indigo Laboratory](sites/137-indigo-laboratory/fiche.md) · luxe/mode | Logo flouté sur noir puis phrase d'accueil et choix avec ou sans son. | [voir](sites/137-indigo-laboratory/captures/desktop-00-arrivee.jpg) | 2 | 1 |
+| [Gucci Mystery Unfolds](sites/138-gucci-mystery-unfolds/fiche.md) · campagne/expérience | Bannière cookies translucide posée sur le décor sans le casser. | [voir](sites/138-gucci-mystery-unfolds/captures/desktop-00-arrivee.jpg) | 2 | 1 |
+| [Hubtown](sites/145-hubtown/fiche.md) · immobilier/architecture | Logo en lettres pixelisées qui se construit sur fond nuit pendant le chargement. | [voir](sites/145-hubtown/captures/page1-02.jpg) | 3 | 1 |
+| [Pacome Pertant Portfolio](sites/146-pacome-pertant-portfolio/fiche.md) · portfolio | Écran d'entrée noir avec logo 3D, deux lignes et un bouton pour activer le son. | [voir](sites/146-pacome-pertant-portfolio/captures/desktop-00-arrivee.jpg) | 2 | 1 |
+| [The Power of Storytelling](sites/147-the-power-of-storytelling/fiche.md) · studio/agence | Pictogramme minuscule qui change de forme au centre d'un dégradé pastel pendant le chargement. | [voir](sites/147-the-power-of-storytelling/captures/desktop-00-arrivee.jpg) | 1 | 1 |
+| [The Power of Storytelling](sites/147-the-power-of-storytelling/fiche.md) · studio/agence | Le pictogramme passe de la plume à l'oiseau : une métamorphose comme indicateur d'attente. | [voir](sites/147-the-power-of-storytelling/captures/desktop-04.jpg) | 1 | 1 |
+| [The Power of Storytelling](sites/147-the-power-of-storytelling/fiche.md) · studio/agence | Version mobile identique, pictogramme centré sur le même dégradé. | [voir](sites/147-the-power-of-storytelling/captures/mobile-01.jpg) | 1 | 1 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Écran d'entrée bleu plein avec contours concentriques du logo animés. | [voir](sites/149-apechain/captures/desktop-00-arrivee.jpg) | 3 | 3 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Animal gravé au centre et nom de marque très large en bas pendant le chargement. | [voir](sites/150-son-daven/captures/desktop-00-arrivee.jpg) | 5 | 3 |
 | [Obys](sites/181-obys/fiche.md) · studio/agence | Chargement en noir réduit au symbole des parenthèses et un compteur, cohérent avec le cadre de l'accueil. | [voir](sites/181-obys/captures/page1-01.jpg) | 4 | 3 |
 
 ## navigation/menu
@@ -508,6 +606,11 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Hiroto Sato](sites/108-hiroto-sato/fiche.md) · portfolio | Panneau de direction 3D qui indique « contact » : la signalétique sert de menu. | [voir](sites/108-hiroto-sato/captures/desktop-06.jpg) | 4 | 2 |
 | [RISK](sites/110-risk/fiche.md) · studio/agence | Petit cadre central en bas regroupant logo, slogan et trois commandes, comme un lecteur vidéo. | [voir](sites/110-risk/captures/desktop-04.jpg) | 4 | 1 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Sur mobile, bouton d'achat, panier et menu en trois blocs fixes en haut. | [voir](sites/122-bucks-sauce/captures/mobile-02.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Colonne latérale de pavés colorés numérotés, un par rubrique, avec le bouton de réservation en violet. | [voir](sites/123-units/captures/desktop-01.jpg) | 4 | 4 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Sommaire en deux pilules empilées, l'active surlignée en vert, posé sur un objet 3D. | [voir](sites/124-wembi/captures/desktop-05.jpg) | 4 | 3 |
+| [Meech213](sites/126-meech213/fiche.md) · portfolio | Rubriques disposées sur un cadran qui tourne autour d'une aiguille en bas de l'écran. | [voir](sites/126-meech213/captures/desktop-01.jpg) | 4 | 2 |
+| [EverSwap](sites/133-everswap/fiche.md) · finance/crypto | Pagination en losanges à gauche et un seul bouton d'action en haut à droite. | [voir](sites/133-everswap/captures/desktop-05.jpg) | 4 | 2 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Cadre fixe : réseaux entre parenthèses, heure locale et bouton d'action en pied d'écran. | [voir](sites/141-sakazuki/captures/desktop-10.jpg) | 4 | 3 |
 | [Obys](sites/181-obys/fiche.md) · studio/agence | Sélecteur de vue Vertical, Horizontal, Grille discret en bas à gauche pour changer d'affichage. | [voir](sites/181-obys/captures/desktop-07.jpg) | 4 | 3 |
 
 ## preuve sociale/logos
@@ -534,6 +637,10 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Lama Lama](sites/105-lama-lama/fiche.md) · studio/agence | Logos clients alignés sur une seule ligne, sans cadre, entre deux sections photo. | [voir](sites/105-lama-lama/captures/desktop-06.jpg) | 4 | 4 |
 | [Longbow](sites/113-longbow/fiche.md) · auto/mobilité | Logos de presse automobile en ligne avant deux colonnes d'arguments. | [voir](sites/113-longbow/captures/desktop-09.jpg) | 4 | 3 |
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Logos clients en grille avec nom en légende mono. | [voir](sites/119-monolog/captures/desktop-02.jpg) | 4 | 5 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Services, marques et athlètes en listes de texte dans des cartes grises sur grille pointillée. | [voir](sites/128-podium/captures/desktop-08.jpg) | 5 | 3 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Bandeau de logos partenaires en gris sur blanc puis manifeste en très grand corps. | [voir](sites/132-sui/captures/desktop-02.jpg) | 4 | 4 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Logos clients dans des pilules grises qui défilent sous la vidéo. | [voir](sites/139-fauna-robotics/captures/desktop-02.jpg) | 4 | 5 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Logos partenaires en couleur dans une rangée de cellules filetées. | [voir](sites/144-serve-robotics/captures/desktop-10.jpg) | 4 | 4 |
 
 ## process/étapes
 
@@ -551,6 +658,9 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [PP Neue Montreal](sites/112-pp-neue-montreal/fiche.md) · produit/marque | Timeline des versions par année, accompagnée d'affiches et autocollants épars. | [voir](sites/112-pp-neue-montreal/captures/desktop-04.jpg) | 5 | 4 |
 | [Vectr](sites/114-vectr/fiche.md) · industrie/B2B | Étapes numérotées en accordéon : seule l'étape active montre son texte, avec un filet de progression. | [voir](sites/114-vectr/captures/desktop-13.jpg) | 3 | 4 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Étapes numérotées en chiffres contour géants posés sur un arc, mascotte qui suit le défilement. | [voir](sites/122-bucks-sauce/captures/desktop-10.jpg) | 4 | 5 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Étapes numérotées : visuel 3D carré à gauche, titre surligné et description qui s'éclaire à droite. | [voir](sites/124-wembi/captures/desktop-09.jpg) | 4 | 3 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Briques de la pile en cartes filaires numérotées, illustration isométrique et ligne pointillée qui les relie. | [voir](sites/132-sui/captures/desktop-07.jpg) | 4 | 4 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Année de création en serif rouge géant coupée par une photo au centre. | [voir](sites/143-tresmares-capital/captures/page1-01.jpg) | 4 | 4 |
 
 ## produit/fonctionnalités
 
@@ -592,6 +702,15 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Vectr](sites/114-vectr/fiche.md) · industrie/B2B | Page secteurs : grand titre à gauche, paragraphe à droite, photo panoramique en dessous. | [voir](sites/114-vectr/captures/page1-01.jpg) | 3 | 4 |
 | [Radian](sites/121-radian/fiche.md) · auto/mobilité | Un seul avantage par écran en titre simple, à côté du produit détouré. | [voir](sites/121-radian/captures/desktop-03.jpg) | 4 | 5 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Chaque argument (sans sirop, sans huile, etc.) est une étiquette perforée qui se pose sur la précédente avec son pictogramme. | [voir](sites/122-bucks-sauce/captures/desktop-04.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Mosaïque de cartes photo et de cartes listes d'équipements, chacune avec sa couleur. | [voir](sites/123-units/captures/desktop-05.jpg) | 4 | 4 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Chaque brique de l'offre incarnée par un objet céramique unique et un sous-titre court. | [voir](sites/124-wembi/captures/desktop-11.jpg) | 4 | 3 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Liste de garanties en lignes fines, chacune avec une icône bleue carrée à droite. | [voir](sites/132-sui/captures/desktop-03.jpg) | 4 | 4 |
+| [Fauna Robotics](sites/139-fauna-robotics/fiche.md) · produit/marque | Bento de cartes crème avec icône animée, rendu 3D d'un détail du produit et photos. | [voir](sites/139-fauna-robotics/captures/desktop-05.jpg) | 4 | 5 |
+| [Elva](sites/140-elva/fiche.md) · SaaS/tech | Mosaïque de bulles vidéo dans l'écran du téléphone pour montrer le tri des rushs. | [voir](sites/140-elva/captures/desktop-11.jpg) | 4 | 3 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Fond rouge plein, titre crème centré et mascottes stickers sur les côtés pour un argument unique. | [voir](sites/142-crav-burgers/captures/desktop-04.jpg) | 4 | 4 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Une offre par écran : nom en grand, forme rouge et plante photographiée en superposition, données clés à droite. | [voir](sites/143-tresmares-capital/captures/desktop-06.jpg) | 4 | 4 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Produit détouré à gauche, phrase d'argument et bouton menthe à droite sur fond blanc. | [voir](sites/144-serve-robotics/captures/desktop-08.jpg) | 4 | 4 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Cartes de classement et de quêtes superposées en perspective sous un titre capitales. | [voir](sites/149-apechain/captures/page2-02.jpg) | 3 | 3 |
 
 ## scroll horizontal
 
@@ -634,6 +753,11 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [Vectr](sites/114-vectr/fiche.md) · industrie/B2B | Maquette isométrique 3D blanche qui change d'objet selon l'étape du processus. | [voir](sites/114-vectr/captures/mobile-02.jpg) | 3 | 4 |
 | [Hilden & Kaira](sites/120-hilden-kaira/fiche.md) · studio/agence | Services en cartes colorées numérotées qui s'empilent l'une sur l'autre au scroll. | [voir](sites/120-hilden-kaira/captures/desktop-05.jpg) | 4 | 5 |
 | [Radian](sites/121-radian/fiche.md) · auto/mobilité | Liste d'avantages en grand dont la ligne active passe en noir, photo qui change à droite. | [voir](sites/121-radian/captures/desktop-04.jpg) | 4 | 5 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Forme fixe au centre qui change de couleur et de contour à chaque service. | [voir](sites/135-rpa-comunicacion/captures/desktop-08.jpg) | 4 | 3 |
+| [Elva](sites/140-elva/fiche.md) · SaaS/tech | Le masque du téléphone s'ouvre sur le plein écran pendant que le titre change. | [voir](sites/140-elva/captures/desktop-06.jpg) | 4 | 3 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Chapitres numérotés en très grand, mot-clé entre parenthèses, photo verticale au centre. | [voir](sites/141-sakazuki/captures/desktop-08.jpg) | 4 | 3 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Valeurs qui défilent à gauche avec une barre de progression verticale, photo changeante à droite. | [voir](sites/144-serve-robotics/captures/desktop-12.jpg) | 4 | 4 |
+| [SOHub](sites/148-sohub/fiche.md) · studio/agence | Services en cartes sombres qui s'empilent les unes sur les autres, avec tags et texte court. | [voir](sites/148-sohub/captures/desktop-06.jpg) | 4 | 3 |
 
 ## tarifs
 
@@ -707,6 +831,21 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Titre géant coupé par une image qui surgit entre les mots. | [voir](sites/119-monolog/captures/desktop-05.jpg) | 4 | 5 |
 | [Radian](sites/121-radian/fiche.md) · auto/mobilité | Ligne de tracé GPS qui serpente et relie des photos de terrain. | [voir](sites/121-radian/captures/desktop-07.jpg) | 4 | 5 |
 | [Bucks Sauce](sites/122-bucks-sauce/fiche.md) · food/boisson | Titre de gamme en capitales pleines au-dessus d'un mot géant en contour seul. | [voir](sites/122-bucks-sauce/captures/desktop-06.jpg) | 4 | 5 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Promesse en très grand corps vert acide qui se révèle ligne à ligne sur le visuel. | [voir](sites/124-wembi/captures/desktop-02.jpg) | 4 | 3 |
+| [Wembi](sites/124-wembi/fiche.md) · SaaS/tech | Paragraphe manifeste noir pleine largeur sur fond blanc cassé, lu au rythme du scroll. | [voir](sites/124-wembi/captures/desktop-04.jpg) | 4 | 3 |
+| [NRG Build Your Data Center](sites/125-nrg-build-your-data-center/fiche.md) · industrie/B2B | Promesse en phrases courtes sur vidéo de serveurs, mot clé en jaune précédé d'un picto. | [voir](sites/125-nrg-build-your-data-center/captures/desktop-02.jpg) | 3 | 3 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Manifeste en capitales justifiées puis bande de photos de tournage. | [voir](sites/128-podium/captures/desktop-06.jpg) | 5 | 3 |
+| [Ten Years Away](sites/129-ten-years-away/fiche.md) · culture/média/événement | En mobile, les chiffres glissent verticalement et se décalent pendant le défilement. | [voir](sites/129-ten-years-away/captures/mobile-02.jpg) | 2 | 1 |
+| [Wolverine Worldwide](sites/131-wolverine-worldwide/fiche.md) · industrie/B2B | Paragraphe de mission en colonne étroite décalée à droite, avec un seul bouton discret. | [voir](sites/131-wolverine-worldwide/captures/desktop-02.jpg) | 3 | 5 |
+| [EverSwap](sites/133-everswap/fiche.md) · finance/crypto | Titre en deux mots écartés, sous-titre minuscule logé dans un losange entre les deux. | [voir](sites/133-everswap/captures/desktop-06.jpg) | 4 | 2 |
+| [RPA COMUNICACION](sites/135-rpa-comunicacion/fiche.md) · studio/agence | Présentation en paragraphe géant qui passe de lavande à blanc au fil du scroll. | [voir](sites/135-rpa-comunicacion/captures/desktop-02.jpg) | 4 | 3 |
+| [Elva](sites/140-elva/fiche.md) · SaaS/tech | Message repris en arrière-plan en grand, flou et dédoublé, comme un écho. | [voir](sites/140-elva/captures/desktop-04.jpg) | 4 | 3 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Titre sur trois lignes où un pictogramme de la marque remplace une lettre. | [voir](sites/141-sakazuki/captures/desktop-03.jpg) | 4 | 3 |
+| [Crav Burgers](sites/142-crav-burgers/fiche.md) · food/boisson | Ingrédients détourés qui chevauchent les lettres du titre pendant le défilement. | [voir](sites/142-crav-burgers/captures/desktop-07.jpg) | 4 | 4 |
+| [Serve Robotics](sites/144-serve-robotics/fiche.md) · auto/mobilité | Deux anneaux lumineux reprenant un détail du produit derrière une phrase centrée. | [voir](sites/144-serve-robotics/captures/desktop-04.jpg) | 4 | 4 |
+| [Pacome Pertant Portfolio](sites/146-pacome-pertant-portfolio/fiche.md) · portfolio | Paragraphe de présentation qui s'éclaire mot par mot, avec des pictogrammes 3D glissés entre les mots. | [voir](sites/146-pacome-pertant-portfolio/captures/page1-04.jpg) | 2 | 1 |
+| [Apechain](sites/149-apechain/fiche.md) · finance/crypto | Bandeaux défilants de catégories en capitales avec icônes entre chaque mot. | [voir](sites/149-apechain/captures/desktop-04.jpg) | 3 | 3 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Citation en serif capitales centrée, encadrée de fleurs tramées. | [voir](sites/150-son-daven/captures/desktop-07.jpg) | 5 | 3 |
 
 ## transition de page
 
@@ -735,6 +874,10 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [RISK](sites/110-risk/fiche.md) · studio/agence | Le logo se fragmente en éclats glitch au-dessus de l'image pendant le changement de plan. | [voir](sites/110-risk/captures/desktop-09.jpg) | 4 | 1 |
 | [21 Hrs On The Moon](sites/115-21-hrs-on-the-moon/fiche.md) · campagne/expérience | Descente vers la surface en plein écran entre l'accueil et l'exploration. | [voir](sites/115-21-hrs-on-the-moon/captures/desktop-02.jpg) | 4 | 1 |
 | [Julien Calot](sites/117-julien-calot/fiche.md) · portfolio | Passage d'une série à l'autre par glissement d'une toile plein cadre sur la précédente. | [voir](sites/117-julien-calot/captures/desktop-06.jpg) | 4 | 3 |
+| [Podium](sites/128-podium/fiche.md) · studio/agence | Le noir envahit l'écran par une forme ronde pendant que les vidéos apparaissent. | [voir](sites/128-podium/captures/desktop-02.jpg) | 5 | 3 |
+| [IL CAPO PRODUCTION](sites/130-il-capo-production/fiche.md) · studio/agence | Un aplat rouge monte et ouvre une fenêtre sur la vidéo du projet suivant. | [voir](sites/130-il-capo-production/captures/desktop-03.jpg) | 4 | 2 |
+| [Sui](sites/132-sui/fiche.md) · finance/crypto | Rideau de barres verticales bleues qui balaye l'écran entre deux sections. | [voir](sites/132-sui/captures/desktop-04.jpg) | 4 | 4 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Photo qui se décompose en lignes verticales pour passer à la section suivante. | [voir](sites/150-son-daven/captures/desktop-05.jpg) | 5 | 3 |
 
 ## témoignages/avis
 
@@ -781,3 +924,11 @@ Blocs : [CTA final](#cta-final) (16) · [FAQ](#faq) (6) · [blog/actualités](#b
 | [RISK](sites/110-risk/fiche.md) · studio/agence | Texte de présentation en colonne étroite à gauche, sur le même dégradé que le chargement. | [voir](sites/110-risk/captures/page2-01.jpg) | 4 | 1 |
 | [Julien Calot](sites/117-julien-calot/fiche.md) · portfolio | Nom coupé en deux et calé aux bords de l'écran, tiret au centre, biographie courte en colonne étroite. | [voir](sites/117-julien-calot/captures/page2-01.jpg) | 4 | 3 |
 | [MONOLOG](sites/119-monolog/fiche.md) · studio/agence | Présentation du fondateur dans un panneau qui glisse par-dessus la page. | [voir](sites/119-monolog/captures/page1-01.jpg) | 4 | 5 |
+| [Units](sites/123-units/fiche.md) · immobilier/architecture | Valeurs de la marque en trois cartes bleues illustrées de pixel art. | [voir](sites/123-units/captures/desktop-09.jpg) | 4 | 4 |
+| [digitalists](sites/134-digitalists/fiche.md) · studio/agence | Titre géant « nous sommes » avec pavés de couleur vive en guise d'illustration. | [voir](sites/134-digitalists/captures/page3-01.jpg) | 2 | 2 |
+| [Balmoral](sites/136-balmoral/fiche.md) · e-commerce | Titre serif sur photo d'atelier puis texte de marque en colonne étroite. | [voir](sites/136-balmoral/captures/page2-01.jpg) | 2 | 3 |
+| [Elva](sites/140-elva/fiche.md) · SaaS/tech | Titre en deux lignes sur grand mot fantôme, fil d'Ariane et deux boutons. | [voir](sites/140-elva/captures/page1-01.jpg) | 4 | 3 |
+| [sakazuki](sites/141-sakazuki/fiche.md) · autre | Manifeste en paragraphe centré sur gros plan de nature dans le noir. | [voir](sites/141-sakazuki/captures/desktop-05.jpg) | 4 | 3 |
+| [Tresmares Capital](sites/143-tresmares-capital/fiche.md) · finance/crypto | Portraits noir et blanc en colonnes, nom et rôle affichés au survol. | [voir](sites/143-tresmares-capital/captures/desktop-12.jpg) | 4 | 4 |
+| [Hubtown](sites/145-hubtown/fiche.md) · immobilier/architecture | Mots-clés empilés en capitales translucides au-dessus d'un fleuve de lumière, bloc vision en bas à gauche. | [voir](sites/145-hubtown/captures/page3-04.jpg) | 3 | 1 |
+| [Son Daven](sites/150-son-daven/fiche.md) · immobilier/architecture | Deux colonnes à propos / concept en serif sur fond sable avec une vidéo en vignette. | [voir](sites/150-son-daven/captures/desktop-09.jpg) | 5 | 3 |

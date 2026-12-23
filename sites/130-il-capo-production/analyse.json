@@ -1,0 +1,38 @@
+{
+ "type": "studio/agence",
+ "secteur": "production de films mode",
+ "style": ["vidéo plein cadre", "luxe/raffiné", "typographique"],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Société de production de films pour maisons de luxe dont la home est un défilé de vidéos en gros plans, rythmé par un rouge vif, un griffon héraldique et un logotype géant.",
+ "ambiance": "Noir et rouge sang, gros plans de bijoux, tissus et visages ; logotype Helvetica condensé énorme et petites capitales serif Ivar pour les mentions.",
+ "hero": "Gros plan vidéo d'une bague ornée, griffon rouge en haut au centre et logotype rouge pleine largeur en bas, liens contact et menu dans les coins.",
+ "points_forts": [
+  "Logotype rouge qui occupe toute la largeur par-dessus la vidéo",
+  "Projets en vidéos successives cadrées dans des fenêtres noires ou rouges qui s'ouvrent au scroll",
+  "Nom de la maison cliente en petite capitale rouge au-dessus de chaque film",
+  "Bouton « play » rouge minuscule, cohérent avec la charte"
+ ],
+ "techniques": [
+  "Next.js avec Three.js pour les transitions de vidéos en canvas",
+  "Lenis et défilement virtuel sur une seule hauteur d'écran",
+  "Curseur personnalisé"
+ ],
+ "a_reprendre_pour": [
+  "société de production ou réalisateur",
+  "maison de luxe ou joaillier qui veut un showreel en page d'accueil",
+  "campagne vidéo de marque"
+ ],
+ "limites": [
+  "Textes rouges minuscules posés sur la vidéo, presque illisibles",
+  "LCP autour de 9,5 s et aucun texte de présentation",
+  "Contact réduit à un lien dans un coin"
+ ],
+ "blocs": [
+  {"categorie": "hero", "capture": "desktop-00-arrivee.jpg", "idee": "Vidéo en gros plan, emblème rouge en haut et logotype rouge pleine largeur en bas."},
+  {"categorie": "galerie/projets", "capture": "desktop-02.jpg", "idee": "Film suivant cadré dans une fenêtre sur fond noir, marque cliente et titre en serif rouge."},
+  {"categorie": "transition de page", "capture": "desktop-03.jpg", "idee": "Un aplat rouge monte et ouvre une fenêtre sur la vidéo du projet suivant."},
+  {"categorie": "galerie/projets", "capture": "desktop-05.jpg", "idee": "Gros plan détourné de la marque cliente avec bouton play rouge minuscule au centre."},
+  {"categorie": "fiche produit", "capture": "page1-01.jpg", "idee": "Page projet ouverte en vidéo plein cadre avec un bouton play rouge centré."}
+ ]
+}

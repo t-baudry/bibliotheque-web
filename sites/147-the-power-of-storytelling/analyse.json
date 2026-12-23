@@ -1,0 +1,48 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence digitale",
+ "style": [
+  "3D/WebGL",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 1,
+ "note_transposable": 1,
+ "resume": "Site expérimental d'une agence sur le récit numérique ; la capture n'a montré que l'écran de chargement : une petite plume sur un dégradé lavande.",
+ "ambiance": "Dégradé lavande, pictogramme noir au centre ; polices TTNeoris et TheSeasons annoncées dans les données mais jamais affichées.",
+ "hero": "Non visible : chargeur central (plume qui change de forme) sur fond lavande, sur toutes les vues.",
+ "points_forts": [
+  "Chargeur à pictogramme qui se transforme (plume, branche, oiseau), simple et calme",
+  "Dégradé pastel doux qui pose une ambiance avant tout contenu",
+  "Même écran centré sur mobile, sans adaptation particulière à prévoir"
+ ],
+ "techniques": [
+  "Nuxt et Vue",
+  "Three.js avec une quarantaine de shaders pour le récit en WebGL",
+  "GSAP, ScrollTrigger et SplitText"
+ ],
+ "a_reprendre_pour": [
+  "écran de chargement d'un site narratif ou d'une campagne",
+  "aucune autre référence exploitable depuis cette capture"
+ ],
+ "limites": [
+  "Capture cassée : chargeur bloquant sur toutes les vues desktop, mobile et page contact",
+  "Contenu inaccessible sans WebGL, aucune lecture possible du site réel"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Pictogramme minuscule qui change de forme au centre d'un dégradé pastel pendant le chargement."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-04.jpg",
+   "idee": "Le pictogramme passe de la plume à l'oiseau : une métamorphose comme indicateur d'attente."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "mobile-01.jpg",
+   "idee": "Version mobile identique, pictogramme centré sur le même dégradé."
+  }
+ ]
+}

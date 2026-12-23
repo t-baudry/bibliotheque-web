@@ -1,0 +1,489 @@
+{
+ "id": 130,
+ "name": "IL CAPO PRODUCTION",
+ "sourceUrl": "https://www.ilcapoproduction.com/",
+ "capturedAt": "2026-12-22T20:59:43.037Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://www.ilcapoproduction.com/project/a-tabi-film/",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.ilcapoproduction.com/",
+ "title": "Il Capo Production - Industrial Cinema 2.0",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Il Capo Production — Industrial Cinema 2.0. Regia, video e produzione per fashion, arte e cultura.",
+  "canonical": "https://www.ilcapoproduction.com/",
+  "robots": null,
+  "ogTitle": "Il Capo Production - Industrial Cinema 2.0",
+  "ogImage": "https://www.ilcapoproduction.com/images/REEL.png",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [
+   "H3 A Tabi Film",
+   "H3 Il Tappeto Verde",
+   "H3 Dans Valentino Le Pavillon Des Folies",
+   "H3 Mosaico",
+   "H3 Maison De L'Amour"
+  ],
+  "imgs": 6,
+  "imgNoAlt": 6,
+  "favicon": "https://www.ilcapoproduction.com/favicon/favicon.ico",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#000000",
+    "w": 19696892
+   },
+   {
+    "v": "#d60001",
+    "w": 11723867
+   }
+  ],
+  "text": [
+   {
+    "v": "#d60001",
+    "w": 225
+   },
+   {
+    "v": "#000000",
+    "w": 171
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "HelveticaNeue",
+    "w": 281
+   },
+   {
+    "v": "IvarDisplay",
+    "w": 115
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "21px",
+    "w": 267
+   },
+   {
+    "v": "120px",
+    "w": 77
+   },
+   {
+    "v": "30px",
+    "w": 24
+   },
+   {
+    "v": "16px",
+    "w": 14
+   },
+   {
+    "v": "45px",
+    "w": 2
+   }
+  ],
+  "radius": [],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.4 0.7s",
+    "w": 6
+   }
+  ],
+  "typo": {
+   "h3": {
+    "family": "IvarDisplay, serif",
+    "size": "120px",
+    "weight": "400",
+    "lineHeight": "96px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#d60001",
+    "sample": "A Tabi Film"
+   },
+   "h4": {
+    "family": "HelveticaNeue, sans-serif",
+    "size": "21px",
+    "weight": "400",
+    "lineHeight": "23.1px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#d60001",
+    "sample": "Iconic Shoe Masterpiece"
+   },
+   "p": {
+    "family": "HelveticaNeue, sans-serif",
+    "size": "21px",
+    "weight": "400",
+    "lineHeight": "31.5px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "©2026 - P.IVA 02793910395"
+   },
+   "a": {
+    "family": "IvarDisplay, serif",
+    "size": "30px",
+    "weight": "400",
+    "lineHeight": "30px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#d60001",
+    "sample": "ccoonnttaaccttss"
+   },
+   "button": {
+    "family": "IvarDisplay, serif",
+    "size": "30px",
+    "weight": "400",
+    "lineHeight": "30px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#d60001",
+    "sample": "mmeennuu"
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+   "--color-black": "#000",
+   "--color-white": "#fff",
+   "--spacing": ".25rem",
+   "--font-weight-normal": "400",
+   "--font-weight-bold": "700",
+   "--tracking-widest": ".1em",
+   "--leading-tight": "1.25",
+   "--radius-lg": ".5rem",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--color-brand-red": "#d60001",
+   "--font-ivar": "\"IvarDisplay\",serif",
+   "--font-helvetica": "\"HelveticaNeue\",sans-serif",
+   "--brand-red": "#d60001",
+   "--black": "#000",
+   "--background": "var(--black)",
+   "--foreground": "var(--brand-red)"
+  },
+  "fontFaces": [
+   {
+    "family": "IvarDisplay",
+    "weight": "normal",
+    "style": "normal",
+    "src": "url(\"/fonts/IvarDisplay-RegularCondensed.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "HelveticaNeue",
+    "weight": "normal",
+    "style": "normal",
+    "src": "url(\"/fonts/Helvetica Neue LT Pro 55 Roman.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [],
+  "breakpoints": [
+   {
+    "v": "48rem",
+    "w": 2
+   },
+   {
+    "v": "64rem",
+    "w": 2
+   },
+   {
+    "v": "80rem",
+    "w": 2
+   },
+   {
+    "v": "40rem",
+    "w": 1
+   },
+   {
+    "v": "96rem",
+    "w": 1
+   }
+  ],
+  "rulesCount": 440,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "relative h-dvh w-full overflow-hidden z-0",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 3
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "relative z-10",
+    "h": 4618,
+    "top": 900,
+    "title": "A Tabi Film",
+    "media": 10
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "ccoonnttaaccttss",
+    "href": "mailto:info@ilcapoproduction.com"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 1,
+   "videos": 6,
+   "imgs": 6,
+   "svgs": 0,
+   "iframes": 0,
+   "domNodes": 1070
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "183",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [
+   "prismic"
+  ],
+  "analytics": [],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.ilcapoproduction.com/_next/static/chunks/edf728ade32a04ce.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/0d1bcf8db95909b4.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/turbopack-3862beb597915834.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/ff1a16fafef87110.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/d2be314c3ece3fbe.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/d3d726a6315d59ed.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/58a3ea31abea3e8a.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/0fc98d248f24eaab.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/f49203effab8e9ae.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/d1e52e15299d1d9d.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/d425ebca09a026d1.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/aee1860ab375d4f3.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/a6dad97d9634a72d.js",
+  "https://www.ilcapoproduction.com/_next/static/chunks/74ff574e9ce7c773.js"
+ ],
+ "internal": [
+  "https://www.ilcapoproduction.com/project/a-tabi-film/",
+  "https://www.ilcapoproduction.com/project/il-tappeto-verde/",
+  "https://www.ilcapoproduction.com/project/dans-valentino-le-pavillon-des-folies/",
+  "https://www.ilcapoproduction.com/project/mosaico/",
+  "https://www.ilcapoproduction.com/project/maison-de-lamour/"
+ ],
+ "perf": {
+  "ttfb": 253,
+  "dcl": 344,
+  "load": 3483,
+  "lcp": 9576,
+  "lcpEl": "SPAN.block",
+  "cls": 0.132
+ },
+ "libs": {
+  "detected": [
+   "Next.js",
+   "React",
+   "Lenis",
+   "Virtual scroll",
+   "Three.js"
+  ],
+  "where": {
+   "Next.js": [
+    "001-74ff574e9ce7c773.js"
+   ],
+   "React": [
+    "002-edf728ade32a04ce.js"
+   ],
+   "Lenis": [
+    "007-58a3ea31abea3e8a.js",
+    "008-0fc98d248f24eaab.js",
+    "010-d1e52e15299d1d9d.js",
+    "012-aee1860ab375d4f3.js",
+    "014-8c0489a7f7b9b77d.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "007-58a3ea31abea3e8a.js"
+   ],
+   "Three.js": [
+    "010-d1e52e15299d1d9d.js",
+    "013-d425ebca09a026d1.js",
+    "014-8c0489a7f7b9b77d.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 16,
+  "scripts": 14
+ },
+ "network": {
+  "requests": 93,
+  "totalKb": 110772,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 9
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 5
+   },
+   "Script": {
+    "n": 14,
+    "kb": 321
+   },
+   "Image": {
+    "n": 15,
+    "kb": 2370
+   },
+   "Media": {
+    "n": 20,
+    "kb": 53975
+   },
+   "Font": {
+    "n": 2,
+    "kb": 45
+   },
+   "Fetch": {
+    "n": 31,
+    "kb": 27
+   },
+   "Other": {
+    "n": 9,
+    "kb": 54019
+   }
+  },
+  "thirdPartyHosts": [
+   "images.prismic.io",
+   "download-video-ak.vimeocdn.com"
+  ],
+  "fontFiles": [
+   "https://www.ilcapoproduction.com/fonts/Helvetica%20Neue%20LT%20Pro%2055%20Roman.woff2",
+   "https://www.ilcapoproduction.com/fonts/IvarDisplay-RegularCondensed.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/9606b797-0f66-44e4-8417-9c2c4160c93d/a3b8d9ef-30800e18/aWxjYXBvX3JlZWxfMDQgKDEwODBwKS5tcDQ?__token__=st=179",
+    "kb": 22690,
+    "type": "Other"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/52e6bb30-e2cf-4643-8dd4-99f695b27d44/5df6d22f-00f24b7c/dmFsZW50aW5vZGFuc2xlcGF2aWxsb25kZXNmb2xpZXNfcmVlbF8w",
+    "kb": 5260,
+    "type": "Media"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/52e6bb30-e2cf-4643-8dd4-99f695b27d44/5df6d22f-00f24b7c/dmFsZW50aW5vZGFuc2xlcGF2aWxsb25kZXNmb2xpZXNfcmVlbF8w",
+    "kb": 5260,
+    "type": "Media"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/52e6bb30-e2cf-4643-8dd4-99f695b27d44/5df6d22f-00f24b7c/dmFsZW50aW5vZGFuc2xlcGF2aWxsb25kZXNmb2xpZXNfcmVlbF8w",
+    "kb": 5260,
+    "type": "Other"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/fa3ba33a-4e86-4431-a027-7cb8be4ae826/8806c1ce-37aec231/dGFiaV9yZWVsXzAxICgxMDgwcCkubXA0?__token__=st=179797",
+    "kb": 5145,
+    "type": "Media"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/fa3ba33a-4e86-4431-a027-7cb8be4ae826/8806c1ce-37aec231/dGFiaV9yZWVsXzAxICgxMDgwcCkubXA0?__token__=st=179797",
+    "kb": 5145,
+    "type": "Media"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/fa3ba33a-4e86-4431-a027-7cb8be4ae826/8806c1ce-37aec231/dGFiaV9yZWVsXzAxICgxMDgwcCkubXA0?__token__=st=179797",
+    "kb": 5145,
+    "type": "Media"
+   },
+   {
+    "url": "https://download-video-ak.vimeocdn.com/v3-1/download/fa3ba33a-4e86-4431-a027-7cb8be4ae826/8806c1ce-37aec231/dGFiaV9yZWVsXzAxICgxMDgwcCkubXA0?__token__=st=179797",
+    "kb": 5145,
+    "type": "Other"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 85
+}

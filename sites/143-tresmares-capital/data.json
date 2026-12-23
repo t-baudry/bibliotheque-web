@@ -1,0 +1,954 @@
+{
+ "id": 143,
+ "name": "Tresmares Capital",
+ "sourceUrl": "https://www.tresmarescapital.com/",
+ "capturedAt": "2026-12-22T21:40:04.438Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg"
+  ],
+  "fullPage": 11018,
+  "subpages": [
+   {
+    "url": "https://www.tresmarescapital.com/nosotros/",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.tresmarescapital.com/soluciones-financieras/",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.tresmarescapital.com/portfolio/",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.tresmarescapital.com/",
+ "title": "",
+ "lang": "es-ES",
+ "generator": "WordPress 7.2",
+ "seo": {
+  "description": null,
+  "canonical": "https://www.tresmarescapital.com/",
+  "robots": "max-image-preview:large",
+  "ogTitle": null,
+  "ogImage": null,
+  "twitterCard": null,
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 Impulso para crecer",
+   "H2 Private Equity"
+  ],
+  "imgs": 40,
+  "imgNoAlt": 36,
+  "favicon": "https://www.tresmarescapital.com/wp-content/themes/tresmares/img/favicon/favicon-96x96.png",
+  "themeColor": "#ffffff"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ffffff",
+    "w": 7262500
+   },
+   {
+    "v": "#2b2b2b",
+    "w": 5237424
+   },
+   {
+    "v": "#d5d5d5",
+    "w": 5184000
+   },
+   {
+    "v": "#000000",
+    "w": 3847500
+   },
+   {
+    "v": "#f7f7f7",
+    "w": 1594890
+   },
+   {
+    "v": "#f2f2f2",
+    "w": 1331438
+   },
+   {
+    "v": "#e5e5e5",
+    "w": 389488
+   },
+   {
+    "v": "#e41613",
+    "w": 800
+   }
+  ],
+  "text": [
+   {
+    "v": "#2b2b2b",
+    "w": 3820
+   },
+   {
+    "v": "#aaaaaa",
+    "w": 187
+   },
+   {
+    "v": "#e41613",
+    "w": 43
+   },
+   {
+    "v": "#ffffff",
+    "w": 17
+   }
+  ],
+  "border": [
+   {
+    "v": "#d5d5d5",
+    "w": 9
+   },
+   {
+    "v": "#e5e5e5",
+    "w": 3
+   },
+   {
+    "v": "#2b2b2b",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "PP Neue Montreal",
+    "w": 4038
+   },
+   {
+    "v": "PP Fragment Serif",
+    "w": 29
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "54px",
+    "w": 339
+   },
+   {
+    "v": "24.0048px",
+    "w": 90
+   },
+   {
+    "v": "72px",
+    "w": 56
+   },
+   {
+    "v": "14.4px",
+    "w": 41
+   },
+   {
+    "v": "10.8px",
+    "w": 39
+   },
+   {
+    "v": "18px",
+    "w": 18
+   },
+   {
+    "v": "13.2048px",
+    "w": 17
+   },
+   {
+    "v": "168.005px",
+    "w": 11
+   },
+   {
+    "v": "29.9952px",
+    "w": 8
+   },
+   {
+    "v": "9.6048px",
+    "w": 5
+   }
+  ],
+  "radius": [
+   {
+    "v": "6.0048px",
+    "w": 12
+   },
+   {
+    "v": "50%",
+    "w": 6
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.02) 0px 31.7952px 11.9952px -24.0048px",
+    "w": 3
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.5 0.4s",
+    "w": 45
+   },
+   {
+    "v": "cubic-bezier(0.16 0.8s",
+    "w": 37
+   },
+   {
+    "v": "cubic-bezier(0.5 0.6s",
+    "w": 13
+   },
+   {
+    "v": "cubic-bezier(0.16 0.4s",
+    "w": 13
+   },
+   {
+    "v": "cubic-bezier(0.16 1.2s",
+    "w": 8
+   },
+   {
+    "v": "cubic-bezier(0.16 4s",
+    "w": 4
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "168.005px",
+    "weight": "500",
+    "lineHeight": "117.603px",
+    "letterSpacing": "-6.72019px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "Impulso para crecer"
+   },
+   "h2": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "168.005px",
+    "weight": "500",
+    "lineHeight": "117.603px",
+    "letterSpacing": "-6.72019px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "Private Equity"
+   },
+   "p": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "24.0048px",
+    "weight": "400",
+    "lineHeight": "28.8058px",
+    "letterSpacing": "-0.480096px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "Financiación a medida para pymes de elevado crecimiento y gestoras de private eq"
+   },
+   "a": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "14.4px",
+    "weight": "500",
+    "lineHeight": "14.4px",
+    "letterSpacing": "-0.096048px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "Nosotros"
+   },
+   "li": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "9.6048px",
+    "weight": "400",
+    "lineHeight": "9.6048px",
+    "letterSpacing": "-0.096048px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "Nosotros"
+   },
+   "body": {
+    "family": "\"PP Neue Montreal\", Helvetica, Arial, sans-serif",
+    "size": "9.6048px",
+    "weight": "400",
+    "lineHeight": "9.6048px",
+    "letterSpacing": "-0.096048px",
+    "transform": "none",
+    "color": "#2b2b2b",
+    "sample": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-XXXXXXXXXX\" height="
+   }
+  },
+  "cssVars": {
+   "--fa-style-family-brands": "\"Font Awesome 6 Brands\"",
+   "--fa-font-brands": "normal 400 1em/1 \"Font Awesome 6 Brands\"",
+   "--fa-style-family-duotone": "\"Font Awesome 6 Duotone\"",
+   "--fa-font-duotone": "normal 900 1em/1 \"Font Awesome 6 Duotone\"",
+   "--fa-font-light": "normal 300 1em/1 \"Font Awesome 6 Pro\"",
+   "--fa-font-regular": "normal 400 1em/1 \"Font Awesome 6 Pro\"",
+   "--fa-font-solid": "normal 900 1em/1 \"Font Awesome 6 Pro\"",
+   "--fa-style-family-classic": "\"Font Awesome 6 Pro\"",
+   "--fa-font-thin": "normal 100 1em/1 \"Font Awesome 6 Pro\"",
+   "--font-primary": "\"PP Fragment Serif\",\"Time New Roman\",serif",
+   "--font-secondary": "\"PP Neue Montreal\",\"Helvetica\",\"Arial\",sans-serif",
+   "--font-size": "0.667vw",
+   "--bg": "#fff",
+   "--main": "#e41613",
+   "--white": "#fff",
+   "--lightest": "#f7f7f7",
+   "--lighter": "#f2f2f2",
+   "--light": "#e5e5e5",
+   "--medium": "#d5d5d5",
+   "--dark": "#aaa",
+   "--darkest": "#2b2b2b",
+   "--black": "#000",
+   "--fheight": "min(10.556vw,41.895px)",
+   "--fradius": "min(1.389vw,5.5125px)",
+   "--error": "#d30000",
+   "--success": "#10bb52",
+   "--alert": "#ffd702",
+   "--overlay": "#18181a",
+   "--hint": "rgba(44,42,43,.5)",
+   "--border": "rgba(44,42,43,.4)",
+   "--border2": "hsla(40,39%,95%,.4)",
+   "--space": "min(2.778vw,11.025px)",
+   "--space-half": "min(1.389vw,5.5125px)",
+   "--swiper-navigation-size": "0.917vw",
+   "--swiper-navigation-color": "#2c2a2b",
+   "--swiper-theme-color": "#2c2a2b",
+   "--shadow": "0px 10px 10px 0px rgba(0,0,0,.2)",
+   "--radius": "0.417vw",
+   "--radius2": "0.625vw",
+   "--ease-out": "cubic-bezier(0.050,0.760,0.380,1.015)",
+   "--p2In": "cubic-bezier(0.11,0,0.5,0)",
+   "--p2Out": "cubic-bezier(0.5,1,0.89,1)",
+   "--p2InOut": "cubic-bezier(0.45,0,0.55,1)",
+   "--expoIn": "cubic-bezier(0.7,0,0.84,0)",
+   "--expoOut": "cubic-bezier(0.16,1,0.3,1)",
+   "--expoInOut": "cubic-bezier(0.87,0,0.13,1)",
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "1.5px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp-admin--admin-bar--position-offset": "0px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 1",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)"
+  },
+  "fontFaces": [
+   {
+    "family": "Font Awesome 6 Brands",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 6 Duotone",
+    "weight": "900",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-duotone-900.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-duotone-900.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 6 Pro",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-light-300.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-light-300.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 6 Pro",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 6 Pro",
+    "weight": "900",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 6 Pro",
+    "weight": "100",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-thin-100.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-thin-100.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 5 Brands",
+    "weight": "400",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 5 Pro",
+    "weight": "900",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 5 Pro",
+    "weight": "400",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 5 Pro",
+    "weight": "300",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-light-300.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-light-300.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "Font Awesome 5 Duotone",
+    "weight": "900",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-duotone-900.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-duotone-900.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "FontAwesome",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-solid-900.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "FontAwesome",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-brands-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "FontAwesome",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-regular-400.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "FontAwesome",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/fa-v4compatibility.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/fa-v4compatibility.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "PP Fragment Serif",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/PPFragment-SerifRegular.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/PPFragment-SerifRegular.woff\") format(\"woff\"), url(\"../../."
+   },
+   {
+    "family": "PP Neue Montreal",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Regular.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Regular.woff\") format(\"woff\"), url(\"../../../"
+   },
+   {
+    "family": "PP Neue Montreal",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Medium.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Medium.woff\") format(\"woff\"), url(\"../../../.."
+   },
+   {
+    "family": "PP Neue Montreal",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Bold.woff2\") format(\"woff2\"), url(\"../../../../../../themes/tresmares/fonts/PPNeueMontreal-Bold.woff\") format(\"woff\"), url(\"../../../../../"
+   }
+  ],
+  "keyframes": [
+   "fa-beat",
+   "fa-bounce",
+   "fa-fade",
+   "fa-beat-fade",
+   "fa-flip",
+   "fa-shake",
+   "fa-spin",
+   "gradient",
+   "fadeIn",
+   "pulse-animation"
+  ],
+  "breakpoints": [
+   {
+    "v": "1100px",
+    "w": 652
+   },
+   {
+    "v": "1101px",
+    "w": 41
+   },
+   {
+    "v": "600px",
+    "w": 3
+   },
+   {
+    "v": "1023px",
+    "w": 2
+   },
+   {
+    "v": "1025px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 6850,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": "cloudsea-webgl",
+    "cls": "canvas",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--herofulltext",
+    "h": 900,
+    "top": 0,
+    "title": "Impulso para crecer",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--textblocklarge center",
+    "h": 543,
+    "top": 900,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--gridnumbers vertical",
+    "h": 1416,
+    "top": 1443,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--textblocklarge center",
+    "h": 594,
+    "top": 2859,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--contentscrollcenter",
+    "h": 3600,
+    "top": 3454,
+    "title": "Private Equity",
+    "media": 4
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--map",
+    "h": 1932,
+    "top": 7054,
+    "title": "",
+    "media": 16
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "component component--teams",
+    "h": 1108,
+    "top": 8986,
+    "title": "",
+    "media": 8
+   },
+   {
+    "tag": "footer",
+    "id": "footer",
+    "cls": "footer",
+    "h": 925,
+    "top": 10094,
+    "title": "",
+    "media": 8
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://www.tresmarescapital.com/"
+   },
+   {
+    "t": "Nosotros",
+    "href": "https://www.tresmarescapital.com/nosotros/"
+   },
+   {
+    "t": "Soluciones",
+    "href": "https://www.tresmarescapital.com/soluciones-financieras/"
+   },
+   {
+    "t": "Private Equity",
+    "href": "https://www.tresmarescapital.com/soluciones-financieras/private-equity/"
+   },
+   {
+    "t": "Direct Lending",
+    "href": "https://www.tresmarescapital.com/soluciones-financieras/direct-lending/"
+   },
+   {
+    "t": "Fund of Funds",
+    "href": "https://www.tresmarescapital.com/soluciones-financieras/fund-of-funds/"
+   },
+   {
+    "t": "Fund Financing",
+    "href": "https://www.tresmarescapital.com/soluciones-financieras/fund-financing/"
+   },
+   {
+    "t": "Portfolio",
+    "href": "https://www.tresmarescapital.com/portfolio/"
+   },
+   {
+    "t": "Equipo",
+    "href": "https://www.tresmarescapital.com/equipo/"
+   },
+   {
+    "t": "Inversores",
+    "href": "https://www.tresmarescapital.com/inversores/"
+   },
+   {
+    "t": "Contacto",
+    "href": "https://www.tresmarescapital.com/contacto/"
+   },
+   {
+    "t": "ES",
+    "href": "https://www.tresmarescapital.com/"
+   },
+   {
+    "t": "EN",
+    "href": "https://www.tresmarescapital.com/en/"
+   },
+   {
+    "t": "Portal Inversores",
+    "href": "https://investorsfront.tresmarescapital.mscope.tech/"
+   }
+  ],
+  "ctas": [
+   "Portal Inversores"
+  ],
+  "pageHeight": 11018,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 40,
+   "svgs": 8,
+   "iframes": 0,
+   "domNodes": 1778
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "180",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": true,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": true,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "segment"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.tresmarescapital.com/wp-content/cache/min/1/wp-content/plugins/sitepress-multilingual-cms/dist/js/browser-redirect/app.js?ver=1796037728",
+  "https://www.tresmarescapital.com/wp-content/themes/tresmares/js/vendor.min.js",
+  "https://www.tresmarescapital.com/wp-content/themes/tresmares/js/app.min.js"
+ ],
+ "internal": [
+  "https://www.tresmarescapital.com/nosotros/",
+  "https://www.tresmarescapital.com/soluciones-financieras/",
+  "https://www.tresmarescapital.com/soluciones-financieras/private-equity/",
+  "https://www.tresmarescapital.com/soluciones-financieras/direct-lending/",
+  "https://www.tresmarescapital.com/soluciones-financieras/fund-of-funds/",
+  "https://www.tresmarescapital.com/soluciones-financieras/fund-financing/",
+  "https://www.tresmarescapital.com/portfolio/",
+  "https://www.tresmarescapital.com/equipo/",
+  "https://www.tresmarescapital.com/inversores/",
+  "https://www.tresmarescapital.com/contacto/",
+  "https://www.tresmarescapital.com/en/",
+  "https://www.tresmarescapital.com/aviso-legal/",
+  "https://www.tresmarescapital.com/politica-de-privacidad/",
+  "https://www.tresmarescapital.com/politica-de-cookies/"
+ ],
+ "perf": {
+  "ttfb": 710,
+  "dcl": 2231,
+  "load": 3292,
+  "lcp": 1088,
+  "lcpEl": "H1.title",
+  "cls": 0.003
+ },
+ "libs": {
+  "detected": [
+   "SplitText/SplitType",
+   "Lenis",
+   "Barba.js",
+   "GSAP",
+   "ScrollTrigger",
+   "Three.js",
+   "jQuery",
+   "Lil-GUI/Tweakpane (debug)",
+   "Virtual scroll"
+  ],
+  "where": {
+   "SplitText/SplitType": [
+    "001-app.min.js",
+    "003-vendor.min.js"
+   ],
+   "Lenis": [
+    "001-app.min.js",
+    "003-vendor.min.js",
+    "styles.css"
+   ],
+   "Barba.js": [
+    "001-app.min.js"
+   ],
+   "GSAP": [
+    "003-vendor.min.js"
+   ],
+   "ScrollTrigger": [
+    "003-vendor.min.js"
+   ],
+   "Three.js": [
+    "003-vendor.min.js"
+   ],
+   "jQuery": [
+    "003-vendor.min.js"
+   ],
+   "Lil-GUI/Tweakpane (debug)": [
+    "003-vendor.min.js"
+   ],
+   "Virtual scroll": [
+    "003-vendor.min.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 10,
+  "scripts": 6
+ },
+ "network": {
+  "requests": 109,
+  "totalKb": 5092,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 1268
+   },
+   "Image": {
+    "n": 77,
+    "kb": 2760
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 89
+   },
+   "Script": {
+    "n": 10,
+    "kb": 386
+   },
+   "Font": {
+    "n": 5,
+    "kb": 297
+   },
+   "Other": {
+    "n": 5,
+    "kb": 1
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 0
+   },
+   "Fetch": {
+    "n": 9,
+    "kb": 292
+   }
+  },
+  "thirdPartyHosts": [
+   "log.cookieyes.com",
+   "cdn-cookieyes.com"
+  ],
+  "fontFiles": [
+   "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/PPNeueMontreal-Medium.woff2",
+   "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/PPNeueMontreal-Bold.woff2",
+   "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/PPNeueMontreal-Regular.woff2",
+   "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/PPFragment-SerifRegular.woff2",
+   "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/fa-brands-400.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://www.tresmarescapital.com/",
+    "kb": 1268,
+    "type": "Document"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/themes/tresmares/img/webgl/background.jpg",
+    "kb": 1079,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/themes/tresmares/img/webgl/peaks_FRONT.jpg",
+    "kb": 460,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/themes/tresmares/js/vendor.min.js",
+    "kb": 303,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/themes/tresmares/img/webgl/peaks_MIDDLE.png",
+    "kb": 223,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/uploads/2025/10/contact-image.jpg",
+    "kb": 189,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/themes/tresmares/fonts/fa-brands-400.woff2",
+    "kb": 117,
+    "type": "Font"
+   },
+   {
+    "url": "https://www.tresmarescapital.com/wp-content/cache/min/1/wp-content/themes/tresmares/style.css?ver=1796037728",
+    "kb": 89,
+    "type": "Stylesheet"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "78px",
+   "lineHeight": "54.6px"
+  },
+  "body": "2.6013px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 102
+}

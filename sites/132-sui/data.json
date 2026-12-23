@@ -1,0 +1,1214 @@
+{
+ "id": 132,
+ "name": "Sui",
+ "sourceUrl": "https://www.sui.io/",
+ "capturedAt": "2026-12-22T21:06:28.559Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "txt:Allow All"
+  ],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 13675,
+  "subpages": [
+   {
+    "url": "https://www.sui.io/post-quantum",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.sui.io/intro-to-sui",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.sui.io/hashi",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.sui.io/",
+ "title": "Sui | The Infrastructure for Trusted Autonomous Execution",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Sui is where AI transacts. The rules travel with the money and work at machine speed, for people and agents alike.",
+  "canonical": "https://www.sui.io/",
+  "robots": null,
+  "ogTitle": "Sui | The Infrastructure for Trusted Autonomous Execution",
+  "ogImage": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a760a0f183ea6fc4fb2efa9_og-sui-home.png",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 2,
+  "headings": [
+   "H1 Where AI transacts",
+   "H1 Where AI transacts",
+   "H3 Policy-enforced assets",
+   "H3 All-or-nothing settlement",
+   "H3 Controlled visibility",
+   "H3 Always-on security",
+   "H3 Performance without compromise",
+   "H2 The stack autonomous systems run on",
+   "H2 For businesses",
+   "H2 For autonomous systems",
+   "H2 IndustrytransformationpoweredbySui",
+   "H3 AI and agents",
+   "H3 Capital Markets",
+   "H3 Decentralized Finance (DeFi)",
+   "H2 Get started",
+   "H3 Start building",
+   "H3 Start coding",
+   "H3 Start earning",
+   "H3 Start connecting",
+   "H3 Sui explainer video: The full stack, built on Sui",
+   "H3 Unlock Sui with the Right Wallet",
+   "H3 Reimagining Bitcoin’s Role in Sui DeFi",
+   "H3 Stack/",
+   "H3 Solutions/",
+   "H3 Network/",
+   "H3 Build/",
+   "H3 Learn/",
+   "H3 About/"
+  ],
+  "imgs": 53,
+  "imgNoAlt": 18,
+  "favicon": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6943eb04c4c52f01cfbb6c4a_icons.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ffffff",
+    "w": 7225598
+   },
+   {
+    "v": "#000000",
+    "w": 6429418
+   },
+   {
+    "v": "#f4f5f7",
+    "w": 3110400
+   },
+   {
+    "v": "#131518",
+    "w": 1585054
+   },
+   {
+    "v": "#298dff",
+    "w": 204168
+   },
+   {
+    "v": "#e0e2e6",
+    "w": 10996
+   },
+   {
+    "v": "#222529",
+    "w": 10346
+   },
+   {
+    "v": "#6c7584",
+    "w": 4096
+   },
+   {
+    "v": "#343940",
+    "w": 4056
+   },
+   {
+    "v": "#011829",
+    "w": 3551
+   },
+   {
+    "v": "#030f1c",
+    "w": 2500
+   },
+   {
+    "v": "#4b515b",
+    "w": 706
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 1263
+   },
+   {
+    "v": "#6c7584",
+    "w": 910
+   },
+   {
+    "v": "#000000",
+    "w": 781
+   },
+   {
+    "v": "#d4d4d4",
+    "w": 58
+   },
+   {
+    "v": "#f3f0f0",
+    "w": 8
+   }
+  ],
+  "border": [
+   {
+    "v": "#4b515b",
+    "w": 24
+   }
+  ],
+  "fonts": [
+   {
+    "v": "TWK Everett",
+    "w": 2120
+   },
+   {
+    "v": "TWK Everett Mono",
+    "w": 900
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "14px",
+    "w": 218
+   },
+   {
+    "v": "13px",
+    "w": 60
+   },
+   {
+    "v": "15px",
+    "w": 57
+   },
+   {
+    "v": "16px",
+    "w": 53
+   },
+   {
+    "v": "12px",
+    "w": 46
+   },
+   {
+    "v": "18px",
+    "w": 41
+   },
+   {
+    "v": "90px",
+    "w": 21
+   },
+   {
+    "v": "10px",
+    "w": 17
+   },
+   {
+    "v": "27.008px",
+    "w": 7
+   },
+   {
+    "v": "44px",
+    "w": 7
+   },
+   {
+    "v": "60px",
+    "w": 4
+   },
+   {
+    "v": "20px",
+    "w": 3
+   },
+   {
+    "v": "21.008px",
+    "w": 3
+   },
+   {
+    "v": "12.8px",
+    "w": 2
+   },
+   {
+    "v": "176px",
+    "w": 1
+   },
+   {
+    "v": "78px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "100px",
+    "w": 1
+   },
+   {
+    "v": "50%",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "ease 0.3s",
+    "w": 105
+   },
+   {
+    "v": "ease-in-out 0.2s",
+    "w": 32
+   },
+   {
+    "v": "cubic-bezier(0.51 0.375s",
+    "w": 27
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 6
+   },
+   {
+    "v": "cubic-bezier(0.645 0.2s",
+    "w": 4
+   },
+   {
+    "v": "ease-in-out 0.3s",
+    "w": 3
+   },
+   {
+    "v": "cubic-bezier(0.455 0.1s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "90px",
+    "weight": "400",
+    "lineHeight": "90px",
+    "letterSpacing": "-5.85px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Where AI transacts"
+   },
+   "h2": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "90px",
+    "weight": "400",
+    "lineHeight": "90px",
+    "letterSpacing": "-5.4px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "The stack autonomous systems run on"
+   },
+   "h3": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "44px",
+    "weight": "400",
+    "lineHeight": "48.4px",
+    "letterSpacing": "-1.76px",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Policy-enforced assets"
+   },
+   "p": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lineHeight": "25.2px",
+    "letterSpacing": "-1%",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Settle multi-step transactions without manual reconciliation."
+   },
+   "a": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "16.8px",
+    "letterSpacing": "-0.06px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Sui is going post-quantum →"
+   },
+   "li": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#6c7584",
+    "sample": "Coordinate financial workflows autonomously"
+   },
+   "body": {
+    "family": "\"TWK Everett\", Arial, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#6c7584",
+    "sample": ":root { --size-unit: 16; --size-container-ideal: 1440; --size-container-min: 992"
+   }
+  },
+  "cssVars": {
+   "--color--grey-500": "#6c7584",
+   "--global--padding-global": "1em",
+   "--global--padding-global-mob": ".75em",
+   "--global--no-padd": "0em",
+   "--color--grey-700": "#343940",
+   "--gaps--gap-112": "7em",
+   "--gaps--gap-24": "1.5em",
+   "--gaps--gap-16": "1em",
+   "--gaps--gap-32": "2em",
+   "--gaps--gap-12": ".75em",
+   "--gaps--gap-8": ".375em",
+   "--gaps--gap-2": ".125em",
+   "--color--black": "black",
+   "--color--primary-blue": "#298dff",
+   "--color--white": "white",
+   "--gaps--gap-20": "1.25em",
+   "--gaps--gap-10": ".625em",
+   "--gaps--gap-6": ".375em",
+   "--gaps--gap-48": "3em",
+   "--blocks--size-block-16": "1em",
+   "--blocks--size-block-18": "1.125em",
+   "--blocks--size-block-4": ".125em",
+   "--color--grey-300": "#a1a7b2",
+   "--gaps--gap-64": "4em",
+   "--blocks--size-block-14": ".875em",
+   "--grey-400": "#89919f",
+   "--color--grey-600": "#4b515b",
+   "--color--grey-900": "#131518",
+   "--gaps--gap-4": ".25em",
+   "--color--cultured": "#f7f7f7",
+   "--gaps--gap-96": "6em",
+   "--gaps--gap-80": "5em",
+   "--gaps--gap-18": "1.125em",
+   "--color--grey-200": "#c2c6cd",
+   "--color--grey-50": "#f4f5f7",
+   "--color--grey-800": "#222529",
+   "--blocks--size-block-12": ".75em",
+   "--color--grey-100": "#e0e2e6",
+   "--orange": "#ff6c3d",
+   "--_dropdown---dd-bg": "var(--color--grey-900)",
+   "--_dropdown---dd-plus_vertical": "white",
+   "--_dropdown---dd-plus_bg": "var(--color--grey-700)",
+   "--_dropdown---divider": "#6c758400",
+   "--_dropdown---dd-border": "var(--color--grey-900)",
+   "--gaps--gap-40": "2.5em",
+   "--gaps--gap-128": "8em",
+   "--blocks--size-block-2": ".125em",
+   "--blocks--size-block-6": ".375em",
+   "--blocks--size-block-8": ".5em",
+   "--blocks--size-block-20": "1.25em",
+   "--ez-body-lock-z-index": "2400",
+   "--size-unit": "16",
+   "--size-container-ideal": "375",
+   "--size-container-min": "320px",
+   "--size-container-max": "479px",
+   "--size-container": "clamp(var(--size-container-min), 100vw, var(--size-container-max))",
+   "--size-font": "calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)))",
+   "--cubic-default": "cubic-bezier(0.51, 0, 0.08, 1)",
+   "--duration-default": "0.525s",
+   "--duration-fast": "0.375s"
+  },
+  "fontFaces": [
+   {
+    "family": "webflow-icons",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3HAAAEnAAAADZoaGVhCXYFgQAABNQAAAAkaG"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "900",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f6aaace66a14bd452aca_TWKEverettMono-Super.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "800",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f6d6e66ae16b95ccab61_TWKEverettMono-Black.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f70e4ee010ce20f5d9c3_TWKEverettMono-Extrabold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "600",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f72bf192f02cd7def1d0_TWKEverettMono-Bold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f7385d19f5fafd1cd6b5_TWKEverettMono-Medium.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f746fc7953b5624e358d_TWKEverettMono-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f751297168fbf992bc66_TWKEverettMono-Light.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett Mono",
+    "weight": "200",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f78980faafebe8f1b819_TWKEverettMono-Ultralight.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Twkeverett",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a0f6c6c54dc90836c0c2696_TWKEverett-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Twkeverett",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a0f6c6c15e205c72c9a541d_TWKEverett-Medium.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Twkeverett",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a0f6c6ca6581c14ed657fc3_TWKEverett-Bold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "900",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8efdb20dff9b7215de679_TWKEverett-Super.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "800",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f067bdabca1137891e49_TWKEverett-Black.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f07a223cd923bf51bf9c_TWKEverett-Extrabold.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "600",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f087dbf25c1ff31a32d5_TWKEverett-Bold.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f099b6b5fad9bf7b1837_TWKEverett-Medium.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f0a2ace66a14bd436ad6_TWKEverett-Regular.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f0b2ee60f66ed1700360_TWKEverett-Light.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "TWK Everett",
+    "weight": "200",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f0c954e6002385aaa2d7_TWKEverett-Ultralight.otf\") format(\"opentype\")"
+   }
+  ],
+  "keyframes": [
+   "spin",
+   "slideBottom",
+   "slideTop",
+   "slideBottomCenter",
+   "slideTopCenter",
+   "slideBottomCenterFloating",
+   "slideTopCenterFloating",
+   "slideCenter",
+   "slideLeft",
+   "slideRight",
+   "fadeIn",
+   "popCenter",
+   "popBottom",
+   "popTop",
+   "popBottomCenter",
+   "popTopCenter",
+   "popBottomCenterFloating",
+   "popTopCenterFloating",
+   "hsDots"
+  ],
+  "breakpoints": [
+   {
+    "v": "480px",
+    "w": 47
+   },
+   {
+    "v": "800px",
+    "w": 17
+   },
+   {
+    "v": "479px",
+    "w": 9
+   },
+   {
+    "v": "991px",
+    "w": 7
+   },
+   {
+    "v": "767px",
+    "w": 7
+   },
+   {
+    "v": "1280px",
+    "w": 5
+   },
+   {
+    "v": "768px",
+    "w": 2
+   },
+   {
+    "v": "1200px",
+    "w": 2
+   },
+   {
+    "v": "1920px",
+    "w": 1
+   },
+   {
+    "v": "769px",
+    "w": 1
+   },
+   {
+    "v": "540px",
+    "w": 1
+   },
+   {
+    "v": "640px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 10620,
+  "crossOriginSheets": 2
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "seqtrigger",
+    "h": 3132,
+    "top": 0,
+    "title": "Where AI transacts",
+    "media": 35
+   },
+   {
+    "tag": "div",
+    "id": "canvasPin",
+    "cls": "canvas-wrapper",
+    "h": 900,
+    "top": 893,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "",
+    "h": 4509,
+    "top": 3132,
+    "title": "The stack autonomous systems run on",
+    "media": 14
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "sticky_overlap home-page",
+    "h": 720,
+    "top": 7641,
+    "title": "",
+    "media": 6
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "",
+    "h": 4112,
+    "top": 8361,
+    "title": "For businesses",
+    "media": 5
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Intro to Sui StackModular decentralized ",
+    "href": "https://www.sui.io/intro-to-sui"
+   },
+   {
+    "t": "DeepBookProgrammable liquidity layer",
+    "href": "https://deepbook.tech/"
+   },
+   {
+    "t": "HashiNative Bitcoin collateralization",
+    "href": "https://www.sui.io/hashi"
+   },
+   {
+    "t": "SealEncryption with access control",
+    "href": "https://seal.mystenlabs.com/"
+   },
+   {
+    "t": "NautilusVerifiable offchain compute",
+    "href": "https://www.sui.io/nautilus"
+   },
+   {
+    "t": "WalrusTrusted data layer",
+    "href": "https://www.walrus.xyz/"
+   },
+   {
+    "t": "SuiNSOnchain naming & identity",
+    "href": "https://suins.io/"
+   },
+   {
+    "t": "Payments",
+    "href": "https://www.sui.io/payments"
+   },
+   {
+    "t": "Capital Markets",
+    "href": "https://www.sui.io/institutions-capital-markets"
+   },
+   {
+    "t": "DeFi",
+    "href": "https://www.sui.io/defi"
+   },
+   {
+    "t": "AI and Agents",
+    "href": "https://www.sui.io/ai"
+   },
+   {
+    "t": "Privacy",
+    "href": "https://www.sui.io/privacy"
+   },
+   {
+    "t": "Release Schedule",
+    "href": "https://www.sui.io/networkinfo"
+   },
+   {
+    "t": "Validators",
+    "href": "https://www.sui.io/validators"
+   },
+   {
+    "t": "Security",
+    "href": "https://www.sui.io/security"
+   },
+   {
+    "t": "Status",
+    "href": "https://status.sui.io/"
+   },
+   {
+    "t": "Sui Post-Quantum",
+    "href": "https://www.sui.io/post-quantum"
+   },
+   {
+    "t": "SUI Circulation",
+    "href": "https://www.sui.io/token-schedule"
+   },
+   {
+    "t": "SUI Deflation",
+    "href": "https://www.sui.io/deflation"
+   },
+   {
+    "t": "SUI Buybacks",
+    "href": "https://www.sui.io/buybacks"
+   },
+   {
+    "t": "AI Coding Assistant",
+    "href": "https://docs.sui.io/getting-started/sui-mcp-server"
+   },
+   {
+    "t": "Agent Skills",
+    "href": "https://docs.sui.io/skills"
+   },
+   {
+    "t": "Agent Payments",
+    "href": "https://www.sui.io/agentpayments"
+   },
+   {
+    "t": "Developer Hub",
+    "href": "https://www.sui.io/builders"
+   },
+   {
+    "t": "Docs",
+    "href": "https://docs.sui.io/"
+   },
+   {
+    "t": "Move",
+    "href": "https://www.sui.io/move"
+   },
+   {
+    "t": "Starter Template",
+    "href": "https://docs.sui.io/getting-started"
+   },
+   {
+    "t": "Tools",
+    "href": "https://docs.sui.io/getting-started/tooling"
+   },
+   {
+    "t": "Project Ideas",
+    "href": "https://www.sui.io/project-ideas"
+   },
+   {
+    "t": "Launch Playbook",
+    "href": "https://www.sui.io/launch-on-sui"
+   }
+  ],
+  "ctas": [
+   "Get started",
+   "Go to docs",
+   "Get a wallet",
+   "Read launch playbook",
+   "Go to docs",
+   "Get a wallet",
+   "Join the community",
+   "Discord",
+   "X"
+  ],
+  "pageHeight": 13675,
+  "counts": {
+   "canvas": 14,
+   "videos": 4,
+   "imgs": 53,
+   "svgs": 324,
+   "iframes": 1,
+   "domNodes": 3910
+  }
+ },
+ "tech": {
+  "gsap": true,
+  "gsapVersion": "3.15.0",
+  "scrollTrigger": true,
+  "splitText": true,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": true,
+  "lottie": true,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": true,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag",
+   "fbevents",
+   "hubspot"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://connect.facebook.net/signals/config/1303656134769702?v=2.9.451&r=stable&domain=www.sui.io&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+  "https://connect.facebook.net/en_US/fbevents.js",
+  "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+  "https://static.ads-twitter.com/uwt.js",
+  "https://app.enzuzo.com/scripts/cookiebar/b97fcd86-9587-11ef-9a03-777fa895c9a4",
+  "https://www.googletagmanager.com/gtag/js?id=AW-17262956206&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtag/js?id=G-RDW50T5ML7&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-5C9KVWT",
+  "https://ajax.googleapis.com/ajax/libs/webfont/1.6.26/webfont.js",
+  "https://assets.slater.app/slater/17378.js?v=1.0",
+  "https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.13.0/lottie.min.js",
+  "https://cdn.weglot.com/weglot.min.js",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17262956206/?random=1797973601742&cv=11&fst=1797973601742&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9276811590za20ozb9106346130zd9106346130xecxf1&gcd=13r3r3r2r5l1&dma_cps=a&dma=1&tag_exp=115616986~115938465~115938469~118131809~120385423~121049589~121284208~125040403~125040411&rcb=10&frm=0&gdid=dNTg2Nz&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=1185931258.1797973602&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.58%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.58&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&_tu=CA&data=event%3Dgtag.config&ept=9",
+  "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=68e8e0120513ba12c5cd12e0",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.schunk.b8568964973d4ff4.js",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.schunk.48d7f506ea681f01.js",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.schunk.5a4a808ab421b3f2.js",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.schunk.5d78a37d7fd55359.js",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.schunk.d64be42593ba95e6.js",
+  "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/js/sui-v2.260affaa.3a6822072ff8451c.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/SplitText.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/CustomEase.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/InertiaPlugin.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/Observer.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/Draggable.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/DrawSVGPlugin.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/ScrambleTextPlugin.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/MorphSVGPlugin.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/Flip.min.js",
+  "https://unpkg.com/lenis@1.3.23/dist/lenis.min.js",
+  "https://hubspotonwebflow.com/assets/js/form-124.js"
+ ],
+ "internal": [
+  "https://www.sui.io/post-quantum",
+  "https://www.sui.io/intro-to-sui",
+  "https://www.sui.io/hashi",
+  "https://www.sui.io/nautilus",
+  "https://www.sui.io/payments",
+  "https://www.sui.io/institutions-capital-markets",
+  "https://www.sui.io/defi",
+  "https://www.sui.io/ai",
+  "https://www.sui.io/privacy",
+  "https://www.sui.io/networkinfo",
+  "https://www.sui.io/validators",
+  "https://www.sui.io/security",
+  "https://www.sui.io/token-schedule",
+  "https://www.sui.io/deflation",
+  "https://www.sui.io/buybacks",
+  "https://www.sui.io/agentpayments",
+  "https://www.sui.io/builders",
+  "https://www.sui.io/move",
+  "https://www.sui.io/project-ideas",
+  "https://www.sui.io/launch-on-sui",
+  "https://www.sui.io/founder-starter-pack",
+  "https://www.sui.io/faq",
+  "https://www.sui.io/programs-funding",
+  "https://www.sui.io/community",
+  "https://www.sui.io/blog",
+  "https://www.sui.io/ecosystem",
+  "https://www.sui.io/get-started",
+  "https://www.sui.io/tag/events/",
+  "https://www.sui.io/request-for-proposals",
+  "https://www.sui.io/press-center",
+  "https://www.sui.io/research",
+  "https://www.sui.io/blog/unlock-sui-with-the-right-wallet/",
+  "https://www.sui.io/blog/reimagining-bitcoins-role-in-sui-defi/",
+  "https://www.sui.io/blog/suifest-singapore-event-2025/",
+  "https://www.sui.io/zklogin",
+  "https://www.sui.io/passkey",
+  "https://www.sui.io/mysticeti",
+  "https://www.sui.io/gaming",
+  "https://www.sui.io/usdc",
+  "https://www.sui.io/bug-bounty-program"
+ ],
+ "perf": {
+  "ttfb": 110,
+  "dcl": 556,
+  "load": 4115,
+  "lcp": 716,
+  "lcpEl": "H1.hero_heading",
+  "cls": 0.002
+ },
+ "libs": {
+  "detected": [
+   "GSAP",
+   "Rive",
+   "SplitText/SplitType",
+   "ScrollTrigger",
+   "DrawSVG/MorphSVG",
+   "Lottie",
+   "jQuery",
+   "Flip (GSAP)",
+   "Lenis",
+   "Virtual scroll",
+   "Swiper",
+   "Shopify"
+  ],
+  "where": {
+   "GSAP": [
+    "005-CustomEase.min.js",
+    "007-InertiaPlugin.min.js",
+    "007-SplitText.min.js",
+    "008-gsap.min.js",
+    "008-Observer.min.js",
+    "009-DrawSVGPlugin.min.js",
+    "009-ScrollTrigger.min.js",
+    "010-InertiaPlugin.min.js",
+    "010-MorphSVGPlugin.min.js",
+    "011-CustomEase.min.js",
+    "011-ScrambleTextPlugin.min.js",
+    "012-Draggable.min.js",
+    "013-Observer.min.js",
+    "013-SplitText.min.js",
+    "014-Draggable.min.js",
+    "014-Flip.min.js",
+    "015-DrawSVGPlugin.min.js",
+    "016-ScrambleTextPlugin.min.js",
+    "016-ScrollTrigger.min.js",
+    "017-MorphSVGPlugin.min.js",
+    "018-Flip.min.js",
+    "018-gsap.min.js",
+    "026-50007.js",
+    "027-50689.js"
+   ],
+   "Rive": [
+    "006-sui-v2.schunk.48d7f506ea681f01.js",
+    "019-sui-v2.schunk.48d7f506ea681f01.js"
+   ],
+   "SplitText/SplitType": [
+    "007-SplitText.min.js",
+    "008-gsap.min.js",
+    "013-SplitText.min.js",
+    "018-gsap.min.js",
+    "026-50007.js",
+    "027-50689.js"
+   ],
+   "ScrollTrigger": [
+    "008-gsap.min.js",
+    "008-Observer.min.js",
+    "009-ScrollTrigger.min.js",
+    "013-Observer.min.js",
+    "016-ScrollTrigger.min.js",
+    "018-gsap.min.js",
+    "026-50007.js",
+    "027-50689.js"
+   ],
+   "DrawSVG/MorphSVG": [
+    "009-DrawSVGPlugin.min.js",
+    "010-MorphSVGPlugin.min.js",
+    "015-DrawSVGPlugin.min.js",
+    "017-MorphSVGPlugin.min.js"
+   ],
+   "Lottie": [
+    "012-sui-v2.schunk.5a4a808ab421b3f2.js",
+    "015-sui-v2.schunk.5a4a808ab421b3f2.js",
+    "026-50007.js",
+    "028-lottie.min.js"
+   ],
+   "jQuery": [
+    "012-sui-v2.schunk.5a4a808ab421b3f2.js",
+    "015-sui-v2.schunk.5a4a808ab421b3f2.js",
+    "017-jquery-3.5.1.min.dc5e7f18c8.js",
+    "020-jquery-3.5.1.min.dc5e7f18c8.js"
+   ],
+   "Flip (GSAP)": [
+    "014-Flip.min.js",
+    "018-Flip.min.js",
+    "027-50689.js"
+   ],
+   "Lenis": [
+    "019-lenis.min.js",
+    "020-lenis.min.js",
+    "027-50689.js"
+   ],
+   "Virtual scroll": [
+    "019-lenis.min.js",
+    "020-lenis.min.js"
+   ],
+   "Swiper": [
+    "025-b97fcd86-9587-11ef-9a03-777fa895c9a4.js",
+    "026-50007.js"
+   ],
+   "Shopify": [
+    "025-b97fcd86-9587-11ef-9a03-777fa895c9a4.js",
+    "029-weglot.min.js"
+   ]
+  },
+  "gsapVersion": "3.15.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 48
+ },
+ "network": {
+  "requests": 230,
+  "totalKb": 6085,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 87
+   },
+   "Font": {
+    "n": 5,
+    "kb": 336
+   },
+   "Stylesheet": {
+    "n": 3,
+    "kb": 6
+   },
+   "Image": {
+    "n": 124,
+    "kb": 1646
+   },
+   "Script": {
+    "n": 36,
+    "kb": 1489
+   },
+   "Media": {
+    "n": 6,
+    "kb": 1230
+   },
+   "Fetch": {
+    "n": 27,
+    "kb": 1264
+   },
+   "XHR": {
+    "n": 26,
+    "kb": 26
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.prod.website-files.com",
+   "ajax.googleapis.com",
+   "fonts.googleapis.com",
+   "unpkg.com",
+   "d3e54v103j8qbb.cloudfront.net",
+   "fonts.gstatic.com",
+   "hubspotonwebflow.com",
+   "www.googletagmanager.com",
+   "assets.slater.app",
+   "static.ads-twitter.com",
+   "snap.licdn.com",
+   "connect.facebook.net",
+   "app.enzuzo.com",
+   "analytics.twitter.com",
+   "t.co",
+   "px.ads.linkedin.com",
+   "px4.ads.linkedin.com",
+   "cdnjs.cloudflare.com",
+   "pagead2.googlesyndication.com",
+   "region1.google-analytics.com",
+   "www.facebook.com",
+   "mpc-pilot-2-s6uit34pua-ue.a.run.app",
+   "cdn.weglot.com",
+   "res.cloudinary.com",
+   "www.google.fr",
+   "region1.analytics.google.com",
+   "www.google.com",
+   "stats.g.doubleclick.net",
+   "ad.doubleclick.net",
+   "googleads.g.doubleclick.net"
+  ],
+  "fontFiles": [
+   "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f746fc7953b5624e358d_TWKEverettMono-Regular.woff2",
+   "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f7385d19f5fafd1cd6b5_TWKEverettMono-Medium.woff2",
+   "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f0a2ace66a14bd436ad6_TWKEverett-Regular.otf",
+   "https://fonts.gstatic.com/s/inter/v21/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2",
+   "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/68e8f07a223cd923bf51bf9c_TWKEverett-Extrabold.otf"
+  ],
+  "biggest": [
+   {
+    "url": "https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm",
+    "kb": 1017,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20afef8254c4bc7cb6c5_sui-homepage-visual_mp4.mp4",
+    "kb": 650,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20d54307122bde7ad6fa_sui-homepage-visual-mobile_mp4.mp4",
+    "kb": 552,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6abcecf7d0c37880848a97c5_sui-droplet-anim-frame-1.svg",
+    "kb": 353,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-RDW50T5ML7&cx=c&gtm=4e6cg1",
+    "kb": 197,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5C9KVWT",
+    "kb": 173,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-17262956206&cx=c&gtm=4e6cg1",
+    "kb": 167,
+    "type": "Script"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a79b2e0a54030974acf9c20_grayscale-logo.svg",
+    "kb": 160,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "93.6px",
+   "lineHeight": "93.6px"
+  },
+  "body": "16.64px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 222
+}

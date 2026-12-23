@@ -1,0 +1,176 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Pacome Pertant Portfolio</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Pacome Pertant Portfolio</h1>
+<li>Site : [<a href="https://pacomepertant.com/](https://pacomepertant.com/" target="_blank" rel="noopener">https://pacomepertant.com/](https://pacomepertant.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : portfolio — secteur : motion et sound design</li>
+<li>Style : minimaliste, 3D/WebGL, ludique/expérimental</li>
+<li>Note d&#x27;inspiration : 2/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Portfolio d&#x27;un motion et sound designer parisien qui s&#x27;ouvre sur un écran d&#x27;entrée avec ou sans son ; la capture n&#x27;a pas franchi cet écran, seule la page à propos est visible.</p>
+<p><b>Ambiance :</b> Noir uni, texte blanc et gris, petite sphère verte 3D comme logo ; Indivisible Variable en petit corps centré.</p>
+<p><b>Hero :</b> Écran d&#x27;entrée : sphère verte, deux lignes de présentation et un bouton pilule blanc pour entrer avec le son, lien discret pour entrer sans.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Choix explicite son / sans son avant d&#x27;entrer</li>
+<li>Texte de présentation qui s&#x27;allume mot à mot avec de petites icônes 3D insérées dans la phrase</li>
+<li>Cartes de projets inclinées qui dépassent du coin de l&#x27;écran</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt et Vue, contenu Sanity</li>
+<li>Three.js et Postprocessing pour les objets 3D, Howler pour le son</li>
+<li>GSAP, SplitText, Lenis et Swup pour le texte et les transitions</li>
+<h2>À réutiliser pour</h2>
+<li>portfolio de créatif son ou motion</li>
+<li>page de présentation personnelle courte</li>
+<h2>Limites</h2>
+<li>Capture cassée : toutes les vues desktop et mobile restent sur l&#x27;écran d&#x27;entrée « enter with sound »</li>
+<li>Aucun contenu indexable (pas de titres), tout passe par le WebGL</li>
+<li>Inutilisable comme référence de conversion</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Écran d&#x27;entrée noir avec logo 3D, deux lignes et un bouton pour activer le son. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>texte animé</b> — Paragraphe de présentation qui s&#x27;éclaire mot par mot, avec des pictogrammes 3D glissés entre les mots. ([capture](captures/page1-04.jpg))</li>
+<li><b>galerie/projets</b> — Vignettes de projets inclinées qui pointent depuis le coin bas gauche. ([capture](captures/page1-02.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Sanity, GSAP, Howler (audio), Lenis, Lottie, Nuxt, Postprocessing, React, ScrollTrigger, SplitText/SplitType, Swup, Three.js, Virtual scroll, Vue, WebGL</p>
+<p>Versions : GSAP 3.13.0 · Three.js r180</p>
+<p>Shaders GLSL personnalisés extraits : 12 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#0a0a0a"></i>#0a0a0a</code> · <code><i class="dot" style="background:#fafafa"></i>#fafafa</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#fafafa"></i>#fafafa</code> · <code><i class="dot" style="background:#0a0a0a"></i>#0a0a0a</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Indivisible Variable</p>
+<h3>Fichiers de police chargés</h3>
+<li>(rien relevé)</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>p</td><td>&quot;Indivisible Variable&quot;, &quot;Helvetica Neue&quot;, Arial, s</td><td>24px</td><td>500</td><td>24px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;Indivisible Variable&quot;, &quot;Helvetica Neue&quot;, Arial, s</td><td>80px</td><td>500</td><td>80px</td><td>-4px</td><td>none</td></tr>
+<tr><td>button</td><td>&quot;Indivisible Variable&quot;, &quot;Helvetica Neue&quot;, Arial, s</td><td>18px</td><td>500</td><td>18px</td><td>-0.72px</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;Indivisible Variable&quot;, &quot;Helvetica Neue&quot;, Arial, s</td><td>18px</td><td>400</td><td>18px</td><td>-0.72px</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>18px (95) · 80px (3) · 24px (2) · 16px (1) · 14px (1)</p>
+<h3>Arrondis</h3>
+<p>50% · 24px · 100px · 20px · 50px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>ease-out 0.3s ×4</li>
+<li>ease 0.3s ×4</li>
+<li>linear(0 0% 0.3s ×3</li>
+<li>ease-out 0.5s ×2</li>
+<li>linear(0 0% 0.9s ×2</li>
+<li>ease-out 0.2s ×1</li>
+<li>ease 0.2s ×1</li>
+<li>linear(0 0% 0.8s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>900px · 1400px · 1024px · 420px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>moveAlong-447240ac, fadeInScale-e208648f</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--vw: 100vw;
+--vh: 100vh;
+--ivh: 100dvh;
+--rem: 1px;
+--main-font-name: &quot;Indivisible Variable&quot;;
+--display-font-name: &quot;Indivisible Variable&quot;;
+--main-font: var(--main-font-name),&quot;Helvetica Neue&quot;,&quot;Arial&quot;,sans-serif;
+--display-font: var(--display-font-name),&quot;Helvetica Neue&quot;,&quot;Arial&quot;,sans-serif;
+--color-black: #0a0a0a;
+--color-white: #fafafa;
+--color-white20: #fafafa20;
+--color-bg-dark: #0a0a0a;
+--color-bg-dark20: #0a0a0a20;
+--color-bg-dark40: #0a0a0a40;
+--color-bg-dark60: #0a0a0a60;
+--color-bg-dark-transparent: #0a0a0a00;
+--color-bg-grey: #171717;
+--color-pop-green: #21ffc0;
+--color-grey: #e6e6e6;
+--grid-margin: 15rem;
+--grid-gutter: 10rem;
+--grid-column: calc(var(--vw)/6 - var(--grid-gutter)*5/6 - var(--grid-margin)*2/6);
+--gap-xs: 10rem;
+--gap-s: 15rem;
+--gap-m: 30rem;
+--gap-l: 60rem;
+--gap-xl: 90rem;
+--gap-xxl: 120rem;
+--gap-xxxl: 180rem;
+--gap-20: 20rem;
+--gap-45: 45rem;
+--radius-xs: 4rem;
+--radius-s: 8rem;
+--radius-m: 12rem;
+--radius-l: 16rem;
+--radius-xl: 20rem;
+--radius-full: 9999px;
+--padding: 8rem;
+--ease-spring: linear(0,.0014,.0055 1.03%,.0239,.053 3.44%,.0961 4.81%,.1957 7.39%,.4354 12.88%,.5484,.6494,.7362,.8083 23.88%,.8696,.9168 29.72%,.9368,.95;
+--ease-quad-in-out: cubic-bezier(.455,.03,.515,.955);
+--ease-expo-out: cubic-bezier(.19,1,.22,1);
+--width-reference: 394;
+--button-height: 38rem;
+--border-size: 1rem;
+--vertical-padding: 8rem;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 900 px — 479 nœuds DOM — canvas 1, vidéos 0, images 1</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .lottie-animation-container lottie lottie</td><td>304</td><td></td><td>0</td></tr>
+</table>
+<p><b>Navigation :</b> works · about · contact · pertantpacome@gmail.com</p>
+<p><b>Boutons / CTA :</b> enter with soundenter with sound</p>
+<h2>SEO</h2>
+<li>Title : Pacôme Pertant ✲ Portfolio</li>
+<li>Description : I’m Pacome Pertant, motion and sound designer based in Paris. I move shapes and sound  to create emotional content. Always playing with rhythm, sound and visual narrative on a 2D and/or 3D canvas. Clean at times, experimental at others.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : non — JSON-LD : aucun</li>
+<li>H1 : 0 — images sans alt : 0/1</li>
+<h3>Plan des titres</h3>
+<li>(rien relevé)</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 246 ms · LCP 3060 ms (None) · CLS 0 · load 725 ms</li>
+<li>45 requêtes · 2842 Ko transférés</li>
+<li>Par type : Document 1 req / 17 Ko, Stylesheet 4 req / 7 Ko, Other 10 req / 567 Ko, Image 13 req / 79 Ko, Script 2 req / 741 Ko, Media 15 req / 1430 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>1143 Ko — Media — <a href="https://pacomepertant.com/sounds/ambient.ogg" target="_blank" rel="noopener">https://pacomepertant.com/sounds/ambient.ogg</a></li>
+<li>739 Ko — Script — <a href="https://pacomepertant.com/_nuxt/rgzkqdZW.js" target="_blank" rel="noopener">https://pacomepertant.com/_nuxt/rgzkqdZW.js</a></li>
+<li>221 Ko — Other — <a href="https://pacomepertant.com/_nuxt/BWUVe7QB.js" target="_blank" rel="noopener">https://pacomepertant.com/_nuxt/BWUVe7QB.js</a></li>
+<li>183 Ko — Other — <a href="https://pacomepertant.com/_nuxt/logo-big.elJIbpew.png" target="_blank" rel="noopener">https://pacomepertant.com/_nuxt/logo-big.elJIbpew.png</a></li>
+<li>116 Ko — Other — <a href="https://pacomepertant.com/_nuxt/reel-thumbnail.Cx_2hmdl.png" target="_blank" rel="noopener">https://pacomepertant.com/_nuxt/reel-thumbnail.Cx_2hmdl.png</a></li>
+<li>38 Ko — Media — <a href="https://pacomepertant.com/sounds/spiral.ogg" target="_blank" rel="noopener">https://pacomepertant.com/sounds/spiral.ogg</a></li>
+<li>37 Ko — Media — <a href="https://pacomepertant.com/sounds/list.ogg" target="_blank" rel="noopener">https://pacomepertant.com/sounds/list.ogg</a></li>
+<li>36 Ko — Media — <a href="https://pacomepertant.com/sounds/switch.ogg" target="_blank" rel="noopener">https://pacomepertant.com/sounds/switch.ogg</a></li>
+<li>Services tiers : use.typekit.net, p.typekit.net, cdn.sanity.io</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 19px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://pacomepertant.com/about" target="_blank" rel="noopener">https://pacomepertant.com/about</a></li></main></body></html>

@@ -1,0 +1,74 @@
+{
+ "type": "produit/marque",
+ "secteur": "robotique humanoïde",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "photographique",
+  "organique/doux"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 5,
+ "resume": "Site d'une start-up new-yorkaise de robots humanoïdes qui rend la robotique sympathique : fond crème, formes géométriques colorées et vidéos du robot dans des lieux du quotidien.",
+ "ambiance": "Crème chaud, bordeaux presque noir, ocre, bleu canard, vieux rose et vert d'eau, orange pour l'action ; une seule police (Matter), cartes très arrondies.",
+ "hero": "Titre centré sur deux lignes au-dessus d'une grande vidéo arrondie du robot dans un bureau, navigation en pilule et bouton orange « Request Robot » en haut à droite.",
+ "points_forts": [
+  "Bouton orange « Request Robot » unique, toujours visible",
+  "Bento de cartes arrondies mêlant icônes, rendus produit et photos",
+  "Secteurs d'usage illustrés par des formes géométriques imbriquées en couleur",
+  "Pied de page en personnages faits de formes simples, réutilisant les icônes",
+  "Galerie de vidéos en accéléré (x8) pour montrer le robot en action"
+ ],
+ "techniques": [
+  "Webflow avec GSAP 3.15 et ScrollTrigger",
+  "Rive pour les icônes et formes animées",
+  "Splide en défilement automatique pour les logos et vidéos",
+  "Vidéos hébergées sur un sous-domaine média (près de 18 Mo)"
+ ],
+ "a_reprendre_pour": [
+  "Produit tech ou hardware qui doit paraître accessible",
+  "Start-up deeptech qui vise aussi le grand public",
+  "Landing B2B avec un CTA unique de demande"
+ ],
+ "limites": [
+  "Poids vidéo élevé (près de 21 Mo au total)",
+  "Peu de chiffres ou de preuves concrètes sur la page d'accueil"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre centré court et grande vidéo produit en carte arrondie, CTA orange dans la navigation."
+  },
+  {
+   "categorie": "preuve sociale/logos",
+   "capture": "desktop-02.jpg",
+   "idee": "Logos clients dans des pilules grises qui défilent sous la vidéo."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-05.jpg",
+   "idee": "Bento de cartes crème avec icône animée, rendu 3D d'un détail du produit et photos."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "desktop-06.jpg",
+   "idee": "Secteurs d'usage représentés par des formes géométriques colorées qui s'emboîtent."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-10.jpg",
+   "idee": "Bandeau de vidéos verticales en accéléré avec mention x8, CTA juste dessous."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-11.jpg",
+   "idee": "Personnages composés des formes de la charte au-dessus du pied de page."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page3-01.jpg",
+   "idee": "Article à la une en image arrondie avec tag, date et bouton « Read more »."
+  }
+ ]
+}

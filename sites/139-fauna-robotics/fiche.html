@@ -1,0 +1,250 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Fauna Robotics</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Fauna Robotics</h1>
+<li>Site : [<a href="https://faunarobotics.com/](https://faunarobotics.com/" target="_blank" rel="noopener">https://faunarobotics.com/](https://faunarobotics.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : produit/marque — secteur : robotique humanoïde</li>
+<li>Style : coloré/pop, illustratif, photographique, organique/doux</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 5/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une start-up new-yorkaise de robots humanoïdes qui rend la robotique sympathique : fond crème, formes géométriques colorées et vidéos du robot dans des lieux du quotidien.</p>
+<p><b>Ambiance :</b> Crème chaud, bordeaux presque noir, ocre, bleu canard, vieux rose et vert d&#x27;eau, orange pour l&#x27;action ; une seule police (Matter), cartes très arrondies.</p>
+<p><b>Hero :</b> Titre centré sur deux lignes au-dessus d&#x27;une grande vidéo arrondie du robot dans un bureau, navigation en pilule et bouton orange « Request Robot » en haut à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Bouton orange « Request Robot » unique, toujours visible</li>
+<li>Bento de cartes arrondies mêlant icônes, rendus produit et photos</li>
+<li>Secteurs d&#x27;usage illustrés par des formes géométriques imbriquées en couleur</li>
+<li>Pied de page en personnages faits de formes simples, réutilisant les icônes</li>
+<li>Galerie de vidéos en accéléré (x8) pour montrer le robot en action</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Webflow avec GSAP 3.15 et ScrollTrigger</li>
+<li>Rive pour les icônes et formes animées</li>
+<li>Splide en défilement automatique pour les logos et vidéos</li>
+<li>Vidéos hébergées sur un sous-domaine média (près de 18 Mo)</li>
+<h2>À réutiliser pour</h2>
+<li>Produit tech ou hardware qui doit paraître accessible</li>
+<li>Start-up deeptech qui vise aussi le grand public</li>
+<li>Landing B2B avec un CTA unique de demande</li>
+<h2>Limites</h2>
+<li>Poids vidéo élevé (près de 21 Mo au total)</li>
+<li>Peu de chiffres ou de preuves concrètes sur la page d&#x27;accueil</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Titre centré court et grande vidéo produit en carte arrondie, CTA orange dans la navigation. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>preuve sociale/logos</b> — Logos clients dans des pilules grises qui défilent sous la vidéo. ([capture](captures/desktop-02.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Bento de cartes crème avec icône animée, rendu 3D d&#x27;un détail du produit et photos. ([capture](captures/desktop-05.jpg))</li>
+<li><b>liste/index</b> — Secteurs d&#x27;usage représentés par des formes géométriques colorées qui s&#x27;emboîtent. ([capture](captures/desktop-06.jpg))</li>
+<li><b>galerie/projets</b> — Bandeau de vidéos verticales en accéléré avec mention x8, CTA juste dessous. ([capture](captures/desktop-10.jpg))</li>
+<li><b>footer</b> — Personnages composés des formes de la charte au-dessus du pied de page. ([capture](captures/desktop-11.jpg))</li>
+<li><b>blog/actualités</b> — Article à la une en image arrondie avec tag, date et bouton « Read more ». ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, Rive, ScrollTrigger, Splide, SplitText/SplitType, Swiper, WebGL, Webflow, jQuery</p>
+<p>Versions : GSAP 3.15.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#ece4d7"></i>#ece4d7</code> · <code><i class="dot" style="background:#180102"></i>#180102</code> · <code><i class="dot" style="background:#dbb154"></i>#dbb154</code> · <code><i class="dot" style="background:#63a4bc"></i>#63a4bc</code> · <code><i class="dot" style="background:#a7625a"></i>#a7625a</code> · <code><i class="dot" style="background:#3dac91"></i>#3dac91</code> · <code><i class="dot" style="background:#ede4d8"></i>#ede4d8</code> · <code><i class="dot" style="background:#f16b46"></i>#f16b46</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#180102"></i>#180102</code> · <code><i class="dot" style="background:#f8f0e3"></i>#f8f0e3</code> · <code><i class="dot" style="background:#aca396"></i>#aca396</code> · <code><i class="dot" style="background:#f16b46"></i>#f16b46</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Matter</p>
+<h3>Fichiers de police chargés</h3>
+<li>69319c4a83294b342437252a_mattermedium-webfont.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Matter, Arial, sans-serif</td><td>64px</td><td>500</td><td>66px</td><td>-2px</td><td>none</td></tr>
+<tr><td>h2</td><td>Matter, Arial, sans-serif</td><td>64px</td><td>500</td><td>66px</td><td>-2px</td><td>none</td></tr>
+<tr><td>h3</td><td>Matter, Arial, sans-serif</td><td>24px</td><td>500</td><td>30px</td><td>-0.5px</td><td>none</td></tr>
+<tr><td>p</td><td>Matter, Arial, sans-serif</td><td>16px</td><td>500</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>Matter, Arial, sans-serif</td><td>16px</td><td>500</td><td>16px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>Matter, Arial, sans-serif</td><td>16px</td><td>500</td><td>16px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>Matter, Arial, sans-serif</td><td>16px</td><td>500</td><td>16px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>Matter, Arial, sans-serif</td><td>16px</td><td>500</td><td>16px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>16px (62) · 32px (9) · 24px (7) · 64px (4) · 99.2px (2) · 42px (1)</p>
+<h3>Arrondis</h3>
+<p>32px · 16px · 100px · 64px · 40px · 8px · 100% · 1000px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>linear 0.175s ×24</li>
+<li>cubic-bezier(0.25 0.2s ×19</li>
+<li>ease 0.3s ×5</li>
+<li>cubic-bezier(0.165 0.3s ×4</li>
+<li>cubic-bezier(0.25 0.35s ×2</li>
+<li>ease-in-out 0.5s ×1</li>
+<li>cubic-bezier(0.47 0.3s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>991px · 479px · 767px · 768px · 1920px · 480px · 1280px · 1024px · 1279px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin, top-line-open, top-line-close, bottom-line-open, bottom-line-close, bullet-progress</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--white--900: #f8f0e3;
+--black--900: #180102;
+--brand--300&lt;deleted|variable-8d3989e2-8668-8cb3-b32e-1bca0e70ca7b&gt;: #d9d9d9;
+--paddings--padding-12: var(--sizes--64px-4-0rem);
+--sizes--4px-0-25rem: .25rem;
+--sizes--8px-0-5rem: .5rem;
+--system--100&lt;deleted|variable-fd9dfbc5-5d4f-bce7-d59f-3bd7825dd690&gt;: #f3f3f3;
+--sizes--24px-1-5rem: 1.5rem;
+--sizes--16px-1-0rem: 1rem;
+--sizes--6px-0-375rem: .375rem;
+--white--1000&lt;deleted|variable-83b9829b-e4b7-14bd-e043-c468771cc428&gt;: #fff;
+--black--100&lt;deleted|variable-67bf4861-d8c1-a78d-4ea7-ac193b86d79b&gt;: #0c0c0d0d;
+--sizes--56px-3-5rem: 3.5rem;
+--sizes--32px-2-0rem: 2rem;
+--gray--400&lt;deleted|variable-08f42d29-df06-9b75-1650-92e62c14631b&gt;: #b3b3b3;
+--system--200&lt;deleted|variable-f675d0e5-daf0-41d6-f084-1ec445535749&gt;: #e3e3e3;
+--sizes--2px-0-125rem: .125rem;
+--sizes--10px-0-625rem: .625rem;
+--sizes--12px-0-75rem: .75rem;
+--system--1000&lt;deleted|variable-1f75dc75-29ab-1a99-d382-cc3093b2c8a1&gt;: #242424;
+--paddings--padding-5: var(--sizes--16px-1-0rem);
+--sizes--40px-2-5rem: 2.5rem;
+--paddings--padding-6: var(--sizes--24px-1-5rem);
+--paddings--padding-7: var(--sizes--28px-1-75rem);
+--sizes--20px-1-25rem: 1.25rem;
+--links--text-color: var(--black--900);
+--links--text-color-hover: var(--brand--orange);
+--typography--p-s-t&lt;deleted|variable-d5d009fb-186c-c67d-4c79-27a42df39f54&gt;: var(--sizes--16px-1-0rem);
+--typography--lineheight-p-s-t&lt;deleted|variable-aacc9e89-308d-6d19-3c39-e64980f375ce&gt;: var(--sizes--22px-1-375rem);
+--typography--p-s-m&lt;deleted|variable-a30b2a9a-da9d-0031-da5b-1e5a078c4b66&gt;: var(--sizes--16px-1-0rem);
+--typography--lineheight-p-s-m&lt;deleted|variable-ff046529-69bc-51d6-c289-2d5c9b303e61&gt;: var(--sizes--22px-1-375rem);
+--typography--p-m-t&lt;deleted|variable-e77720d4-9d64-b291-e779-c1152dc767d9&gt;: var(--sizes--18px-1-125rem);
+--typography--lineheight-p-m-t&lt;deleted|variable-d1326a46-e19d-9210-187b-76e6d062cf7a&gt;: var(--sizes--24px-1-5rem);
+--typography--p-m-m&lt;deleted|variable-f46676d2-5001-f9cc-8e4e-3598b4add083&gt;: var(--sizes--18px-1-125rem);
+--typography--p-l-t&lt;deleted|variable-4848d8fd-d13d-b420-0166-b414e7566590&gt;: var(--sizes--20px-1-25rem);
+--typography--lineheight-p-l-t&lt;deleted|variable-03de1394-6904-7065-9d6c-098764ee0ee6&gt;: var(--sizes--28px-1-75rem);
+--typography--p-l-m&lt;deleted|variable-c555ad6e-6aab-7ac1-77a1-252ffe07ad56&gt;: var(--sizes--16px-1-0rem);
+--typography--lineheight-p-l-m&lt;deleted|variable-d79e3f5e-e9c1-2ddf-001b-632cdb146091&gt;: var(--sizes--24px-1-5rem);
+--paddings--padding-18: var(--sizes--160px-10rem);
+--paddings--padding-8: var(--sizes--32px-2-0rem);
+--black--50: #1801020d;
+--paddings--padding-2: var(--sizes--4px-0-25rem);
+--paddings--padding-1: var(--sizes--2px-0-125rem);
+--brand--orange: #f16b46;
+--black--400: #18010280;
+--black--200: #18010233;
+--paddings--padding-9: var(--sizes--40px-2-5rem);
+--paddings--padding-10: var(--sizes--48px-3-0rem);
+--black--300: #18010266;
+--paddings--padding-3: var(--sizes--8px-0-5rem);
+--brown--100: #ded2c0;
+--brown--300: #938a7d;
+--brown--200: #aca396;
+--brand--green: #3dac91;
+--paddings--padding-13: var(--sizes--80px-5-0rem);
+--paddings--padding-16: var(--sizes--124px-7-75rem);
+--paddings--padding-20: var(--sizes--280px-17-5rem);
+--paddings--padding-14: var(--sizes--96px-6-0rem);
+--brown--50: #ece4d7;
+--paddings--padding-11: var(--sizes--56px-3-5rem);
+--paddings--padding-4: var(--sizes--10px-0-625rem);
+--black--100: #1801021a;
+--brand--yellow: #dbb154;
+--brand--blue: #63a4bc;
+--sizes--64px-4-0rem: 4rem;
+--brand--brown-bright: #a7625a;
+--brand--pink: #e0a5cf;
+--paddings--padding-19: var(--sizes--176px-11rem);
+--paddings--padding-15: var(--sizes--112px-7-0rem);
+--typography--p-s: var(--sizes--16px-1-0rem);
+--typography--lineheight-p-s: 150%;
+--paddings--padding-17: var(--sizes--136px-8-5rem);
+--typography--lead: 2.625rem;
+--sizes--14px-0-875rem: .875rem;
+--sizes--18px-1-125rem: 1.125rem;
+--sizes--22px-1-375rem: 1.375rem;
+--sizes--28px-1-75rem: 1.75rem;
+--sizes--36px-2-25rem: 2.25rem;
+--sizes--44px-2-75rem: 2.75rem;
+--sizes--48px-3-0rem: 3rem;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 9398 px — 549 nœuds DOM — canvas 9, vidéos 29, images 55</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section .section</td><td>1404</td><td>Capable, safe, fun. Robots for everyone.</td><td>16</td></tr>
+<tr><td>2</td><td>section#demo .section</td><td>1266</td><td>Create new experiences.Shipping today.</td><td>4</td></tr>
+<tr><td>3</td><td>section .section</td><td>1055</td><td>A modern platform for robotics development</td><td>8</td></tr>
+<tr><td>4</td><td>section .section</td><td>524</td><td>Retail &amp; hospitality</td><td>10</td></tr>
+<tr><td>5</td><td>section .section</td><td>939</td><td>Building a world where robots operate everywhere people do</td><td>1</td></tr>
+<tr><td>6</td><td>section .section</td><td>872</td><td>Real robots, real fun</td><td>48</td></tr>
+<tr><td>7</td><td>section .section</td><td>905</td><td>Make it yours</td><td>3</td></tr>
+</table>
+<p><b>Navigation :</b> </p>
+<p><b>Boutons / CTA :</b> Request Robot · Play video · More about us</p>
+<h2>SEO</h2>
+<li>Title : Fauna Robotics | Capable, Safe, Fun Robots for Everyone</li>
+<li>Description : Fauna Robotics builds capable, safe, and fun robots for everyone. Meet Sprout, a humanoid platform for developers, enterprises, and researchers—shipping today.</li>
+<li>Langue : en — canonical : <a href="https://faunarobotics.com/" target="_blank" rel="noopener">https://faunarobotics.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Organization</li>
+<li>H1 : 1 — images sans alt : 55/55</li>
+<h3>Plan des titres</h3>
+<li>H1 Capable, safe, fun. Robots for everyone.</li>
+<li>H2 Create new experiences.Shipping today.</li>
+<li>H3 For developers</li>
+<li>H3 For enterprises</li>
+<li>H3 For researchers</li>
+<li>H2 A modern platform for robotics development</li>
+<li>H3 Modular autonomy</li>
+<li>H3 Compliant, capable locomotion</li>
+<li>H3 Whole-body teleoperation</li>
+<li>H3 Safety-first design</li>
+<li>H3 Retail &amp; hospitality</li>
+<li>H3 Consumer &amp; home</li>
+<li>H3 Research&amp; education</li>
+<li>H3 Entertainment &amp; experiences</li>
+<li>H3 Retail &amp; hospitality</li>
+<li>H3 Consumer &amp; home</li>
+<li>H3 Research&amp; education</li>
+<li>H3 Entertainment &amp; experiences</li>
+<li>H2 Building a world where robots operate everywhere people do</li>
+<li>H3 Designed in NYC Assembled in America</li>
+<li>H2 Real robots, real fun</li>
+<li>H2 Make it yours</li>
+<li>H2 Fauna Robotics, building a world where robots operate everywhere people do.</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 142 ms · LCP 632 ms (VIDEO) · CLS 0 · load 1679 ms</li>
+<li>83 requêtes · 20832 Ko transférés</li>
+<li>Par type : Document 1 req / 22 Ko, Stylesheet 1 req / 0 Ko, Image 29 req / 351 Ko, Script 12 req / 358 Ko, Font 1 req / 30 Ko, Media 28 req / 17855 Ko, Fetch 10 req / 2215 Ko, Other 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>3399 Ko — Media — <a href="https://media.faunarobotics.com/v/1227975273.e5581d377ec0.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1227975273.e5581d377ec0.h264.mp4</a></li>
+<li>3153 Ko — Media — <a href="https://media.faunarobotics.com/v/1161250972.5d129577db8d.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1161250972.5d129577db8d.h264.mp4</a></li>
+<li>2298 Ko — Media — <a href="https://media.faunarobotics.com/v/1227975304.f5633dad9d52.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1227975304.f5633dad9d52.h264.mp4</a></li>
+<li>2275 Ko — Media — <a href="https://media.faunarobotics.com/v/1227975274.21831cc56a73.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1227975274.21831cc56a73.h264.mp4</a></li>
+<li>1684 Ko — Media — <a href="https://media.faunarobotics.com/v/1157999131.a4f5a914d3c8.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1157999131.a4f5a914d3c8.h264.mp4</a></li>
+<li>1354 Ko — Media — <a href="https://media.faunarobotics.com/v/1157999121.9cb7e3439578.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1157999121.9cb7e3439578.h264.mp4</a></li>
+<li>1107 Ko — Media — <a href="https://media.faunarobotics.com/v/1157535205.ab73789ce388.h264.mp4" target="_blank" rel="noopener">https://media.faunarobotics.com/v/1157535205.ab73789ce388.h264.mp4</a></li>
+<li>1016 Ko — Fetch — <a href="https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm" target="_blank" rel="noopener">https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm</a></li>
+<li>Services tiers : cdn.prod.website-files.com, d3e54v103j8qbb.cloudfront.net, plausible.io, cdn.jsdelivr.net, media.faunarobotics.com, unpkg.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;32px&#x27;, &#x27;lineHeight&#x27;: &#x27;34px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://faunarobotics.com/product" target="_blank" rel="noopener">https://faunarobotics.com/product</a></li>
+<li><a href="https://faunarobotics.com/company" target="_blank" rel="noopener">https://faunarobotics.com/company</a></li>
+<li><a href="https://faunarobotics.com/news" target="_blank" rel="noopener">https://faunarobotics.com/news</a></li></main></body></html>

@@ -1,0 +1,50 @@
+{
+ "type": "portfolio",
+ "secteur": "motion et sound design",
+ "style": [
+  "minimaliste",
+  "3D/WebGL",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Portfolio d'un motion et sound designer parisien qui s'ouvre sur un écran d'entrée avec ou sans son ; la capture n'a pas franchi cet écran, seule la page à propos est visible.",
+ "ambiance": "Noir uni, texte blanc et gris, petite sphère verte 3D comme logo ; Indivisible Variable en petit corps centré.",
+ "hero": "Écran d'entrée : sphère verte, deux lignes de présentation et un bouton pilule blanc pour entrer avec le son, lien discret pour entrer sans.",
+ "points_forts": [
+  "Choix explicite son / sans son avant d'entrer",
+  "Texte de présentation qui s'allume mot à mot avec de petites icônes 3D insérées dans la phrase",
+  "Cartes de projets inclinées qui dépassent du coin de l'écran"
+ ],
+ "techniques": [
+  "Nuxt et Vue, contenu Sanity",
+  "Three.js et Postprocessing pour les objets 3D, Howler pour le son",
+  "GSAP, SplitText, Lenis et Swup pour le texte et les transitions"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de créatif son ou motion",
+  "page de présentation personnelle courte"
+ ],
+ "limites": [
+  "Capture cassée : toutes les vues desktop et mobile restent sur l'écran d'entrée « enter with sound »",
+  "Aucun contenu indexable (pas de titres), tout passe par le WebGL",
+  "Inutilisable comme référence de conversion"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran d'entrée noir avec logo 3D, deux lignes et un bouton pour activer le son."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "page1-04.jpg",
+   "idee": "Paragraphe de présentation qui s'éclaire mot par mot, avec des pictogrammes 3D glissés entre les mots."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "page1-02.jpg",
+   "idee": "Vignettes de projets inclinées qui pointent depuis le coin bas gauche."
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meech213</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Meech213</h1>
+<li>Site : [<a href="https://www.meech213.com/](https://www.meech213.com/" target="_blank" rel="noopener">https://www.meech213.com/](https://www.meech213.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : portfolio — secteur : photographe et réalisateur mode</li>
+<li>Style : photographique, ludique/expérimental, minimaliste</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Portfolio d&#x27;un photographe et réalisateur mode où les images flottent et pivotent sur un fond crème, pilotées par un menu en cadran d&#x27;horloge.</p>
+<p><b>Ambiance :</b> Fond crème quasi vide, photos mode et couvertures de magazines inclinées, typo fine articulat et serif Ceraph pour les titres ; rythme flottant, sans sections.</p>
+<p><b>Hero :</b> Petites vignettes disposées en arc autour du centre, logo en haut, liens sociaux à droite, et en bas un cadran où les rubriques tournent autour d&#x27;une aiguille.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Menu circulaire en cadran : les rubriques tournent autour d&#x27;une aiguille, l&#x27;active en noir</li>
+<li>Galerie libre de photos inclinées qui défilent et se croisent en 3D légère</li>
+<li>Pages projet avec titre incliné et image centrale, navigation précédent / suivant</li>
+<li>Vidéos intégrées dans un format vertical sobre</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js avec React Three Fiber pour la galerie en canvas WebGL</li>
+<li>GSAP, ScrollTrigger et SplitText pour les titres</li>
+<li>Lenis et défilement virtuel, une seule hauteur d&#x27;écran</li>
+<h2>À réutiliser pour</h2>
+<li>portfolio de photographe ou réalisateur</li>
+<li>marque mode ou beauté qui veut une galerie libre</li>
+<li>page lookbook ou campagne</li>
+<h2>Limites</h2>
+<li>Navigation en cadran peu lisible et texte gris très pâle</li>
+<li>Aucun contenu textuel ni appel à l&#x27;action en dehors d&#x27;un lien « Book »</li>
+<li>LCP autour de 7,5 s à cause de la galerie</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Vignettes en arc sur fond crème vide, comme une planche contact posée. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>navigation/menu</b> — Rubriques disposées sur un cadran qui tourne autour d&#x27;une aiguille en bas de l&#x27;écran. ([capture](captures/desktop-01.jpg))</li>
+<li><b>galerie/projets</b> — Photos et couvertures inclinées qui flottent et se chevauchent au défilement. ([capture](captures/desktop-03.jpg))</li>
+<li><b>galerie/projets</b> — Mélange de portraits noir et blanc et de couvertures couleur pour casser la monotonie. ([capture](captures/desktop-06.jpg))</li>
+<li><b>fiche produit</b> — Page projet avec titre en serif incliné à gauche et image géante qui déborde à droite. ([capture](captures/page1-01.jpg))</li>
+<li><b>galerie/projets</b> — Vidéo verticale centrée avec contrôles minimes et liens précédent / suivant sur les bords. ([capture](captures/page2-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, Lenis, Next.js, React, React Three Fiber, ScrollTrigger, SplitText/SplitType, Three.js, Virtual scroll, WebGL</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 9 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#141212"></i>#141212</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#141212"></i>#141212</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>articulat-cf · Ceraph Roman</p>
+<h3>Fichiers de police chargés</h3>
+<li>l</li>
+<li>l</li>
+<li>Ceraph-Roman.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h2</td><td>&quot;Ceraph Roman&quot;, Verdana, sans-serif</td><td>32px</td><td>400</td><td>32px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>articulat-cf, sans-serif</td><td>16px</td><td>400</td><td>20.8px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>articulat-cf, sans-serif</td><td>16px</td><td>400</td><td>20.8px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>articulat-cf, sans-serif</td><td>14.4px</td><td>500</td><td>18.72px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>body</td><td>articulat-cf, sans-serif</td><td>16px</td><td>400</td><td>20.8px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>16px (35) · 32px (21) · 13.6px (14) · 14.4px (4)</p>
+<h3>Arrondis</h3>
+<p>999px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>ease 0.24s ×10</li>
+<li>ease 0.18s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>479px · 767px · 991px · 640px · 768px · 1920px · 1440px · 900px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin, reveal-page-content, reveal-clock-menu</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--white: #f5f4f1;
+--black: black;
+--top-padding: 8rem;
+--visual-hidden: 0;
+--not-found-paper: #f6f1eb;
+--not-found-dark: #ada59c;
+--not-found-light: #f6f1eb;
+--not-found-dark-ink: #0a0a0afa;
+--not-found-light-ink: #0a0a0afa;
+--page-bg: var(--not-found-dark);
+--page-text: var(--not-found-dark-ink);
+--page-link: #0a0a0ac7;
+--counter-ink: var(--black);
+--counter-paper: var(--white);
+--counter-shadow: #1c18161f;
+--counter-glaze: #ffffffeb;
+--counter-digit-size: 1.2rem;
+--counter-digit-step: .85rem;
+--menu-ink: #141212f0;
+--menu-muted: #14121266;
+--menu-line: #1412126b;
+--menu-paper: #f8f6f1;
+--menu-shadow: #17151214;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 900 px — 354 nœuds DOM — canvas 1, vidéos 20, images 27</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+</table>
+<p><b>Navigation :</b> Email · Twitter · Facebook · Instagram · About · Video · Photo · Home · Book · About · Video · Photo · Home · Book</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Meech213 | Photography and Film by Dametreus Ward</li>
+<li>Description : Explore photography and films by Detroit visual artist Dametreus Ward, spanning editorial portraits, fashion, music, culture, and motion.</li>
+<li>Langue : en — canonical : <a href="https://www.meech213.com/" target="_blank" rel="noopener">https://www.meech213.com/</a></li>
+<li>Open Graph : oui — JSON-LD : Person, ProfessionalService, WebSite, WebPage</li>
+<li>H1 : 0 — images sans alt : 27/27</li>
+<h3>Plan des titres</h3>
+<li>H2 Menu</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 822 ms · LCP 7520 ms (SPAN.clock-menu__category-label) · CLS 0.121 · load 2915 ms</li>
+<li>165 requêtes · 78289 Ko transférés</li>
+<li>Par type : Document 1 req / 0 Ko, Script 19 req / 1208 Ko, Stylesheet 3 req / 18 Ko, Image 76 req / 11641 Ko, Media 40 req / 64716 Ko, Font 3 req / 109 Ko, Fetch 22 req / 596 Ko, Other 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>14024 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4</a></li>
+<li>8518 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4</a></li>
+<li>5219 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4</a></li>
+<li>4207 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_jfy5m46yreaehsbg/original/Luna-Harpers-Bazar_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_jfy5m46yreaehsbg/original/Luna-Harpers-Bazar_h264-1.mp4</a></li>
+<li>4193 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4</a></li>
+<li>4057 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_rdf2q5cbzch9w2dj/original/RYAN-MOVING-COVER-OPTION-3_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_rdf2q5cbzch9w2dj/original/RYAN-MOVING-COVER-OPTION-3_h264-1.mp4</a></li>
+<li>3831 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_wzk9y472t23s8hy7/original/Dove-Cameron-CUT_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_wzk9y472t23s8hy7/original/Dove-Cameron-CUT_h264-1.mp4</a></li>
+<li>3622 Ko — Media — <a href="https://cdn.tbpdev.com/meech213/media/med_3pkektvsuqhu4sf7/original/brianne_h264-1.mp4" target="_blank" rel="noopener">https://cdn.tbpdev.com/meech213/media/med_3pkektvsuqhu4sf7/original/brianne_h264-1.mp4</a></li>
+<li>Services tiers : cdn.tbpdev.com, use.typekit.net, p.typekit.net, www.googletagmanager.com, us-assets.i.posthog.com, region1.google-analytics.com, us.i.posthog.com</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 13.6276px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.meech213.com/photo/kelly-rowland-for-grazia" target="_blank" rel="noopener">https://www.meech213.com/photo/kelly-rowland-for-grazia</a></li>
+<li><a href="https://www.meech213.com/video/dove-cameron" target="_blank" rel="noopener">https://www.meech213.com/video/dove-cameron</a></li></main></body></html>

@@ -1,0 +1,539 @@
+{
+ "id": 138,
+ "name": "Gucci Mystery Unfolds",
+ "sourceUrl": "https://lafamigliamysteryunfolds.gucci.com/",
+ "capturedAt": "2026-12-22T21:21:32.138Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "#onetrust-accept-btn-handler"
+  ],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://lafamigliamysteryunfolds.gucci.com/cookie-policy/index.html",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://lafamigliamysteryunfolds.gucci.com/fr/",
+ "title": "Accueil | Gucci La Famiglia",
+ "lang": "fr",
+ "generator": null,
+ "seo": {
+  "description": "Gucci La Famiglia AI Game",
+  "canonical": "https://gucci-la-famiglia-2026-production.monogrid.io/",
+  "robots": null,
+  "ogTitle": "Accueil",
+  "ogImage": "https://gucci-la-famiglia-2026-production.monogrid.io/static/share-DKZQN3lK.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 LaFamiglia",
+   "H2 Le mystère s'épaissit",
+   "H2 Nous utilisons des cookies",
+   "H2 Centre de préférences de la confidentialité",
+   "H3 Gérer les préférences de consentement",
+   "H3 Liste des fournisseurs"
+  ],
+  "imgs": 2,
+  "imgNoAlt": 0,
+  "favicon": "https://lafamigliamysteryunfolds.gucci.com/favicon.ico",
+  "themeColor": "#fff"
+ },
+ "design": {
+  "bg": [],
+  "text": [
+   {
+    "v": "#fef1e1",
+    "w": 34
+   },
+   {
+    "v": "#000000",
+    "w": 11
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Gucci Serif",
+    "w": 31
+   },
+   {
+    "v": "Gucci Sans Pro",
+    "w": 12
+   },
+   {
+    "v": "ui-sans-serif",
+    "w": 2
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 15
+   },
+   {
+    "v": "12px",
+    "w": 13
+   },
+   {
+    "v": "14.4px",
+    "w": 5
+   },
+   {
+    "v": "11.382px",
+    "w": 4
+   },
+   {
+    "v": "12.992px",
+    "w": 4
+   },
+   {
+    "v": "13.6px",
+    "w": 4
+   },
+   {
+    "v": "48px",
+    "w": 1
+   },
+   {
+    "v": "100px",
+    "w": 1
+   },
+   {
+    "v": "29.008px",
+    "w": 1
+   },
+   {
+    "v": "14px",
+    "w": 1
+   },
+   {
+    "v": "10.5px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "2px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [],
+  "typo": {
+   "h1": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fef1e1",
+    "sample": "LaFamiglia"
+   },
+   "h2": {
+    "family": "\"Gucci Serif\"",
+    "size": "29.008px",
+    "weight": "400",
+    "lineHeight": "29.008px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#fef1e1",
+    "sample": "Le mystère s'épaissit"
+   },
+   "p": {
+    "family": "\"Gucci Serif\"",
+    "size": "48px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "-2.4px",
+    "transform": "uppercase",
+    "color": "#fef1e1",
+    "sample": "La"
+   },
+   "button": {
+    "family": "\"Gucci Sans Pro\"",
+    "size": "12px",
+    "weight": "700",
+    "lineHeight": "12px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "Connexion"
+   },
+   "body": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fef1e1",
+    "sample": "LaFamigliaLe mystère s'épaissitConnexionEnglishDeutschFrançaisItalianoEspañolFra"
+   }
+  },
+  "cssVars": {
+   "--scrollbar-color-thumb": "currentColor",
+   "--scrollbar-color-track": "transparent",
+   "--scrollbar-width": "thin",
+   "--scrollbar-width-legacy": "6px",
+   "--transition-duration": "0s",
+   "--un-bg-opacity": "1",
+   "--un-text-opacity": "1"
+  },
+  "fontFaces": [
+   {
+    "family": "Gucci Sans Pro",
+    "weight": "100",
+    "style": "normal",
+    "src": "url(\"/static/pro-light-CSyndF-e.woff2\") format(\"woff2\"), url(\"/static/pro-light-CdlmiZpr.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Gucci Sans Pro",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/static/pro-book-_vE6Szrv.woff2\") format(\"woff2\"), url(\"/static/pro-book-D08rHnZN.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Gucci Sans Pro",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"/static/pro-medium-BLQslKMH.woff2\") format(\"woff2\"), url(\"/static/pro-medium-BHqQsyLa.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Gucci Sans Pro",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/static/pro-bold-Dc9KAGP9.woff2\") format(\"woff2\"), url(\"/static/pro-bold-Da_OvoX-.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Gucci Serif",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/static/regular-lvGCeuTS.woff2\") format(\"woff2\"), url(\"/static/regular-CeNgYZu6.woff\") format(\"woff\")"
+   }
+  ],
+  "keyframes": [
+   "preloader-rotate",
+   "preloader-dash",
+   "pulse",
+   "spin",
+   "animate-chevron-left-dacdd83f",
+   "animate-chevron-right-dacdd83f",
+   "animate-underline-dacdd83f",
+   "onetrust-fade-in"
+  ],
+  "breakpoints": [
+   {
+    "v": "80rem",
+    "w": 11
+   },
+   {
+    "v": "0.1px",
+    "w": 7
+   },
+   {
+    "v": "896px",
+    "w": 3
+   },
+   {
+    "v": "600px",
+    "w": 3
+   },
+   {
+    "v": "425px",
+    "w": 3
+   },
+   {
+    "v": "426px",
+    "w": 2
+   },
+   {
+    "v": "550px",
+    "w": 2
+   },
+   {
+    "v": "48rem",
+    "w": 1
+   },
+   {
+    "v": "400px",
+    "w": 1
+   },
+   {
+    "v": "500px",
+    "w": 1
+   },
+   {
+    "v": "768px",
+    "w": 1
+   },
+   {
+    "v": "530px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1307,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "grow",
+    "h": 900,
+    "top": 0,
+    "title": "LaFamiglia",
+    "media": 1
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://lafamigliamysteryunfolds.gucci.com/fr/"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 0,
+   "videos": 1,
+   "imgs": 2,
+   "svgs": 6,
+   "iframes": 1,
+   "domNodes": 246
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/destination?id=G-PZ7HCLTJD4&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtag/js?id=G-YC52D71J93&cx=c&gtm=4e6cg1",
+  "https://lafamigliamysteryunfolds.gucci.com/static/app-B0B3oJSC.js",
+  "https://cdn.cookielaw.org/scripttemplates/202602.1.0/otBannerSdk.js",
+  "https://lafamigliamysteryunfolds.gucci.com/static/polyfills-legacy-E_fg1_n3.js",
+  "https://lafamigliamysteryunfolds.gucci.com/_Incapsula_Resource?SWJIYLWA=719d34d31c8e3a6e6fffd425f7e032f3&ns=1&cb=532541242",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-NDNXCM2",
+  "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js"
+ ],
+ "internal": [
+  "https://lafamigliamysteryunfolds.gucci.com/cookie-policy/index.html"
+ ],
+ "perf": {
+  "ttfb": 320,
+  "dcl": 456,
+  "load": 491,
+  "lcp": 2248,
+  "lcpEl": "DIV",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Vue",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Howler (audio)"
+  ],
+  "where": {
+   "Vue": [
+    "002-app-B0B3oJSC.js"
+   ],
+   "GSAP": [
+    "003-main-Df2jzAtO.js"
+   ],
+   "ScrollTrigger": [
+    "003-main-Df2jzAtO.js"
+   ],
+   "SplitText/SplitType": [
+    "003-main-Df2jzAtO.js"
+   ],
+   "Howler (audio)": [
+    "003-main-Df2jzAtO.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 21
+ },
+ "network": {
+  "requests": 72,
+  "totalKb": 10196,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 4
+   },
+   "Script": {
+    "n": 25,
+    "kb": 1045
+   },
+   "Stylesheet": {
+    "n": 5,
+    "kb": 9
+   },
+   "Image": {
+    "n": 8,
+    "kb": 42
+   },
+   "Other": {
+    "n": 5,
+    "kb": 7
+   },
+   "Font": {
+    "n": 5,
+    "kb": 122
+   },
+   "XHR": {
+    "n": 7,
+    "kb": 3567
+   },
+   "Fetch": {
+    "n": 13,
+    "kb": 63
+   },
+   "Media": {
+    "n": 3,
+    "kb": 5338
+   }
+  },
+  "thirdPartyHosts": [
+   "www.googletagmanager.com",
+   "cdn.cookielaw.org",
+   "geolocation.onetrust.com",
+   "region1.google-analytics.com"
+  ],
+  "fontFiles": [
+   "https://lafamigliamysteryunfolds.gucci.com/static/pro-light-CSyndF-e.woff2",
+   "https://lafamigliamysteryunfolds.gucci.com/static/pro-book-_vE6Szrv.woff2",
+   "https://lafamigliamysteryunfolds.gucci.com/static/pro-medium-BLQslKMH.woff2",
+   "https://lafamigliamysteryunfolds.gucci.com/static/pro-bold-Dc9KAGP9.woff2",
+   "https://lafamigliamysteryunfolds.gucci.com/static/regular-lvGCeuTS.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://lafamigliamysteryunfolds.gucci.com/media/0d2a67ddefdecfe2768c47ad6408184a2626233c2eb00ea5156c0f72f421ac05.mp4",
+    "kb": 5338,
+    "type": "Media"
+   },
+   {
+    "url": "https://lafamigliamysteryunfolds.gucci.com/static/loop-ImGmImz9.mp3",
+    "kb": 3540,
+    "type": "XHR"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-NDNXCM2",
+    "kb": 189,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-YC52D71J93&cx=c&gtm=4e6cg1",
+    "kb": 182,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/destination?id=G-PZ7HCLTJD4&cx=c&gtm=4e6cg1",
+    "kb": 181,
+    "type": "Script"
+   },
+   {
+    "url": "https://cdn.cookielaw.org/scripttemplates/202602.1.0/otBannerSdk.js",
+    "kb": 129,
+    "type": "Script"
+   },
+   {
+    "url": "https://lafamigliamysteryunfolds.gucci.com/static/main-Df2jzAtO.js",
+    "kb": 109,
+    "type": "Script"
+   },
+   {
+    "url": "https://lafamigliamysteryunfolds.gucci.com/static/index-BxH7X6DX.js",
+    "kb": 68,
+    "type": "Script"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "16px",
+   "lineHeight": "24px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 49
+}

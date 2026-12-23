@@ -1,0 +1,162 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Apechain</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Apechain</h1>
+<li>Site : [<a href="https://apechain.com/](https://apechain.com/" target="_blank" rel="noopener">https://apechain.com/](https://apechain.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : finance/crypto — secteur : blockchain</li>
+<li>Style : dark tech, coloré/pop, typographique</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une blockchain liée à un univers NFT qui fonctionne comme un portail d&#x27;applications : écran d&#x27;entrée bleu, projet vedette, grille d&#x27;apps par catégorie et footer au nom géant.</p>
+<p><b>Ambiance :</b> Bleu électrique et bleu nuit, blanc ; titres condensés très gras en capitales, DM Mono pour les labels ; visuels de jeux et rendus 3D isométriques.</p>
+<p><b>Hero :</b> Après un écran d&#x27;entrée bleu à contours de nuage, projet vedette en grand visuel avec titre capitales, badges et bouton de lancement, vignettes d&#x27;autres projets en bas à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Bandeau défilant de catégories avec icônes entre les mots</li>
+<li>Grille d&#x27;applications filtrable par étiquette de catégorie</li>
+<li>Footer bleu avec le nom de la marque sur toute la largeur</li>
+<li>Page programme avec cartes de classement superposées en perspective</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>React avec contenus Contentful et Sanity</li>
+<li>GSAP et ScrollTrigger, Embla pour les carrousels</li>
+<li>Shaders WebGL pour l&#x27;écran d&#x27;entrée et les fonds</li>
+<h2>À réutiliser pour</h2>
+<li>plateforme ou écosystème qui présente beaucoup d&#x27;applications</li>
+<li>marque gaming ou web3</li>
+<li>page de programme ou concours avec classement</li>
+<h2>Limites</h2>
+<li>Écran d&#x27;entrée à cliquer avant de voir le contenu</li>
+<li>LCP autour de 4 s, textes courants très petits</li>
+<li>Jargon crypto qui limite la transposition hors du secteur</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Écran d&#x27;entrée bleu plein avec contours concentriques du logo animés. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Projet vedette en grande carte inclinée, titre capitales, badges et bouton, autres projets en vignettes. ([capture](captures/desktop-01.jpg))</li>
+<li><b>galerie/projets</b> — Rangée de cartes d&#x27;applications étiquetées par catégorie avec lien « tout voir ». ([capture](captures/desktop-03.jpg))</li>
+<li><b>texte animé</b> — Bandeaux défilants de catégories en capitales avec icônes entre chaque mot. ([capture](captures/desktop-04.jpg))</li>
+<li><b>footer</b> — Nom de marque géant sur toute la largeur, colonnes de liens au-dessus. ([capture](captures/desktop-06.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Cartes de classement et de quêtes superposées en perspective sous un titre capitales. ([capture](captures/page2-02.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Contentful, CMS Sanity, Embla, GSAP, Next.js, React, ScrollTrigger, WebGL</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 17 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#030a21"></i>#030a21</code> · <code><i class="dot" style="background:#e2f0ff"></i>#e2f0ff</code> · <code><i class="dot" style="background:#0054fa"></i>#0054fa</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#0054fa"></i>#0054fa</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>DM Mono · manuka · dmSans</p>
+<h3>Fichiers de police chargés</h3>
+<li>63b81c16194dc4aa-s.p.ttf</li>
+<li>87b89ddbed5cf601-s.p.ttf</li>
+<li>b4dc66fac348b866-s.p.ttf</li>
+<li>6d4f8066f82cc4d4-s.p.ttf</li>
+<li>542ad9bb02f65135-s.p.ttf</li>
+<li>b0bf9c622fc40eb6-s.p.otf</li>
+<li>9e84e6bd34cdca97-s.p.ttf</li>
+<li>0e96d314a90a6138-s.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>manuka, &quot;manuka Fallback&quot;</td><td>32px</td><td>400</td><td>35.84px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>h2</td><td>manuka, &quot;manuka Fallback&quot;</td><td>26px</td><td>500</td><td>20.41px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>h4</td><td>manuka, &quot;manuka Fallback&quot;</td><td>26px</td><td>400</td><td>26px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>p</td><td>dmSans, &quot;dmSans Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;DM Mono&quot;, &quot;DM Mono Fallback&quot;</td><td>12px</td><td>500</td><td>12px</td><td>1.2px</td><td>uppercase</td></tr>
+<tr><td>button</td><td>dmSans, &quot;dmSans Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>dmSans, &quot;dmSans Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>dmSans, &quot;dmSans Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>12px (72) · 16px (49) · 120px (42) · 48px (15) · 26px (7) · 32px (2) · 20px (1)</p>
+<h3>Arrondis</h3>
+<p>8px · 16px · 2px · 3.75%</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.4 0.3s ×11</li>
+<li>ease 0.3s ×4</li>
+<li>ease-in-out 0.3s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>768px · 1024px · 640px · 1280px · 1536px · 480px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>discover-apps_marquee__JQmXO, blur-out</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--cursor: url(/cursor/default.svg) 16 16;
+--cursor-move: url(/cursor/move.svg) 16 16;
+--cursor-pointer: url(/cursor/pointer.svg) 16 16;
+--container-max-width: 87.6923076923077vw;
+--container-margin: 6.153846153846154vw;
+--container-gutter-width: 0.5rem;
+--container-column-width: calc(((100 * var(--vw, 1vw)) - (2 * var(--container-margin)) - (var(--container-gutter-width) * (var(--container-nb-columns) - 1))) / var(--;
+--container-column-max-width: 3.1458333333333335rem;
+--container-nb-columns: 6;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 4493 px — 1213 nœuds DOM — canvas 5, vidéos 0, images 45</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .landing-page bg-ape-grey text-black</td><td>3734</td><td>HOT</td><td>46</td></tr>
+<tr><td>2</td><td>footer .MainFooter relative text-white</td><td>759</td><td></td><td>4</td></tr>
+</table>
+<p><b>Navigation :</b> DocsDocs · Mainnet HubMainnet Hub · Testnet HubTestnet Hub · Block ExplorerBlock Explorer · DiscordDiscord · Twitter / XTwitter / X · Otherside CalendarOtherside Calendar · BridgeBridge · The BlueprintThe Blueprint · TelegramTelegram · Twitter / XTwitter / X · Brand KitBrand Kit · Terms of ServiceTerms of Service · Privacy NoticePrivacy Notice</p>
+<p><b>Boutons / CTA :</b> Get StartedGet Started · Go SpotlightGo Spotlight</p>
+<h2>SEO</h2>
+<li>Title : APECHAIN</li>
+<li>Description : The Place to Ape</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 21/45</li>
+<h3>Plan des titres</h3>
+<li>H2 Explore</li>
+<li>H2 Build</li>
+<li>H2 Bridge</li>
+<li>H2 Tools</li>
+<li>H1 HOT</li>
+<li>H2 ApeChurch</li>
+<li>H2 Where DApps Shine &amp; You Win</li>
+<li>H2 Clutch Markets</li>
+<li>H2 ApeChain Apps</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 96 ms · LCP 4180 ms (DIV.Pattern) · CLS 0 · load 537 ms</li>
+<li>102 requêtes · 13995 Ko transférés</li>
+<li>Par type : Document 1 req / 37 Ko, Script 24 req / 768 Ko, Image 36 req / 12643 Ko, Stylesheet 7 req / 49 Ko, Font 8 req / 291 Ko, Fetch 23 req / 206 Ko, Other 1 req / 1 Ko, XHR 1 req / 0 Ko, Ping 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>3304 Ko — Image — <a href="https://apechain.com/sanity-cdn/images/qo4qejkc/production/a44c87480678b5c63f27be7ca95d26e9faf80d5a-1800x1080.png" target="_blank" rel="noopener">https://apechain.com/sanity-cdn/images/qo4qejkc/production/a44c87480678b5c63f27be7ca95d26e9faf80d5a-1800x1080.png</a></li>
+<li>2020 Ko — Image — <a href="https://apechain.com/sanity-cdn/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png" target="_blank" rel="noopener">https://apechain.com/sanity-cdn/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png</a></li>
+<li>2020 Ko — Image — <a href="https://cdn.sanity.io/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png" target="_blank" rel="noopener">https://cdn.sanity.io/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png</a></li>
+<li>1046 Ko — Image — <a href="https://cdn.sanity.io/images/qo4qejkc/production/7c5d588e5756fb9b089f409ac27df9fea4b89e02-1778x1216.png" target="_blank" rel="noopener">https://cdn.sanity.io/images/qo4qejkc/production/7c5d588e5756fb9b089f409ac27df9fea4b89e02-1778x1216.png</a></li>
+<li>884 Ko — Image — <a href="https://cdn.sanity.io/images/qo4qejkc/production/f272aa2d67ffe8457f6ae658ad29e512f9ffab1e-2880x1920.png" target="_blank" rel="noopener">https://cdn.sanity.io/images/qo4qejkc/production/f272aa2d67ffe8457f6ae658ad29e512f9ffab1e-2880x1920.png</a></li>
+<li>785 Ko — Image — <a href="https://apechain.com/sanity-cdn/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png" target="_blank" rel="noopener">https://apechain.com/sanity-cdn/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png</a></li>
+<li>785 Ko — Image — <a href="https://cdn.sanity.io/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png" target="_blank" rel="noopener">https://cdn.sanity.io/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png</a></li>
+<li>541 Ko — Image — <a href="https://apechain.com/ape-chain-desktop-bg.png" target="_blank" rel="noopener">https://apechain.com/ape-chain-desktop-bg.png</a></li>
+<li>Services tiers : cdn.sanity.io, plausible.io, www.googletagmanager.com, chimpstatic.com, ad.doubleclick.net, www.redditstatic.com, www.google.com, pixel-config.reddit.com, www.google.fr, region1.analytics.google.com, alb.reddit.com, stats.g.doubleclick.net</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;32px&#x27;, &#x27;lineHeight&#x27;: &#x27;35.84px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://apechain.com/apps/apechurch" target="_blank" rel="noopener">https://apechain.com/apps/apechurch</a></li>
+<li><a href="https://apechain.com/spotlight" target="_blank" rel="noopener">https://apechain.com/spotlight</a></li>
+<li><a href="https://apechain.com/the-blueprint" target="_blank" rel="noopener">https://apechain.com/the-blueprint</a></li></main></body></html>

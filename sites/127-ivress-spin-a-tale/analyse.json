@@ -1,0 +1,35 @@
+{
+ "type": "luxe/mode",
+ "secteur": "mode japonaise",
+ "style": ["3D/WebGL", "monochrome", "ludique/expérimental"],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Site de marque d'une maison de mode japonaise pensé comme un conte interactif en 3D, mais la capture n'a enregistré que l'écran de chargement : une petite mascotte filaire et un compteur bloqué à 0 %.",
+ "ambiance": "Noir profond et blanc cassé, mascotte au trait fin, chiffres en Basilia Compress étroite ; les autres polices relevées (Ryumin, Josefin Sans) laissent deviner un mélange de serif japonaise et de capitales espacées.",
+ "hero": "Non visible : écran noir avec une mascotte ronde dessinée au trait et le pourcentage de chargement en dessous.",
+ "points_forts": [
+  "Loader soigné : mascotte au trait fin et compteur en chiffres étroits, cohérent avec l'idée de conte",
+  "Expérience sonore prévue (Howler) et scène 3D post-traitée, d'après la stack",
+  "Version anglaise prévue à côté de la version japonaise"
+ ],
+ "techniques": [
+  "Astro avec transitions Taxi",
+  "Three.js, React Three Fiber et Postprocessing pour la scène",
+  "Howler pour le son, GSAP ScrollTrigger et Lenis pour le scroll",
+  "Lil-GUI laissé en production pour régler la scène"
+ ],
+ "a_reprendre_pour": [
+  "storytelling de marque mode ou artisanat sous forme de conte",
+  "loader à personnage pour une expérience longue"
+ ],
+ "limites": [
+  "Capture cassée : la scène WebGL ne s'est jamais chargée, toutes les captures desktop, internes et mobiles montrent le loader à 0 %",
+  "Une expérience qui dépend entièrement du WebGL bloque tout visiteur dont le navigateur échoue",
+  "Aucun contenu lisible ni CTA hors de l'expérience 3D"
+ ],
+ "blocs": [
+  {"categorie": "loader/intro", "capture": "desktop-00-arrivee.jpg", "idee": "Mascotte au trait fin centrée sur fond noir, compteur de chargement en chiffres étroits."},
+  {"categorie": "loader/intro", "capture": "mobile-01.jpg", "idee": "Même loader agrandi en mobile, le personnage occupe le centre de l'écran."},
+  {"categorie": "loader/intro", "capture": "page1-01.jpg", "idee": "La version anglaise reprend le même écran d'attente, preuve que tout passe par la scène 3D."}
+ ]
+}

@@ -1,0 +1,935 @@
+{
+ "id": 139,
+ "name": "Fauna Robotics",
+ "sourceUrl": "https://faunarobotics.com/",
+ "capturedAt": "2026-12-22T21:23:20.736Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg"
+  ],
+  "fullPage": 9526,
+  "subpages": [
+   {
+    "url": "https://faunarobotics.com/product",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://faunarobotics.com/company",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://faunarobotics.com/news",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://faunarobotics.com/",
+ "title": "Fauna Robotics | Capable, Safe, Fun Robots for Everyone",
+ "lang": "en",
+ "generator": "Webflow",
+ "seo": {
+  "description": "Fauna Robotics builds capable, safe, and fun robots for everyone. Meet Sprout, a humanoid platform for developers, enterprises, and researchers—shipping today.",
+  "canonical": "https://faunarobotics.com/",
+  "robots": null,
+  "ogTitle": "Fauna Robotics | Capable, Safe, Fun Robots for Everyone",
+  "ogImage": "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/6977d9e235cf9a54353a625b_fauna_social_6%20(1).jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Organization"
+  ],
+  "h1Count": 1,
+  "headings": [
+   "H1 Capable, safe, fun. Robots for everyone.",
+   "H2 Create new experiences.Shipping today.",
+   "H3 For developers",
+   "H3 For enterprises",
+   "H3 For researchers",
+   "H2 A modern platform for robotics development",
+   "H3 Modular autonomy",
+   "H3 Compliant, capable locomotion",
+   "H3 Whole-body teleoperation",
+   "H3 Safety-first design",
+   "H3 Retail & hospitality",
+   "H3 Consumer & home",
+   "H3 Research& education",
+   "H3 Entertainment & experiences",
+   "H3 Retail & hospitality",
+   "H3 Consumer & home",
+   "H3 Research& education",
+   "H3 Entertainment & experiences",
+   "H2 Building a world where robots operate everywhere people do",
+   "H3 Designed in NYC Assembled in America",
+   "H2 Real robots, real fun",
+   "H2 Make it yours",
+   "H2 Fauna Robotics, building a world where robots operate everywhere people do."
+  ],
+  "imgs": 55,
+  "imgNoAlt": 55,
+  "favicon": "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/6977850d2987096256440122_Frame%202%20(1).png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ece4d7",
+    "w": 2097650
+   },
+   {
+    "v": "#180102",
+    "w": 1126464
+   },
+   {
+    "v": "#dbb154",
+    "w": 275100
+   },
+   {
+    "v": "#63a4bc",
+    "w": 259591
+   },
+   {
+    "v": "#a7625a",
+    "w": 227052
+   },
+   {
+    "v": "#3dac91",
+    "w": 226576
+   },
+   {
+    "v": "#ede4d8",
+    "w": 26969
+   },
+   {
+    "v": "#f16b46",
+    "w": 19239
+   }
+  ],
+  "text": [
+   {
+    "v": "#180102",
+    "w": 1235
+   },
+   {
+    "v": "#f8f0e3",
+    "w": 171
+   },
+   {
+    "v": "#aca396",
+    "w": 62
+   },
+   {
+    "v": "#f16b46",
+    "w": 4
+   }
+  ],
+  "border": [
+   {
+    "v": "#f16b46",
+    "w": 2
+   },
+   {
+    "v": "#63a4bc",
+    "w": 2
+   }
+  ],
+  "fonts": [
+   {
+    "v": "Matter",
+    "w": 1472
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 62
+   },
+   {
+    "v": "32px",
+    "w": 9
+   },
+   {
+    "v": "24px",
+    "w": 7
+   },
+   {
+    "v": "64px",
+    "w": 4
+   },
+   {
+    "v": "99.2px",
+    "w": 2
+   },
+   {
+    "v": "42px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "32px",
+    "w": 34
+   },
+   {
+    "v": "16px",
+    "w": 8
+   },
+   {
+    "v": "100px",
+    "w": 7
+   },
+   {
+    "v": "64px",
+    "w": 3
+   },
+   {
+    "v": "40px",
+    "w": 3
+   },
+   {
+    "v": "8px",
+    "w": 2
+   },
+   {
+    "v": "100%",
+    "w": 1
+   },
+   {
+    "v": "1000px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "linear 0.175s",
+    "w": 24
+   },
+   {
+    "v": "cubic-bezier(0.25 0.2s",
+    "w": 19
+   },
+   {
+    "v": "ease 0.3s",
+    "w": 5
+   },
+   {
+    "v": "cubic-bezier(0.165 0.3s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.25 0.35s",
+    "w": 2
+   },
+   {
+    "v": "ease-in-out 0.5s",
+    "w": 1
+   },
+   {
+    "v": "cubic-bezier(0.47 0.3s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "64px",
+    "weight": "500",
+    "lineHeight": "66px",
+    "letterSpacing": "-2px",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "Capable, safe, fun. Robots for everyone."
+   },
+   "h2": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "64px",
+    "weight": "500",
+    "lineHeight": "66px",
+    "letterSpacing": "-2px",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "Create new experiences.Shipping today."
+   },
+   "h3": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "24px",
+    "weight": "500",
+    "lineHeight": "30px",
+    "letterSpacing": "-0.5px",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "For developers"
+   },
+   "p": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "Build and test your own applications on easy-to-use hardware with full SDK acces"
+   },
+   "a": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#f16b46",
+    "sample": "Home"
+   },
+   "button": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#f8f0e3",
+    "sample": "Play video"
+   },
+   "li": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "Product"
+   },
+   "body": {
+    "family": "Matter, Arial, sans-serif",
+    "size": "16px",
+    "weight": "500",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#180102",
+    "sample": "body { font-smoothing: antialiased; -webkit-font-smoothing: antialiased; -moz-os"
+   }
+  },
+  "cssVars": {
+   "--white--900": "#f8f0e3",
+   "--black--900": "#180102",
+   "--brand--300<deleted|variable-8d3989e2-8668-8cb3-b32e-1bca0e70ca7b>": "#d9d9d9",
+   "--paddings--padding-12": "var(--sizes--64px-4-0rem)",
+   "--sizes--4px-0-25rem": ".25rem",
+   "--sizes--8px-0-5rem": ".5rem",
+   "--system--100<deleted|variable-fd9dfbc5-5d4f-bce7-d59f-3bd7825dd690>": "#f3f3f3",
+   "--sizes--24px-1-5rem": "1.5rem",
+   "--sizes--16px-1-0rem": "1rem",
+   "--sizes--6px-0-375rem": ".375rem",
+   "--white--1000<deleted|variable-83b9829b-e4b7-14bd-e043-c468771cc428>": "#fff",
+   "--black--100<deleted|variable-67bf4861-d8c1-a78d-4ea7-ac193b86d79b>": "#0c0c0d0d",
+   "--sizes--56px-3-5rem": "3.5rem",
+   "--sizes--32px-2-0rem": "2rem",
+   "--gray--400<deleted|variable-08f42d29-df06-9b75-1650-92e62c14631b>": "#b3b3b3",
+   "--system--200<deleted|variable-f675d0e5-daf0-41d6-f084-1ec445535749>": "#e3e3e3",
+   "--sizes--2px-0-125rem": ".125rem",
+   "--sizes--10px-0-625rem": ".625rem",
+   "--sizes--12px-0-75rem": ".75rem",
+   "--system--1000<deleted|variable-1f75dc75-29ab-1a99-d382-cc3093b2c8a1>": "#242424",
+   "--paddings--padding-5": "var(--sizes--16px-1-0rem)",
+   "--sizes--40px-2-5rem": "2.5rem",
+   "--paddings--padding-6": "var(--sizes--24px-1-5rem)",
+   "--paddings--padding-7": "var(--sizes--28px-1-75rem)",
+   "--sizes--20px-1-25rem": "1.25rem",
+   "--links--text-color": "var(--black--900)",
+   "--links--text-color-hover": "var(--brand--orange)",
+   "--typography--p-s-t<deleted|variable-d5d009fb-186c-c67d-4c79-27a42df39f54>": "var(--sizes--16px-1-0rem)",
+   "--typography--lineheight-p-s-t<deleted|variable-aacc9e89-308d-6d19-3c39-e64980f375ce>": "var(--sizes--22px-1-375rem)",
+   "--typography--p-s-m<deleted|variable-a30b2a9a-da9d-0031-da5b-1e5a078c4b66>": "var(--sizes--16px-1-0rem)",
+   "--typography--lineheight-p-s-m<deleted|variable-ff046529-69bc-51d6-c289-2d5c9b303e61>": "var(--sizes--22px-1-375rem)",
+   "--typography--p-m-t<deleted|variable-e77720d4-9d64-b291-e779-c1152dc767d9>": "var(--sizes--18px-1-125rem)",
+   "--typography--lineheight-p-m-t<deleted|variable-d1326a46-e19d-9210-187b-76e6d062cf7a>": "var(--sizes--24px-1-5rem)",
+   "--typography--p-m-m<deleted|variable-f46676d2-5001-f9cc-8e4e-3598b4add083>": "var(--sizes--18px-1-125rem)",
+   "--typography--p-l-t<deleted|variable-4848d8fd-d13d-b420-0166-b414e7566590>": "var(--sizes--20px-1-25rem)",
+   "--typography--lineheight-p-l-t<deleted|variable-03de1394-6904-7065-9d6c-098764ee0ee6>": "var(--sizes--28px-1-75rem)",
+   "--typography--p-l-m<deleted|variable-c555ad6e-6aab-7ac1-77a1-252ffe07ad56>": "var(--sizes--16px-1-0rem)",
+   "--typography--lineheight-p-l-m<deleted|variable-d79e3f5e-e9c1-2ddf-001b-632cdb146091>": "var(--sizes--24px-1-5rem)",
+   "--paddings--padding-18": "var(--sizes--160px-10rem)",
+   "--paddings--padding-8": "var(--sizes--32px-2-0rem)",
+   "--black--50": "#1801020d",
+   "--paddings--padding-2": "var(--sizes--4px-0-25rem)",
+   "--paddings--padding-1": "var(--sizes--2px-0-125rem)",
+   "--brand--orange": "#f16b46",
+   "--black--400": "#18010280",
+   "--black--200": "#18010233",
+   "--paddings--padding-9": "var(--sizes--40px-2-5rem)",
+   "--paddings--padding-10": "var(--sizes--48px-3-0rem)",
+   "--black--300": "#18010266",
+   "--paddings--padding-3": "var(--sizes--8px-0-5rem)",
+   "--brown--100": "#ded2c0",
+   "--brown--300": "#938a7d",
+   "--brown--200": "#aca396",
+   "--brand--green": "#3dac91",
+   "--paddings--padding-13": "var(--sizes--80px-5-0rem)",
+   "--paddings--padding-16": "var(--sizes--124px-7-75rem)",
+   "--paddings--padding-20": "var(--sizes--280px-17-5rem)",
+   "--paddings--padding-14": "var(--sizes--96px-6-0rem)",
+   "--brown--50": "#ece4d7",
+   "--paddings--padding-11": "var(--sizes--56px-3-5rem)",
+   "--paddings--padding-4": "var(--sizes--10px-0-625rem)",
+   "--black--100": "#1801021a",
+   "--brand--yellow": "#dbb154",
+   "--brand--blue": "#63a4bc",
+   "--sizes--64px-4-0rem": "4rem",
+   "--brand--brown-bright": "#a7625a",
+   "--brand--pink": "#e0a5cf",
+   "--paddings--padding-19": "var(--sizes--176px-11rem)",
+   "--paddings--padding-15": "var(--sizes--112px-7-0rem)",
+   "--typography--p-s": "var(--sizes--16px-1-0rem)",
+   "--typography--lineheight-p-s": "150%",
+   "--paddings--padding-17": "var(--sizes--136px-8-5rem)",
+   "--typography--lead": "2.625rem",
+   "--sizes--14px-0-875rem": ".875rem",
+   "--sizes--18px-1-125rem": "1.125rem",
+   "--sizes--22px-1-375rem": "1.375rem",
+   "--sizes--28px-1-75rem": "1.75rem",
+   "--sizes--36px-2-25rem": "2.25rem",
+   "--sizes--44px-2-75rem": "2.75rem",
+   "--sizes--48px-3-0rem": "3rem",
+   "--sizes--52px-3-25rem": "3.25rem",
+   "--sizes--60px-3-75rem": "3.75rem",
+   "--sizes--68px-4-25rem": "4.25rem",
+   "--sizes--72px-4-5rem": "4.5rem",
+   "--sizes--74px-4-625rem": "4.625rem",
+   "--sizes--76px-4-75rem": "4.75rem",
+   "--sizes--80px-5-0rem": "5rem",
+   "--sizes--84px-5-25rem": "5.25rem",
+   "--sizes--88px-5-5rem": "5.5rem",
+   "--sizes--92px-5-75rem": "5.75rem",
+   "--sizes--96px-6-0rem": "6rem",
+   "--sizes--100px-6-25rem": "6.25rem",
+   "--sizes--104px-6-5rem": "6.5rem",
+   "--sizes--108px-6-75rem": "6.75rem",
+   "--sizes--112px-7-0rem": "7rem",
+   "--sizes--116px-7-25rem": "7.25rem",
+   "--sizes--120px-7-5rem": "7.5rem",
+   "--sizes--124px-7-75rem": "7.75rem",
+   "--sizes--128px-8rem": "8rem",
+   "--sizes--132px-8-25rem": "8.25rem",
+   "--sizes--136px-8-5rem": "8.5rem",
+   "--sizes--140px-8-75rem": "8.75rem",
+   "--sizes--144px-9rem": "9rem",
+   "--sizes--148px-9-25rem": "9.25rem",
+   "--sizes--152px-9-5rem": "9.5rem",
+   "--sizes--156px-9-75rem": "9.75rem",
+   "--sizes--160px-10rem": "10rem",
+   "--sizes--168px-10-5rem": "10.5rem",
+   "--sizes--176px-11rem": "11rem",
+   "--sizes--184px-11-5rem": "11.5rem",
+   "--sizes--192px-12rem": "12rem",
+   "--sizes--200px-12-5rem": "12.5rem",
+   "--sizes--208px-13rem": "13rem",
+   "--sizes--216px-13-5rem": "13.5rem",
+   "--sizes--224px-14rem": "14rem",
+   "--sizes--232px-14-5rem": "14.5rem",
+   "--sizes--240px-15rem": "15rem",
+   "--sizes--248px-15-5rem": "15.5rem",
+   "--sizes--256px-16rem": "16rem",
+   "--sizes--264px-16-5rem": "16.5rem",
+   "--sizes--272px-17rem": "17rem",
+   "--sizes--280px-17-5rem": "17.5rem",
+   "--sizes--288px-18rem": "18rem",
+   "--sizes--296px-18-5rem": "18.5rem",
+   "--sizes--304px-19rem": "19rem",
+   "--sizes--312px-19-5rem": "19.5rem",
+   "--sizes--320px-20rem": "20rem",
+   "--sizes--336px-21rem": "21rem",
+   "--sizes--352px-22rem": "22rem",
+   "--sizes--368px-23rem": "23rem",
+   "--sizes--384px-24rem": "24rem",
+   "--sizes--400px-25rem": "25rem",
+   "--sizes--416px-26rem": "26rem",
+   "--sizes--432px-27rem": "27rem",
+   "--sizes--448px-28rem": "28rem",
+   "--sizes--464px-29rem": "29rem",
+   "--sizes--480px-30rem": "30rem",
+   "--sizes--screen-xl": "1920px",
+   "--sizes--screen-md": "991px",
+   "--sizes--screen-sm": "768px",
+   "--sizes--screen-xs": "480px",
+   "--sizes--screen-lg": "1440px",
+   "--typography--h1": "var(--sizes--36px-2-25rem)",
+   "--typography--h2": "var(--sizes--24px-1-5rem)",
+   "--typography--h3": "var(--sizes--24px-1-5rem)",
+   "--typography--h4": "var(--sizes--24px-1-5rem)",
+   "--typography--h5": "var(--sizes--32px-2-0rem)",
+   "--typography--h6": "var(--sizes--16px-1-0rem)",
+   "--typography--h7": "var(--sizes--18px-1-125rem)",
+   "--typography--p-l": "var(--sizes--16px-1-0rem)",
+   "--typography--p-m": "var(--sizes--16px-1-0rem)",
+   "--typography--lineheight-lead": "76.923%",
+   "--black--800": "#180102f2",
+   "--typography--lineheight-h1": "105%",
+   "--black--700": "#180102e6",
+   "--typography--lineheight-h2": "114.286%",
+   "--typography--lineheight-h3": "118.75%",
+   "--typography--lineheight-h4": "125%",
+   "--typography--lineheight-h5": "106.25%",
+   "--typography--lineheight-h6": "127.273%",
+   "--typography--lineheight-h7": "127.273%",
+   "--typography--lineheight-p-l": "150%",
+   "--typography--lineheight-p-m": "150%",
+   "--black--600": "#180102d9",
+   "--service--disabled": "#18010233",
+   "--service--error": "#f16b46",
+   "--white--800": "#f8f0e3f2",
+   "--white--700": "#f8f0e3e6",
+   "--white--600": "#f8f0e3d9",
+   "--white--500": "#f8f0e3cc",
+   "--white--400": "#f8f0e3b3",
+   "--white--300": "#f8f0e366",
+   "--white--200": "#f8f0e333",
+   "--white--100": "#f8f0e31a",
+   "--white--50": "#f8f0e30d",
+   "--brown--700": "#473e31",
+   "--brown--600": "#473e31",
+   "--brown--500": "#60574a",
+   "--brown--400": "#7a7164",
+   "--brand--khaki": "#8d8465",
+   "--button-primary--buttonbackground": "var(--brand--orange)",
+   "--button-primary--buttontext": "var(--white--900)",
+   "--button-primary--buttonborder": "var(--brand--orange)",
+   "--button-primary--buttonbackgroundhover": "var(--black--900)",
+   "--button-primary--buttontexthover": "var(--white--900)",
+   "--button-primary--buttonborderhover": "var(--black--900)",
+   "--button-secondary--buttonbackground": "var(--brand--blue)",
+   "--button-secondary--buttontext": "var(--white--900)",
+   "--button-secondary--buttonborder": "var(--brand--blue)",
+   "--button-secondary--buttonbackgroundhover": "var(--black--900)",
+   "--button-secondary--buttontexthover": "var(--white--900)",
+   "--button-secondary--buttonborderhover": "var(--black--900)",
+   "--button-tertiary--buttonbackground": "#fff0",
+   "--button-tertiary--buttontext": "var(--black--900)",
+   "--button-tertiary--buttonborder": "var(--black--200)",
+   "--button-tertiary--buttonbackgroundhover": "#fff0",
+   "--button-tertiary--buttontexthover": "var(--brand--orange)",
+   "--button-tertiary--buttonborderhover": "var(--black--200)",
+   "--links--underline-color": "var(--black--1000\\<deleted\\|variable-7aeb2600-40c5-46be-829e-79b309692dd5\\>)",
+   "--black--500": "#180102cc",
+   "--black--1000<deleted|variable-7aeb2600-40c5-46be-829e-79b309692dd5>": "#0c0c0d"
+  },
+  "fontFaces": [
+   {
+    "family": "webflow-icons",
+    "weight": "normal",
+    "style": "normal",
+    "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3HAAAEnAAAADZoaGVhCXYFgQAABNQAAAAkaG"
+   },
+   {
+    "family": "Matter",
+    "weight": "600",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/69319c8ccab686999c29f73f_mattersemibold-webfont.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Matter",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/69319c7b6ef53cd8aedf4e0d_matterregular-webfont.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "ABC Maxi",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/69319c4183294b34243722cd_abcmaxiround-bold-webfont.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Matter",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/69319c4a83294b342437252a_mattermedium-webfont.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "spin",
+   "top-line-open",
+   "top-line-close",
+   "bottom-line-open",
+   "bottom-line-close",
+   "bullet-progress"
+  ],
+  "breakpoints": [
+   {
+    "v": "991px",
+    "w": 7
+   },
+   {
+    "v": "479px",
+    "w": 5
+   },
+   {
+    "v": "767px",
+    "w": 4
+   },
+   {
+    "v": "768px",
+    "w": 2
+   },
+   {
+    "v": "1920px",
+    "w": 2
+   },
+   {
+    "v": "480px",
+    "w": 2
+   },
+   {
+    "v": "1280px",
+    "w": 2
+   },
+   {
+    "v": "1024px",
+    "w": 1
+   },
+   {
+    "v": "1279px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1534,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 1404,
+    "top": 0,
+    "title": "Capable, safe, fun. Robots for everyone.",
+    "media": 16
+   },
+   {
+    "tag": "section",
+    "id": "demo",
+    "cls": "section",
+    "h": 1266,
+    "top": 1700,
+    "title": "Create new experiences.Shipping today.",
+    "media": 4
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 1055,
+    "top": 3263,
+    "title": "A modern platform for robotics development",
+    "media": 8
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 524,
+    "top": 4613,
+    "title": "Retail & hospitality",
+    "media": 10
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 939,
+    "top": 5433,
+    "title": "Building a world where robots operate everywhere people do",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 872,
+    "top": 6668,
+    "title": "Real robots, real fun",
+    "media": 48
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "section",
+    "h": 905,
+    "top": 7836,
+    "title": "Make it yours",
+    "media": 3
+   }
+  ],
+  "navLinks": [],
+  "ctas": [
+   "Request Robot",
+   "Play video",
+   "More about us",
+   "Request Robot"
+  ],
+  "pageHeight": 9398,
+  "counts": {
+   "canvas": 9,
+   "videos": 29,
+   "imgs": 55,
+   "svgs": 7,
+   "iframes": 0,
+   "domNodes": 549
+  }
+ },
+ "tech": {
+  "gsap": true,
+  "gsapVersion": "3.15.0",
+  "scrollTrigger": true,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": true,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": true,
+  "webflow": true,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "plausible"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://plausible.io/js/pa-v0lY3xKT_L4BFdrerVM2j.js",
+  "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6931911db0300aa6e7e3fc81",
+  "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/js/webflow.schunk.48d7f506ea681f01.js",
+  "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/js/webflow.schunk.72748eb3fb7509fc.js",
+  "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/js/webflow.fcbc6d41.ba351fa418b7cf1e.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/gsap.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollTrigger.min.js",
+  "https://cdn.prod.website-files.com/gsap/3.15.0/ScrollToPlugin.min.js",
+  "https://cdn.jsdelivr.net/npm/@splidejs/splide@4.1.4/dist/js/splide.min.js",
+  "https://cdn.jsdelivr.net/npm/@splidejs/splide-extension-auto-scroll@0.5.3/dist/js/splide-extension-auto-scroll.min.js",
+  "https://unpkg.com/@rive-app/canvas",
+  "https://faunarobotics.com/node_modules/@glidejs/glide/dist/glide.min.js"
+ ],
+ "internal": [
+  "https://faunarobotics.com/product",
+  "https://faunarobotics.com/company",
+  "https://faunarobotics.com/news",
+  "https://faunarobotics.com/privacy-policy",
+  "https://faunarobotics.com/data-processing"
+ ],
+ "perf": {
+  "ttfb": 142,
+  "dcl": 529,
+  "load": 1679,
+  "lcp": 632,
+  "lcpEl": "VIDEO",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "jQuery",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Rive",
+   "Splide"
+  ],
+  "where": {
+   "jQuery": [
+    "001-jquery-3.5.1.min.dc5e7f18c8.js",
+    "003-webflow.schunk.72748eb3fb7509fc.js"
+   ],
+   "GSAP": [
+    "004-ScrollToPlugin.min.js",
+    "006-gsap.min.js",
+    "007-ScrollTrigger.min.js"
+   ],
+   "ScrollTrigger": [
+    "004-ScrollToPlugin.min.js",
+    "006-gsap.min.js",
+    "007-ScrollTrigger.min.js"
+   ],
+   "SplitText/SplitType": [
+    "006-gsap.min.js"
+   ],
+   "Rive": [
+    "008-webflow.schunk.48d7f506ea681f01.js",
+    "011-rive.js"
+   ],
+   "Splide": [
+    "009-splide.min.js",
+    "010-splide-extension-auto-scroll.min.js"
+   ]
+  },
+  "gsapVersion": "3.15.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 11
+ },
+ "network": {
+  "requests": 83,
+  "totalKb": 20832,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 22
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 0
+   },
+   "Image": {
+    "n": 29,
+    "kb": 351
+   },
+   "Script": {
+    "n": 12,
+    "kb": 358
+   },
+   "Font": {
+    "n": 1,
+    "kb": 30
+   },
+   "Media": {
+    "n": 28,
+    "kb": 17855
+   },
+   "Fetch": {
+    "n": 10,
+    "kb": 2215
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.prod.website-files.com",
+   "d3e54v103j8qbb.cloudfront.net",
+   "plausible.io",
+   "cdn.jsdelivr.net",
+   "media.faunarobotics.com",
+   "unpkg.com"
+  ],
+  "fontFiles": [
+   "https://cdn.prod.website-files.com/6931911db0300aa6e7e3fc81/69319c4a83294b342437252a_mattermedium-webfont.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://media.faunarobotics.com/v/1227975273.e5581d377ec0.h264.mp4",
+    "kb": 3399,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1161250972.5d129577db8d.h264.mp4",
+    "kb": 3153,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1227975304.f5633dad9d52.h264.mp4",
+    "kb": 2298,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1227975274.21831cc56a73.h264.mp4",
+    "kb": 2275,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1157999131.a4f5a914d3c8.h264.mp4",
+    "kb": 1684,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1157999121.9cb7e3439578.h264.mp4",
+    "kb": 1354,
+    "type": "Media"
+   },
+   {
+    "url": "https://media.faunarobotics.com/v/1157535205.ab73789ce388.h264.mp4",
+    "kb": 1107,
+    "type": "Media"
+   },
+   {
+    "url": "https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm",
+    "kb": 1016,
+    "type": "Fetch"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "32px",
+   "lineHeight": "34px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 84
+}

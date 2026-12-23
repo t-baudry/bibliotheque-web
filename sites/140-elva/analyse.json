@@ -1,0 +1,62 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "app vidéo IA",
+ "style": [
+  "dark tech",
+  "photographique",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site d'une app mobile qui monte les vidéos avec l'IA : un téléphone au centre de l'écran sert de fenêtre sur des portraits lumineux, sur fond de texte géant flouté.",
+ "ambiance": "Noir profond, portraits chauds dorés, texte blanc ; Neue Haas Grotesk Display en grand corps serré, reprises floues et dédoublées du texte en arrière-plan.",
+ "hero": "Maquette de téléphone centrée dont l'écran laisse voir un visage en gros plan ; titre blanc sur trois lignes dans le téléphone et même phrase géante floutée derrière.",
+ "points_forts": [
+  "Le cadre du téléphone sert de masque qui s'agrandit jusqu'au plein écran",
+  "Texte géant flouté en arrière-plan qui répète le message du premier plan",
+  "Passage du portrait unique à une mosaïque de bulles pour illustrer le montage",
+  "Deux CTA constants en haut à droite : menu et « Try Yourself »"
+ ],
+ "techniques": [
+  "Bundle Vite sur mesure avec Three.js et 26 shaders",
+  "Scène « GravityBalls » pour les bulles de vidéos",
+  "GSAP et ScrollTrigger pour le menu",
+  "Onze vidéos chargées (environ 15 Mo)"
+ ],
+ "a_reprendre_pour": [
+  "Landing d'application mobile grand public",
+  "Produit IA créatif qui veut de l'émotion plutôt que des captures d'écran"
+ ],
+ "limites": [
+  "CLS de 0,65 : la mise en page saute au chargement",
+  "Texte flou superposé parfois illisible, surtout sur mobile",
+  "Pas de H1 ni de bouton de téléchargement évident"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-02.jpg",
+   "idee": "Téléphone centré comme fenêtre sur un portrait, titre dedans et texte géant flouté derrière."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Message repris en arrière-plan en grand, flou et dédoublé, comme un écho."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Le masque du téléphone s'ouvre sur le plein écran pendant que le titre change."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-11.jpg",
+   "idee": "Mosaïque de bulles vidéo dans l'écran du téléphone pour montrer le tri des rushs."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page1-01.jpg",
+   "idee": "Titre en deux lignes sur grand mot fantôme, fil d'Ariane et deux boutons."
+  }
+ ]
+}

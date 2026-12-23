@@ -1,0 +1,1 @@
+import{VO as e,fk as t}from"./6ec9a0fa.Cfjk8gKZ.js";import{gt as n,in as r}from"./630ba094.oR3-58cj.js";function i({children:i,ignoreBranding:a=!1}){let{primaryButton:{typography:{size:o}={}}}=t();return!o||a?n(e,{size:`medium`,children:i}):n(r,{children:i})}export{i as t};

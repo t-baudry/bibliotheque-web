@@ -1,0 +1,49 @@
+{
+ "type": "campagne/expérience",
+ "secteur": "jeu de marque mode",
+ "style": [
+  "luxe/raffiné",
+  "illustratif",
+  "monochrome"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Mini-site de jeu narratif à base d'IA pour une maison de luxe italienne ; tout le contenu est derrière une connexion, la capture s'arrête à l'écran d'accueil.",
+ "ambiance": "Nuit noire et lumières dorées d'un manoir illustré, Gucci Serif en capitales crème, bouton blanc unique.",
+ "hero": "Illustration d'un manoir éclairé derrière une grille, logo en haut, titre du jeu en serif capitales au centre bas, bouton « Connexion » et sélecteur de langue.",
+ "points_forts": [
+  "Illustration de décor très soignée qui pose l'intrigue en une image",
+  "Écran d'accueil réduit à l'essentiel : titre, accroche, un bouton",
+  "Version mobile recadrée sur la grille et l'allée du manoir"
+ ],
+ "techniques": [
+  "Vue avec GSAP, ScrollTrigger et SplitText",
+  "Howler pour l'ambiance sonore",
+  "OneTrust pour le consentement"
+ ],
+ "a_reprendre_pour": [
+  "Jeu ou concours de marque avec inscription obligatoire",
+  "Page d'attente d'une campagne narrative"
+ ],
+ "limites": [
+  "Capture cassée : contenu derrière une connexion, toutes les vues montrent le même écran et la page interne est vide",
+  "Aucun contenu accessible sans compte"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Décor illustré nocturne, titre serif crème et un seul bouton de connexion."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "mobile-02.jpg",
+   "idee": "Écran de connexion mobile cadré sur la grille du manoir, bouton blanc bien détaché."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Bannière cookies translucide posée sur le décor sans le casser."
+  }
+ ]
+}

@@ -1,0 +1,205 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>The Power of Storytelling</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>The Power of Storytelling</h1>
+<li>Site : [<a href="https://storytelling.noomoagency.com/](https://storytelling.noomoagency.com/" target="_blank" rel="noopener">https://storytelling.noomoagency.com/](https://storytelling.noomoagency.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : studio/agence — secteur : agence digitale</li>
+<li>Style : 3D/WebGL, ludique/expérimental</li>
+<li>Note d&#x27;inspiration : 1/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Site expérimental d&#x27;une agence sur le récit numérique ; la capture n&#x27;a montré que l&#x27;écran de chargement : une petite plume sur un dégradé lavande.</p>
+<p><b>Ambiance :</b> Dégradé lavande, pictogramme noir au centre ; polices TTNeoris et TheSeasons annoncées dans les données mais jamais affichées.</p>
+<p><b>Hero :</b> Non visible : chargeur central (plume qui change de forme) sur fond lavande, sur toutes les vues.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Chargeur à pictogramme qui se transforme (plume, branche, oiseau), simple et calme</li>
+<li>Dégradé pastel doux qui pose une ambiance avant tout contenu</li>
+<li>Même écran centré sur mobile, sans adaptation particulière à prévoir</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt et Vue</li>
+<li>Three.js avec une quarantaine de shaders pour le récit en WebGL</li>
+<li>GSAP, ScrollTrigger et SplitText</li>
+<h2>À réutiliser pour</h2>
+<li>écran de chargement d&#x27;un site narratif ou d&#x27;une campagne</li>
+<li>aucune autre référence exploitable depuis cette capture</li>
+<h2>Limites</h2>
+<li>Capture cassée : chargeur bloquant sur toutes les vues desktop, mobile et page contact</li>
+<li>Contenu inaccessible sans WebGL, aucune lecture possible du site réel</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Pictogramme minuscule qui change de forme au centre d&#x27;un dégradé pastel pendant le chargement. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>loader/intro</b> — Le pictogramme passe de la plume à l&#x27;oiseau : une métamorphose comme indicateur d&#x27;attente. ([capture](captures/desktop-04.jpg))</li>
+<li><b>loader/intro</b> — Version mobile identique, pictogramme centré sur le même dégradé. ([capture](captures/mobile-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, Nuxt, ScrollTrigger, SplitText/SplitType, Three.js, Vue, WebGL</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 40 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#29345a"></i>#29345a</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#29345a"></i>#29345a</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#f5f5f5"></i>#f5f5f5</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>TTNeoris · TheSeasons</p>
+<h3>Fichiers de police chargés</h3>
+<li>fonnts.com-theseasons-it.CUCq9ttA.otf</li>
+<li>TTNeorisTrialRegular.CykOY4gR.ttf</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>TheSeasons, serif</td><td>280.8px</td><td>400</td><td>280.8px</td><td>-1.44px</td><td>none</td></tr>
+<tr><td>h2</td><td>TTNeoris, ui-sans-serif, system-ui, sans-serif, &quot;A</td><td>66px</td><td>400</td><td>60px</td><td>-1.98px</td><td>none</td></tr>
+<tr><td>p</td><td>TTNeoris, ui-sans-serif, system-ui, sans-serif, &quot;A</td><td>50px</td><td>400</td><td>46px</td><td>-1px</td><td>none</td></tr>
+<tr><td>a</td><td>TTNeoris, ui-sans-serif, system-ui, sans-serif, &quot;A</td><td>66px</td><td>400</td><td>60px</td><td>-1.98px</td><td>none</td></tr>
+<tr><td>body</td><td>TTNeoris, ui-sans-serif, system-ui, sans-serif, &quot;A</td><td>10px</td><td>400</td><td>15px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>50px (163) · 66px (97) · 26px (50) · 18px (29) · 208px (26) · 280.8px (12) · 38px (10) · 10px (5) · 30px (4)</p>
+<h3>Arrondis</h3>
+<p>9999px · 50% · 100px · 4px · 20px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.65 0.3s ×9</li>
+<li>cubic-bezier(0.65 0.5s ×2</li>
+<li>ease 0.3s ×1</li>
+<li>ease-in-out 0.3s ×1</li>
+<li>cubic-bezier(0.4 0.3s ×1</li>
+<li>cubic-bezier(0.4 0.5s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>1024px · 767px · 320px · 768px · 1280px · 1440px · 410px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>heroTitleEntrance, heroLetterPop, heroTitleGlowIdle, rotate_inner-0c12ac35, lineAnimationSmall-f5d2af36, lineAnimationBig-f5d2af36</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--font-sans: ui-sans-serif,system-ui,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;;
+--font-serif: &quot;TheSeasons&quot;,ui-sans-serif,system-ui,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;;
+--font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,&quot;Liberation Mono&quot;,&quot;Courier New&quot;,monospace;
+--color-black: #000;
+--color-white: #fff;
+--spacing: .1rem;
+--radius-xs: .4rem;
+--ease-in-out: cubic-bezier(.65,.05,.36,1);
+--blur-xs: 4px;
+--blur-sm: 8px;
+--blur-lg: 16px;
+--blur-2xl: 40px;
+--default-transition-duration: .15s;
+--default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+--default-font-family: var(--font-sans);
+--default-mono-font-family: var(--font-mono);
+--radius: 2.4rem;
+--color-dark-400: #060b1d;
+--color-dark-500: #051125;
+--color-brand-white: #f5f5f5;
+--color-brand-blue: #3762be;
+--color-brand-blue-200: #88aeff;
+--color-brand-blue-300: #062969;
+--color-brand-blue-500: #143a8a;
+--color-brand-blue-600: #00276e;
+--color-brand-black: #29345a;
+--color-brand-rose-200: #6248a4;
+--spacing-0: 0;
+--spacing-14: 1.4rem;
+--spacing-16: 1.6rem;
+--spacing-20: 2rem;
+--spacing-24: 2.4rem;
+--spacing-26: 2.6rem;
+--spacing-28: 2.8rem;
+--spacing-30: 3rem;
+--spacing-32: 3.2rem;
+--spacing-33: 3.3rem;
+--spacing-40: 4rem;
+--spacing-46: 4.6rem;
+--spacing-60: 6rem;
+--spacing-66: 6.6rem;
+--spacing-134: 13.4rem;
+--spacing-145: 14.5rem;
+--spacing-available: calc(100svh - var(--spacing));
+--font-sans-regular: &quot;TTNeoris&quot;,ui-sans-serif,system-ui,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;;
+--text-16: 1.6rem;
+--text-18: 1.8rem;
+--text-26: 2.6rem;
+--text-38: 3.8rem;
+--text-50: 5rem;
+--text-66: 6.6rem;
+--text-145: 14.5rem;
+--text-208: 20.8rem;
+--tracking-1-: -.01em;
+--tracking-2-: -.02em;
+--tracking-3-: -.03em;
+--font-weight-300: 300;
+--radius-7: .7rem;
+--radius-full: 9999px;
+--z-index-1: 1;
+--z-index-2: 2;
+--z-index-3: 3;
+--z-index-4: 4;
+--z-index-5: 5;
+--z-index-9: 9;
+--z-index-10: 10;
+--z-index-20: 20;
+--opacity-0: 0;
+--opacity-70: .7;
+--opacity-100: 1;
+--ease-linear: linear;
+--container-padding: 2rem;
+--container-padding-xs: 1.6rem;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 38970 px — 729 nœuds DOM — canvas 1, vidéos 0, images 10</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .parent home-hero h-screen</td><td>900</td><td>The powerof digital</td><td>2</td></tr>
+<tr><td>2</td><td>footer .flex xs:pb-0 lg:pb-30 flex-col justify-b</td><td>900</td><td></td><td>2</td></tr>
+</table>
+<p><b>Navigation :</b> Agency · Labs · Contact · Home · Agency · Labs · Contact · Instagram · x · Linkedin</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Noomo | The power of digital Storytelling</li>
+<li>Description : An immersive 3D websitesite exploring the principles of digital storytelling — through real Noomo projects for Salesforce, AMD, Coinbase , Intel and Vogue.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 0/10</li>
+<h3>Plan des titres</h3>
+<li>H2 The powerof digital</li>
+<li>H1 storytelling</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 141 ms · LCP 540 ms (IMG.h-36) · CLS 0 · load 485 ms</li>
+<li>66 requêtes · 7187 Ko transférés</li>
+<li>Par type : Document 1 req / 6 Ko, Stylesheet 2 req / 12 Ko, Image 38 req / 1155 Ko, Script 5 req / 678 Ko, Other 2 req / 1 Ko, Font 2 req / 124 Ko, Fetch 16 req / 5211 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>3520 Ko — Fetch — <a href="https://storytelling.noomoagency.com/models/v20.glb" target="_blank" rel="noopener">https://storytelling.noomoagency.com/models/v20.glb</a></li>
+<li>1137 Ko — Fetch — <a href="https://storytelling.noomoagency.com/textures/wooden_studio_19_1k.hdr" target="_blank" rel="noopener">https://storytelling.noomoagency.com/textures/wooden_studio_19_1k.hdr</a></li>
+<li>484 Ko — Script — <a href="https://storytelling.noomoagency.com/_nuxt/CbdjwYMp.js" target="_blank" rel="noopener">https://storytelling.noomoagency.com/_nuxt/CbdjwYMp.js</a></li>
+<li>181 Ko — Script — <a href="https://www.googletagmanager.com/gtag/js?id=G-7H4C5RTJQM" target="_blank" rel="noopener">https://www.googletagmanager.com/gtag/js?id=G-7H4C5RTJQM</a></li>
+<li>178 Ko — Image — <a href="https://storytelling.noomoagency.com/textures/icen.jpg" target="_blank" rel="noopener">https://storytelling.noomoagency.com/textures/icen.jpg</a></li>
+<li>153 Ko — Image — <a href="https://storytelling.noomoagency.com/textures/waves.jpg" target="_blank" rel="noopener">https://storytelling.noomoagency.com/textures/waves.jpg</a></li>
+<li>114 Ko — Font — <a href="https://storytelling.noomoagency.com/_nuxt/TTNeorisTrialRegular.CykOY4gR.ttf" target="_blank" rel="noopener">https://storytelling.noomoagency.com/_nuxt/TTNeorisTrialRegular.CykOY4gR.ttf</a></li>
+<li>109 Ko — Image — <a href="https://storytelling.noomoagency.com/textures/crystals/2.jpg" target="_blank" rel="noopener">https://storytelling.noomoagency.com/textures/crystals/2.jpg</a></li>
+<li>Services tiers : www.googletagmanager.com, region1.google-analytics.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;73.32px&#x27;, &#x27;lineHeight&#x27;: &#x27;73.32px&#x27;} · corps : 10px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://storytelling.noomoagency.com/contacts" target="_blank" rel="noopener">https://storytelling.noomoagency.com/contacts</a></li></main></body></html>

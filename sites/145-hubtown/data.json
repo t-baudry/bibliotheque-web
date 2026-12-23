@@ -1,0 +1,558 @@
+{
+ "id": 145,
+ "name": "Hubtown",
+ "sourceUrl": "https://hubtown.co.in/",
+ "capturedAt": "2026-12-22T21:45:13.908Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": "Sound Off",
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://hubtown.co.in/about",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://hubtown.co.in/projects",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://hubtown.co.in/careers",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": []
+ },
+ "httpStatus": 200,
+ "url": "https://hubtown.co.in/",
+ "title": "Hubtown Limited | Leading Real Estate Developer in India",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Hubtown Limited (formerly known as Ackruti City Limited) is one of India’s leading real estate developers, with over four decades of experience developing residential and commercial spaces and IT parks across India. The company primarily focuses on the Mumbai Metropolitan Region, Pune, and Gujarat. Hubtown has successfully delivered over 45 million sq. ft. of real estate, with an additional 20 million sq. ft. currently under development and 10 million sq. ft. planned for upcoming projects.",
+  "canonical": "https://hubtown.co.in/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "ogTitle": null,
+  "ogImage": "https://hubtown.co.in/images/share_asset.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "WebSite",
+   "WebPage"
+  ],
+  "h1Count": 0,
+  "headings": [],
+  "imgs": 0,
+  "imgNoAlt": 0,
+  "favicon": "https://hubtown.co.in/images/favicon/favicon.ico",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#020a18",
+    "w": 1296000
+   },
+   {
+    "v": "#d5e0ff",
+    "w": 10133
+   },
+   {
+    "v": "#000000",
+    "w": 310
+   },
+   {
+    "v": "#020a19",
+    "w": 36
+   }
+  ],
+  "text": [
+   {
+    "v": "#d5e0ff",
+    "w": 97
+   },
+   {
+    "v": "#000000",
+    "w": 56
+   },
+   {
+    "v": "#020a18",
+    "w": 27
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Commit Mono",
+    "w": 88
+   },
+   {
+    "v": "ui-sans-serif",
+    "w": 56
+   },
+   {
+    "v": "Grotesk Bold",
+    "w": 36
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "30px",
+    "w": 162
+   },
+   {
+    "v": "8.25px",
+    "w": 45
+   },
+   {
+    "v": "9px",
+    "w": 26
+   },
+   {
+    "v": "12px",
+    "w": 23
+   }
+  ],
+  "radius": [
+   {
+    "v": "10px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [],
+  "typo": {
+   "a": {
+    "family": "\"Commit Mono\", monospace",
+    "size": "9px",
+    "weight": "400",
+    "lineHeight": "13.5px",
+    "letterSpacing": "1.44px",
+    "transform": "uppercase",
+    "color": "#d5e0ff",
+    "sample": "About Us About"
+   },
+   "button": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Login"
+   },
+   "body": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Hubtown Limited | Leading Real Estate Developer in India100% Loading content 100"
+   }
+  },
+  "cssVars": {
+   "--tw-bg-opacity": "1"
+  },
+  "fontFaces": [
+   {
+    "family": "Grotesk Regular",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../fonts/grotesk-regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Grotesk Bold",
+    "weight": "700",
+    "style": "",
+    "src": "url(\"../fonts/grotesk-bold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Grotesk Light",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"../fonts/grotesk-light.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Commit Mono",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../fonts/commit-mono.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "Commit Mono Bold",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"../fonts/commit-mono-bold.ttf\") format(\"truetype\")"
+   }
+  ],
+  "keyframes": [
+   "colFrom1-f17dfb82",
+   "colFrom0-f17dfb82",
+   "rowFrom1-f17dfb82",
+   "rowFrom0-f17dfb82",
+   "draw-f17dfb82",
+   "triGrow-f17dfb82",
+   "showLetters-f17dfb82"
+  ],
+  "breakpoints": [
+   {
+    "v": "1024px",
+    "w": 8
+   },
+   {
+    "v": "768px",
+    "w": 7
+   },
+   {
+    "v": "1366px",
+    "w": 2
+   },
+   {
+    "v": "767px",
+    "w": 2
+   },
+   {
+    "v": "480px",
+    "w": 1
+   },
+   {
+    "v": "1536px",
+    "w": 1
+   },
+   {
+    "v": "1921px",
+    "w": 1
+   },
+   {
+    "v": "2560px",
+    "w": 1
+   },
+   {
+    "v": "3840px",
+    "w": 1
+   },
+   {
+    "v": "375px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1400,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": "__nuxt",
+    "cls": "",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "js-css2drenderer",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed top-0 right-0 h-full w-[20px] z-[999] opacity-0 transition-opacity duratio",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed top-0 right-0 h-full w-[20px] z-[999] opacity-0 transition-opacity duratio",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 0,
+   "svgs": 20,
+   "iframes": 0,
+   "domNodes": 849
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "179",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": true,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [
+   "sanity"
+  ],
+  "analytics": [
+   "googletagmanager",
+   "gtag"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-R5HTBMW0V3",
+  "https://hubtown.co.in/gtag-init.js",
+  "https://hubtown.co.in/_nuxt/u1ipQrxM.js"
+ ],
+ "internal": [
+  "https://hubtown.co.in/about",
+  "https://hubtown.co.in/projects",
+  "https://hubtown.co.in/careers",
+  "https://hubtown.co.in/contact",
+  "https://hubtown.co.in/news"
+ ],
+ "perf": {
+  "ttfb": 258,
+  "dcl": 900,
+  "load": 900,
+  "lcp": 548,
+  "lcpEl": "DIV.mb-14",
+  "cls": 0.482
+ },
+ "libs": {
+  "detected": [
+   "Lil-GUI/Tweakpane (debug)",
+   "Sanity",
+   "ScrollTrigger",
+   "Lenis",
+   "GSAP",
+   "SplitText/SplitType",
+   "Three.js",
+   "Postprocessing",
+   "Theatre.js",
+   "Vue",
+   "Nuxt",
+   "Virtual scroll",
+   "Barba.js"
+  ],
+  "where": {
+   "Lil-GUI/Tweakpane (debug)": [
+    "001-651Dh9dk.js"
+   ],
+   "Sanity": [
+    "002-ocXXpsJX.js",
+    "005-Bmtl4jgW.js",
+    "007-u1ipQrxM.js"
+   ],
+   "ScrollTrigger": [
+    "006-DFx-XpBD.js",
+    "007-u1ipQrxM.js"
+   ],
+   "Lenis": [
+    "006-DFx-XpBD.js",
+    "007-u1ipQrxM.js",
+    "008-0HLO-J_r.js",
+    "014-DXkv93hD.js",
+    "015-DRfxYBn4.js",
+    "016-Cd0rH1_E.js",
+    "020-JFwdWLci.js",
+    "021-CvQchuBp.js",
+    "styles.css"
+   ],
+   "GSAP": [
+    "007-u1ipQrxM.js"
+   ],
+   "SplitText/SplitType": [
+    "007-u1ipQrxM.js"
+   ],
+   "Three.js": [
+    "007-u1ipQrxM.js"
+   ],
+   "Postprocessing": [
+    "007-u1ipQrxM.js"
+   ],
+   "Theatre.js": [
+    "007-u1ipQrxM.js"
+   ],
+   "Vue": [
+    "007-u1ipQrxM.js",
+    "010-613.v3.0.0.cb247e7a275cc641b777.js"
+   ],
+   "Nuxt": [
+    "007-u1ipQrxM.js",
+    "021-CvQchuBp.js"
+   ],
+   "Virtual scroll": [
+    "007-u1ipQrxM.js"
+   ],
+   "Barba.js": [
+    "020-JFwdWLci.js"
+   ]
+  },
+  "gsapVersion": "3.13.0",
+  "threeRevision": null,
+  "shaders": 23,
+  "scripts": 21
+ },
+ "network": {
+  "requests": 97,
+  "totalKb": 23250,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 8
+   },
+   "Script": {
+    "n": 16,
+    "kb": 1016
+   },
+   "Font": {
+    "n": 4,
+    "kb": 291
+   },
+   "Other": {
+    "n": 9,
+    "kb": 129
+   },
+   "Stylesheet": {
+    "n": 8,
+    "kb": 14
+   },
+   "Fetch": {
+    "n": 49,
+    "kb": 18406
+   },
+   "Media": {
+    "n": 8,
+    "kb": 3166
+   },
+   "Image": {
+    "n": 1,
+    "kb": 220
+   },
+   "Preflight": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "thirdPartyHosts": [
+   "www.googletagmanager.com",
+   "region1.google-analytics.com",
+   "edge.marker.io",
+   "api.marker.io"
+  ],
+  "fontFiles": [
+   "https://hubtown.co.in/fonts/grotesk-regular.woff2",
+   "https://hubtown.co.in/fonts/grotesk-light.woff2",
+   "https://hubtown.co.in/fonts/grotesk-bold.woff2",
+   "https://hubtown.co.in/fonts/commit-mono.otf"
+  ],
+  "biggest": [
+   {
+    "url": "https://hubtown.co.in/webgl/models/map.glb",
+    "kb": 7933,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://hubtown.co.in/webgl/textures/scene2_terrain_Normal.ktx2",
+    "kb": 2074,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://hubtown.co.in/webgl/models/scene_2-line.glb",
+    "kb": 1823,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://hubtown.co.in/webgl/models/scene_4.glb",
+    "kb": 1533,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://hubtown.co.in/audio/home-transition.wav",
+    "kb": 1412,
+    "type": "Media"
+   },
+   {
+    "url": "https://hubtown.co.in/audio/modal-open.wav",
+    "kb": 1085,
+    "type": "Media"
+   },
+   {
+    "url": "https://hubtown.co.in/webgl/textures/scene3_terrain_Normal.ktx2",
+    "kb": 943,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://hubtown.co.in/webgl/textures/map_terrain_normal.ktx2",
+    "kb": 929,
+    "type": "Fetch"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "15.0725px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 590
+}

@@ -1,0 +1,562 @@
+{
+ "id": 129,
+ "name": "Ten Years Away",
+ "sourceUrl": "https://ten.375.studio/en",
+ "capturedAt": "2026-12-22T20:58:21.610Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://ten.375.studio/en/year",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://ten.375.studio/en",
+ "title": "Ten Years Away - A graphic novel, of a true story",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "A graphic novel, of a true story, based on us. An interactive experience by Studio375.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "Ten Years Away - A graphic novel, of a true story",
+  "ogImage": null,
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [],
+  "imgs": 0,
+  "imgNoAlt": 0,
+  "favicon": null,
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#0d1429",
+    "w": 1296000
+   }
+  ],
+  "text": [
+   {
+    "v": "#cce8eb",
+    "w": 92
+   },
+   {
+    "v": "#000000",
+    "w": 10
+   }
+  ],
+  "border": [
+   {
+    "v": "#cce8eb",
+    "w": 2
+   }
+  ],
+  "fonts": [
+   {
+    "v": "valve",
+    "w": 102
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "160px",
+    "w": 34
+   },
+   {
+    "v": "15px",
+    "w": 7
+   },
+   {
+    "v": "12px",
+    "w": 3
+   },
+   {
+    "v": "14px",
+    "w": 2
+   },
+   {
+    "v": "20px",
+    "w": 2
+   }
+  ],
+  "radius": [
+   {
+    "v": "3px",
+    "w": 2
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.4 0.15s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "p": {
+    "family": "valve, \"valve Fallback\"",
+    "size": "20px",
+    "weight": "200",
+    "lineHeight": "30px",
+    "letterSpacing": "-0.5px",
+    "transform": "none",
+    "color": "#cce8eb",
+    "sample": "A comic, of a true story, ours."
+   },
+   "a": {
+    "family": "valve, \"valve Fallback\"",
+    "size": "14px",
+    "weight": "500",
+    "lineHeight": "21px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "Years"
+   },
+   "body": {
+    "family": "\"Times New Roman\"",
+    "size": "15px",
+    "weight": "500",
+    "lineHeight": "22.5px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "YearsAboutA comic, of a true story, ours....one year later... opssclick anywhere"
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+   "--spacing": "1rem",
+   "--font-weight-medium": "500",
+   "--font-weight-bold": "700",
+   "--font-weight-extrabold": "800",
+   "--tracking-widest": ".1em",
+   "--leading-tight": "1.25",
+   "--animate-pulse": "pulse 2s cubic-bezier(.4,0,.6,1)infinite",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--font-valve": "var(--font-valve)",
+   "--background": "#fff",
+   "--foreground": "#000",
+   "--storm": "#0d1429",
+   "--text-color": "#d65938",
+   "--text-blue": "#cce8eb",
+   "--bg-blue": "#a5d8dd",
+   "--font-size": "10px",
+   "--color-storm": "var(--storm)",
+   "--color-bg-blue": "var(--bg-blue)",
+   "--breakpoint-2xl": "2000px",
+   "--breakpoint-xxl": "1820px",
+   "--breakpoint-xl": "1711px",
+   "--breakpoint-lgx": "1360px",
+   "--breakpoint-lg": "1024px",
+   "--breakpoint-md": "760px",
+   "--breakpoint-sm": "648px"
+  },
+  "fontFaces": [
+   {
+    "family": "valve",
+    "weight": "200",
+    "style": "normal",
+    "src": "url(\"../media/PPValve_PlainExtralight-s.p.a7a80ad2.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "valve",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"../media/PPValve_PlainMedium-s.p.060723ce.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "valve",
+    "weight": "500",
+    "style": "italic",
+    "src": "url(\"../media/PPValve_PlainMediumItalic-s.p.253c2a0e.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "valve",
+    "weight": "800",
+    "style": "normal",
+    "src": "url(\"../media/PPValve_PlainExtrabold-s.p.27b7fa26.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "valve Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   }
+  ],
+  "keyframes": [
+   "pulse"
+  ],
+  "breakpoints": [
+   {
+    "v": "760px",
+    "w": 3
+   },
+   {
+    "v": "1024px",
+    "w": 3
+   },
+   {
+    "v": "1360px",
+    "w": 2
+   },
+   {
+    "v": "1490px",
+    "w": 2
+   },
+   {
+    "v": "1670px",
+    "w": 2
+   },
+   {
+    "v": "1820px",
+    "w": 2
+   },
+   {
+    "v": "2000px",
+    "w": 2
+   },
+   {
+    "v": "1023px",
+    "w": 2
+   },
+   {
+    "v": "648px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 455,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "lg:pt-[13vh] 2xl:pt-[25rem] lgx:pt-[20rem] lx:pt-[16rem] xl:pt-[20rem] md:pt-[21",
+    "h": 260,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed bottom-[2rem] lgx:bottom-[5rem] left-0 right-0 px-[2rem] lgx:px-[50px] poi",
+    "h": 680,
+    "top": 170,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Years",
+    "href": "https://ten.375.studio/en/year"
+   },
+   {
+    "t": "About",
+    "href": "https://ten.375.studio/en/about"
+   },
+   {
+    "t": "",
+    "href": "https://ten.375.studio/en"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 0,
+   "svgs": 4,
+   "iframes": 0,
+   "domNodes": 375
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "182",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": true,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.googletagmanager.com/gtag/js?id=G-156PBYTC0N&cx=c&gtm=4e6cg1h1",
+  "https://ten.375.studio/_next/static/chunks/1077c05a100d3fac.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/928205e84a888a30.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/b7edf05693353632.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/d87ff57542544673.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/851d4277a034fc7e.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/12b2d7cf17fa7a61.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/73e20d81b6cd482b.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/turbopack-494989a888b4f033.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/b3266814fd97a654.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/turbopack-a185404f7d761101.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/sGxB9tMV5XSn7RWjuBefp/_ssgManifest.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/sGxB9tMV5XSn7RWjuBefp/_buildManifest.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/9df9f77df5abc795.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/98df9078e6c889fe.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/a4cab992b12e130d.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/turbopack-ae7fbcbb27cf8049.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/7c1a93fb946fca28.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/turbopack-72af85a17cbe29bc.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/5ae42b5062a5e195.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/turbopack-ef7c4f7fa7895491.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-MXPTHXJ7",
+  "https://ten.375.studio/_next/static/chunks/cdb241964084a331.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/6098b582e7ee4953.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g",
+  "https://ten.375.studio/_next/static/chunks/ffe45234e0468d22.js?dpl=dpl_EMDtBGXJrovAMgjiYKKwcsMxGA2g"
+ ],
+ "internal": [
+  "https://ten.375.studio/en/year",
+  "https://ten.375.studio/en/about"
+ ],
+ "perf": {
+  "ttfb": 284,
+  "dcl": 335,
+  "load": 458,
+  "lcp": 580,
+  "lcpEl": "DIV.flex",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Next.js",
+   "GSAP",
+   "SplitText/SplitType",
+   "Lenis",
+   "Howler (audio)",
+   "Virtual scroll",
+   "Three.js",
+   "React Three Fiber",
+   "ScrollTrigger",
+   "React"
+  ],
+  "where": {
+   "Next.js": [
+    "004-b3266814fd97a654.js",
+    "007-73e20d81b6cd482b.js",
+    "009-b7edf05693353632.js",
+    "013-d87ff57542544673.js",
+    "014-9df9f77df5abc795.js",
+    "026-a4cab992b12e130d.js",
+    "030-7c1a93fb946fca28.js",
+    "031-5ae42b5062a5e195.js"
+   ],
+   "GSAP": [
+    "008-12b2d7cf17fa7a61.js",
+    "012-928205e84a888a30.js",
+    "014-9df9f77df5abc795.js",
+    "026-a4cab992b12e130d.js",
+    "031-5ae42b5062a5e195.js"
+   ],
+   "SplitText/SplitType": [
+    "008-12b2d7cf17fa7a61.js",
+    "009-b7edf05693353632.js",
+    "012-928205e84a888a30.js",
+    "030-7c1a93fb946fca28.js"
+   ],
+   "Lenis": [
+    "008-12b2d7cf17fa7a61.js",
+    "009-b7edf05693353632.js",
+    "014-9df9f77df5abc795.js",
+    "026-a4cab992b12e130d.js"
+   ],
+   "Howler (audio)": [
+    "008-12b2d7cf17fa7a61.js",
+    "010-1077c05a100d3fac.js",
+    "025-98df9078e6c889fe.js"
+   ],
+   "Virtual scroll": [
+    "009-b7edf05693353632.js",
+    "026-a4cab992b12e130d.js"
+   ],
+   "Three.js": [
+    "011-851d4277a034fc7e.js",
+    "014-9df9f77df5abc795.js"
+   ],
+   "React Three Fiber": [
+    "011-851d4277a034fc7e.js"
+   ],
+   "ScrollTrigger": [
+    "012-928205e84a888a30.js"
+   ],
+   "React": [
+    "013-d87ff57542544673.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 31,
+  "scripts": 32
+ },
+ "network": {
+  "requests": 118,
+  "totalKb": 31108,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 34
+   },
+   "Other": {
+    "n": 6,
+    "kb": 13
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 7
+   },
+   "Script": {
+    "n": 26,
+    "kb": 850
+   },
+   "Font": {
+    "n": 4,
+    "kb": 296
+   },
+   "Image": {
+    "n": 44,
+    "kb": 9235
+   },
+   "Fetch": {
+    "n": 36,
+    "kb": 20672
+   }
+  },
+  "thirdPartyHosts": [
+   "www.googletagmanager.com",
+   "admin10.375.studio",
+   "region1.google-analytics.com"
+  ],
+  "fontFiles": [
+   "https://ten.375.studio/_next/static/media/PPValve_PlainMedium-s.p.060723ce.woff2",
+   "https://ten.375.studio/_next/static/media/PPValve_PlainExtralight-s.p.a7a80ad2.woff2",
+   "https://ten.375.studio/_next/static/media/PPValve_PlainMediumItalic-s.p.253c2a0e.woff2",
+   "https://ten.375.studio/_next/static/media/PPValve_PlainExtrabold-s.p.27b7fa26.woff2",
+   "https://ten.375.studio/assets/fonts/PPValve-PlainExtrabold.woff",
+   "https://ten.375.studio/assets/fonts/PPValve-PlainMedium.woff"
+  ],
+  "biggest": [
+   {
+    "url": "https://ten.375.studio/audio-compressed/2025_02.ogg",
+    "kb": 2765,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2020.ogg",
+    "kb": 2442,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2019.ogg",
+    "kb": 2141,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/default.ogg",
+    "kb": 2039,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2022.ogg",
+    "kb": 1660,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2015.ogg",
+    "kb": 1608,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2021.ogg",
+    "kb": 1245,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://ten.375.studio/audio-compressed/2018.ogg",
+    "kb": 1141,
+    "type": "Fetch"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "15px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 81
+}

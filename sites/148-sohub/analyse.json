@@ -1,0 +1,73 @@
+{
+ "type": "studio/agence",
+ "secteur": "agence digitale",
+ "style": [
+  "typographique",
+  "3D/WebGL",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site d'une agence digitale qui coupe le nom de chaque page en lettres géantes et y loge un objet mécanique en rendu 3D, avec des services en cartes sombres empilées.",
+ "ambiance": "Gris bleuté très clair et anthracite, pastilles de couleur vives en touche ; Inter en grand corps serré avec un mot clé en gris ; objets métalliques photoréalistes.",
+ "hero": "Mot « sohub » géant coupé par le bord droit, bras robotique 3D planté dans les lettres, accroche courte en bas à gauche, boutons discussion et menu en pilules en haut à droite.",
+ "points_forts": [
+  "Chaque page reprend la même formule : un mot géant tronqué et un objet 3D différent",
+  "Services en cartes sombres qui s'empilent au défilement",
+  "Projets en grille de grandes vignettes avec titre incrusté",
+  "Pastilles de compétences colorées qui tombent avec une physique",
+  "Bloc de fin sombre avec objet 3D, logo et boutons de navigation en pilules"
+ ],
+ "techniques": [
+  "Next.js et React, contenu Sanity",
+  "GSAP, ScrollTrigger et SplitText, Lenis",
+  "Matter.js pour la chute des pastilles de compétences",
+  "Rendus 3D en images, pas de WebGL en direct"
+ ],
+ "a_reprendre_pour": [
+  "agence ou studio créatif",
+  "freelance qui veut une signature visuelle répétable de page en page",
+  "SaaS qui veut présenter ses offres en cartes empilées"
+ ],
+ "limites": [
+  "CLS très élevé (2,2) : les blocs bougent beaucoup au chargement",
+  "Accroches de sections génériques, peu de preuves chiffrées"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Mot géant coupé par le bord de l'écran avec un objet 3D planté dans les lettres."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Grille 2 colonnes de vignettes projet arrondies avec le nom en blanc en bas."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-06.jpg",
+   "idee": "Services en cartes sombres qui s'empilent les unes sur les autres, avec tags et texte court."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-08.jpg",
+   "idee": "Invitation courte en grand, deux boutons pilules et un objet 3D à droite."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-10.jpg",
+   "idee": "Carte sombre arrondie avec objet 3D, nom de l'agence et liens en pilules fléchées."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "page2-04.jpg",
+   "idee": "Pastilles de compétences colorées qui tombent et s'entassent dans un cadre sombre."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page1-02.jpg",
+   "idee": "Message d'accueil contextualisé (heure, ville) et trois boutons d'intention au lieu d'un formulaire."
+  }
+ ]
+}

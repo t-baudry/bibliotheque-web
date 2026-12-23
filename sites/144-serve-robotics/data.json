@@ -1,0 +1,768 @@
+{
+ "id": 144,
+ "name": "Serve Robotics",
+ "sourceUrl": "https://www.serverobotics.com/",
+ "capturedAt": "2026-12-22T21:42:46.632Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 19628,
+  "subpages": [
+   {
+    "url": "https://www.serverobotics.com/robot",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.serverobotics.com/careers",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.serverobotics.com/contact",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.serverobotics.com/",
+ "title": "Serve Robotics",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Why move a 2-pound burrito in a 2-ton car? Meet Serve, the future of sustainable, self-driving delivery.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "Serve Robotics",
+  "ogImage": "https://cdn.sanity.io/images/dh33lj7y/production/ba522acc2978502c9d69447015fb70bd295bc95b-1200x630.jpg?w=1200&h=630&max-h=3840&max-w=3840&q=85&fit=crop&auto=format",
+  "twitterCard": null,
+  "jsonLd": [
+   "WebSite",
+   "WebPage"
+  ],
+  "h1Count": 1,
+  "headings": [
+   "H1 The future is here",
+   "H2 A low-emissions solution to the last mile problem.A low-emissions solution to the last mil",
+   "H2 We build tech to help humans.We build tech to help humans.",
+   "H2 Reliable delivery, delivered.Reliable delivery, delivered.",
+   "H2 A low-emissions solution to the last-mile problem.A low-emissions solution to the last-mil",
+   "H2 We build tech to help humans.We build tech to help humans.",
+   "H2 Reliable delivery, delivered.Reliable delivery, delivered.",
+   "H2 Dependably, we roll along.",
+   "H2 Partners",
+   "H2 Small team, big visionSmall team, big vision",
+   "H2 Small team, big visionSmall team, big vision",
+   "H3 Safe",
+   "H2 Serve Robotics is already a pop culture icon!Serve Robotics is already a pop culture icon!",
+   "H2 Delivery robots could reduce global emissions by ~2% annually.Delivery robots could reduce",
+   "H2 Serving people in the real worldServing people in the real world"
+  ],
+  "imgs": 21,
+  "imgNoAlt": 20,
+  "favicon": "https://www.serverobotics.com/favicon-96x96.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#0f4233",
+    "w": 2911355
+   },
+   {
+    "v": "#cee8e1",
+    "w": 598184
+   },
+   {
+    "v": "#ffc942",
+    "w": 121807
+   },
+   {
+    "v": "#ffffff",
+    "w": 55292
+   },
+   {
+    "v": "#61e5c0",
+    "w": 6501
+   },
+   {
+    "v": "#e1edf0",
+    "w": 5211
+   }
+  ],
+  "text": [
+   {
+    "v": "#083031",
+    "w": 805
+   },
+   {
+    "v": "#ffffff",
+    "w": 318
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Roobert",
+    "w": 1380
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "59.8204px",
+    "w": 318
+   },
+   {
+    "v": "17.7388px",
+    "w": 47
+   },
+   {
+    "v": "38.1714px",
+    "w": 42
+   },
+   {
+    "v": "97.7306px",
+    "w": 12
+   },
+   {
+    "v": "15.7388px",
+    "w": 11
+   },
+   {
+    "v": "14px",
+    "w": 10
+   },
+   {
+    "v": "113.731px",
+    "w": 1
+   },
+   {
+    "v": "23.2163px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "4px",
+    "w": 26
+   },
+   {
+    "v": "8px",
+    "w": 21
+   },
+   {
+    "v": "2px",
+    "w": 9
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.4 0.4s",
+    "w": 33
+   },
+   {
+    "v": "cubic-bezier(0.4 0.2s",
+    "w": 9
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "113.731px",
+    "weight": "500",
+    "lineHeight": "113.731px",
+    "letterSpacing": "-2.4px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "The future is here"
+   },
+   "h2": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "59.8204px",
+    "weight": "400",
+    "lineHeight": "59.8204px",
+    "letterSpacing": "-1.2px",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "A low-emissions solution to the last mile problem.A low-emissions solution to th"
+   },
+   "h3": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "38.1714px",
+    "weight": "400",
+    "lineHeight": "49.6229px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "Safe"
+   },
+   "p": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "15.7388px",
+    "weight": "400",
+    "lineHeight": "20.4604px",
+    "letterSpacing": "-0.16px",
+    "transform": "none",
+    "color": null,
+    "sample": "Information"
+   },
+   "a": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "14px",
+    "weight": "500",
+    "lineHeight": "18.2px",
+    "letterSpacing": "-0.14px",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "Home"
+   },
+   "button": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "14px",
+    "weight": "500",
+    "lineHeight": "18.2px",
+    "letterSpacing": "-0.14px",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "Solutions"
+   },
+   "li": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "17.7388px",
+    "weight": "400",
+    "lineHeight": "21.2865px",
+    "letterSpacing": "-0.18px",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "Our Robot"
+   },
+   "body": {
+    "family": "Roobert, ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emo",
+    "size": "17.7388px",
+    "weight": "400",
+    "lineHeight": "21.2865px",
+    "letterSpacing": "-0.18px",
+    "transform": "none",
+    "color": "#083031",
+    "sample": "{\"@context\":\"https://schema.org\",\"@type\":\"WebSite\",\"@id\":\"https://serverobotics."
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+   "--spacing": ".0625rem",
+   "--font-weight-medium": "500",
+   "--font-weight-bold": "700",
+   "--ease-out": "cubic-bezier(0,0,.2,1)",
+   "--ease-in-out": "cubic-bezier(.4,0,.2,1)",
+   "--aspect-video": "16/9",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--font-roobert": "\"Roobert\",var(--font-sans)",
+   "--fluid-min-w": "var(--layout-min-w,375)",
+   "--fluid-max-w": "var(--layout-max-w,1600)",
+   "--fluid-slope": "calc((100vw - calc(var(--spacing)*var(--fluid-min-w)))/(var(--fluid-max-w) - var(--fluid-min-w)))",
+   "--text-title-100-strong": "clamp(calc(var(--spacing)*100),calc(var(--spacing)*100) + (224 - 100)*var(--fluid-slope),calc(var(--spacing)*224))",
+   "--text-title-100-strong--font-weight": "500",
+   "--text-title-100-strong--line-height": "1",
+   "--text-title-100-strong--letter-spacing": "calc(var(--spacing)*-6.72)",
+   "--text-title-80-strong": "clamp(calc(var(--spacing)*72),calc(var(--spacing)*72) + (120 - 72)*var(--fluid-slope),calc(var(--spacing)*120))",
+   "--text-title-80-strong--font-weight": "500",
+   "--text-title-80-strong--line-height": "1",
+   "--text-title-80-strong--letter-spacing": "calc(var(--spacing)*-2.4)",
+   "--text-title-60-normal": "clamp(calc(var(--spacing)*56),calc(var(--spacing)*56) + (104 - 56)*var(--fluid-slope),calc(var(--spacing)*104))",
+   "--text-title-60-normal--font-weight": "400",
+   "--text-title-60-normal--line-height": "1",
+   "--text-title-60-normal--letter-spacing": "calc(var(--spacing)*-2)",
+   "--text-title-40-normal": "clamp(calc(var(--spacing)*40),calc(var(--spacing)*40) + (80 - 40)*var(--fluid-slope),calc(var(--spacing)*80))",
+   "--text-title-40-normal--font-weight": "400",
+   "--text-title-40-normal--line-height": "1",
+   "--text-title-40-normal--letter-spacing": "calc(var(--spacing)*-1.6)",
+   "--text-title-20-normal": "clamp(calc(var(--spacing)*32),calc(var(--spacing)*32) + (64 - 32)*var(--fluid-slope),calc(var(--spacing)*64))",
+   "--text-title-20-normal--font-weight": "400",
+   "--text-title-20-normal--line-height": "1",
+   "--text-title-20-normal--letter-spacing": "calc(var(--spacing)*-1.2)",
+   "--text-subtitle-30-strong": "clamp(calc(var(--spacing)*26),calc(var(--spacing)*26) + (40 - 26)*var(--fluid-slope),calc(var(--spacing)*40))",
+   "--text-subtitle-30-strong--font-weight": "500",
+   "--text-subtitle-30-strong--line-height": "1.3",
+   "--text-subtitle-30-strong--letter-spacing": "normal",
+   "--text-subtitle-30-normal": "clamp(calc(var(--spacing)*26),calc(var(--spacing)*26) + (40 - 26)*var(--fluid-slope),calc(var(--spacing)*40))",
+   "--text-subtitle-30-normal--font-weight": "400",
+   "--text-subtitle-30-normal--line-height": "1.3",
+   "--text-subtitle-30-normal--letter-spacing": "normal",
+   "--text-subtitle-20-strong": "clamp(calc(var(--spacing)*24),calc(var(--spacing)*24) + (40 - 24)*var(--fluid-slope),calc(var(--spacing)*40))",
+   "--text-subtitle-20-strong--font-weight": "500",
+   "--text-subtitle-20-strong--line-height": "1.1",
+   "--text-subtitle-20-strong--letter-spacing": "calc(var(--spacing)*-.4)",
+   "--text-subtitle-20-normal": "clamp(calc(var(--spacing)*24),calc(var(--spacing)*24) + (32 - 24)*var(--fluid-slope),calc(var(--spacing)*32))",
+   "--text-subtitle-20-normal--font-weight": "400",
+   "--text-subtitle-20-normal--line-height": "1.3",
+   "--text-subtitle-20-normal--letter-spacing": "calc(var(--spacing)*-.4)",
+   "--text-body-30-strong": "clamp(calc(var(--spacing)*18),calc(var(--spacing)*18) + (24 - 18)*var(--fluid-slope),calc(var(--spacing)*24))",
+   "--text-body-30-strong--font-weight": "500",
+   "--text-body-30-strong--line-height": "1.2",
+   "--text-body-30-strong--letter-spacing": "calc(var(--spacing)*-.24)",
+   "--text-body-30-normal": "clamp(calc(var(--spacing)*18),calc(var(--spacing)*18) + (24 - 18)*var(--fluid-slope),calc(var(--spacing)*24))",
+   "--text-body-30-normal--font-weight": "400",
+   "--text-body-30-normal--line-height": "1.2",
+   "--text-body-30-normal--letter-spacing": "calc(var(--spacing)*-.24)",
+   "--text-body-20-strong": "clamp(calc(var(--spacing)*16),calc(var(--spacing)*16) + (18 - 16)*var(--fluid-slope),calc(var(--spacing)*18))",
+   "--text-body-20-strong--font-weight": "500",
+   "--text-body-20-strong--line-height": "1.1",
+   "--text-body-20-strong--letter-spacing": "calc(var(--spacing)*-.18)",
+   "--text-body-20-normal": "clamp(calc(var(--spacing)*16),calc(var(--spacing)*16) + (18 - 16)*var(--fluid-slope),calc(var(--spacing)*18))",
+   "--text-body-20-normal--font-weight": "400",
+   "--text-body-20-normal--line-height": "1.2",
+   "--text-body-20-normal--letter-spacing": "calc(var(--spacing)*-.18)",
+   "--text-caption-30-strong": "clamp(calc(var(--spacing)*14),calc(var(--spacing)*14) + (16 - 14)*var(--fluid-slope),calc(var(--spacing)*16))",
+   "--text-caption-30-strong--font-weight": "500",
+   "--text-caption-30-strong--line-height": "1.3",
+   "--text-caption-30-strong--letter-spacing": "calc(var(--spacing)*-.16)",
+   "--text-caption-30-normal": "clamp(calc(var(--spacing)*14),calc(var(--spacing)*14) + (16 - 14)*var(--fluid-slope),calc(var(--spacing)*16))",
+   "--text-caption-30-normal--font-weight": "400",
+   "--text-caption-30-normal--line-height": "1.3",
+   "--text-caption-30-normal--letter-spacing": "calc(var(--spacing)*-.16)",
+   "--text-caption-20-strong": "calc(var(--spacing)*14)",
+   "--text-caption-20-strong--font-weight": "500",
+   "--text-caption-20-strong--line-height": "1.3",
+   "--text-caption-20-strong--letter-spacing": "calc(var(--spacing)*-.14)",
+   "--text-caption-20-normal": "calc(var(--spacing)*14)",
+   "--text-caption-20-normal--font-weight": "400",
+   "--text-caption-20-normal--line-height": "1.3",
+   "--text-caption-20-normal--letter-spacing": "calc(var(--spacing)*-.14)",
+   "--wrap-variant-end": "pin-end",
+   "--wrap-variant-center": "center",
+   "--wrap-variant-start": "pin-start",
+   "--wrap-variant-full": "full-bleed",
+   "--animate-radix-accordion-expand": "radix-accordion-expand .4s ease-in-out",
+   "--animate-radix-accordion-collapse": "radix-accordion-collapse .4s ease-in-out",
+   "--animate-fade-in": "fadeIn .4s ease-in-out",
+   "--animate-fade-out": "fadeOut .4s ease-in-out",
+   "--animate-slide-in-from-right": "slideInFromRight .4s ease-in-out",
+   "--animate-slide-out-to-right": "slideOutToRight .4s ease-in-out",
+   "--animate-slide-in-from-bottom": "slideInFromBottom .2s ease-in-out",
+   "--animate-slide-out-to-bottom": "slideOutToBottom .2s ease-in-out",
+   "--animate-slide-in-from-top": "slideInFromTop .2s ease-in-out",
+   "--animate-slide-out-to-top": "slideOutToTop .2s ease-in-out",
+   "--layout-min-w": "375",
+   "--layout-max-w": "1600",
+   "--color-unset": "unset",
+   "--color-inherit": "inherit",
+   "--color-current": "currentColor",
+   "--color-transparent": "transparent",
+   "--color-black": "#000",
+   "--color-brand-white": "#fff",
+   "--color-brand-midnight-green": "#083031",
+   "--color-brand-jungle": "#0f4233",
+   "--color-brand-green": "#61e5c0",
+   "--color-brand-mint": "#cee8e1",
+   "--color-brand-powder-blue": "#e1edf0",
+   "--color-brand-mustard": "#ffc942",
+   "--color-brand-off-white": "#f8f8f5",
+   "--color-error": "#f23535",
+   "--radius-2": "calc(var(--spacing)*2)",
+   "--radius-4": "calc(var(--spacing)*4)",
+   "--radius-8": "calc(var(--spacing)*8)",
+   "--radius-16": "calc(var(--spacing)*16)"
+  },
+  "fontFaces": [
+   {
+    "family": "Roobert",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/400/Roobert-Regular.woff2\")"
+   },
+   {
+    "family": "Roobert",
+    "weight": "400",
+    "style": "italic",
+    "src": "url(\"/fonts/400/Roobert-RegularItalic.woff2\")"
+   },
+   {
+    "family": "Roobert",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"/fonts/500/Roobert-Medium.woff2\")"
+   },
+   {
+    "family": "Roobert",
+    "weight": "500",
+    "style": "italic",
+    "src": "url(\"/fonts/500/Roobert-MediumItalic.woff2\")"
+   },
+   {
+    "family": "Roobert",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/fonts/700/Roobert-Bold.woff2\")"
+   },
+   {
+    "family": "Roobert",
+    "weight": "700",
+    "style": "italic",
+    "src": "url(\"/fonts/700/Roobert-BoldItalic.woff2\")"
+   }
+  ],
+  "keyframes": [
+   "view-transition-fade-out",
+   "view-transition-fade-in",
+   "radix-accordion-expand",
+   "radix-accordion-collapse",
+   "fadeIn",
+   "fadeOut",
+   "slideInFromRight",
+   "slideOutToRight",
+   "slideInFromBottom",
+   "slideOutToBottom",
+   "slideInFromTop",
+   "slideOutToTop",
+   "scroll"
+  ],
+  "breakpoints": [
+   {
+    "v": "64rem",
+    "w": 5
+   },
+   {
+    "v": "96rem",
+    "w": 3
+   },
+   {
+    "v": "40rem",
+    "w": 2
+   },
+   {
+    "v": "48rem",
+    "w": 2
+   },
+   {
+    "v": "80rem",
+    "w": 2
+   }
+  ],
+  "rulesCount": 1229,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "h-svh px-8 py-8 lg:p-16",
+    "h": 900,
+    "top": 0,
+    "title": "The future is here",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "flex flex-col gap-104 py-80 empty:hidden lg:gap-180 lg:py-140",
+    "h": 17595,
+    "top": 900,
+    "title": "A low-emissions solution to the last mile problem.A low-emissions solution to th",
+    "media": 47
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Home",
+    "href": "https://www.serverobotics.com/"
+   },
+   {
+    "t": "Our Robot",
+    "href": "https://www.serverobotics.com/robot"
+   },
+   {
+    "t": "Careers",
+    "href": "https://www.serverobotics.com/careers"
+   },
+   {
+    "t": "Developers",
+    "href": "https://developer.serverobotics.com/"
+   },
+   {
+    "t": "Investors",
+    "href": "https://investors.serverobotics.com/"
+   },
+   {
+    "t": "Let's talk",
+    "href": "https://www.serverobotics.com/contact"
+   },
+   {
+    "t": "Home",
+    "href": "https://www.serverobotics.com/"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 19628,
+  "counts": {
+   "canvas": 2,
+   "videos": 5,
+   "imgs": 21,
+   "svgs": 49,
+   "iframes": 0,
+   "domNodes": 1222
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [
+   "sanity"
+  ],
+  "analytics": [],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://www.gstatic.com/cv/js/sender/v1/cast_sender.js?loadCastFramework=1",
+  "https://www.gstatic.com/cast/sdk/libs/sender/1.0/cast_framework.js",
+  "https://www.gstatic.com/eureka/clank/141/cast_sender.js"
+ ],
+ "internal": [
+  "https://www.serverobotics.com/robot",
+  "https://www.serverobotics.com/careers",
+  "https://www.serverobotics.com/contact",
+  "https://www.serverobotics.com/safety",
+  "https://www.serverobotics.com/delivery",
+  "https://www.serverobotics.com/advertising",
+  "https://www.serverobotics.com/data",
+  "https://www.serverobotics.com/software",
+  "https://www.serverobotics.com/company",
+  "https://www.serverobotics.com/press",
+  "https://www.serverobotics.com/faq",
+  "https://www.serverobotics.com/privacy-policy",
+  "https://www.serverobotics.com/terms-of-use"
+ ],
+ "perf": {
+  "ttfb": 310,
+  "dcl": 608,
+  "load": 905,
+  "lcp": 2832,
+  "lcpEl": null,
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Sanity",
+   "React",
+   "Lenis",
+   "Virtual scroll",
+   "Embla"
+  ],
+  "where": {
+   "Sanity": [
+    "012-web-B0pPiEh8.js",
+    "016-use-layout-DnhLu8p8.js",
+    "017-index-FQ5n_gbK.js"
+   ],
+   "React": [
+    "014-client-BTKq2bV6.js",
+    "015-chunk-WWGJGFF6-Kk94zoMq.js"
+   ],
+   "Lenis": [
+    "016-use-layout-DnhLu8p8.js",
+    "017-index-FQ5n_gbK.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "016-use-layout-DnhLu8p8.js"
+   ],
+   "Embla": [
+    "017-index-FQ5n_gbK.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 20
+ },
+ "network": {
+  "requests": 130,
+  "totalKb": 54048,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 337
+   },
+   "Other": {
+    "n": 15,
+    "kb": 22443
+   },
+   "Script": {
+    "n": 21,
+    "kb": 2258
+   },
+   "Image": {
+    "n": 28,
+    "kb": 519
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 92
+   },
+   "Font": {
+    "n": 2,
+    "kb": 198
+   },
+   "XHR": {
+    "n": 51,
+    "kb": 28191
+   },
+   "TextTrack": {
+    "n": 5,
+    "kb": 10
+   },
+   "Media": {
+    "n": 5,
+    "kb": 0
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.sanity.io",
+   "curator-assets.b-cdn.net",
+   "image.mux.com",
+   "www.gstatic.com",
+   "stream.mux.com",
+   "manifest-oci-us-ashburn-1-vop1.edgemv.mux.com",
+   "chunk-oci-us-ashburn-1-vop1.edgemv.mux.com"
+  ],
+  "fontFiles": [
+   "https://www.serverobotics.com/fonts/400/Roobert-Regular.woff2",
+   "https://www.serverobotics.com/fonts/500/Roobert-Medium.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://cdn.sanity.io/files/dh33lj7y/production/b56d1972d10c20d4e95490a8e833a10c224125d1.tar",
+    "kb": 14375,
+    "type": "Other"
+   },
+   {
+    "url": "https://cdn.sanity.io/files/dh33lj7y/production/6354b7519636c0cf1d3f464af9c3a8d7a5ec243d.tar",
+    "kb": 7177,
+    "type": "Other"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/9LQ1c7KybHeMlcXskSnKOpi8eepTYjp1TlzaUEBeUpTWSriHdDgw7a1500wxn018ekxm8sK4YQVTvKvsNarqpbjIeDn7DwGIJI/2",
+    "kb": 3029,
+    "type": "XHR"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/2NRq5Ey4tDBDbHBTAqCC00h7Xa00164iz5inCfOjMWZdDWSaQtLblzKeAAWuXYi02pIS9qqxJ02AAhGY2kGJmTOTfgkQ61gRf7M0",
+    "kb": 2829,
+    "type": "XHR"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/V9z3scvM00C1TK5z3YIR5xpvwOOmFQQ4G8HOolstcNMLTfYdX78fQrQFvrU6kuuKnuT3VvB9X5mzNvkQ028as1lWcy8DXQ2JuO/3",
+    "kb": 2580,
+    "type": "XHR"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/e01YB02Nr1Avwv59yUB01cC53Dbbm4Sj19NAk00zyyHHRXpLulDI7GYH6wUcfaUtiPgIPZ00Z4qjT44mdLp4hEw801d7M9QRdtDM",
+    "kb": 2578,
+    "type": "XHR"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/EqCSEJxL4s6vTiUx00mSwlN6kKy2FLm02d4OBqD9fw34hFgNoli6JXvXBpAhWpyo7lta4ikcJuZLmsg5pf400TonUUyG1FjXebS/",
+    "kb": 2489,
+    "type": "XHR"
+   },
+   {
+    "url": "https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/1CLo00jHUnDeqFaONGyZPsH836uuZ8KfWjyrJjbgE14xKQ4iqT9UGHl8xRnftKGtTVBWx700hqLolXdjaa9LvPxw01AlmQUpCdY/",
+    "kb": 2465,
+    "type": "XHR"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "72.5878px",
+   "lineHeight": "72.5878px"
+  },
+  "body": "16.0245px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 87
+}

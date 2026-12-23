@@ -1,0 +1,641 @@
+{
+ "id": 124,
+ "name": "Wembi",
+ "sourceUrl": "https://www.wembi.ai/",
+ "capturedAt": "2026-12-22T20:55:23.988Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "txt:Accetta"
+  ],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 21377,
+  "subpages": [
+   {
+    "url": "https://www.wembi.ai/en",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.wembi.ai/",
+ "title": "Wembi • Instant Digital Twin",
+ "lang": null,
+ "generator": null,
+ "seo": {
+  "description": "Wembi trasforma macchinari e asset IoT in Digital Twin intelligenti, con monitoraggio in tempo reale, controllo remoto e gestione avanzata degli impianti.",
+  "canonical": null,
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "ogTitle": "Wembi • Instant Digital Twin ",
+  "ogImage": "https://www.wembi.ai/cms/uploads/WEMBI_SOCIAL_CARD_1b73030e82.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [
+   "H3 Il tuo cambiamento parte da qui. Contattaci.",
+   "H2 Digital Twin",
+   "H2 Functioning",
+   "H3 FAQ",
+   "H3 Il tuo cambiamento parte da qui. Contattaci."
+  ],
+  "imgs": 12,
+  "imgNoAlt": 12,
+  "favicon": null,
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#c0dfe9",
+    "w": 15109094
+   },
+   {
+    "v": "#ffffff",
+    "w": 1918020
+   },
+   {
+    "v": "#ede8e8",
+    "w": 76469
+   },
+   {
+    "v": "#beff8b",
+    "w": 74815
+   },
+   {
+    "v": "#d5bafb",
+    "w": 16748
+   },
+   {
+    "v": "#000000",
+    "w": 8374
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 2046
+   },
+   {
+    "v": "#beff8b",
+    "w": 212
+   }
+  ],
+  "border": [
+   {
+    "v": "#000000",
+    "w": 6
+   }
+  ],
+  "fonts": [
+   {
+    "v": "HaasUnicaSH-Regular",
+    "w": 1883
+   },
+   {
+    "v": "HaasUnicaSH-Medium",
+    "w": 303
+   },
+   {
+    "v": "-apple-system",
+    "w": 72
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "37.5px",
+    "w": 612
+   },
+   {
+    "v": "12px",
+    "w": 60
+   },
+   {
+    "v": "97.5px",
+    "w": 42
+   },
+   {
+    "v": "52.5px",
+    "w": 11
+   },
+   {
+    "v": "30px",
+    "w": 8
+   },
+   {
+    "v": "14px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "10.5px",
+    "w": 12
+   },
+   {
+    "v": "100px",
+    "w": 5
+   },
+   {
+    "v": "7.5px",
+    "w": 5
+   },
+   {
+    "v": "150px",
+    "w": 4
+   },
+   {
+    "v": "3.75px",
+    "w": 3
+   },
+   {
+    "v": "9px",
+    "w": 1
+   },
+   {
+    "v": "22.5px",
+    "w": 1
+   },
+   {
+    "v": "4px",
+    "w": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.15) 0px 0px 0px 1px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.5 0.5s",
+    "w": 23
+   },
+   {
+    "v": "cubic-bezier(0.19 1s",
+    "w": 22
+   },
+   {
+    "v": "ease 0.5s",
+    "w": 19
+   },
+   {
+    "v": "cubic-bezier(0.19 0.75s",
+    "w": 7
+   },
+   {
+    "v": "cubic-bezier(0.19 0.5s",
+    "w": 5
+   },
+   {
+    "v": "cubic-bezier(0.5 0.75s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.5 0.3s",
+    "w": 4
+   }
+  ],
+  "typo": {
+   "h2": {
+    "family": "HaasUnicaSH-Regular, Helvetica, sans-serif",
+    "size": "97.5px",
+    "weight": "400",
+    "lineHeight": "97.5px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Digital Twin"
+   },
+   "h3": {
+    "family": "HaasUnicaSH-Regular, Helvetica, sans-serif",
+    "size": "30px",
+    "weight": "400",
+    "lineHeight": "33px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Il tuo cambiamento parte da qui. Contattaci."
+   },
+   "p": {
+    "family": "HaasUnicaSH-Regular, Helvetica, sans-serif",
+    "size": "30px",
+    "weight": "400",
+    "lineHeight": "33px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Wembi migliora all'istante le performance di qualsiasi dispositivo, macchinario "
+   },
+   "a": {
+    "family": "HaasUnicaSH-Medium, Helvetica, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "12px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Mail"
+   },
+   "button": {
+    "family": "HaasUnicaSH-Medium, Helvetica, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "13.2px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "What"
+   },
+   "li": {
+    "family": "HaasUnicaSH-Medium, Helvetica, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "12px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Efficace"
+   },
+   "body": {
+    "family": "HaasUnicaSH-Medium, Helvetica, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "12px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Close W1WembiWembi migliora all'istante le performance di qualsiasi dispositivo,"
+   }
+  },
+  "cssVars": {
+   "--offset": "calc((100vw - var(--width))/2)",
+   "--offset-half": "calc((100vw - var(--width))/4)",
+   "--offset-double": "calc(100vw - var(--width))",
+   "--gutter-half": "calc(var(--gutter)/2)",
+   "--gutter-double": "calc(var(--gutter)*2)",
+   "--height": "100svh",
+   "--top-offset": "25svh",
+   "--col": "calc((var(--width) - (var(--columns) - 1)*var(--gutter))/var(--columns))",
+   "--size": "1920",
+   "--col-1": "calc(var(--col)*1 + var(--gutter)*0)",
+   "--col-2": "calc(var(--col)*2 + var(--gutter)*1)",
+   "--col-3": "calc(var(--col)*3 + var(--gutter)*2)",
+   "--col-4": "calc(var(--col)*4 + var(--gutter)*3)",
+   "--col-5": "calc(var(--col)*5 + var(--gutter)*4)",
+   "--col-6": "calc(var(--col)*6 + var(--gutter)*5)",
+   "--col-7": "calc(var(--col)*7 + var(--gutter)*6)",
+   "--col-8": "calc(var(--col)*8 + var(--gutter)*7)",
+   "--col-9": "calc(var(--col)*9 + var(--gutter)*8)",
+   "--col-10": "calc(var(--col)*10 + var(--gutter)*9)",
+   "--columns": "10",
+   "--gutter": "4rem",
+   "--width": "calc(100vw - 5rem)",
+   "--header-height": "calc(var(--offset-double) + var(--offset))",
+   "--c-bg": "#ede8e8",
+   "--c-light": "#fff",
+   "--c-dark": "#000",
+   "--c-accent": "#beff8b",
+   "--c-secondary": "#d5bafb",
+   "--c-text": "#000",
+   "--c-bg-brand": "#9dbbc5",
+   "--c-placeholder": "#c0dfe9",
+   "--radius": "1.4rem",
+   "--radius-s": "1rem",
+   "--y": "0%"
+  },
+  "fontFaces": [
+   {
+    "family": "HaasUnicaSH-Medium",
+    "weight": "",
+    "style": "normal",
+    "src": "url(\"../fonts/HaasUnicaSH-Medium.woff2\") format(\"woff2\"), url(\"../fonts/HaasUnicaSH-Medium.woff\") format(\"woff\"), url(\"../fonts/HaasUnicaSH-Medium.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "HaasUnicaSH-Regular",
+    "weight": "",
+    "style": "normal",
+    "src": "url(\"../fonts/HaasUnicaSH-Regular.woff2\") format(\"woff2\"), url(\"../fonts/HaasUnicaSH-Regular.woff\") format(\"woff\"), url(\"../fonts/HaasUnicaSH-Regular.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "ductile",
+    "weight": "",
+    "style": "normal",
+    "src": "url(\"../fonts/ductile.woff2\") format(\"woff2\"), url(\"../fonts/ductile.woff\") format(\"woff\"), url(\"/fonts/ductile.otf\") format(\"opentype\")"
+   }
+  ],
+  "keyframes": [],
+  "breakpoints": [
+   {
+    "v": "768px",
+    "w": 61
+   },
+   {
+    "v": "767.8px",
+    "w": 42
+   },
+   {
+    "v": "1024px",
+    "w": 39
+   },
+   {
+    "v": "1023.8px",
+    "w": 21
+   },
+   {
+    "v": "640px",
+    "w": 11
+   },
+   {
+    "v": "992px",
+    "w": 7
+   },
+   {
+    "v": "639px",
+    "w": 4
+   },
+   {
+    "v": "991px",
+    "w": 4
+   },
+   {
+    "v": "300px",
+    "w": 2
+   },
+   {
+    "v": "480px",
+    "w": 2
+   }
+  ],
+  "rulesCount": 1115,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "page",
+    "h": 21358,
+    "top": 19,
+    "title": "Digital Twin",
+    "media": 19
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Login",
+    "href": "http://app.wembi.ai/"
+   }
+  ],
+  "ctas": [
+   "N°01",
+   "N°02",
+   "N°03",
+   "N°04",
+   "N°05",
+   "Leggi la risposta"
+  ],
+  "pageHeight": 21377,
+  "counts": {
+   "canvas": 0,
+   "videos": 13,
+   "imgs": 12,
+   "svgs": 12,
+   "iframes": 1,
+   "domNodes": 1336
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": true,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [],
+  "analytics": [],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://cdn.iubenda.com/cookie_solution/iubenda_cs/1.112.0/core-it.js",
+  "https://embeds.iubenda.com/widgets/2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+  "https://www.wembi.ai/_nuxt/Bdq0PxFQ.js",
+  "https://embeds.iubenda.com/widgets/2484e8e3-8d11-4b22-a541-28b103ae407d.js"
+ ],
+ "internal": [
+  "https://www.wembi.ai/en"
+ ],
+ "perf": {
+  "ttfb": 428,
+  "dcl": 703,
+  "load": 1671,
+  "lcp": 704,
+  "lcpEl": "IMG",
+  "cls": 0.002
+ },
+ "libs": {
+  "detected": [
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Lenis",
+   "Virtual scroll",
+   "GSAP",
+   "Vue",
+   "Nuxt"
+  ],
+  "where": {
+   "ScrollTrigger": [
+    "001-B30MW9qH.js",
+    "002-Bdq0PxFQ.js"
+   ],
+   "SplitText/SplitType": [
+    "001-B30MW9qH.js",
+    "002-Bdq0PxFQ.js"
+   ],
+   "Lenis": [
+    "001-B30MW9qH.js",
+    "002-Bdq0PxFQ.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "001-B30MW9qH.js"
+   ],
+   "GSAP": [
+    "002-Bdq0PxFQ.js"
+   ],
+   "Vue": [
+    "002-Bdq0PxFQ.js"
+   ],
+   "Nuxt": [
+    "002-Bdq0PxFQ.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 5
+ },
+ "network": {
+  "requests": 56,
+  "totalKb": 12501,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 26
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 11
+   },
+   "Script": {
+    "n": 5,
+    "kb": 360
+   },
+   "Image": {
+    "n": 10,
+    "kb": 956
+   },
+   "Other": {
+    "n": 2,
+    "kb": 3
+   },
+   "Font": {
+    "n": 3,
+    "kb": 36
+   },
+   "Media": {
+    "n": 30,
+    "kb": 11108
+   },
+   "Fetch": {
+    "n": 1,
+    "kb": 1
+   },
+   "XHR": {
+    "n": 2,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "embeds.iubenda.com",
+   "cdn.iubenda.com",
+   "idb.iubenda.com"
+  ],
+  "fontFiles": [
+   "https://www.wembi.ai/fonts/HaasUnicaSH-Medium.woff2",
+   "https://www.wembi.ai/fonts/HaasUnicaSH-Regular.woff2",
+   "https://www.wembi.ai/fonts/ductile.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://www.wembi.ai/field.webm",
+    "kb": 3476,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/stepper/2A.webm",
+    "kb": 2116,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/pipeline.webm",
+    "kb": 1597,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/stepper/2C.webm",
+    "kb": 1107,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/stepper/1A.webm",
+    "kb": 1001,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/stepper/1C.webm",
+    "kb": 648,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/stepper/2B.webm",
+    "kb": 568,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.wembi.ai/why.webm",
+    "kb": 371,
+    "type": "Media"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 103
+}

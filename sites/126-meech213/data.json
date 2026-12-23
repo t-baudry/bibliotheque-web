@@ -1,0 +1,619 @@
+{
+ "id": 126,
+ "name": "Meech213",
+ "sourceUrl": "https://www.meech213.com/",
+ "capturedAt": "2026-12-22T20:56:32.542Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [
+   {
+    "url": "https://www.meech213.com/photo/kelly-rowland-for-grazia",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.meech213.com/video/dove-cameron",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.meech213.com/",
+ "title": "Meech213 | Photography and Film by Dametreus Ward",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Explore photography and films by Detroit visual artist Dametreus Ward, spanning editorial portraits, fashion, music, culture, and motion.",
+  "canonical": "https://www.meech213.com/",
+  "robots": null,
+  "ogTitle": "Meech213 | Photography and Film by Dametreus Ward",
+  "ogImage": "https://cdn.tbpdev.com/meech213/media/med_n3avp6n85yr75ak7/original/69fd776a3ab3744c2a5f5f41_ELLE67855-1-1440x1920.webp",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Person",
+   "ProfessionalService",
+   "WebSite",
+   "WebPage"
+  ],
+  "h1Count": 0,
+  "headings": [
+   "H2 Menu"
+  ],
+  "imgs": 27,
+  "imgNoAlt": 27,
+  "favicon": "https://cdn.tbpdev.com/meech213/media/med_t7kgk2ujc8pmfa9g/original/69bc5060cf3b7d9f7db0fc82_meech-favicon-black-1-32x32.webp",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#141212",
+    "w": 8002
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 90
+   },
+   {
+    "v": "#141212",
+    "w": 46
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "articulat-cf",
+    "w": 86
+   },
+   {
+    "v": "Ceraph Roman",
+    "w": 50
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 35
+   },
+   {
+    "v": "32px",
+    "w": 21
+   },
+   {
+    "v": "13.6px",
+    "w": 14
+   },
+   {
+    "v": "14.4px",
+    "w": 4
+   }
+  ],
+  "radius": [
+   {
+    "v": "999px",
+    "w": 3
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(20, 18, 18, 0.18) 0px 0px 0px 0.4px",
+    "w": 2
+   }
+  ],
+  "transitions": [
+   {
+    "v": "ease 0.24s",
+    "w": 10
+   },
+   {
+    "v": "ease 0.18s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h2": {
+    "family": "\"Ceraph Roman\", Verdana, sans-serif",
+    "size": "32px",
+    "weight": "400",
+    "lineHeight": "32px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Menu"
+   },
+   "a": {
+    "family": "articulat-cf, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20.8px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Skip to main content"
+   },
+   "button": {
+    "family": "articulat-cf, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20.8px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Back"
+   },
+   "li": {
+    "family": "articulat-cf, sans-serif",
+    "size": "14.4px",
+    "weight": "500",
+    "lineHeight": "18.72px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "Email"
+   },
+   "body": {
+    "family": "articulat-cf, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "20.8px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Skip to main contentBackEmailTwitterFacebookInstagram{\"@context\":\"https://schema"
+   }
+  },
+  "cssVars": {
+   "--white": "#f5f4f1",
+   "--black": "black",
+   "--top-padding": "8rem",
+   "--visual-hidden": "0",
+   "--not-found-paper": "#f6f1eb",
+   "--not-found-dark": "#ada59c",
+   "--not-found-light": "#f6f1eb",
+   "--not-found-dark-ink": "#0a0a0afa",
+   "--not-found-light-ink": "#0a0a0afa",
+   "--page-bg": "var(--not-found-dark)",
+   "--page-text": "var(--not-found-dark-ink)",
+   "--page-link": "#0a0a0ac7",
+   "--counter-ink": "var(--black)",
+   "--counter-paper": "var(--white)",
+   "--counter-shadow": "#1c18161f",
+   "--counter-glaze": "#ffffffeb",
+   "--counter-digit-size": "1.2rem",
+   "--counter-digit-step": ".85rem",
+   "--menu-ink": "#141212f0",
+   "--menu-muted": "#14121266",
+   "--menu-line": "#1412126b",
+   "--menu-paper": "#f8f6f1",
+   "--menu-shadow": "#17151214"
+  },
+  "fontFaces": [
+   {
+    "family": "webflow-icons",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3HAAAEnAAAADZoaGVhCXYFgQAABNQAAAAkaG"
+   },
+   {
+    "family": "Ceraph Roman",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/Ceraph-Roman.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "spin",
+   "reveal-page-content",
+   "reveal-clock-menu"
+  ],
+  "breakpoints": [
+   {
+    "v": "479px",
+    "w": 6
+   },
+   {
+    "v": "767px",
+    "w": 5
+   },
+   {
+    "v": "991px",
+    "w": 3
+   },
+   {
+    "v": "640px",
+    "w": 3
+   },
+   {
+    "v": "768px",
+    "w": 1
+   },
+   {
+    "v": "1920px",
+    "w": 1
+   },
+   {
+    "v": "1440px",
+    "w": 1
+   },
+   {
+    "v": "900px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 747,
+  "crossOriginSheets": 1
+ },
+ "structure": {
+  "sections": [],
+  "navLinks": [
+   {
+    "t": "Email",
+    "href": "mailto:bookmeech213@gmail.com"
+   },
+   {
+    "t": "Twitter",
+    "href": "https://twitter.com/lifeofmeech213"
+   },
+   {
+    "t": "Facebook",
+    "href": "https://www.facebook.com/dametreus.ward"
+   },
+   {
+    "t": "Instagram",
+    "href": "https://www.instagram.com/meech213"
+   },
+   {
+    "t": "About",
+    "href": "https://www.meech213.com/about"
+   },
+   {
+    "t": "Video",
+    "href": "https://www.meech213.com/video"
+   },
+   {
+    "t": "Photo",
+    "href": "https://www.meech213.com/photo"
+   },
+   {
+    "t": "Home",
+    "href": "https://www.meech213.com/"
+   },
+   {
+    "t": "Book",
+    "href": "https://www.meech213.com/book"
+   },
+   {
+    "t": "About",
+    "href": "https://www.meech213.com/about"
+   },
+   {
+    "t": "Video",
+    "href": "https://www.meech213.com/video"
+   },
+   {
+    "t": "Photo",
+    "href": "https://www.meech213.com/photo"
+   },
+   {
+    "t": "Home",
+    "href": "https://www.meech213.com/"
+   },
+   {
+    "t": "Book",
+    "href": "https://www.meech213.com/book"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 1,
+   "videos": 20,
+   "imgs": 27,
+   "svgs": 2,
+   "iframes": 0,
+   "domNodes": 354
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "187",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag",
+   "posthog"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.meech213.com/_next/static/immutable/chunks/3cjyu8nuyp58r.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/2x-d0-dtotr_d.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/0v0a70sv--pfs.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/turbopack-3h_ctkfaeun7f.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/39x7bl0n4drsr.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/1yqldtzi86wv1.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/1epeltop_m9ol.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/32u_nemyq59jt.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/0t44g2ruk0xtk.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/2z98t40mm1z_w.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/2qluj_x3rk7jz.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/01h3dy0x-jx7_.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/3obnt_ojwy9q5.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/0c0hxoamwjsbw.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-5ZFRBGML83",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-N2T5ZLGC",
+  "https://us-assets.i.posthog.com/array/phc_oeFoNg4wKGQ3De6UGntvbfcj3kVzB9Ba8MUp6n4NJBqB/config.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/23br7j03jvuh_.js",
+  "https://www.meech213.com/_next/static/immutable/chunks/3tq53i5l2_ppa.js"
+ ],
+ "internal": [
+  "https://www.meech213.com/photo/kelly-rowland-for-grazia",
+  "https://www.meech213.com/video/dove-cameron",
+  "https://www.meech213.com/photo/elle",
+  "https://www.meech213.com/video/brianne-h",
+  "https://www.meech213.com/photo/ali",
+  "https://www.meech213.com/photo/may",
+  "https://www.meech213.com/photo/dom-r",
+  "https://www.meech213.com/video/boyslie",
+  "https://www.meech213.com/photo/fridayy-for-deeds",
+  "https://www.meech213.com/video/kamari-and-dom",
+  "https://www.meech213.com/photo/6lack-quin",
+  "https://www.meech213.com/video/ryan-numero",
+  "https://www.meech213.com/video/luna",
+  "https://www.meech213.com/photo/asake",
+  "https://www.meech213.com/photo/cassie-for-voir",
+  "https://www.meech213.com/video/saweetie",
+  "https://www.meech213.com/video/mugler",
+  "https://www.meech213.com/photo/sophia",
+  "https://www.meech213.com/photo/syd",
+  "https://www.meech213.com/video/maitreyira",
+  "https://www.meech213.com/video/nicola-peltz",
+  "https://www.meech213.com/photo/paloma-mami-for-lofficiel-brasil",
+  "https://www.meech213.com/video/skims",
+  "https://www.meech213.com/video/lorve-b",
+  "https://www.meech213.com/photo/moon-choi",
+  "https://www.meech213.com/photo/julia",
+  "https://www.meech213.com/video/avril-numero",
+  "https://www.meech213.com/photo/chris-brown-for-swm",
+  "https://www.meech213.com/photo/mya-for-scorpio-jin",
+  "https://www.meech213.com/photo/taylor-rooks-for-schon",
+  "https://www.meech213.com/photo/maitreyi-for-lofficiel",
+  "https://www.meech213.com/video/isla",
+  "https://www.meech213.com/video/fran",
+  "https://www.meech213.com/video/paris",
+  "https://www.meech213.com/photo/moon-c",
+  "https://www.meech213.com/video/dom-and-kamari",
+  "https://www.meech213.com/video/boyslie-pt-2",
+  "https://www.meech213.com/photo/alexandra",
+  "https://www.meech213.com/photo/dom",
+  "https://www.meech213.com/video/dom"
+ ],
+ "perf": {
+  "ttfb": 822,
+  "dcl": 1490,
+  "load": 2915,
+  "lcp": 7520,
+  "lcpEl": "SPAN.clock-menu__category-label",
+  "cls": 0.121
+ },
+ "libs": {
+  "detected": [
+   "Next.js",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Lenis",
+   "Virtual scroll",
+   "React",
+   "React Three Fiber",
+   "Three.js"
+  ],
+  "where": {
+   "Next.js": [
+    "001-2z98t40mm1z_w.js",
+    "007-3cjyu8nuyp58r.js"
+   ],
+   "GSAP": [
+    "003-32u_nemyq59jt.js"
+   ],
+   "ScrollTrigger": [
+    "003-32u_nemyq59jt.js"
+   ],
+   "SplitText/SplitType": [
+    "003-32u_nemyq59jt.js",
+    "017-2ndk1ac6me8q9.js"
+   ],
+   "Lenis": [
+    "005-1epeltop_m9ol.js",
+    "016-23br7j03jvuh.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "005-1epeltop_m9ol.js"
+   ],
+   "React": [
+    "012-2x-d0-dtotr_d.js",
+    "013-01h3dy0x-jx7.js"
+   ],
+   "React Three Fiber": [
+    "013-01h3dy0x-jx7.js",
+    "014-2qluj_x3rk7jz.js"
+   ],
+   "Three.js": [
+    "014-2qluj_x3rk7jz.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 9,
+  "scripts": 17
+ },
+ "network": {
+  "requests": 165,
+  "totalKb": 78289,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 0
+   },
+   "Script": {
+    "n": 19,
+    "kb": 1208
+   },
+   "Stylesheet": {
+    "n": 3,
+    "kb": 18
+   },
+   "Image": {
+    "n": 76,
+    "kb": 11641
+   },
+   "Media": {
+    "n": 40,
+    "kb": 64716
+   },
+   "Font": {
+    "n": 3,
+    "kb": 109
+   },
+   "Fetch": {
+    "n": 22,
+    "kb": 596
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.tbpdev.com",
+   "use.typekit.net",
+   "p.typekit.net",
+   "www.googletagmanager.com",
+   "us-assets.i.posthog.com",
+   "region1.google-analytics.com",
+   "us.i.posthog.com"
+  ],
+  "fontFiles": [
+   "https://use.typekit.net/af/2c0cee/000000000000000077524f49/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+   "https://use.typekit.net/af/610a9a/000000000000000077524f50/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n5&v=3",
+   "https://www.meech213.com/fonts/Ceraph-Roman.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4",
+    "kb": 14024,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_2japb5kqpaxc9k7g/original/saweetie-1.mp4",
+    "kb": 8518,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4",
+    "kb": 5219,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_jfy5m46yreaehsbg/original/Luna-Harpers-Bazar_h264-1.mp4",
+    "kb": 4207,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_54tnc5j64zb5wxtm/original/Nicola-peltz-cut_h264-1.mp4",
+    "kb": 4193,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_rdf2q5cbzch9w2dj/original/RYAN-MOVING-COVER-OPTION-3_h264-1.mp4",
+    "kb": 4057,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_wzk9y472t23s8hy7/original/Dove-Cameron-CUT_h264-1.mp4",
+    "kb": 3831,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.tbpdev.com/meech213/media/med_3pkektvsuqhu4sf7/original/brianne_h264-1.mp4",
+    "kb": 3622,
+    "type": "Media"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "13.6276px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 109
+}

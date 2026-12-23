@@ -1,0 +1,157 @@
+[
+ {
+  "file": "001-ScrollTrigger.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js",
+  "kb": 43
+ },
+ {
+  "file": "002-SplitText.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js",
+  "kb": 7
+ },
+ {
+  "file": "003-InertiaPlugin.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/InertiaPlugin.min.js",
+  "kb": 7
+ },
+ {
+  "file": "004-ScrambleTextPlugin.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrambleTextPlugin.min.js",
+  "kb": 11
+ },
+ {
+  "file": "005-ScrollToPlugin.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js",
+  "kb": 4
+ },
+ {
+  "file": "006-DrawSVGPlugin.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/DrawSVGPlugin.min.js",
+  "kb": 4
+ },
+ {
+  "file": "007-Draggable.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js",
+  "kb": 35
+ },
+ {
+  "file": "008-Flip.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js",
+  "kb": 24
+ },
+ {
+  "file": "009-MorphSVGPlugin.min.js",
+  "url": "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/MorphSVGPlugin.min.js",
+  "kb": 16
+ },
+ {
+  "file": "010-gsap.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+  "kb": 71
+ },
+ {
+  "file": "011-fancybox.umd.js",
+  "url": "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
+  "kb": 139
+ },
+ {
+  "file": "012-swiper-bundle.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js",
+  "kb": 140
+ },
+ {
+  "file": "013-plyr.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/plyr@3.8.3/dist/plyr.min.js",
+  "kb": 110
+ },
+ {
+  "file": "014-lottie.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie.min.js",
+  "kb": 299
+ },
+ {
+  "file": "015-jquery-migrate.min.js",
+  "url": "https://units.gr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+  "kb": 19
+ },
+ {
+  "file": "016-jquery.min.js",
+  "url": "https://units.gr/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+  "kb": 86
+ },
+ {
+  "file": "017-cdn.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js",
+  "kb": 55
+ },
+ {
+  "file": "018-react.min.js",
+  "url": "https://units.gr/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1",
+  "kb": 10
+ },
+ {
+  "file": "019-react-jsx-runtime.min.js",
+  "url": "https://units.gr/wp-includes/js/dist/vendor/react-jsx-runtime.min.js?ver=18.3.1",
+  "kb": 1
+ },
+ {
+  "file": "020-react-dom.min.js",
+  "url": "https://units.gr/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1",
+  "kb": 129
+ },
+ {
+  "file": "021-front.min.js",
+  "url": "https://units.gr/wp-content/plugins/inavii-social-feed-for-elementor/assets/front/front.min.js?ver=3.0.4",
+  "kb": 300
+ },
+ {
+  "file": "022-googlesitekit-consent-mode-5ef17bce870a966299fc.js",
+  "url": "https://units.gr/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-consent-mode-5ef17bce870a966299fc.js",
+  "kb": 70
+ },
+ {
+  "file": "023-main.js",
+  "url": "https://units.gr/wp-content/themes/units/public/dist/scripts/main.js?v=4.4f211d21",
+  "kb": 2809
+ },
+ {
+  "file": "024-jquery.bind-first-0.2.3.min.js",
+  "url": "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js?ver=0.2.3",
+  "kb": 1
+ },
+ {
+  "file": "025-js.cookie-2.1.3.min.js",
+  "url": "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js?ver=2.1.3",
+  "kb": 2
+ },
+ {
+  "file": "026-sha256.js",
+  "url": "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/sha256.js?ver=0.11.0",
+  "kb": 21
+ },
+ {
+  "file": "027-googlesitekit-events-provider-content-events-90bacb156ab34fa.js",
+  "url": "https://units.gr/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+  "kb": 8
+ },
+ {
+  "file": "028-public.js",
+  "url": "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/public.js?ver=11.4.5",
+  "kb": 244
+ },
+ {
+  "file": "029-41e505b4-54b3-4a3b-97e0-d06a9b4bdeb7.js",
+  "url": "blob:https://units.gr/41e505b4-54b3-4a3b-97e0-d06a9b4bdeb7",
+  "kb": 1110
+ },
+ {
+  "file": "030-41e505b4-54b3-4a3b-97e0-d06a9b4bdeb7.js",
+  "url": "blob:https://units.gr/41e505b4-54b3-4a3b-97e0-d06a9b4bdeb7",
+  "kb": 1110
+ },
+ {
+  "file": "031-front.min.js",
+  "url": "https://units.gr/wp-content/plugins/inavii-social-feed-for-elementor/assets/front/front.min.js?v=1797972770053",
+  "kb": 300
+ }
+]

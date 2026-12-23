@@ -1,0 +1,590 @@
+{
+ "id": 133,
+ "name": "EverSwap",
+ "sourceUrl": "https://everswap.com/",
+ "capturedAt": "2026-12-22T21:03:05.936Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg"
+  ],
+  "fullPage": "page non scrollable (scroll virtuel/WebGL)",
+  "subpages": [],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://everswap.com/",
+ "title": "EverSwap - Trade, Lend, Borrow.",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "EverSwap is the unified DeFi protocol for decentralised trading, permissionless lending, and zero-interest borrowing on single-sided liquidity pools, powered by relayers for more efficient yield and liquidity.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "EverSwap",
+  "ogImage": "https://everswap.com/meta/ogimage.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 EverSwap",
+   "H2 One Pool",
+   "H2 Flows",
+   "H3 LPs",
+   "H3 Borrowers",
+   "H3 Traders",
+   "H3 ReDeFined",
+   "H2 One Pool Every Function",
+   "H3 Climb with EverSwap"
+  ],
+  "imgs": 0,
+  "imgNoAlt": 0,
+  "favicon": "https://everswap.com/meta/favicon-96x96.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#fbfff4",
+    "w": 528
+   }
+  ],
+  "text": [
+   {
+    "v": "#fbfff4",
+    "w": 750
+   },
+   {
+    "v": "#0000ee",
+    "w": 50
+   },
+   {
+    "v": "#203727",
+    "w": 37
+   },
+   {
+    "v": "#ffffff",
+    "w": 3
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Britti Sans",
+    "w": 577
+   },
+   {
+    "v": "Times New Roman",
+    "w": 150
+   },
+   {
+    "v": "Feature Display",
+    "w": 113
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "75.5556px",
+    "w": 7
+   },
+   {
+    "v": "16px",
+    "w": 6
+   },
+   {
+    "v": "18px",
+    "w": 6
+   },
+   {
+    "v": "103.889px",
+    "w": 5
+   },
+   {
+    "v": "15.1111px",
+    "w": 5
+   },
+   {
+    "v": "20.7778px",
+    "w": 2
+   },
+   {
+    "v": "18.8889px",
+    "w": 2
+   },
+   {
+    "v": "17px",
+    "w": 2
+   },
+   {
+    "v": "188.889px",
+    "w": 1
+   },
+   {
+    "v": "42.5px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "24px",
+    "w": 1
+   },
+   {
+    "v": "34px",
+    "w": 1
+   },
+   {
+    "v": "3px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "ease-in-out 0.25s",
+    "w": 12
+   },
+   {
+    "v": "ease-out 0.25s",
+    "w": 2
+   },
+   {
+    "v": "ease 0.18s",
+    "w": 2
+   },
+   {
+    "v": "ease-in-out 0.5s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"Feature Display\"",
+    "size": "188.889px",
+    "weight": "200",
+    "lineHeight": "188.889px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "EverSwap"
+   },
+   "h2": {
+    "family": "\"Feature Display\"",
+    "size": "103.889px",
+    "weight": "200",
+    "lineHeight": "83.1111px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "One Pool"
+   },
+   "h3": {
+    "family": "\"Feature Display\"",
+    "size": "75.5556px",
+    "weight": "200",
+    "lineHeight": "75.5556px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "LPs"
+   },
+   "p": {
+    "family": "\"Britti Sans\"",
+    "size": "18.8889px",
+    "weight": "300",
+    "lineHeight": "26.4444px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "EverSwap unifies trading, lending, and borrowing through single-sided liquidity "
+   },
+   "a": {
+    "family": "\"Britti Sans\"",
+    "size": "16px",
+    "weight": "600",
+    "lineHeight": "22.4px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "Launch App Coming soon"
+   },
+   "body": {
+    "family": "\"Times New Roman\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "22.4px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#fbfff4",
+    "sample": "Launch App Coming soon Launch App Coming soon DeFi at Peak. EverSwap Scroll to s"
+   }
+  },
+  "cssVars": {
+   "--vh": "1vh",
+   "--default-font": "\"Britti Sans\"",
+   "--header-font": "\"Feature Display\"",
+   "--is-mobile": "0",
+   "--ref-screen-width": "768",
+   "--site-padding-x": "min(60px, calc(40 * 100vw / var(--ref-screen-width)))",
+   "--site-padding-y": "var(--site-padding-x)",
+   "--grid-columns": "8",
+   "--grid-rows": "1",
+   "--grid-gap-scale": ".15",
+   "--grid-gap-width": "calc((100vw - var(--site-padding-x) * 2) / ((var(--grid-columns) / var(--grid-gap-scale)) + var(--grid-columns) - 1))",
+   "--grid-column-width": "calc(var(--grid-gap-width) / var(--grid-gap-scale))",
+   "--grid-span-width": "calc(var(--grid-gap-width) + var(--grid-column-width))",
+   "--grid-span-1": "calc(var(--grid-span-width) * 1 + var(--grid-column-width))",
+   "--grid-span-2": "calc(var(--grid-span-width) * 2 + var(--grid-column-width))",
+   "--grid-span-3": "calc(var(--grid-span-width) * 3 + var(--grid-column-width))",
+   "--grid-span-4": "calc(var(--grid-span-width) * 4 + var(--grid-column-width))",
+   "--grid-span-5": "calc(var(--grid-span-width) * 5 + var(--grid-column-width))",
+   "--grid-span-6": "calc(var(--grid-span-width) * 6 + var(--grid-column-width))",
+   "--grid-span-7": "calc(var(--grid-span-width) * 7 + var(--grid-column-width))",
+   "--grid-span-8": "calc(var(--grid-span-width) * 8 + var(--grid-column-width))",
+   "--grid-span-9": "calc(var(--grid-span-width) * 9 + var(--grid-column-width))",
+   "--grid-span-10": "calc(var(--grid-span-width) * 10 + var(--grid-column-width))",
+   "--grid-span-11": "calc(var(--grid-span-width) * 11 + var(--grid-column-width))",
+   "--grid-span-12": "calc(var(--grid-span-width) * 12 + var(--grid-column-width))",
+   "--grid-span-13": "calc(var(--grid-span-width) * 13 + var(--grid-column-width))",
+   "--grid-span-14": "calc(var(--grid-span-width) * 14 + var(--grid-column-width))",
+   "--grid-span-15": "calc(var(--grid-span-width) * 15 + var(--grid-column-width))",
+   "--grid-span-16": "calc(var(--grid-span-width) * 16 + var(--grid-column-width))",
+   "--color-white": "#fbfff4",
+   "--color-black": "#333338",
+   "--color-pure-white": "#fff",
+   "--color-pure-black": "#000",
+   "--color-dark-link": "#516e5a",
+   "--color-dark-link-2": "#62866d",
+   "--color-dark-green": "#203727",
+   "--color-light-green": "#e0ffab",
+   "--color-light-green2": "#bccca2",
+   "--content-width": "calc(100vw - var(--site-padding-x) * 2)",
+   "--content-unit": "calc(var(--content-width) / var(--ref-screen-width))",
+   "--h1": "max(80px, calc(var(--content-unit) * 200))",
+   "--h2": "max(65px, calc(var(--content-unit) * 110))",
+   "--h3": "max(55px, calc(var(--content-unit) * 80))",
+   "--sub1": "max(16px, calc(var(--content-unit) * 22))",
+   "--sub2": "max(18px, calc(var(--content-unit) * 18))",
+   "--body1": "max(16px, calc(var(--content-unit) * 20))",
+   "--body2": "max(14px, calc(var(--content-unit) * 16))",
+   "--btn1": "max(16px, calc(var(--content-unit) * 16))",
+   "--btn2": "max(16px, calc(var(--content-unit) * 18))",
+   "--preloader": "max(30px, calc(var(--content-unit) * 45))",
+   "--link-footer": "max(14px, calc(var(--content-unit) * 16))",
+   "--default": "calc(var(--content-unit) * 16)",
+   "--site-header": "24px"
+  },
+  "fontFaces": [
+   {
+    "family": "Feature Display",
+    "weight": "200",
+    "style": "normal",
+    "src": "url(\"/fonts/FeatureDisplay-Extralight.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Feature Display",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/FeatureDisplay-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Britti Sans",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/BrittiSans-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Britti Sans",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"/fonts/BrittiSans-Light.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Britti Sans",
+    "weight": "600",
+    "style": "normal",
+    "src": "url(\"/fonts/BrittiSans-Semibold.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "logo-list-animA",
+   "logo-list-animB"
+  ],
+  "breakpoints": [
+   {
+    "v": "991.98px",
+    "w": 21
+   },
+   {
+    "v": "767.98px",
+    "w": 4
+   },
+   {
+    "v": "992px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 233,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "canvas",
+    "id": "canvas",
+    "cls": "",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": "transition-container",
+    "cls": "",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": "ui",
+    "cls": "",
+    "h": 18675,
+    "top": 0,
+    "title": "EverSwap",
+    "media": 4
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://everswap.com/#home-hero"
+   },
+   {
+    "t": "",
+    "href": "https://everswap.com/#home-everblade"
+   },
+   {
+    "t": "",
+    "href": "https://everswap.com/#home-evernet|home-everyone"
+   },
+   {
+    "t": "",
+    "href": "https://everswap.com/#home-relayers"
+   },
+   {
+    "t": "",
+    "href": "https://everswap.com/#home-pool"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 900,
+  "counts": {
+   "canvas": 6,
+   "videos": 0,
+   "imgs": 0,
+   "svgs": 14,
+   "iframes": 0,
+   "domNodes": 373
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "148",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": true,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://everswap.com/_astro/hoisted.D5QinsOB.js",
+  "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+ ],
+ "internal": [],
+ "perf": {
+  "ttfb": 243,
+  "dcl": 866,
+  "load": 2025,
+  "lcp": 1868,
+  "lcpEl": "DIV.preloader",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Contentful",
+   "SplitText/SplitType",
+   "Three.js",
+   "Postprocessing",
+   "Lil-GUI/Tweakpane (debug)"
+  ],
+  "where": {
+   "Contentful": [
+    "001-vce701823e78c4301a35b7e07294d87301792088814092.js"
+   ],
+   "SplitText/SplitType": [
+    "002-hoisted.D5QinsOB.js"
+   ],
+   "Three.js": [
+    "002-hoisted.D5QinsOB.js"
+   ],
+   "Postprocessing": [
+    "002-hoisted.D5QinsOB.js"
+   ],
+   "Lil-GUI/Tweakpane (debug)": [
+    "002-hoisted.D5QinsOB.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": "148",
+  "shaders": 40,
+  "scripts": 2
+ },
+ "network": {
+  "requests": 60,
+  "totalKb": 7288,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 11
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 5
+   },
+   "Script": {
+    "n": 2,
+    "kb": 198
+   },
+   "Font": {
+    "n": 5,
+    "kb": 50
+   },
+   "XHR": {
+    "n": 24,
+    "kb": 2288
+   },
+   "Image": {
+    "n": 26,
+    "kb": 4733
+   },
+   "Other": {
+    "n": 1,
+    "kb": 4
+   }
+  },
+  "thirdPartyHosts": [
+   "static.cloudflareinsights.com"
+  ],
+  "fontFiles": [
+   "https://everswap.com/fonts/BrittiSans-Regular.woff2",
+   "https://everswap.com/fonts/FeatureDisplay-Extralight.woff2",
+   "https://everswap.com/fonts/BrittiSans-Light.woff2",
+   "https://everswap.com/fonts/FeatureDisplay-Regular.woff2",
+   "https://everswap.com/fonts/BrittiSans-Semibold.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://everswap.com/textures/scene1/SC_01_BACKGROUND_MOUNTAINS_TEXTURE.webp",
+    "kb": 901,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P3_TEXTURE.webp",
+    "kb": 435,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P5_TEXTURE.webp",
+    "kb": 430,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P4_TEXTURE.webp",
+    "kb": 421,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P6_TEXTURE.webp",
+    "kb": 417,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P2_TEXTURE.webp",
+    "kb": 385,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/textures/scene2/SC_02_P1_TEXTURE.webp",
+    "kb": 381,
+    "type": "Image"
+   },
+   {
+    "url": "https://everswap.com/models/scene2/SC_02_PIECE_6.buf",
+    "kb": 255,
+    "type": "XHR"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "90.9831px",
+   "lineHeight": "90.9831px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 94
+}

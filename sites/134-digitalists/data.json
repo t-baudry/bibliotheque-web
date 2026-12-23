@@ -1,0 +1,1205 @@
+{
+ "id": 134,
+ "name": "digitalists",
+ "sourceUrl": "https://digitalists.at/",
+ "capturedAt": "2026-12-22T21:11:10.409Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 9811,
+  "subpages": [
+   {
+    "url": "https://digitalists.at/loesungen/",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://digitalists.at/ueber-uns",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://digitalists.at/",
+ "title": "digitalists | WordPress Agentur & Webdesign Wien, NÖ & Burgenland",
+ "lang": "de",
+ "generator": null,
+ "seo": {
+  "description": "digitalists GmbH entwickelt starke Marken, moderne WordPress-Websites & erfolgreiche Online-Shops – für Unternehmen in Wien, NÖ & Burgenland.",
+  "canonical": "https://digitalists.at/",
+  "robots": "follow, index, max-snippet:-1, max-video-preview:-1, max-image-preview:large",
+  "ogTitle": "digitalists | WordPress Agentur & Webdesign Wien, NÖ & Burgenland",
+  "ogImage": "https://digitalists.at/wp-content/uploads/2026/03/digitalists-sharing-image.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Place",
+   "LocalBusiness",
+   "Organization",
+   "WebSite",
+   "ImageObject",
+   "WebPage"
+  ],
+  "h1Count": 1,
+  "headings": [
+   "H1 Agentur",
+   "H2 Leistungen",
+   "H2 Branding & Design",
+   "H2 Websites & E-Commerce",
+   "H2 Online Marketing",
+   "H2 Plattformen & Entwicklung",
+   "H2 KI & Automatisierung",
+   "H2 Strategie & Betreuung",
+   "H2 Tracking & Analyse",
+   "H2 Print",
+   "H2 Let’s worktogether!",
+   "H3 Schreibe uns eine Nachricht",
+   "H2 Agentur Insights: Trends, Tipps und echte Erfolgsgeschichten.",
+   "H2 Wer sind wir?",
+   "H2 Welche Leistungen biten wir an?",
+   "H3 Design & Print",
+   "H3 Online Solutions",
+   "H3 Online Marketing",
+   "H3 Beratung",
+   "H2 Welche Lösungen biten wir an?",
+   "H2 Für wen durften wir bereits arbeiten?",
+   "H2 Schreib uns eine Nachricht",
+   "H2 Schreib uns eine Nachricht",
+   "H2 Datenschutz-Präferenz"
+  ],
+  "imgs": 45,
+  "imgNoAlt": 34,
+  "favicon": "https://digitalists.at/wp-content/uploads/2026/04/favicon-150x150.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#f1e500",
+    "w": 10292828
+   },
+   {
+    "v": "#000000",
+    "w": 1195791
+   },
+   {
+    "v": "#ffffff",
+    "w": 1004070
+   },
+   {
+    "v": "#fafafa",
+    "w": 33120
+   },
+   {
+    "v": "#e5e7eb",
+    "w": 22568
+   },
+   {
+    "v": "#d9d9d9",
+    "w": 256
+   },
+   {
+    "v": "#ff5c02",
+    "w": 144
+   },
+   {
+    "v": "#06ff0a",
+    "w": 144
+   },
+   {
+    "v": "#00f5ff",
+    "w": 144
+   },
+   {
+    "v": "#1307ff",
+    "w": 144
+   },
+   {
+    "v": "#cb00fe",
+    "w": 144
+   },
+   {
+    "v": "#ff024f",
+    "w": 144
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 7076
+   },
+   {
+    "v": "#e6e4c7",
+    "w": 1016
+   },
+   {
+    "v": "#ffffff",
+    "w": 910
+   },
+   {
+    "v": "#f1e500",
+    "w": 17
+   }
+  ],
+  "border": [
+   {
+    "v": "#d9d9d9",
+    "w": 19
+   },
+   {
+    "v": "#000000",
+    "w": 13
+   },
+   {
+    "v": "#ffffff",
+    "w": 7
+   },
+   {
+    "v": "#f1e500",
+    "w": 2
+   },
+   {
+    "v": "#e6e6e6",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "PP Neue Montreal",
+    "w": 8417
+   },
+   {
+    "v": "wasted",
+    "w": 303
+   },
+   {
+    "v": "PP Fraktion Mono",
+    "w": 299
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "17.28px",
+    "w": 131
+   },
+   {
+    "v": "15.552px",
+    "w": 50
+   },
+   {
+    "v": "93.6px",
+    "w": 46
+   },
+   {
+    "v": "14px",
+    "w": 43
+   },
+   {
+    "v": "13px",
+    "w": 35
+   },
+   {
+    "v": "15px",
+    "w": 28
+   },
+   {
+    "v": "16px",
+    "w": 21
+   },
+   {
+    "v": "20px",
+    "w": 21
+   },
+   {
+    "v": "43.2px",
+    "w": 16
+   },
+   {
+    "v": "12.25px",
+    "w": 15
+   },
+   {
+    "v": "12px",
+    "w": 14
+   },
+   {
+    "v": "21.6px",
+    "w": 8
+   },
+   {
+    "v": "13.824px",
+    "w": 6
+   },
+   {
+    "v": "154.8px",
+    "w": 3
+   },
+   {
+    "v": "28px",
+    "w": 3
+   },
+   {
+    "v": "36px",
+    "w": 2
+   }
+  ],
+  "radius": [
+   {
+    "v": "7px",
+    "w": 64
+   },
+   {
+    "v": "2px",
+    "w": 18
+   },
+   {
+    "v": "40px",
+    "w": 10
+   },
+   {
+    "v": "50%",
+    "w": 4
+   },
+   {
+    "v": "20px",
+    "w": 3
+   },
+   {
+    "v": "9999px",
+    "w": 2
+   },
+   {
+    "v": "5px",
+    "w": 1
+   },
+   {
+    "v": "10px",
+    "w": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0.25) 0px 25px 50px -12px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.075 0.6s",
+    "w": 36
+   },
+   {
+    "v": "cubic-bezier(0.175 0.4s",
+    "w": 15
+   },
+   {
+    "v": "cubic-bezier(0.175 0.6s",
+    "w": 10
+   },
+   {
+    "v": "cubic-bezier(0.175 0.8s",
+    "w": 8
+   },
+   {
+    "v": "cubic-bezier(0.4 0.4s",
+    "w": 8
+   },
+   {
+    "v": "cubic-bezier(0.165 0.6s",
+    "w": 3
+   },
+   {
+    "v": "cubic-bezier(0.075 1s",
+    "w": 1
+   },
+   {
+    "v": "ease 0.3s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "64.8px",
+    "weight": "700",
+    "lineHeight": "71.28px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Agentur"
+   },
+   "h2": {
+    "family": "\"PP Fraktion Mono\"",
+    "size": "13px",
+    "weight": "400",
+    "lineHeight": "14.3px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "Leistungen"
+   },
+   "h3": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "25.2px",
+    "weight": "700",
+    "lineHeight": "27.72px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#e6e4c7",
+    "sample": "Schreibe uns eine Nachricht"
+   },
+   "p": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "17.28px",
+    "weight": "400",
+    "lineHeight": "22.464px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Ein 30-minütiges Beratungsgespräch bevorzugt?"
+   },
+   "a": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "13px",
+    "weight": "400",
+    "lineHeight": "16.9px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Home"
+   },
+   "button": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "17.28px",
+    "weight": "700",
+    "lineHeight": "19.872px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Zum Inhalt springen (Strg+0)"
+   },
+   "li": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "13px",
+    "weight": "400",
+    "lineHeight": "16.9px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Home"
+   },
+   "body": {
+    "family": "\"PP Neue Montreal\"",
+    "size": "17.28px",
+    "weight": "400",
+    "lineHeight": "22.464px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Path#star .st0{fill-rule:evenodd;clip-rule:evenodd;}#minus .st0{fill-rule:evenod"
+   }
+  },
+  "cssVars": {
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 1",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--brlbs-tw-ring-inset": "",
+   "--brlbs-tw-ring-offset-width": "0px",
+   "--brlbs-tw-ring-offset-color": "#fff",
+   "--brlbs-tw-ring-color": "rgba(59,130,246,.5)",
+   "--brlbs-tw-ring-offset-shadow": "var(--brlbs-tw-ring-inset) 0 0 0 var(--brlbs-tw-ring-offset-width) var(--brlbs-tw-ring-offset-color)",
+   "--brlbs-tw-ring-shadow": "var(--brlbs-tw-ring-inset) 0 0 0 calc(2px + var(--brlbs-tw-ring-offset-width)) var(--brlbs-tw-ring-color)",
+   "--brlbs-tw-border-spacing-x": "0",
+   "--brlbs-tw-border-spacing-y": "0",
+   "--brlbs-tw-translate-x": "0",
+   "--brlbs-tw-translate-y": "0",
+   "--brlbs-tw-rotate": "0",
+   "--brlbs-tw-skew-x": "0",
+   "--brlbs-tw-skew-y": "0",
+   "--brlbs-tw-scale-x": "1",
+   "--brlbs-tw-scale-y": "1",
+   "--brlbs-tw-pan-x": "",
+   "--brlbs-tw-pan-y": "",
+   "--brlbs-tw-pinch-zoom": "",
+   "--brlbs-tw-scroll-snap-strictness": "proximity",
+   "--brlbs-tw-gradient-from-position": "",
+   "--brlbs-tw-gradient-via-position": "",
+   "--brlbs-tw-gradient-to-position": "",
+   "--brlbs-tw-ordinal": "",
+   "--brlbs-tw-slashed-zero": "",
+   "--brlbs-tw-numeric-figure": "",
+   "--brlbs-tw-numeric-spacing": "",
+   "--brlbs-tw-numeric-fraction": "",
+   "--brlbs-tw-shadow": "0 0 #0000",
+   "--brlbs-tw-shadow-colored": "0 0 #0000",
+   "--brlbs-tw-blur": "",
+   "--brlbs-tw-brightness": "",
+   "--brlbs-tw-contrast": "",
+   "--brlbs-tw-grayscale": "",
+   "--brlbs-tw-hue-rotate": "",
+   "--brlbs-tw-invert": "",
+   "--brlbs-tw-saturate": "",
+   "--brlbs-tw-sepia": "",
+   "--brlbs-tw-drop-shadow": "",
+   "--brlbs-tw-backdrop-blur": "",
+   "--brlbs-tw-backdrop-brightness": "",
+   "--brlbs-tw-backdrop-contrast": "",
+   "--brlbs-tw-backdrop-grayscale": "",
+   "--brlbs-tw-backdrop-hue-rotate": "",
+   "--brlbs-tw-backdrop-invert": "",
+   "--brlbs-tw-backdrop-opacity": "",
+   "--brlbs-tw-backdrop-saturate": "",
+   "--brlbs-tw-backdrop-sepia": "",
+   "--brlbs-tw-contain-size": "",
+   "--brlbs-tw-contain-layout": "",
+   "--brlbs-tw-contain-paint": "",
+   "--brlbs-tw-contain-style": "",
+   "--brlbs-tw-bg-opacity": "1",
+   "--brlbs-tw-text-opacity": "1",
+   "--content-blocker-background-color": "#fafafa",
+   "--content-blocker-button-color": "#0063e3",
+   "--content-blocker-button-color-hover": "#1a66ff",
+   "--content-blocker-button-text-color": "#fff",
+   "--content-blocker-button-text-color-hover": "#fff",
+   "--content-blocker-font-family": "inherit",
+   "--content-blocker-link-color": "#2563eb",
+   "--content-blocker-link-color-hover": "#1e40af",
+   "--content-blocker-separator-color": "#e5e5e5",
+   "--content-blocker-text-color": "#555",
+   "--content-blocker-border-radius-top-left": "4px",
+   "--content-blocker-border-radius-top-right": "4px",
+   "--content-blocker-border-radius-bottom-left": "4px",
+   "--content-blocker-border-radius-bottom-right": "4px",
+   "--content-blocker-button-border-radius-top-left": "4px",
+   "--content-blocker-button-border-radius-top-right": "4px",
+   "--content-blocker-button-border-radius-bottom-left": "4px",
+   "--content-blocker-button-border-radius-bottom-right": "4px",
+   "--content-blocker-font-size": "14px",
+   "--content-blocker-separator-width": "1px",
+   "--content-blocker-background-opacity": "0.85",
+   "--content-blocker-background": "rgba(250, 250, 250 ,0.85)",
+   "--dialog-animation-delay": "2s",
+   "--dialog-animation-duration": "1s",
+   "--dialog-backdrop-background-color": "#000",
+   "--dialog-background-color": "#ffffff",
+   "--dialog-button-accept-all-color": "#000000",
+   "--dialog-button-accept-all-color-hover": "#000000",
+   "--dialog-button-accept-all-text-color": "#ffffff",
+   "--dialog-button-accept-all-text-color-hover": "#ffffff",
+   "--dialog-button-accept-only-essential-color": "#000000",
+   "--dialog-button-accept-only-essential-color-hover": "#000000",
+   "--dialog-button-accept-only-essential-text-color": "#ffffff",
+   "--dialog-button-accept-only-essential-text-color-hover": "#ffffff",
+   "--dialog-button-close-color": "#000000",
+   "--dialog-button-close-color-hover": "#000000",
+   "--dialog-button-close-text-color": "#ffffff",
+   "--dialog-button-close-text-color-hover": "#ffffff",
+   "--dialog-button-preferences-color": "#000000",
+   "--dialog-button-preferences-color-hover": "#000000",
+   "--dialog-button-preferences-text-color": "#ffffff",
+   "--dialog-button-preferences-text-color-hover": "#ffffff",
+   "--dialog-button-save-consent-color": "#000000",
+   "--dialog-button-save-consent-color-hover": "#000000",
+   "--dialog-button-save-consent-text-color": "#ffffff",
+   "--dialog-button-save-consent-text-color-hover": "#ffffff",
+   "--dialog-button-selection-color": "#000000",
+   "--dialog-button-selection-color-hover": "#000000",
+   "--dialog-button-selection-text-color": "#ffffff",
+   "--dialog-button-selection-text-color-hover": "#ffffff",
+   "--dialog-checkbox-background-color-active": "#000000",
+   "--dialog-checkbox-background-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-background-color-inactive": "#e6e6e6",
+   "--dialog-checkbox-border-color-active": "#0d0d0d",
+   "--dialog-checkbox-border-color-disabled": "#e6e6e6",
+   "--dialog-checkbox-border-color-inactive": "#a72828",
+   "--dialog-checkbox-check-mark-color-active": "#ffffff",
+   "--dialog-checkbox-check-mark-color-disabled": "#999999",
+   "--dialog-card-background-color": "#f2f2f2",
+   "--dialog-card-control-element-color": "#000000",
+   "--dialog-card-control-element-color-hover": "#050505",
+   "--dialog-card-separator-color": "#e6e6e6",
+   "--dialog-card-text-color": "#000000",
+   "--dialog-control-element-color": "#000000",
+   "--dialog-control-element-color-hover": "#050505",
+   "--dialog-footer-background-color": "#fafafa",
+   "--dialog-footer-text-color": "#000000",
+   "--dialog-link-primary-color": "#000000",
+   "--dialog-link-primary-color-hover": "#050505",
+   "--dialog-link-secondary-color": "#000000",
+   "--dialog-link-secondary-color-hover": "#1f1f1f",
+   "--dialog-list-item-background-color-even": "#ffffff",
+   "--dialog-list-item-background-color-odd": "#ffffff",
+   "--dialog-list-item-text-color-even": "#000000",
+   "--dialog-list-item-text-color-odd": "#000000",
+   "--dialog-list-item-control-element-color": "#000000",
+   "--dialog-list-item-control-element-color-hover": "#050505",
+   "--dialog-list-item-control-element-separator-color": "#000000",
+   "--dialog-list-item-separator-color": "#f0f0f0",
+   "--dialog-search-bar-input-background-color": "#fff",
+   "--dialog-search-bar-input-border-color-default": "#f7f7f7",
+   "--dialog-search-bar-input-border-color-focus": "#000000",
+   "--dialog-search-bar-input-text-color": "#555",
+   "--dialog-separator-color": "#e6e6e6",
+   "--dialog-switch-button-background-color-active": "#000000",
+   "--dialog-switch-button-background-color-inactive": "#e6e6e6",
+   "--dialog-switch-button-color-active": "#ffffff",
+   "--dialog-switch-button-color-inactive": "#000000",
+   "--dialog-tab-bar-tab-background-color-active": "#000000",
+   "--dialog-tab-bar-tab-background-color-inactive": "#ffffff",
+   "--dialog-tab-bar-tab-border-color-bottom-active": "#0d0d0d",
+   "--dialog-tab-bar-tab-border-color-bottom-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-left-active": "#0d0d0d",
+   "--dialog-tab-bar-tab-border-color-left-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-right-active": "#0d0d0d",
+   "--dialog-tab-bar-tab-border-color-right-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-border-color-top-active": "#0d0d0d",
+   "--dialog-tab-bar-tab-border-color-top-inactive": "#e6e6e6",
+   "--dialog-tab-bar-tab-text-color-active": "#ffffff",
+   "--dialog-tab-bar-tab-text-color-inactive": "#000000",
+   "--dialog-table-row-background-color-even": "#fafafa",
+   "--dialog-table-row-background-color-odd": "#fafafa",
+   "--dialog-table-row-text-color-even": "#000000",
+   "--dialog-table-row-text-color-odd": "#000000",
+   "--dialog-table-row-border-color": "#f0f0f0",
+   "--dialog-text-color": "#000000",
+   "--dialog-font-family": "inherit",
+   "--dialog-border-radius-bottom-left": "4px",
+   "--dialog-border-radius-bottom-right": "4px",
+   "--dialog-border-radius-top-left": "4px",
+   "--dialog-border-radius-top-right": "4px",
+   "--dialog-button-border-radius-bottom-left": "4px",
+   "--dialog-button-border-radius-bottom-right": "4px",
+   "--dialog-button-border-radius-top-left": "4px",
+   "--dialog-button-border-radius-top-right": "4px",
+   "--dialog-card-border-radius-bottom-left": "4px",
+   "--dialog-card-border-radius-bottom-right": "4px",
+   "--dialog-card-border-radius-top-left": "4px",
+   "--dialog-card-border-radius-top-right": "4px",
+   "--dialog-card-list-padding-medium-screen-bottom": "24px",
+   "--dialog-card-list-padding-medium-screen-left": "24px",
+   "--dialog-card-list-padding-medium-screen-right": "24px",
+   "--dialog-card-list-padding-medium-screen-top": "0px",
+   "--dialog-card-list-padding-small-screen-bottom": "16px",
+   "--dialog-card-list-padding-small-screen-left": "16px",
+   "--dialog-card-list-padding-small-screen-right": "16px",
+   "--dialog-card-list-padding-small-screen-top": "0px",
+   "--dialog-checkbox-border-radius-bottom-left": "4px",
+   "--dialog-checkbox-border-radius-bottom-right": "4px",
+   "--dialog-checkbox-border-radius-top-left": "4px",
+   "--dialog-checkbox-border-radius-top-right": "4px",
+   "--dialog-font-size": "14px",
+   "--dialog-list-border-radius-bottom-left": "4px",
+   "--dialog-list-border-radius-bottom-right": "4px",
+   "--dialog-list-border-radius-top-left": "4px",
+   "--dialog-list-border-radius-top-right": "4px",
+   "--dialog-list-item-separator-width": "1px",
+   "--dialog-list-padding-medium-screen-bottom": "12px",
+   "--dialog-list-padding-medium-screen-left": "12px",
+   "--dialog-list-padding-medium-screen-right": "12px",
+   "--dialog-list-padding-medium-screen-top": "12px",
+   "--dialog-list-padding-small-screen-bottom": "8px",
+   "--dialog-list-padding-small-screen-left": "8px",
+   "--dialog-list-padding-small-screen-right": "8px",
+   "--dialog-list-padding-small-screen-top": "8px",
+   "--dialog-search-bar-input-border-radius-bottom-left": "4px",
+   "--dialog-search-bar-input-border-radius-bottom-right": "4px",
+   "--dialog-search-bar-input-border-radius-top-left": "4px"
+  },
+  "fontFaces": [
+   {
+    "family": "PP Neue Montreal",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../assets/fonts/PPNeueMontreal-Variable.woff2\") format(\"woff2-variations\")"
+   },
+   {
+    "family": "PP Fraktion Mono",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../assets/fonts/PPFraktionMono-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "wasted",
+    "weight": "",
+    "style": "",
+    "src": "url(\"../assets/fonts/wastedyear-webfont.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "fpFadeInDown",
+   "play-arrow",
+   "play-line",
+   "play-scribble",
+   "play-face",
+   "play-kritzel",
+   "play-plus",
+   "play-call",
+   "play-circle",
+   "shake",
+   "swing",
+   "scale",
+   "brlbs-cmpnt-spin",
+   "fadeIn",
+   "fadeOut",
+   "play-loading"
+  ],
+  "breakpoints": [
+   {
+    "v": "767px",
+    "w": 97
+   },
+   {
+    "v": "1023px",
+    "w": 51
+   },
+   {
+    "v": "1260px",
+    "w": 50
+   },
+   {
+    "v": "768px",
+    "w": 37
+   },
+   {
+    "v": "640px",
+    "w": 31
+   },
+   {
+    "v": "500px",
+    "w": 2
+   },
+   {
+    "v": "1024px",
+    "w": 2
+   },
+   {
+    "v": "682px",
+    "w": 1
+   },
+   {
+    "v": "600px",
+    "w": 1
+   },
+   {
+    "v": "399px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 2441,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "transition page-transition",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "reference-transition",
+    "h": 900,
+    "top": 900,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": "page",
+    "cls": "",
+    "h": 9811,
+    "top": 0,
+    "title": "Agentur",
+    "media": 46
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Home",
+    "href": "https://digitalists.at/"
+   },
+   {
+    "t": "Lösungen",
+    "href": "https://digitalists.at/loesungen/"
+   },
+   {
+    "t": "Website modernisieren",
+    "href": "https://digitalists.at/loesungen/website-relaunch/"
+   },
+   {
+    "t": "Onlineshop optimieren",
+    "href": "https://digitalists.at/loesungen/onlineshop-optimieren/"
+   },
+   {
+    "t": "Mehr Anfragen & Leads generieren",
+    "href": "https://digitalists.at/loesungen/mehr-anfragen-leads-generieren/"
+   },
+   {
+    "t": "Online Rechtssicher werden",
+    "href": "https://digitalists.at/loesungen/online-rechtssicher-werden-dsgvo-barrierefreiheit/"
+   },
+   {
+    "t": "Marketing-Ergebnisse messbar machen",
+    "href": "https://digitalists.at/loesungen/marketing-ergebnisse-messbar-machen/"
+   },
+   {
+    "t": "Online sichtbar werden",
+    "href": "https://digitalists.at/loesungen/online-sichtbar-werden/"
+   },
+   {
+    "t": "Marke aufbauen",
+    "href": "https://digitalists.at/loesungen/marke-aufbauen/"
+   },
+   {
+    "t": "KI für Unternehmen",
+    "href": "https://digitalists.at/loesungen/ki-fuer-unternehmen/"
+   },
+   {
+    "t": "Website Relaunch für e-dialog",
+    "href": "https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/"
+   },
+   {
+    "t": "Online Erbrechner für UNICEF",
+    "href": "https://digitalists.at/referenzen/online-erbrechner-von-unicef/"
+   },
+   {
+    "t": "AK OÖ Fair Fashion Blog",
+    "href": "https://digitalists.at/referenzen/fair-fashion-blog-fuer-die-ak-oeoe/"
+   },
+   {
+    "t": "Marken Webseite für Stolichnaya",
+    "href": "https://digitalists.at/referenzen/marken-webseite-von-stolichnaya/"
+   },
+   {
+    "t": "+43 660 499 63 40",
+    "href": "tel:00436604996340"
+   },
+   {
+    "t": "Über uns",
+    "href": "https://digitalists.at/ueber-uns"
+   },
+   {
+    "t": "Blog",
+    "href": "https://digitalists.at/blog"
+   },
+   {
+    "t": "FAQs",
+    "href": "https://digitalists.at/faq"
+   },
+   {
+    "t": "Leistungen",
+    "href": "https://digitalists.at/leistungen/"
+   },
+   {
+    "t": "Branding & Design",
+    "href": "https://digitalists.at/leistungen/branding-design/"
+   },
+   {
+    "t": "Websites & E-Commerce",
+    "href": "https://digitalists.at/leistungen/websites-e-commerce/"
+   },
+   {
+    "t": "Online Marketing",
+    "href": "https://digitalists.at/leistungen/online-marketing/"
+   },
+   {
+    "t": "Plattformen & Entwicklung",
+    "href": "https://digitalists.at/leistungen/plattformen-entwicklung/"
+   },
+   {
+    "t": "KI & Automatisierung",
+    "href": "https://digitalists.at/leistungen/ki-automatisierung/"
+   },
+   {
+    "t": "Strategie & Betreuung",
+    "href": "https://digitalists.at/leistungen/strategie-betreuung/"
+   },
+   {
+    "t": "Tracking & Analyse",
+    "href": "https://digitalists.at/leistungen/tracking-analyse/"
+   },
+   {
+    "t": "Print & Cross-Media",
+    "href": "https://digitalists.at/leistungen/print-cross-media/"
+   },
+   {
+    "t": "Website Relaunch für e-dialog",
+    "href": "https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/"
+   },
+   {
+    "t": "Online Erbrechner für UNICEF",
+    "href": "https://digitalists.at/referenzen/online-erbrechner-von-unicef/"
+   },
+   {
+    "t": "AK OÖ Fair Fashion Blog",
+    "href": "https://digitalists.at/referenzen/fair-fashion-blog-fuer-die-ak-oeoe/"
+   }
+  ],
+  "ctas": [
+   "Zum Inhalt springen (Strg+0)",
+   "Jetzt anfragen",
+   "Mehr zu Branding & Design",
+   "Mehr zum Websites & Shops",
+   "Mehr zum Online Marketing",
+   "Mehr zu Plattformen",
+   "Mehr zu KI",
+   "Mehr zu Strategie",
+   "Mehr zu Tracking",
+   "Mehr zu Print Produkten",
+   "Alle Cases",
+   "Jetzt anrufen",
+   "Abschicken",
+   "Abschicken",
+   "Anmelden"
+  ],
+  "pageHeight": 9811,
+  "counts": {
+   "canvas": 3,
+   "videos": 0,
+   "imgs": 45,
+   "svgs": 39,
+   "iframes": 0,
+   "domNodes": 1598
+  }
+ },
+ "tech": {
+  "gsap": true,
+  "gsapVersion": "3.14.2",
+  "scrollTrigger": true,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "183",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": true,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": true,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "google-analytics",
+   "gtag"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://digitalists.at/wp-content/cache/borlabs-cookie/1/borlabs-cookie-config-de.json.js?ver=3.5.2-56",
+  "https://digitalists.at/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie-prioritize.min.js?ver=3.5.2",
+  "https://digitalists.at/wp-content/plugins/borlabs-cookie/assets/javascript/borlabs-cookie.min.js?ver=3.5.2",
+  "https://digitalists.at/wp-content/themes/digitalists/dist/js/main.dist.js?ver=2.54"
+ ],
+ "internal": [
+  "https://digitalists.at/loesungen/",
+  "https://digitalists.at/loesungen/website-relaunch/",
+  "https://digitalists.at/loesungen/onlineshop-optimieren/",
+  "https://digitalists.at/loesungen/mehr-anfragen-leads-generieren/",
+  "https://digitalists.at/loesungen/online-rechtssicher-werden-dsgvo-barrierefreiheit/",
+  "https://digitalists.at/loesungen/marketing-ergebnisse-messbar-machen/",
+  "https://digitalists.at/loesungen/online-sichtbar-werden/",
+  "https://digitalists.at/loesungen/marke-aufbauen/",
+  "https://digitalists.at/loesungen/ki-fuer-unternehmen/",
+  "https://digitalists.at/referenzen/website-relaunch-fuer-e-dialog/",
+  "https://digitalists.at/referenzen/online-erbrechner-von-unicef/",
+  "https://digitalists.at/referenzen/fair-fashion-blog-fuer-die-ak-oeoe/",
+  "https://digitalists.at/referenzen/marken-webseite-von-stolichnaya/",
+  "https://digitalists.at/ueber-uns",
+  "https://digitalists.at/blog",
+  "https://digitalists.at/faq",
+  "https://digitalists.at/leistungen/",
+  "https://digitalists.at/leistungen/branding-design/",
+  "https://digitalists.at/leistungen/websites-e-commerce/",
+  "https://digitalists.at/leistungen/online-marketing/",
+  "https://digitalists.at/leistungen/plattformen-entwicklung/",
+  "https://digitalists.at/leistungen/ki-automatisierung/",
+  "https://digitalists.at/leistungen/strategie-betreuung/",
+  "https://digitalists.at/leistungen/tracking-analyse/",
+  "https://digitalists.at/leistungen/print-cross-media/",
+  "https://digitalists.at/referenzen/",
+  "https://digitalists.at/leistungen/websites-e-commerce/wordpress-webseiten/",
+  "https://digitalists.at/leistungen/html5-banner/",
+  "https://digitalists.at/leistungen/print-cross-media/printdesign/",
+  "https://digitalists.at/cases",
+  "https://digitalists.at/referenzen/pepsi/",
+  "https://digitalists.at/referenzen/zum-schwarzen-kameel/",
+  "https://digitalists.at/referenzen/jacobs-icepresso-kampagne/",
+  "https://digitalists.at/referenzen/website-relaunch-fuer-unicef/",
+  "https://digitalists.at/referenzen/employer-branding-fuer-die-ak/",
+  "https://digitalists.at/referenzen/website-relaunch-fuer-finum/",
+  "https://digitalists.at/datenschutz/",
+  "https://digitalists.at/leistungen/branding-design/branding-corporate-identity/",
+  "https://digitalists.at/leistungen/branding-design/ui-ux-design/",
+  "https://digitalists.at/leistungen/branding-design/logodesign/"
+ ],
+ "perf": {
+  "ttfb": 217,
+  "dcl": 545,
+  "load": 928,
+  "lcp": 744,
+  "lcpEl": "DIV.site-loading__xoxo",
+  "cls": 0.002
+ },
+ "libs": {
+  "detected": [
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Lenis",
+   "Three.js",
+   "Barba.js",
+   "jQuery",
+   "Vue"
+  ],
+  "where": {
+   "GSAP": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "ScrollTrigger": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "SplitText/SplitType": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "Lenis": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "Three.js": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "Barba.js": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "jQuery": [
+    "004-main.dist.js",
+    "007-main.dist.js"
+   ],
+   "Vue": [
+    "006-vue.BNJ0TigW.min.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 36,
+  "scripts": 15
+ },
+ "network": {
+  "requests": 69,
+  "totalKb": 2870,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 30
+   },
+   "Stylesheet": {
+    "n": 4,
+    "kb": 42
+   },
+   "Image": {
+    "n": 43,
+    "kb": 1039
+   },
+   "Script": {
+    "n": 11,
+    "kb": 430
+   },
+   "Other": {
+    "n": 3,
+    "kb": 22
+   },
+   "Font": {
+    "n": 3,
+    "kb": 328
+   },
+   "Fetch": {
+    "n": 4,
+    "kb": 978
+   }
+  },
+  "thirdPartyHosts": [
+   "www.gstatic.com"
+  ],
+  "fontFiles": [
+   "https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/PPFraktionMono-Regular.woff2",
+   "https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/PPNeueMontreal-Variable.woff2",
+   "https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/wastedyear-webfont.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/3D/digitalists.glb",
+    "kb": 879,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/dist/js/main.dist.js?ver=2.54",
+    "kb": 345,
+    "type": "Script"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/uploads/2026/04/hero-background.jpg",
+    "kb": 175,
+    "type": "Image"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/PPNeueMontreal-Variable.woff2",
+    "kb": 153,
+    "type": "Font"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/dist/assets/fonts/wastedyear-webfont.woff2",
+    "kb": 140,
+    "type": "Font"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/3D/head.avif",
+    "kb": 136,
+    "type": "Image"
+   },
+   {
+    "url": "https://digitalists.at/wp-content/themes/digitalists/dist/3c8da08622f7c56f8a3f.avif",
+    "kb": 130,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.gstatic.com/draco/versioned/decoders/1.5.6/draco_decoder.wasm",
+    "kb": 87,
+    "type": "Fetch"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "48px",
+   "lineHeight": "52.8px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 125
+}

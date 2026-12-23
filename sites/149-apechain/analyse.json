@@ -1,0 +1,67 @@
+{
+ "type": "finance/crypto",
+ "secteur": "blockchain",
+ "style": [
+  "dark tech",
+  "coloré/pop",
+  "typographique"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 3,
+ "resume": "Site d'une blockchain liée à un univers NFT qui fonctionne comme un portail d'applications : écran d'entrée bleu, projet vedette, grille d'apps par catégorie et footer au nom géant.",
+ "ambiance": "Bleu électrique et bleu nuit, blanc ; titres condensés très gras en capitales, DM Mono pour les labels ; visuels de jeux et rendus 3D isométriques.",
+ "hero": "Après un écran d'entrée bleu à contours de nuage, projet vedette en grand visuel avec titre capitales, badges et bouton de lancement, vignettes d'autres projets en bas à droite.",
+ "points_forts": [
+  "Bandeau défilant de catégories avec icônes entre les mots",
+  "Grille d'applications filtrable par étiquette de catégorie",
+  "Footer bleu avec le nom de la marque sur toute la largeur",
+  "Page programme avec cartes de classement superposées en perspective"
+ ],
+ "techniques": [
+  "React avec contenus Contentful et Sanity",
+  "GSAP et ScrollTrigger, Embla pour les carrousels",
+  "Shaders WebGL pour l'écran d'entrée et les fonds"
+ ],
+ "a_reprendre_pour": [
+  "plateforme ou écosystème qui présente beaucoup d'applications",
+  "marque gaming ou web3",
+  "page de programme ou concours avec classement"
+ ],
+ "limites": [
+  "Écran d'entrée à cliquer avant de voir le contenu",
+  "LCP autour de 4 s, textes courants très petits",
+  "Jargon crypto qui limite la transposition hors du secteur"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Écran d'entrée bleu plein avec contours concentriques du logo animés."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Projet vedette en grande carte inclinée, titre capitales, badges et bouton, autres projets en vignettes."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-03.jpg",
+   "idee": "Rangée de cartes d'applications étiquetées par catégorie avec lien « tout voir »."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-04.jpg",
+   "idee": "Bandeaux défilants de catégories en capitales avec icônes entre chaque mot."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-06.jpg",
+   "idee": "Nom de marque géant sur toute la largeur, colonnes de liens au-dessus."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "page2-02.jpg",
+   "idee": "Cartes de classement et de quêtes superposées en perspective sous un titre capitales."
+  }
+ ]
+}

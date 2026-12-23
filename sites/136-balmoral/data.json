@@ -1,0 +1,977 @@
+{
+ "id": 136,
+ "name": "Balmoral",
+ "sourceUrl": "https://www.balmoralrunning.com/",
+ "capturedAt": "2026-12-22T21:16:47.893Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "txt:Accept"
+  ],
+  "enter": "Discover",
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 5438,
+  "subpages": [
+   {
+    "url": "https://www.balmoralrunning.com/collections/shopall",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.balmoralrunning.com/pages/about-us",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.balmoralrunning.com/account",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.balmoralrunning.com/",
+ "title": "Balmoral - Premium Running Gear – Balmoral Running",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Balmoral was founded in Canada to create timeless garments shaped by the country’s distinct climate and way of life. Drawing from its Canadian heritage, the brand takes inspiration from landscapes where long winters demand protection, resilience, and warmth, and short summers invite lightness and movement.",
+  "canonical": "https://www.balmoralrunning.com/",
+  "robots": null,
+  "ogTitle": "Balmoral - Premium Running Gear",
+  "ogImage": "http://www.balmoralrunning.com/cdn/shop/files/Social_Sharing.svg?v=1793729249",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H2 We value your privacy",
+   "H1 Winter 26",
+   "H2 Winter 26",
+   "H3 Winston Facemask",
+   "H3 Finchsley Insulated Mittens",
+   "H2 Race Day",
+   "H3 Oakwood Tank Top",
+   "H3 St-Ambroise Half Tights",
+   "H2 Cotton T-shirts",
+   "H3 Big-O T-Shirt",
+   "H3 Bloom T-Shirt",
+   "H3 Vendôme T-Shirt",
+   "H3 Inn T-Shirt",
+   "H2 Bottoms",
+   "H3 Melrose Joggers",
+   "H3 St-Ambroise Half Tights",
+   "H3 St-Ambroise Winter Tights",
+   "H3 Miller Running Pants",
+   "H2 About Us",
+   "H2 Shipping & returns",
+   "H2 Contact",
+   "H2 Lookbook",
+   "H2 Press"
+  ],
+  "imgs": 19,
+  "imgNoAlt": 7,
+  "favicon": "https://www.balmoralrunning.com/cdn/shop/files/Favicon_FW26_b8c6024d-f2f8-4672-9114-0884a9f50e42.png?crop=center&height=32&v=1788189402&width=32",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#eaeaec",
+    "w": 1772461
+   },
+   {
+    "v": "#000000",
+    "w": 1283910
+   },
+   {
+    "v": "#ffffff",
+    "w": 66576
+   },
+   {
+    "v": "#1e1e4c",
+    "w": 940
+   },
+   {
+    "v": "#b8e8ff",
+    "w": 235
+   },
+   {
+    "v": "#780d0d",
+    "w": 235
+   },
+   {
+    "v": "#e0d8c8",
+    "w": 235
+   },
+   {
+    "v": "#b7b7b7",
+    "w": 235
+   },
+   {
+    "v": "#383838",
+    "w": 235
+   },
+   {
+    "v": "#575757",
+    "w": 235
+   },
+   {
+    "v": "#552c11",
+    "w": 235
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 1157
+   },
+   {
+    "v": "#171614",
+    "w": 805
+   },
+   {
+    "v": "#000000",
+    "w": 198
+   }
+  ],
+  "border": [
+   {
+    "v": "#171614",
+    "w": 2
+   },
+   {
+    "v": "#000000",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "FTKunstGrotesk",
+    "w": 2212
+   },
+   {
+    "v": "ABCArizonaMix",
+    "w": 94
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "14px",
+    "w": 544
+   },
+   {
+    "v": "16px",
+    "w": 36
+   },
+   {
+    "v": "18px",
+    "w": 7
+   },
+   {
+    "v": "15px",
+    "w": 6
+   },
+   {
+    "v": "11px",
+    "w": 5
+   },
+   {
+    "v": "40px",
+    "w": 3
+   },
+   {
+    "v": "12px",
+    "w": 3
+   },
+   {
+    "v": "16.8px",
+    "w": 1
+   }
+  ],
+  "radius": [],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "linear 0.15s",
+    "w": 17
+   },
+   {
+    "v": "cubic-bezier(0.25 0.25s",
+    "w": 17
+   },
+   {
+    "v": "cubic-bezier(0.645 0.9s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.19 0.3s",
+    "w": 2
+   },
+   {
+    "v": "linear 0.12s",
+    "w": 2
+   },
+   {
+    "v": "linear 0.2s",
+    "w": 1
+   },
+   {
+    "v": "cubic-bezier(0.075 0.3s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "ABCArizonaMix, serif",
+    "size": "40px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Winter 26"
+   },
+   "h2": {
+    "family": "ABCArizonaMix, serif",
+    "size": "40px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Winter 26"
+   },
+   "h3": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#171614",
+    "sample": "Winston Facemask"
+   },
+   "h4": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "11px",
+    "weight": "500",
+    "lineHeight": "15px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": null,
+    "sample": "Subscribe to our newsletter"
+   },
+   "p": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "We use cookies and other technologies to personalize your experience, perform ma"
+   },
+   "a": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Privacy Policy."
+   },
+   "button": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "14px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#171614",
+    "sample": "Manage preferences"
+   },
+   "li": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "14px",
+    "weight": "500",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Collection Winter 26 Fall 26 Performance Lifestyle Shop All"
+   },
+   "body": {
+    "family": "FTKunstGrotesk, sans-serif",
+    "size": "18px",
+    "weight": "400",
+    "lineHeight": "21.6px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#171614",
+    "sample": "We value your privacyWe use cookies and other technologies to personalize your e"
+   }
+  },
+  "cssVars": {
+   "--swiper-theme-color": "#007aff",
+   "--color-transparent": "transparent",
+   "--color-current": "currentColor",
+   "--color-black": "#171614",
+   "--color-white": "#ffffff",
+   "--gray-200": "#eaeaec",
+   "--gray-400": "#e8e9eb",
+   "--gray-600": "#828282",
+   "--ff-heading": "ABCArizonaMix, serif",
+   "--ff-body": "FTKunstGrotesk, sans-serif",
+   "--ff-mono": "SFMono-Regular, monospace",
+   "--container-fluid-margin": "10px",
+   "--container-fluid-sm-margin": "10px",
+   "--scrollbar-width": "0px",
+   "--site-header-height": "60px",
+   "--site-header-spacer-height": "88px",
+   "--default-column-width": "calc(( 100vw - var(--scrollbar-width) - ( var(--container-fluid-margin) * 2 ) - ( ( var(--default-column-count) - 1 ) * var(--default-column",
+   "--default-column-count": "12",
+   "--default-column-gap": "10px",
+   "--body-text-color": "var(--color-black)",
+   "--body-bg-color": "colors.color(gray-200)",
+   "--menu-items-not-hover-opacity": ".3"
+  },
+  "fontFaces": [
+   {
+    "family": "swiper-icons",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"data:application/font-woff;charset=utf-8;base64, d09GRgABAAAAAAZgABAAAAAADAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABGRlRNAAAGRAAAABoAAAAci6qHkUdERUYAAAWgAAAAIwAAACQAYABXR1BPUwAABhQAAAAuAAAANuAY7+xHU1VCAA"
+   },
+   {
+    "family": "ABCArizonaMix",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"./ABCArizonaMix-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "FTKunstGrotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"./FTKunstGrotesk-Regular.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "FTKunstGrotesk",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"./FTKunstGrotesk-Medium.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "300",
+    "style": "normal",
+    "src": "url(\"./PPNeueMontreal-Book.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-Book.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "300",
+    "style": "italic",
+    "src": "url(\"./PPNeueMontreal-BookItalic.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-BookItalic.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"./PPNeueMontreal-Regular.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-Regular.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "400",
+    "style": "italic",
+    "src": "url(\"./PPNeueMontreal-Italic.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-Italic.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"./PPNeueMontreal-Medium.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-Medium.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Neue Montreal",
+    "weight": "500",
+    "style": "italic",
+    "src": "url(\"./PPNeueMontreal-MediumItalic.woff2\") format(\"woff2\"), url(\"./PPNeueMontreal-MediumItalic.woff\") format(\"woff\")"
+   }
+  ],
+  "keyframes": [
+   "shopify-rotator",
+   "shopify-dash",
+   "acceleratedCheckoutLoadingSkeleton",
+   "swiper-preloader-spin",
+   "btnLinkOver",
+   "AccordionArrowDownEnter",
+   "AccordionArrowDownLeave",
+   "AccordionArrowUpEnter",
+   "AccordionArrowUpLeave",
+   "AccordionContentOpen",
+   "color",
+   "fadeIn",
+   "fadeOut",
+   "translate",
+   "scale",
+   "clipPath",
+   "linkRedraw"
+  ],
+  "breakpoints": [
+   {
+    "v": "768px",
+    "w": 73
+   },
+   {
+    "v": "1200px",
+    "w": 59
+   },
+   {
+    "v": "767.98px",
+    "w": 23
+   },
+   {
+    "v": "1199.98px",
+    "w": 17
+   },
+   {
+    "v": "1024px",
+    "w": 3
+   },
+   {
+    "v": "1023.98px",
+    "w": 2
+   },
+   {
+    "v": "750px",
+    "w": 1
+   },
+   {
+    "v": "1441px",
+    "w": 1
+   },
+   {
+    "v": "1800px",
+    "w": 1
+   },
+   {
+    "v": "1300px",
+    "w": 1
+   },
+   {
+    "v": "900px",
+    "w": 1
+   },
+   {
+    "v": "480px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 4647,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_hero_wKBMb8",
+    "cls": "shopify-section section--pb-row-hero",
+    "h": 900,
+    "top": 0,
+    "title": "Winter 26",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_promo_products_7xgw4A",
+    "cls": "shopify-section section--pb-row-promo-products",
+    "h": 885,
+    "top": 910,
+    "title": "Winter 26",
+    "media": 3
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_promo_products_9wLete",
+    "cls": "shopify-section section--pb-row-promo-products",
+    "h": 885,
+    "top": 1805,
+    "title": "Race Day",
+    "media": 3
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_featured_products_AB69Ay",
+    "cls": "shopify-section section--pb-row-featured-products",
+    "h": 457,
+    "top": 2760,
+    "title": "Cotton T-shirts",
+    "media": 4
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_featured_products_Ng43Yc",
+    "cls": "shopify-section section--pb-row-featured-products",
+    "h": 457,
+    "top": 3226,
+    "title": "Bottoms",
+    "media": 4
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_text_media_bnHimV",
+    "cls": "shopify-section section--pb-row-text-media",
+    "h": 897,
+    "top": 3713,
+    "title": "About Us",
+    "media": 2
+   },
+   {
+    "tag": "section",
+    "id": "shopify-section-template--20402494439539__pb_row_text_columns_pGc8yR",
+    "cls": "shopify-section section--pb-row-text-columns",
+    "h": 486,
+    "top": 4650,
+    "title": "Shipping & returns",
+    "media": 4
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Collection",
+    "href": "https://www.balmoralrunning.com/collections/shopall"
+   },
+   {
+    "t": "Winter 26",
+    "href": "https://www.balmoralrunning.com/collections/winter-26"
+   },
+   {
+    "t": "Fall 26",
+    "href": "https://www.balmoralrunning.com/collections/new-arrivals-copy-1"
+   },
+   {
+    "t": "Performance",
+    "href": "https://www.balmoralrunning.com/collections/performance"
+   },
+   {
+    "t": "Lifestyle",
+    "href": "https://www.balmoralrunning.com/collections/lifestyle"
+   },
+   {
+    "t": "Shop All",
+    "href": "https://www.balmoralrunning.com/collections/shopall"
+   },
+   {
+    "t": "Tops",
+    "href": "https://www.balmoralrunning.com/collections/tops"
+   },
+   {
+    "t": "T-Shirts & Longsleeves",
+    "href": "https://www.balmoralrunning.com/collections/t-shirts-longsleeves"
+   },
+   {
+    "t": "Tank Tops",
+    "href": "https://www.balmoralrunning.com/collections/tank-tops"
+   },
+   {
+    "t": "Pullovers",
+    "href": "https://www.balmoralrunning.com/collections/pullovers"
+   },
+   {
+    "t": "Jackets",
+    "href": "https://www.balmoralrunning.com/collections/jackets"
+   },
+   {
+    "t": "Bottoms",
+    "href": "https://www.balmoralrunning.com/collections/bottoms"
+   },
+   {
+    "t": "Tights",
+    "href": "https://www.balmoralrunning.com/collections/tights"
+   },
+   {
+    "t": "Pants",
+    "href": "https://www.balmoralrunning.com/collections/pants"
+   },
+   {
+    "t": "Accessories",
+    "href": "https://www.balmoralrunning.com/collections/accessories"
+   },
+   {
+    "t": "Headwear",
+    "href": "https://www.balmoralrunning.com/collections/headwear"
+   },
+   {
+    "t": "Socks",
+    "href": "https://www.balmoralrunning.com/collections/socks"
+   },
+   {
+    "t": "Other",
+    "href": "https://www.balmoralrunning.com/collections/other"
+   },
+   {
+    "t": "",
+    "href": "https://www.balmoralrunning.com/"
+   },
+   {
+    "t": "The brand",
+    "href": "https://www.balmoralrunning.com/pages/about-us"
+   },
+   {
+    "t": "About us",
+    "href": "https://www.balmoralrunning.com/pages/about-us"
+   },
+   {
+    "t": "Press",
+    "href": "https://www.balmoralrunning.com/pages/press"
+   },
+   {
+    "t": "Stockists",
+    "href": "https://www.balmoralrunning.com/pages/stockists"
+   },
+   {
+    "t": "Login",
+    "href": "https://www.balmoralrunning.com/account"
+   },
+   {
+    "t": "Collection",
+    "href": "https://www.balmoralrunning.com/collections/shopall"
+   },
+   {
+    "t": "Winter 26",
+    "href": "https://www.balmoralrunning.com/collections/winter-26"
+   },
+   {
+    "t": "Fall 26",
+    "href": "https://www.balmoralrunning.com/collections/shopall"
+   },
+   {
+    "t": "Performance",
+    "href": "https://www.balmoralrunning.com/collections/performance"
+   },
+   {
+    "t": "Lifestyle",
+    "href": "https://www.balmoralrunning.com/collections/lifestyle"
+   },
+   {
+    "t": "Shop All",
+    "href": "https://www.balmoralrunning.com/collections/shopall"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 5438,
+  "counts": {
+   "canvas": 0,
+   "videos": 2,
+   "imgs": 19,
+   "svgs": 7,
+   "iframes": 0,
+   "domNodes": 1291
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": true,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": true,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": true,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "gtag"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://cdn.nfcube.com/instafeed-2e0a537dbed67c3a9a7c80af83b4c78d.js?shop=balmoral-cloth.myshopify.com",
+  "https://www.balmoralrunning.com/checkouts/internal/preloads.js?locale=en-FR",
+  "https://shop.app/checkouts/internal/preloads.js?locale=en-FR&shop_id=29949948",
+  "https://cdn.shopify.com/shopifycloud/shop-js/modules/v2/loader.init-shop-cart-sync.en.esm.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/storefront/assets/storefront/load_feature-ed94c51f.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/storefront/assets/shopify_pay/storefront-ca187c03.js?v=20250812",
+  "https://cdn.shopify.com/shopifycloud/storefront/assets/storefront/origin_trials-e8baa24b.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/storefront/assets/storefront/product_model_events-c7e69db1.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/privacy-banner/privacy-banner.js",
+  "https://www.balmoralrunning.com/cdn/shop/t/26/assets/js-App.js?v=14687210793740975581788878424",
+  "https://cdn.506.io/eg/script.js?shop=balmoral-cloth.myshopify.com&v=12",
+  "https://www.balmoralrunning.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/storefront/assets/shop_events_listener-819172a8.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/perf-kit/shopify-perf-kit-3.19.1.min.js",
+  "https://www.balmoralrunning.com/cdn/shopifycloud/storefront/assets/storefront/webmcp-63dcd9cf.js",
+  "https://www.balmoralrunning.com/web-pixels@0f83e33cw857f2f89p7f0f4c4am13274a4d/app/web-pixel-1942126707@a3321ca85cf5aaf6b57585fcd8d67b3a~2/pixel.modern.js",
+  "https://cdn.shopify.com/storefront/standard-actions.js"
+ ],
+ "internal": [
+  "https://www.balmoralrunning.com/collections/shopall",
+  "https://www.balmoralrunning.com/collections/winter-26",
+  "https://www.balmoralrunning.com/collections/new-arrivals-copy-1",
+  "https://www.balmoralrunning.com/collections/performance",
+  "https://www.balmoralrunning.com/collections/lifestyle",
+  "https://www.balmoralrunning.com/collections/tops",
+  "https://www.balmoralrunning.com/collections/t-shirts-longsleeves",
+  "https://www.balmoralrunning.com/collections/tank-tops",
+  "https://www.balmoralrunning.com/collections/pullovers",
+  "https://www.balmoralrunning.com/collections/jackets",
+  "https://www.balmoralrunning.com/collections/bottoms",
+  "https://www.balmoralrunning.com/collections/tights",
+  "https://www.balmoralrunning.com/collections/pants",
+  "https://www.balmoralrunning.com/collections/accessories",
+  "https://www.balmoralrunning.com/collections/headwear",
+  "https://www.balmoralrunning.com/collections/socks",
+  "https://www.balmoralrunning.com/collections/other",
+  "https://www.balmoralrunning.com/pages/about-us",
+  "https://www.balmoralrunning.com/pages/press",
+  "https://www.balmoralrunning.com/pages/stockists",
+  "https://www.balmoralrunning.com/account",
+  "https://www.balmoralrunning.com/collections/all",
+  "https://www.balmoralrunning.com/products/winston-facemask-fw26",
+  "https://www.balmoralrunning.com/products/finchsley-insulated-mittens-fw26",
+  "https://www.balmoralrunning.com/collections/race-day",
+  "https://www.balmoralrunning.com/products/oakwood-tank-top",
+  "https://www.balmoralrunning.com/products/st-ambroise-half-tights",
+  "https://www.balmoralrunning.com/collections/cotton-t-shirts",
+  "https://www.balmoralrunning.com/products/big-o-t-shirt-fw26",
+  "https://www.balmoralrunning.com/products/bloom-t-shirt-fw26",
+  "https://www.balmoralrunning.com/products/vendome-t-shirt-fw26",
+  "https://www.balmoralrunning.com/products/inn-t-shirt-fw26",
+  "https://www.balmoralrunning.com/products/melrose-joggers-fw26",
+  "https://www.balmoralrunning.com/products/st-ambroise-winter-tights-fw26",
+  "https://www.balmoralrunning.com/products/miller-running-pants-fw26",
+  "https://www.balmoralrunning.com/pages/shipping-returns",
+  "https://www.balmoralrunning.com/pages/contact-us",
+  "https://www.balmoralrunning.com/pages/lookbook",
+  "https://www.balmoralrunning.com/pages/f-a-q",
+  "https://www.balmoralrunning.com/pages/start-a-return"
+ ],
+ "perf": {
+  "ttfb": 106,
+  "dcl": 546,
+  "load": 870,
+  "lcp": 7924,
+  "lcpEl": "IMG.pb-row-promo-products__promoImg",
+  "cls": 0.001
+ },
+ "libs": {
+  "detected": [
+   "Swiper",
+   "Shopify",
+   "jQuery",
+   "Contentful",
+   "Locomotive Scroll"
+  ],
+  "where": {
+   "Swiper": [
+    "004-js-App.js"
+   ],
+   "Shopify": [
+    "004-js-App.js",
+    "009-chunk.defineInitFunction_DyjeAYT_.esm.js",
+    "016-chunk.useUserRecognitionSignal_CZbu93cr.esm.js",
+    "023-product_model_events-c7e69db1.js",
+    "024-load_feature-ed94c51f.js",
+    "025-storefront-ca187c03.js",
+    "026-privacy-banner.js",
+    "029-b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
+    "030-script.js",
+    "034-instafeed-2e0a537dbed67c3a9a7c80af83b4c78d.js",
+    "037-app.CGnMc9-A.js",
+    "038-630ba094.oR3-58cj.js",
+    "041-6ec9a0fa.Cfjk8gKZ.js",
+    "043-164ad2e3.hNqXJL7V.js",
+    "059-ebb5ab08.CWPq2dWy.js"
+   ],
+   "jQuery": [
+    "027-shop_events_listener-819172a8.js",
+    "029-b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js"
+   ],
+   "Contentful": [
+    "028-shopify-perf-kit-3.19.1.min.js"
+   ],
+   "Locomotive Scroll": [
+    "styles.css"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 167
+ },
+ "network": {
+  "requests": 277,
+  "totalKb": 23140,
+  "byType": {
+   "Document": {
+    "n": 2,
+    "kb": 40
+   },
+   "Other": {
+    "n": 187,
+    "kb": 1154
+   },
+   "Script": {
+    "n": 35,
+    "kb": 476
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 27
+   },
+   "Image": {
+    "n": 19,
+    "kb": 615
+   },
+   "Preflight": {
+    "n": 2,
+    "kb": 0
+   },
+   "Font": {
+    "n": 3,
+    "kb": 191
+   },
+   "Ping": {
+    "n": 3,
+    "kb": 3
+   },
+   "Fetch": {
+    "n": 21,
+    "kb": 17
+   },
+   "Media": {
+    "n": 3,
+    "kb": 20617
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.shopify.com",
+   "otlp-http-production.shopifysvc.com",
+   "cdn.506.io",
+   "shop.app",
+   "cdn.nfcube.com",
+   "aca.506.io"
+  ],
+  "fontFiles": [
+   "https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Medium.woff2",
+   "https://www.balmoralrunning.com/cdn/shop/t/26/assets/ABCArizonaMix-Regular.woff2",
+   "https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Regular.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://www.balmoralrunning.com/cdn/shop/videos/c/vp/c96a1942b1894cf18a35d6da49aee5a7/c96a1942b1894cf18a35d6da49aee5a7.HD-1080p-7.2Mbps-81646476.mp4?v=0",
+    "kb": 20617,
+    "type": "Media"
+   },
+   {
+    "url": "https://www.balmoralrunning.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.Cfjk8gKZ.js",
+    "kb": 388,
+    "type": "Other"
+   },
+   {
+    "url": "https://www.balmoralrunning.com/cdn/shop/files/grahambaird_photo-03865_3330685d-1a70-47b0-8727-857219349089_768x.jpg?v=1788967279",
+    "kb": 132,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.506.io/eg/script.js?shop=balmoral-cloth.myshopify.com&v=12",
+    "kb": 128,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.balmoralrunning.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js",
+    "kb": 90,
+    "type": "Script"
+   },
+   {
+    "url": "https://cdn.shopify.com/s/files/1/2994/9948/files/BALMORAL_LOGO_NOIR_RVB_x320.png?v=1788188788",
+    "kb": 75,
+    "type": "Other"
+   },
+   {
+    "url": "https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Medium.woff2",
+    "kb": 69,
+    "type": "Font"
+   },
+   {
+    "url": "https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Regular.woff2",
+    "kb": 61,
+    "type": "Font"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "20px",
+   "lineHeight": "normal"
+  },
+  "body": "18px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 90
+}

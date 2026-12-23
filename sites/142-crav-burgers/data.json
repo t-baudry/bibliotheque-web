@@ -1,0 +1,772 @@
+{
+ "id": 142,
+ "name": "Crav Burgers",
+ "sourceUrl": "https://www.cravburgers.shop/",
+ "capturedAt": "2026-12-22T21:37:35.629Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg"
+  ],
+  "fullPage": 10419,
+  "subpages": [
+   {
+    "url": "https://www.cravburgers.shop/menu",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.cravburgers.shop/spices",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://www.cravburgers.shop/contact",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://www.cravburgers.shop/",
+ "title": "CRAV | Serving",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Experience the ultimate artisan smashed burgers at CRAV. Fresh ingredients, bold flavors, and zero guilt. Est. 1997 — Navarra, España.",
+  "canonical": null,
+  "robots": "index, follow",
+  "ogTitle": "CRAV | Artisan Smashed Burgers",
+  "ogImage": "https://www.cravburgers.shop/img-webp/og-image.webp",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Restaurant"
+  ],
+  "h1Count": 1,
+  "headings": [
+   "H1 THE BURGERTHE BURGER",
+   "H2 juicy cheesy fully Loadedjuicy cheesy fully Loaded",
+   "H2 food that feels goodfood thatfeels good",
+   "H2 QUALITY THAT TRAVELS WITH YOU",
+   "H2 A story in every bite.",
+   "H2 feel the Changefeel theChange",
+   "H2 CRAVCRAV"
+  ],
+  "imgs": 42,
+  "imgNoAlt": 12,
+  "favicon": "https://www.cravburgers.shop/favicon.ico?favicon.0zm.9b8gmi8mf.ico",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ffd750",
+    "w": 3346498
+   },
+   {
+    "v": "#f91814",
+    "w": 2991422
+   },
+   {
+    "v": "#f5e3cd",
+    "w": 1651842
+   },
+   {
+    "v": "#ffffff",
+    "w": 34145
+   },
+   {
+    "v": "#000000",
+    "w": 2736
+   },
+   {
+    "v": "#1b1b1b",
+    "w": 101
+   }
+  ],
+  "text": [
+   {
+    "v": "#1b1b1b",
+    "w": 770
+   },
+   {
+    "v": "#f91814",
+    "w": 185
+   },
+   {
+    "v": "#f5e3cd",
+    "w": 138
+   },
+   {
+    "v": "#f4a804",
+    "w": 75
+   },
+   {
+    "v": "#ffffff",
+    "w": 47
+   },
+   {
+    "v": "#4c0016",
+    "w": 10
+   }
+  ],
+  "border": [
+   {
+    "v": "#f0b02d",
+    "w": 1
+   },
+   {
+    "v": "#ffd750",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "Mouse Memoirs",
+    "w": 1109
+   },
+   {
+    "v": "Modak",
+    "w": 199
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "25.92px",
+    "w": 40
+   },
+   {
+    "v": "216px",
+    "w": 22
+   },
+   {
+    "v": "40.32px",
+    "w": 12
+   },
+   {
+    "v": "16px",
+    "w": 9
+   },
+   {
+    "v": "34.56px",
+    "w": 5
+   },
+   {
+    "v": "12.672px",
+    "w": 5
+   },
+   {
+    "v": "100.8px",
+    "w": 5
+   },
+   {
+    "v": "72px",
+    "w": 5
+   },
+   {
+    "v": "504px",
+    "w": 5
+   },
+   {
+    "v": "18.72px",
+    "w": 4
+   },
+   {
+    "v": "432px",
+    "w": 3
+   },
+   {
+    "v": "57.6px",
+    "w": 1
+   },
+   {
+    "v": "12.96px",
+    "w": 1
+   },
+   {
+    "v": "13.824px",
+    "w": 1
+   },
+   {
+    "v": "129.6px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "3.35544e+07px",
+    "w": 12
+   },
+   {
+    "v": "14.4px",
+    "w": 5
+   },
+   {
+    "v": "50% 60%",
+    "w": 4
+   },
+   {
+    "v": "4%",
+    "w": 3
+   },
+   {
+    "v": "50% 55%",
+    "w": 2
+   },
+   {
+    "v": "16px",
+    "w": 1
+   },
+   {
+    "v": "28.8px",
+    "w": 1
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(27, 27, 27, 0.18) 0px 6px 22px 0px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.4 0.3s",
+    "w": 24
+   },
+   {
+    "v": "cubic-bezier(0.4 0.2s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.4 0.15s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.4 0.4s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"Mouse Memoirs\", \"Mouse Memoirs Fallback\"",
+    "size": "432px",
+    "weight": "400",
+    "lineHeight": "345.6px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#f91814",
+    "sample": "THE BURGERTHE BURGER"
+   },
+   "h2": {
+    "family": "\"Mouse Memoirs\", \"Mouse Memoirs Fallback\"",
+    "size": "216px",
+    "weight": "400",
+    "lineHeight": "162px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#f91814",
+    "sample": "juicy cheesy fully Loadedjuicy cheesy fully Loaded"
+   },
+   "p": {
+    "family": "\"Mouse Memoirs\", \"Mouse Memoirs Fallback\"",
+    "size": "12.96px",
+    "weight": "400",
+    "lineHeight": "19.44px",
+    "letterSpacing": "2.592px",
+    "transform": "uppercase",
+    "color": null,
+    "sample": "Est. 1997 — Navarra, España"
+   },
+   "a": {
+    "family": "Modak, \"Modak Fallback\"",
+    "size": "57.6px",
+    "weight": "400",
+    "lineHeight": "57.6px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#f91814",
+    "sample": "CRAV"
+   },
+   "button": {
+    "family": "\"Mouse Memoirs\", \"Mouse Memoirs Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#1b1b1b",
+    "sample": "MenuMenu"
+   },
+   "body": {
+    "family": "\"Mouse Memoirs\", \"Mouse Memoirs Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#1b1b1b",
+    "sample": "CRAVBurgersBurgersMenuMenuHomeAboutOur SpicesLocationsContactEst. 1997 — Navarra"
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "--spacing": ".25rem",
+   "--font-weight-bold": "700",
+   "--tracking-tight": "-.025em",
+   "--tracking-wide": ".025em",
+   "--tracking-wider": ".05em",
+   "--tracking-widest": ".1em",
+   "--leading-tight": "1.25",
+   "--leading-snug": "1.375",
+   "--leading-normal": "1.5",
+   "--radius-xl": ".75rem",
+   "--radius-2xl": "1rem",
+   "--drop-shadow-xl": "0 9px 7px #0000001a",
+   "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+   "--blur-sm": "8px",
+   "--blur-md": "12px",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--font-modak": "var(--font-modak)",
+   "--font-mouse-memoirs": "var(--font-mouse-memoirs)",
+   "--beige": "#f5e3cd",
+   "--red": "#f91814",
+   "--white": "#fff",
+   "--black": "#1b1b1b",
+   "--mustard": "#ffd750",
+   "--mustard-dark": "#f4a804",
+   "--sticker-rotate": "30deg",
+   "--sticker-p": "20%",
+   "--sticker-shadow-opacity": ".6",
+   "--sticker-lighting-constant": ".1",
+   "--peel-direction": "0deg",
+   "--peel-amount": "1",
+   "--sticker-start": "calc(-1 * var(--sticker-p))",
+   "--sticker-end": "calc(100% + var(--sticker-p))"
+  },
+  "fontFaces": [
+   {
+    "family": "Modak",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/c35973cbfaf88e87-s.0pxhwty8wp25~.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Modak",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/8eef5a389a468817-s.02i1v5~1n-qbz.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Modak",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/e24507cc2fd99222-s.p.116v.fn8s2.9a.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Modak Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "Mouse Memoirs",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/de4fe8b8184b9e48-s.0jz8-~q0trhvb.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Mouse Memoirs",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/1c549cf76d17aa84-s.p.0duk76ik6drf0.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Mouse Memoirs Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   }
+  ],
+  "keyframes": [],
+  "breakpoints": [
+   {
+    "v": "1025px",
+    "w": 4
+   },
+   {
+    "v": "40rem",
+    "w": 1
+   },
+   {
+    "v": "64rem",
+    "w": 1
+   },
+   {
+    "v": "80rem",
+    "w": 1
+   },
+   {
+    "v": "96rem",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1041,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "relative w-full h-full",
+    "h": 10789,
+    "top": 0,
+    "title": "THE BURGERTHE BURGER",
+    "media": 42
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed inset-0 w-full h-dvh pointer-events-none z-9999 overflow-hidden",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "CRAV",
+    "href": "https://www.cravburgers.shop/"
+   },
+   {
+    "t": "BurgersBurgers",
+    "href": "https://www.cravburgers.shop/menu"
+   },
+   {
+    "t": "Home",
+    "href": "https://www.cravburgers.shop/"
+   },
+   {
+    "t": "About",
+    "href": "https://www.cravburgers.shop/"
+   },
+   {
+    "t": "Our Spices",
+    "href": "https://www.cravburgers.shop/spices"
+   },
+   {
+    "t": "Locations",
+    "href": "https://www.cravburgers.shop/"
+   },
+   {
+    "t": "Contact",
+    "href": "https://www.cravburgers.shop/contact"
+   },
+   {
+    "t": "HomeHome",
+    "href": "https://www.cravburgers.shop/"
+   },
+   {
+    "t": "BurgersBurgers",
+    "href": "https://www.cravburgers.shop/menu"
+   },
+   {
+    "t": "SpicesSpices",
+    "href": "https://www.cravburgers.shop/spices"
+   },
+   {
+    "t": "ContactContact",
+    "href": "https://www.cravburgers.shop/contact"
+   }
+  ],
+  "ctas": [
+   "BurgersBurgers"
+  ],
+  "pageHeight": 10789,
+  "counts": {
+   "canvas": 0,
+   "videos": 0,
+   "imgs": 42,
+   "svgs": 21,
+   "iframes": 0,
+   "domNodes": 632
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://www.cravburgers.shop/_next/static/chunks/0pqt~8bl3ukh4.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0wj8l4fwydekq.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0257pdz1-imal.js",
+  "https://www.cravburgers.shop/_next/static/chunks/turbopack-0b3buy4qy35yj.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0jg2m1sj81gv0.js",
+  "https://www.cravburgers.shop/_next/static/chunks/15b1_xl_2nu.v.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0h72oc0nv1wic.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0d3shmwh5_nmn.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0c-pxnn7_5v8q.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0dvuw12hbr-ev.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0194vlaaft120.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0286ehihuc~da.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0v8rh9ns1udzx.js",
+  "https://www.cravburgers.shop/_next/static/chunks/03~yq9q893hmn.js",
+  "https://www.cravburgers.shop/4a2af2c9fb33a07b/script.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0te8_hestdmqb.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0c.pl-_.6beb_.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0chbjmlgg4qht.js",
+  "https://www.cravburgers.shop/_next/static/chunks/014r2tef6u366.js",
+  "https://www.cravburgers.shop/_next/static/chunks/007kg070x-b~l.js",
+  "https://www.cravburgers.shop/_next/static/chunks/0zaia6i55l01..js"
+ ],
+ "internal": [
+  "https://www.cravburgers.shop/menu",
+  "https://www.cravburgers.shop/spices",
+  "https://www.cravburgers.shop/contact"
+ ],
+ "perf": {
+  "ttfb": 159,
+  "dcl": 380,
+  "load": 496,
+  "lcp": 5020,
+  "lcpEl": "IMG.h-full",
+  "cls": 0.006
+ },
+ "libs": {
+  "detected": [
+   "ScrollTrigger",
+   "Lenis",
+   "Virtual scroll",
+   "Next.js",
+   "React",
+   "GSAP",
+   "SplitText/SplitType",
+   "DrawSVG/MorphSVG"
+  ],
+  "where": {
+   "ScrollTrigger": [
+    "001-0jg2m1sj81gv0.js",
+    "006-0c-pxnn7_5v8q.js",
+    "007-0v8rh9ns1udzx.js",
+    "008-0h72oc0nv1wic.js",
+    "012-0194vlaaft120.js",
+    "014-0dvuw12hbr-ev.js",
+    "017-0c.pl-_.6beb.js",
+    "018-0chbjmlgg4qht.js",
+    "019-014r2tef6u366.js",
+    "020-007kg070x-b_l.js"
+   ],
+   "Lenis": [
+    "001-0jg2m1sj81gv0.js",
+    "006-0c-pxnn7_5v8q.js",
+    "011-15b1_xl_2nu.v.js",
+    "016-0te8_hestdmqb.js",
+    "020-007kg070x-b_l.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "001-0jg2m1sj81gv0.js"
+   ],
+   "Next.js": [
+    "002-0zaia6i55l01.js",
+    "011-15b1_xl_2nu.v.js"
+   ],
+   "React": [
+    "005-0wj8l4fwydekq.js"
+   ],
+   "GSAP": [
+    "006-0c-pxnn7_5v8q.js",
+    "007-0v8rh9ns1udzx.js",
+    "008-0h72oc0nv1wic.js",
+    "012-0194vlaaft120.js",
+    "014-0dvuw12hbr-ev.js",
+    "017-0c.pl-_.6beb.js",
+    "018-0chbjmlgg4qht.js",
+    "019-014r2tef6u366.js",
+    "020-007kg070x-b_l.js"
+   ],
+   "SplitText/SplitType": [
+    "008-0h72oc0nv1wic.js"
+   ],
+   "DrawSVG/MorphSVG": [
+    "012-0194vlaaft120.js",
+    "017-0c.pl-_.6beb.js",
+    "019-014r2tef6u366.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 20
+ },
+ "network": {
+  "requests": 69,
+  "totalKb": 6165,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 22
+   },
+   "Font": {
+    "n": 3,
+    "kb": 49
+   },
+   "Image": {
+    "n": 26,
+    "kb": 5677
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 12
+   },
+   "Script": {
+    "n": 20,
+    "kb": 381
+   },
+   "Fetch": {
+    "n": 16,
+    "kb": 18
+   },
+   "Other": {
+    "n": 1,
+    "kb": 6
+   }
+  },
+  "thirdPartyHosts": [],
+  "fontFiles": [
+   "https://www.cravburgers.shop/_next/static/media/1c549cf76d17aa84-s.p.0duk76ik6drf0.woff2",
+   "https://www.cravburgers.shop/_next/static/media/e24507cc2fd99222-s.p.116v.fn8s2.9a.woff2",
+   "https://www.cravburgers.shop/_next/static/media/8eef5a389a468817-s.02i1v5~1n-qbz.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://www.cravburgers.shop/img/burgerselfie.png",
+    "kb": 2616,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/img/burger-boy.png",
+    "kb": 1706,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/img-webp/spices.webp",
+    "kb": 411,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/_next/image?url=%2Fimg%2Fplane.png&w=1080&q=75",
+    "kb": 162,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/_next/image?url=%2Fimg-webp%2Fburgerwithhands.webp&w=1080&q=75",
+    "kb": 80,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/_next/image?url=%2Fimg-webp%2FburgerH.webp&w=1080&q=75",
+    "kb": 80,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.cravburgers.shop/_next/static/chunks/0wj8l4fwydekq.js",
+    "kb": 71,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.cravburgers.shop/img-webp/lettuce.webp",
+    "kb": 70,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "101.4px",
+   "lineHeight": "86.19px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 89
+}

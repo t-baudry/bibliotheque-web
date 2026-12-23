@@ -1,0 +1,1024 @@
+{
+ "id": 123,
+ "name": "Units",
+ "sourceUrl": "https://units.gr/en/homepage/",
+ "capturedAt": "2026-12-22T20:52:28.996Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "txt:Accept All"
+  ],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg"
+  ],
+  "fullPage": 8602,
+  "subpages": [
+   {
+    "url": "https://units.gr/en/unit/units-parkside/",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://units.gr/book",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://units.gr/en/homepage/",
+ "title": "HomePage - Units",
+ "lang": "en-US",
+ "generator": "WordPress 7.2",
+ "seo": {
+  "description": null,
+  "canonical": "https://units.gr/en/homepage/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "ogTitle": "HomePage - Units",
+  "ogImage": "https://units.gr/wp-content/uploads/2026/05/Lounge-Area.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "WebPage",
+   "ImageObject",
+   "BreadcrumbList",
+   "WebSite"
+  ],
+  "h1Count": 0,
+  "headings": [
+   "H2 We use Cookies!",
+   "H2 Cookie Preferences"
+  ],
+  "imgs": 32,
+  "imgNoAlt": 24,
+  "favicon": "https://units.gr/wp-content/uploads/2025/11/cropped-Favicon-white-32x32.jpg",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#eef1f5",
+    "w": 2124787
+   },
+   {
+    "v": "#0072e3",
+    "w": 815182
+   },
+   {
+    "v": "#ff5c38",
+    "w": 338123
+   },
+   {
+    "v": "#ea3737",
+    "w": 329329
+   },
+   {
+    "v": "#ffb200",
+    "w": 312198
+   },
+   {
+    "v": "#1be349",
+    "w": 308157
+   },
+   {
+    "v": "#000000",
+    "w": 128131
+   },
+   {
+    "v": "#ffdb08",
+    "w": 111116
+   },
+   {
+    "v": "#ab54f7",
+    "w": 99520
+   },
+   {
+    "v": "#ff8e0a",
+    "w": 99048
+   },
+   {
+    "v": "#c79dfc",
+    "w": 86980
+   },
+   {
+    "v": "#ff6100",
+    "w": 19236
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 2821
+   },
+   {
+    "v": "#ffffff",
+    "w": 207
+   },
+   {
+    "v": "#ffb200",
+    "w": 184
+   },
+   {
+    "v": "#1be349",
+    "w": 132
+   }
+  ],
+  "border": [
+   {
+    "v": "#000000",
+    "w": 12
+   },
+   {
+    "v": "#dddddd",
+    "w": 2
+   }
+  ],
+  "fonts": [
+   {
+    "v": "Aeonik Pro",
+    "w": 2736
+   },
+   {
+    "v": "Bunch",
+    "w": 606
+   },
+   {
+    "v": "Helvetica Neue",
+    "w": 2
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 54
+   },
+   {
+    "v": "14px",
+    "w": 53
+   },
+   {
+    "v": "15.0048px",
+    "w": 30
+   },
+   {
+    "v": "12px",
+    "w": 24
+   },
+   {
+    "v": "33.0048px",
+    "w": 7
+   },
+   {
+    "v": "22px",
+    "w": 6
+   },
+   {
+    "v": "25.5024px",
+    "w": 4
+   },
+   {
+    "v": "26px",
+    "w": 2
+   },
+   {
+    "v": "72px",
+    "w": 1
+   },
+   {
+    "v": "24.0048px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "37.4976px",
+    "w": 39
+   },
+   {
+    "v": "4px",
+    "w": 10
+   },
+   {
+    "v": "100px",
+    "w": 9
+   },
+   {
+    "v": "30px",
+    "w": 8
+   },
+   {
+    "v": "10px",
+    "w": 7
+   },
+   {
+    "v": "20px",
+    "w": 2
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0.1) 0px 0px 0px 2px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.19 0.7s",
+    "w": 16
+   },
+   {
+    "v": "cubic-bezier(0.19 0.4s",
+    "w": 7
+   },
+   {
+    "v": "cubic-bezier(0.19 0.6s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.19 1s",
+    "w": 3
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "p": {
+    "family": "\"Aeonik Pro\", arial",
+    "size": "15.0048px",
+    "weight": "400",
+    "lineHeight": "18.0058px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Wake up, step out, you’re there. Campus, classes, nights out – all within easy r"
+   },
+   "a": {
+    "family": "\"Aeonik Pro\", arial",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Student Homes"
+   },
+   "button": {
+    "family": "\"Aeonik Pro\", arial",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Book your Unit"
+   },
+   "li": {
+    "family": "\"Aeonik Pro\", arial",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Student Homes Student Homes Athens Units Parkside Piraeus Units Theatro"
+   },
+   "body": {
+    "family": "\"Aeonik Pro\", arial",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Student Homes Student Homes Athens Units Parkside Piraeus Units Theatro Our way "
+   }
+  },
+  "cssVars": {
+   "--wp-block-synced-color": "#7a00df",
+   "--wp-block-synced-color--rgb": "122,0,223",
+   "--wp-bound-block-color": "var(--wp-block-synced-color)",
+   "--wp-editor-canvas-background": "#ddd",
+   "--wp-admin-theme-color": "#007cba",
+   "--wp-admin-theme-color--rgb": "0,124,186",
+   "--wp-admin-theme-color-darker-10": "#006ba1",
+   "--wp-admin-theme-color-darker-10--rgb": "0,107,160.5",
+   "--wp-admin-theme-color-darker-20": "#005a87",
+   "--wp-admin-theme-color-darker-20--rgb": "0,90,135",
+   "--wp-admin-border-width-focus": "1.5px",
+   "--wp--preset--font-size--normal": "16px",
+   "--wp--preset--font-size--huge": "42px",
+   "--wp-admin--admin-bar--position-offset": "0px",
+   "--wp--preset--aspect-ratio--square": "1",
+   "--wp--preset--aspect-ratio--4-3": "4/3",
+   "--wp--preset--aspect-ratio--3-4": "3/4",
+   "--wp--preset--aspect-ratio--3-2": "3/2",
+   "--wp--preset--aspect-ratio--2-3": "2/3",
+   "--wp--preset--aspect-ratio--16-9": "16/9",
+   "--wp--preset--aspect-ratio--9-16": "9/16",
+   "--wp--preset--color--black": "#000000",
+   "--wp--preset--color--cyan-bluish-gray": "#abb8c3",
+   "--wp--preset--color--white": "#ffffff",
+   "--wp--preset--color--pale-pink": "#f78da7",
+   "--wp--preset--color--vivid-red": "#cf2e2e",
+   "--wp--preset--color--luminous-vivid-orange": "#ff6900",
+   "--wp--preset--color--luminous-vivid-amber": "#fcb900",
+   "--wp--preset--color--light-green-cyan": "#7bdcb5",
+   "--wp--preset--color--vivid-green-cyan": "#00d084",
+   "--wp--preset--color--pale-cyan-blue": "#8ed1fc",
+   "--wp--preset--color--vivid-cyan-blue": "#0693e3",
+   "--wp--preset--color--vivid-purple": "#9b51e0",
+   "--wp--preset--color--primary": "#525ddc",
+   "--wp--preset--gradient--vivid-cyan-blue-to-vivid-purple": "linear-gradient(135deg,rgb(6,147,227) 0%,rgb(155,81,224) 100%)",
+   "--wp--preset--gradient--light-green-cyan-to-vivid-green-cyan": "linear-gradient(135deg,rgb(122,220,180) 0%,rgb(0,208,130) 100%)",
+   "--wp--preset--gradient--luminous-vivid-amber-to-luminous-vivid-orange": "linear-gradient(135deg,rgb(252,185,0) 0%,rgb(255,105,0) 100%)",
+   "--wp--preset--gradient--luminous-vivid-orange-to-vivid-red": "linear-gradient(135deg,rgb(255,105,0) 0%,rgb(207,46,46) 100%)",
+   "--wp--preset--gradient--very-light-gray-to-cyan-bluish-gray": "linear-gradient(135deg,rgb(238,238,238) 0%,rgb(169,184,195) 100%)",
+   "--wp--preset--gradient--cool-to-warm-spectrum": "linear-gradient(135deg,rgb(74,234,220) 0%,rgb(151,120,209) 20%,rgb(207,42,186) 40%,rgb(238,44,130) 60%,rgb(251,105,98) 80%,rgb(254,248,76) 1",
+   "--wp--preset--gradient--blush-light-purple": "linear-gradient(135deg,rgb(255,206,236) 0%,rgb(152,150,240) 100%)",
+   "--wp--preset--gradient--blush-bordeaux": "linear-gradient(135deg,rgb(254,205,165) 0%,rgb(254,45,45) 50%,rgb(107,0,62) 100%)",
+   "--wp--preset--gradient--luminous-dusk": "linear-gradient(135deg,rgb(255,203,112) 0%,rgb(199,81,192) 50%,rgb(65,88,208) 100%)",
+   "--wp--preset--gradient--pale-ocean": "linear-gradient(135deg,rgb(255,245,203) 0%,rgb(182,227,212) 50%,rgb(51,167,181) 100%)",
+   "--wp--preset--gradient--electric-grass": "linear-gradient(135deg,rgb(202,248,128) 0%,rgb(113,206,126) 100%)",
+   "--wp--preset--gradient--midnight": "linear-gradient(135deg,rgb(2,3,129) 0%,rgb(40,116,252) 100%)",
+   "--wp--preset--font-size--small": "13px",
+   "--wp--preset--font-size--medium": "20px",
+   "--wp--preset--font-size--large": "36px",
+   "--wp--preset--font-size--x-large": "42px",
+   "--wp--preset--text-shadow--light": "0.05em 0.05em 0.1em rgba(0, 0, 0, 0.3)",
+   "--wp--preset--text-shadow--strong": "0.1em 0.1em 0.25em rgba(0, 0, 0, 0.5)",
+   "--wp--preset--spacing--20": "0.44rem",
+   "--wp--preset--spacing--30": "0.67rem",
+   "--wp--preset--spacing--40": "1rem",
+   "--wp--preset--spacing--50": "1.5rem",
+   "--wp--preset--spacing--60": "2.25rem",
+   "--wp--preset--spacing--70": "3.38rem",
+   "--wp--preset--spacing--80": "5.06rem",
+   "--wp--preset--shadow--natural": "6px 6px 9px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--deep": "12px 12px 50px rgba(0, 0, 0, 0.4)",
+   "--wp--preset--shadow--sharp": "6px 6px 0px rgba(0, 0, 0, 0.2)",
+   "--wp--preset--shadow--outlined": "6px 6px 0px -3px rgb(255, 255, 255), 6px 6px rgb(0, 0, 0)",
+   "--wp--preset--shadow--crisp": "6px 6px 0px rgb(0, 0, 0)",
+   "--font-Alfabet": "Bunch,arial",
+   "--font-AlfabetExtraBold": "Bunch,arial",
+   "--box-padding": "30px 25px",
+   "--label-padding": "8px 21px",
+   "--label-radius": "100px",
+   "--border-radius": "30px",
+   "--gap": "clamp(10px,1.563vw,30px)",
+   "--color-1": "#fff",
+   "--color-1-rgb": "255,255,255",
+   "--color-2": "#000",
+   "--color-2-rgb": "0,0,0",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px",
+   "--f-spinner-width": "36px",
+   "--f-spinner-height": "36px",
+   "--f-spinner-color-1": "rgba(0,0,0,.1)",
+   "--f-spinner-color-2": "rgba(17,24,28,.8)",
+   "--f-spinner-stroke": "2.75",
+   "--f-button-width": "40px",
+   "--f-button-height": "40px",
+   "--f-button-border": "0",
+   "--f-button-border-radius": "0",
+   "--f-button-color": "#374151",
+   "--f-button-bg": "#f8f8f8",
+   "--f-button-hover-bg": "#e0e0e0",
+   "--f-button-active-bg": "#d0d0d0",
+   "--f-button-shadow": "none",
+   "--f-button-transition": "all 0.15s ease",
+   "--f-button-transform": "none",
+   "--f-button-svg-width": "20px",
+   "--f-button-svg-height": "20px",
+   "--f-button-svg-stroke-width": "1.5",
+   "--f-button-svg-fill": "none",
+   "--f-button-svg-filter": "none",
+   "--f-button-svg-disabled-opacity": "0.65",
+   "--video-width": "177.78vh",
+   "--video-height": "56.25vw"
+  },
+  "fontFaces": [
+   {
+    "family": "Aeonik Pro",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-regular.woff2\") format(\"woff2\"), url(\"//units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-regular.wof"
+   },
+   {
+    "family": "Aeonik Pro",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-bold.woff2\") format(\"woff2\"), url(\"//units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-bold.woff\") fo"
+   },
+   {
+    "family": "Bunch",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/Bunch/Bunch-Bold.woff2\") format(\"woff2\"), url(\"//units.gr/wp-content/themes/units/public/dist/fonts/Bunch/Bunch-Bold.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Bunch",
+    "weight": "900",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/Bunch/Bunch-ExtraBold.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Alfabet",
+    "weight": "850",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/Alfabet/Alfabet-Black.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Alfabet",
+    "weight": "800",
+    "style": "normal",
+    "src": "url(\"//units.gr/wp-content/themes/units/public/dist/fonts/Alfabet/Alfabet-ExtraBold.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "mapboxgl-spin",
+   "mapboxgl-user-location-dot-pulse",
+   "check",
+   "google-consent-fade-up",
+   "swiper-preloader-spin",
+   "f-spinner-rotate",
+   "f-spinner-dash",
+   "f-throwOutUp",
+   "f-throwOutDown",
+   "f-zoomInUp",
+   "f-zoomOutDown",
+   "f-fadeIn",
+   "f-fadeOut",
+   "f-fadeFastIn",
+   "f-fadeFastOut",
+   "f-fadeSlowIn",
+   "f-fadeSlowOut",
+   "f-crossfadeIn",
+   "f-crossfadeOut",
+   "f-slideInPrev",
+   "f-slideInNext",
+   "f-slideOutNext",
+   "f-slideOutPrev",
+   "f-classicInNext",
+   "f-classicInPrev",
+   "f-classicOutNext",
+   "f-classicOutPrev",
+   "plyr-progress",
+   "plyr-popup",
+   "plyr-fade-in",
+   "stopped",
+   "playing",
+   "nudge-left",
+   "nudge-right",
+   "shimmer",
+   "brandlist-hover",
+   "arrow-hover",
+   "bounce",
+   "bounce-l",
+   "bounce-u",
+   "bounce-ur",
+   "bounce-dr",
+   "fade-in",
+   "fade-out",
+   "blinker",
+   "underlineBgHover",
+   "inavii-admin-notice-enter",
+   "inavii-preview-skeleton-shimmer",
+   "svelte-pskpuk-check",
+   "svelte-1oj098l-check",
+   "svelte-1oj098l-radioBounce",
+   "svelte-1oj098l-spin"
+  ],
+  "breakpoints": [
+   {
+    "v": "1023px",
+    "w": 193
+   },
+   {
+    "v": "1024px",
+    "w": 65
+   },
+   {
+    "v": "549px",
+    "w": 47
+   },
+   {
+    "v": "640px",
+    "w": 43
+   },
+   {
+    "v": "1280px",
+    "w": 12
+   },
+   {
+    "v": "1281px",
+    "w": 7
+   },
+   {
+    "v": "2500px",
+    "w": 5
+   },
+   {
+    "v": "550px",
+    "w": 5
+   },
+   {
+    "v": "768px",
+    "w": 3
+   },
+   {
+    "v": "767px",
+    "w": 3
+   },
+   {
+    "v": "881px",
+    "w": 2
+   },
+   {
+    "v": "880px",
+    "w": 2
+   }
+  ],
+  "rulesCount": 4547,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "barba-container",
+    "h": 7920,
+    "top": 30,
+    "title": "",
+    "media": 29
+   },
+   {
+    "tag": "footer",
+    "id": null,
+    "cls": "position-relative",
+    "h": 630,
+    "top": 7972,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://units.gr/en/homepage/"
+   },
+   {
+    "t": "Student Homes",
+    "href": "https://units.gr/en/homepage/#"
+   },
+   {
+    "t": "Athens",
+    "href": "https://units.gr/en/homepage/#"
+   },
+   {
+    "t": "Units Parkside",
+    "href": "https://units.gr/en/unit/units-parkside/"
+   },
+   {
+    "t": "Piraeus",
+    "href": "https://units.gr/en/homepage/#"
+   },
+   {
+    "t": "Units Theatro",
+    "href": "https://units.gr/en/unit/units-theatro/"
+   },
+   {
+    "t": "Our way of living",
+    "href": "https://units.gr/en/our-way-of-living/"
+   },
+   {
+    "t": "Community",
+    "href": "https://units.gr/en/community/"
+   },
+   {
+    "t": "Contact",
+    "href": "https://units.gr/en/contact/"
+   },
+   {
+    "t": "Book your Unit",
+    "href": "https://units.gr/book"
+   },
+   {
+    "t": "English",
+    "href": "https://units.gr/en/homepage/"
+   },
+   {
+    "t": "Ελληνικά",
+    "href": "https://units.gr/"
+   },
+   {
+    "t": "",
+    "href": "https://www.instagram.com/units.gr/"
+   },
+   {
+    "t": "",
+    "href": "https://www.facebook.com/units.gr"
+   },
+   {
+    "t": "",
+    "href": "https://www.tiktok.com/@units.gr"
+   },
+   {
+    "t": "Book your Unit",
+    "href": "https://units.gr/book"
+   },
+   {
+    "t": "English",
+    "href": "https://units.gr/en/homepage/"
+   },
+   {
+    "t": "Ελληνικά",
+    "href": "https://units.gr/"
+   },
+   {
+    "t": "",
+    "href": "https://www.instagram.com/units.gr/"
+   },
+   {
+    "t": "",
+    "href": "https://www.facebook.com/units.gr"
+   },
+   {
+    "t": "",
+    "href": "https://www.tiktok.com/@units.gr"
+   }
+  ],
+  "ctas": [
+   "Student Homes",
+   "Athens",
+   "Units Parkside",
+   "Piraeus",
+   "Units Theatro",
+   "Our way of living",
+   "Community",
+   "Contact",
+   "Book your Unit",
+   "Ελληνικά",
+   "Book your Unit",
+   "Units Parkside",
+   "Units Theatro",
+   "Check out our Units",
+   "Join our community"
+  ],
+  "pageHeight": 8602,
+  "counts": {
+   "canvas": 2,
+   "videos": 0,
+   "imgs": 32,
+   "svgs": 67,
+   "iframes": 0,
+   "domNodes": 1400
+  }
+ },
+ "tech": {
+  "gsap": true,
+  "gsapVersion": "3.13.0",
+  "scrollTrigger": true,
+  "splitText": true,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "183",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": true,
+  "unicornStudio": false,
+  "barba": true,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": true,
+  "webflow": false,
+  "framer": false,
+  "wordpress": true,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": true,
+  "gatsby": false,
+  "remix": false,
+  "react": true,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag",
+   "fbevents"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://connect.facebook.net/signals/config/1364883158079193?v=2.9.451&r=stable&domain=units.gr&optin_meta_enabled_capi=true&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+  "https://connect.facebook.net/en_US/fbevents.js",
+  "https://www.googletagmanager.com/gtag/js?id=AW-17794039057&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-5WCQ23QH",
+  "https://cdn.jsdelivr.net/npm/plyr@3.8.3/dist/plyr.min.js",
+  "https://cdn.jsdelivr.net/npm/lottie-web@5.13.0/build/player/lottie.min.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollToPlugin.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/SplitText.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/DrawSVGPlugin.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/MorphSVGPlugin.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrambleTextPlugin.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Draggable.min.js",
+  "https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/InertiaPlugin.min.js",
+  "https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js",
+  "https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js",
+  "https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js",
+  "https://units.gr/wp-includes/js/jquery/jquery.min.js?ver=3.7.1",
+  "https://units.gr/wp-includes/js/jquery/jquery-migrate.min.js?ver=3.6.0",
+  "https://www.googletagmanager.com/gtag/js?id=GT-WB2RGD39",
+  "https://googleads.g.doubleclick.net/pagead/viewthroughconversion/17794039057/?random=1797972778787&cv=11&fst=1797972778787&fmt=4&bg=ffffff&guid=ON&async=1&en=gtag.config&gtm=45be6cg1v9238235920za20ozb9238133577zd9238133577xecxf1&gcd=13r3r3r2r5l1&dma_cps=a&dma=1&tag_exp=115938465~115938469~120213116~120385423~124325908~124411063~125040403~125040411&rcb=18&frm=0&gdid=dZTNiMT&hn=www.googleadservices.com&npa=0&pscdl=noapi&auid=821731515.1797972779&uaa=x86&uab=64&uafvl=Google%2520Chrome%3B159.0.8154.58%7CNot%252FA)Brand%3B8.0.0.0%7CChromium%3B159.0.8154.58&uamb=0&uam=&uap=Windows&uapv=10.0&uaw=0&data=event%3Dgtag.config&ept=9",
+  "https://units.gr/wp-includes/js/dist/vendor/react.min.js?ver=18.3.1.1",
+  "https://units.gr/wp-includes/js/dist/vendor/react-dom.min.js?ver=18.3.1.1",
+  "https://units.gr/wp-includes/js/dist/vendor/react-jsx-runtime.min.js?ver=18.3.1",
+  "https://units.gr/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-consent-mode-5ef17bce870a966299fc.js",
+  "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/jquery.bind-first-0.2.3.min.js?ver=0.2.3",
+  "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/js.cookie-2.1.3.min.js?ver=2.1.3",
+  "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/sha256.js?ver=0.11.0",
+  "https://units.gr/wp-content/plugins/pixelyoursite/dist/scripts/public.js?ver=11.4.5",
+  "https://units.gr/wp-content/plugins/google-site-kit/dist/assets/js/googlesitekit-events-provider-content-events-90bacb156ab34fa090db.js",
+  "https://units.gr/wp-content/themes/units/public/dist/scripts/main.js?v=4.4f211d21",
+  "https://units.gr/wp-content/plugins/inavii-social-feed-for-elementor/assets/front/front.min.js?v=1797972770053"
+ ],
+ "internal": [
+  "https://units.gr/en/unit/units-parkside/",
+  "https://units.gr/en/unit/units-theatro/",
+  "https://units.gr/en/our-way-of-living/",
+  "https://units.gr/en/community/",
+  "https://units.gr/en/contact/",
+  "https://units.gr/book",
+  "https://units.gr/",
+  "https://units.gr/en/faqs/",
+  "https://units.gr/en/privacy-policy/",
+  "https://units.gr/en/cookies-policy/",
+  "https://units.gr/en/terms-conditions-of-the-50-discount-on-your-first-rent-offer/"
+ ],
+ "perf": {
+  "ttfb": 831,
+  "dcl": 19684,
+  "load": 23117,
+  "lcp": 25356,
+  "lcpEl": "SPAN.title",
+  "cls": 0.254
+ },
+ "libs": {
+  "detected": [
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "DrawSVG/MorphSVG",
+   "Flip (GSAP)",
+   "Swiper",
+   "jQuery",
+   "Lottie",
+   "Alpine.js",
+   "React",
+   "Lenis",
+   "Three.js",
+   "Barba.js",
+   "Svelte"
+  ],
+  "where": {
+   "GSAP": [
+    "001-ScrollTrigger.min.js",
+    "002-SplitText.min.js",
+    "003-InertiaPlugin.min.js",
+    "004-ScrambleTextPlugin.min.js",
+    "005-ScrollToPlugin.min.js",
+    "006-DrawSVGPlugin.min.js",
+    "007-Draggable.min.js",
+    "008-Flip.min.js",
+    "009-MorphSVGPlugin.min.js",
+    "010-gsap.min.js",
+    "023-main.js"
+   ],
+   "ScrollTrigger": [
+    "001-ScrollTrigger.min.js",
+    "005-ScrollToPlugin.min.js",
+    "010-gsap.min.js",
+    "023-main.js"
+   ],
+   "SplitText/SplitType": [
+    "002-SplitText.min.js",
+    "023-main.js"
+   ],
+   "DrawSVG/MorphSVG": [
+    "006-DrawSVGPlugin.min.js",
+    "009-MorphSVGPlugin.min.js",
+    "023-main.js"
+   ],
+   "Flip (GSAP)": [
+    "008-Flip.min.js"
+   ],
+   "Swiper": [
+    "012-swiper-bundle.min.js",
+    "021-front.min.js",
+    "023-main.js",
+    "031-front.min.js"
+   ],
+   "jQuery": [
+    "013-plyr.min.js",
+    "015-jquery-migrate.min.js",
+    "016-jquery.min.js",
+    "024-jquery.bind-first-0.2.3.min.js",
+    "028-public.js"
+   ],
+   "Lottie": [
+    "014-lottie.min.js",
+    "023-main.js"
+   ],
+   "Alpine.js": [
+    "017-cdn.min.js"
+   ],
+   "React": [
+    "018-react.min.js",
+    "019-react-jsx-runtime.min.js",
+    "020-react-dom.min.js",
+    "021-front.min.js",
+    "023-main.js",
+    "031-front.min.js"
+   ],
+   "Lenis": [
+    "023-main.js"
+   ],
+   "Three.js": [
+    "023-main.js"
+   ],
+   "Barba.js": [
+    "023-main.js"
+   ],
+   "Svelte": [
+    "023-main.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 40,
+  "scripts": 31
+ },
+ "network": {
+  "requests": 157,
+  "totalKb": 4159,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 59
+   },
+   "Script": {
+    "n": 35,
+    "kb": 2046
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 40
+   },
+   "Image": {
+    "n": 85,
+    "kb": 1478
+   },
+   "Fetch": {
+    "n": 24,
+    "kb": 259
+   },
+   "Font": {
+    "n": 3,
+    "kb": 188
+   },
+   "XHR": {
+    "n": 5,
+    "kb": 87
+   },
+   "Preflight": {
+    "n": 1,
+    "kb": 0
+   },
+   "Other": {
+    "n": 1,
+    "kb": 0
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdnjs.cloudflare.com",
+   "cdn.jsdelivr.net",
+   "www.googletagmanager.com",
+   "pagead2.googlesyndication.com",
+   "region1.google-analytics.com",
+   "api.monday.com",
+   "api.mapbox.com",
+   "events.mapbox.com",
+   "connect.facebook.net",
+   "www.facebook.com",
+   "fh-118116076e9a4c2a96a99fbb70bea2a0.ecs.us-west-2.on.aws",
+   "region1.analytics.google.com",
+   "googleads.g.doubleclick.net",
+   "www.google.fr",
+   "ad.doubleclick.net",
+   "www.google.com",
+   "stats.g.doubleclick.net"
+  ],
+  "fontFiles": [
+   "https://units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-bold.woff2",
+   "https://units.gr/wp-content/themes/units/public/dist/fonts/Bunch/Bunch-ExtraBold.woff",
+   "https://units.gr/wp-content/themes/units/public/dist/fonts/AeonikPro/aeonikpro-regular.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://units.gr/wp-content/themes/units/public/dist/scripts/main.js?v=4.4f211d21",
+    "kb": 697,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtm.js?id=GTM-5WCQ23QH",
+    "kb": 201,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=GT-WB2RGD39",
+    "kb": 198,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-17794039057&cx=c&gtm=4e6cg1",
+    "kb": 167,
+    "type": "Script"
+   },
+   {
+    "url": "https://units.gr/wp-content/uploads/2026/04/1__Community_Living_Spaces-1536x1024.jpg",
+    "kb": 136,
+    "type": "Image"
+   },
+   {
+    "url": "https://units.gr/wp-content/uploads/2026/05/Community_2-1536x1536.jpg",
+    "kb": 132,
+    "type": "Image"
+   },
+   {
+    "url": "https://units.gr/wp-content/uploads/2026/05/Lounge-Area-1536x1025.jpg",
+    "kb": 128,
+    "type": "Image"
+   },
+   {
+    "url": "https://connect.facebook.net/signals/config/1364883158079193?v=2.9.451&r=stable&domain=units.gr&optin_meta_enabled_capi=true&hme=2bce2dea3ba0746c8e86d56d719d9d4",
+    "kb": 128,
+    "type": "Script"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "16px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 104
+}

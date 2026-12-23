@@ -1,0 +1,133 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Hubtown</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Hubtown</h1>
+<li>Site : [<a href="https://hubtown.co.in/](https://hubtown.co.in/" target="_blank" rel="noopener">https://hubtown.co.in/](https://hubtown.co.in/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : immobilier/architecture — secteur : promotion immobilière</li>
+<li>Style : dark tech, 3D/WebGL</li>
+<li>Note d&#x27;inspiration : 3/5 — transposable sur un site client : 1/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;un promoteur immobilier indien construit comme une expérience WebGL : lignes de lumière bleues sur fond nuit et carte 3D des projets à explorer à la souris.</p>
+<p><b>Ambiance :</b> Bleu nuit presque noir, lignes lumineuses bleu-vert, texte bleu pâle ; Commit Mono pour les labels, grotesque gras en capitales pour les titres.</p>
+<p><b>Hero :</b> Non visible : l&#x27;accueil reste bloqué sur un écran de chargement en pointillés après le choix du son ; les pages internes montrent des flux lumineux et des titres capitales centrés.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Flux de lumière en courbes qui évoquent routes et rivières</li>
+<li>Mode d&#x27;emploi de la carte en trois cartes (défiler, glisser, cliquer)</li>
+<li>Titres empilés en capitales qui s&#x27;effacent dans le fond</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt et Vue avec contenu Sanity</li>
+<li>Three.js, Postprocessing et Theatre.js pour la scène et les séquences</li>
+<li>GSAP, SplitText, Lenis et Barba.js pour le texte et les transitions</li>
+<h2>À réutiliser pour</h2>
+<li>promoteur qui veut présenter un portefeuille de projets sur une carte</li>
+<li>campagne de marque immobilière haut de gamme</li>
+<h2>Limites</h2>
+<li>Capture cassée : écran d&#x27;entrée « son » puis chargeur bloquant, aucune image de l&#x27;accueil ni du mobile</li>
+<li>Aucune balise H1, page non défilable, CLS élevé (0,48)</li>
+<li>Navigation et contenu entièrement dépendants du WebGL</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Logo en lettres pixelisées qui se construit sur fond nuit pendant le chargement. ([capture](captures/page1-02.jpg))</li>
+<li><b>hero</b> — Titre capitales centré posé sur des flux de lumière en courbe. ([capture](captures/page1-04.jpg))</li>
+<li><b>carte/géographie</b> — Carte 3D sombre précédée d&#x27;un mode d&#x27;emploi en trois gestes et d&#x27;un bouton d&#x27;entrée. ([capture](captures/page2-03.jpg))</li>
+<li><b>équipe/à propos</b> — Mots-clés empilés en capitales translucides au-dessus d&#x27;un fleuve de lumière, bloc vision en bas à gauche. ([capture](captures/page3-04.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Stack détectée</h2>
+<p>Barba.js, CMS Sanity, GSAP, Lenis, Lil-GUI/Tweakpane (debug), Nuxt, Postprocessing, ScrollTrigger, SplitText/SplitType, Theatre.js, Three.js, Virtual scroll, Vue, WebGL</p>
+<p>Versions : GSAP 3.13.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 23 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#020a18"></i>#020a18</code> · <code><i class="dot" style="background:#d5e0ff"></i>#d5e0ff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#020a19"></i>#020a19</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#d5e0ff"></i>#d5e0ff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#020a18"></i>#020a18</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Commit Mono · ui-sans-serif · Grotesk Bold</p>
+<h3>Fichiers de police chargés</h3>
+<li>grotesk-regular.woff2</li>
+<li>grotesk-light.woff2</li>
+<li>grotesk-bold.woff2</li>
+<li>commit-mono.otf</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>a</td><td>&quot;Commit Mono&quot;, monospace</td><td>9px</td><td>400</td><td>13.5px</td><td>1.44px</td><td>uppercase</td></tr>
+<tr><td>button</td><td>ui-sans-serif, system-ui, sans-serif, &quot;Apple Color</td><td>12px</td><td>400</td><td>18px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>ui-sans-serif, system-ui, sans-serif, &quot;Apple Color</td><td>12px</td><td>400</td><td>18px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>30px (162) · 8.25px (45) · 9px (26) · 12px (23)</p>
+<h3>Arrondis</h3>
+<p>10px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>(rien relevé)</li>
+<h3>Points de rupture (media queries)</h3>
+<p>1024px · 768px · 1366px · 767px · 480px · 1536px · 1921px · 2560px · 3840px · 375px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>colFrom1-f17dfb82, colFrom0-f17dfb82, rowFrom1-f17dfb82, rowFrom0-f17dfb82, draw-f17dfb82, triGrow-f17dfb82, showLetters-f17dfb82</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--tw-bg-opacity: 1;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 900 px — 849 nœuds DOM — canvas 1, vidéos 0, images 0</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div#__nuxt .</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>2</td><td>div .js-css2drenderer</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>3</td><td>div .fixed top-0 right-0 h-full w-[20px] z-[9</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>4</td><td>div .fixed top-0 right-0 h-full w-[20px] z-[9</td><td>900</td><td></td><td>0</td></tr>
+</table>
+<p><b>Navigation :</b> </p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Hubtown Limited | Leading Real Estate Developer in India</li>
+<li>Description : Hubtown Limited (formerly known as Ackruti City Limited) is one of India’s leading real estate developers, with over four decades of experience developing residential and commercial spaces and IT parks across India. The company primarily focuses on the Mumbai Metropolitan Region, Pune, and Gujarat. Hubtown has successfully delivered over 45 million sq. ft. of real estate, with an additional 20 million sq. ft. currently under development and 10 million sq. ft. planned for upcoming projects.</li>
+<li>Langue : en — canonical : <a href="https://hubtown.co.in/" target="_blank" rel="noopener">https://hubtown.co.in/</a></li>
+<li>Open Graph : oui — JSON-LD : WebSite, WebPage</li>
+<li>H1 : 0 — images sans alt : 0/0</li>
+<h3>Plan des titres</h3>
+<li>(rien relevé)</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 258 ms · LCP 548 ms (DIV.mb-14) · CLS 0.482 · load 900 ms</li>
+<li>97 requêtes · 23250 Ko transférés</li>
+<li>Par type : Document 1 req / 8 Ko, Script 16 req / 1016 Ko, Font 4 req / 291 Ko, Other 9 req / 129 Ko, Stylesheet 8 req / 14 Ko, Fetch 49 req / 18406 Ko, Media 8 req / 3166 Ko, Image 1 req / 220 Ko, Preflight 1 req / 0 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>7933 Ko — Fetch — <a href="https://hubtown.co.in/webgl/models/map.glb" target="_blank" rel="noopener">https://hubtown.co.in/webgl/models/map.glb</a></li>
+<li>2074 Ko — Fetch — <a href="https://hubtown.co.in/webgl/textures/scene2_terrain_Normal.ktx2" target="_blank" rel="noopener">https://hubtown.co.in/webgl/textures/scene2_terrain_Normal.ktx2</a></li>
+<li>1823 Ko — Fetch — <a href="https://hubtown.co.in/webgl/models/scene_2-line.glb" target="_blank" rel="noopener">https://hubtown.co.in/webgl/models/scene_2-line.glb</a></li>
+<li>1533 Ko — Fetch — <a href="https://hubtown.co.in/webgl/models/scene_4.glb" target="_blank" rel="noopener">https://hubtown.co.in/webgl/models/scene_4.glb</a></li>
+<li>1412 Ko — Media — <a href="https://hubtown.co.in/audio/home-transition.wav" target="_blank" rel="noopener">https://hubtown.co.in/audio/home-transition.wav</a></li>
+<li>1085 Ko — Media — <a href="https://hubtown.co.in/audio/modal-open.wav" target="_blank" rel="noopener">https://hubtown.co.in/audio/modal-open.wav</a></li>
+<li>943 Ko — Fetch — <a href="https://hubtown.co.in/webgl/textures/scene3_terrain_Normal.ktx2" target="_blank" rel="noopener">https://hubtown.co.in/webgl/textures/scene3_terrain_Normal.ktx2</a></li>
+<li>929 Ko — Fetch — <a href="https://hubtown.co.in/webgl/textures/map_terrain_normal.ktx2" target="_blank" rel="noopener">https://hubtown.co.in/webgl/textures/map_terrain_normal.ktx2</a></li>
+<li>Services tiers : www.googletagmanager.com, region1.google-analytics.com, edge.marker.io, api.marker.io</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 15.0725px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://hubtown.co.in/about" target="_blank" rel="noopener">https://hubtown.co.in/about</a></li>
+<li><a href="https://hubtown.co.in/projects" target="_blank" rel="noopener">https://hubtown.co.in/projects</a></li>
+<li><a href="https://hubtown.co.in/careers" target="_blank" rel="noopener">https://hubtown.co.in/careers</a></li></main></body></html>

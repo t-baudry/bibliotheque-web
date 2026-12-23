@@ -1,0 +1,43 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "résidences étudiantes",
+ "style": ["coloré/pop", "ludique/expérimental", "photographique"],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site de résidences étudiantes à Athènes qui transforme une offre de logement en univers pop : cartes arrondies aux couleurs primaires, photos d'intérieurs très colorés et pixel art, avec la réservation toujours à un clic.",
+ "ambiance": "Fond gris clair, aplats bleu, orange, rouge, jaune, vert et violet ; grotesque Aeonik Pro et titres en Bunch très gras ; grille de cartes serrée au rythme rapide.",
+ "hero": "Grande photo d'espace commun multicolore dans une carte arrondie, titre blanc centré sur deux lignes, sous-titre et bouton noir de réservation ; à gauche, une colonne de navigation en pavés de couleur numérotés.",
+ "points_forts": [
+  "Navigation latérale en pavés colorés numérotés qui sert aussi de code couleur des rubriques",
+  "Grille de cartes mêlant photos et listes d'équipements (sécurité, support, espaces communs) très scannable",
+  "Carte Mapbox restylée en orange et jaune pour situer les résidences",
+  "Bandeaux défilants d'avantages entre les sections",
+  "Formulaire de réservation dédié, simple et ancré dans la même charte"
+ ],
+ "techniques": [
+  "WordPress avec Barba.js pour les transitions entre pages",
+  "GSAP (ScrollTrigger, SplitText, Flip, DrawSVG) et Lenis pour le scroll",
+  "Mapbox GL pour la carte stylisée",
+  "Three.js et Lottie pour le couloir en perspective et les pictos animés"
+ ],
+ "a_reprendre_pour": [
+  "logement étudiant, coliving ou coworking",
+  "marque jeune qui veut une identité très colorée sans perdre en lisibilité",
+  "landing avec liste d'équipements et réservation"
+ ],
+ "limites": [
+  "Chargement très lourd : LCP autour de 25 s et décalages de mise en page (CLS 0,25)",
+  "La bannière cookies reste affichée sur les pages internes capturées",
+  "Aucun H1 : la structure SEO repose sur des titres non balisés"
+ ],
+ "blocs": [
+  {"categorie": "hero", "capture": "desktop-00-arrivee.jpg", "idee": "Photo d'intérieur coloré en carte arrondie, titre centré et bouton noir unique de réservation."},
+  {"categorie": "navigation/menu", "capture": "desktop-01.jpg", "idee": "Colonne latérale de pavés colorés numérotés, un par rubrique, avec le bouton de réservation en violet."},
+  {"categorie": "carte/géographie", "capture": "desktop-02.jpg", "idee": "Carte de la ville restylée aux couleurs de la marque, à côté d'une carte texte sur la localisation."},
+  {"categorie": "produit/fonctionnalités", "capture": "desktop-05.jpg", "idee": "Mosaïque de cartes photo et de cartes listes d'équipements, chacune avec sa couleur."},
+  {"categorie": "liste/index", "capture": "desktop-08.jpg", "idee": "Présentation des résidences avec icônes d'équipements et couloir en perspective colorée."},
+  {"categorie": "équipe/à propos", "capture": "desktop-09.jpg", "idee": "Valeurs de la marque en trois cartes bleues illustrées de pixel art."},
+  {"categorie": "footer", "capture": "desktop-11.jpg", "idee": "Inscription newsletter en pilules colorées puis logo géant sur une grille pixel."},
+  {"categorie": "formulaire/contact", "capture": "page2-01.jpg", "idee": "Page de réservation pleine couleur avec un formulaire blanc en une colonne."}
+ ]
+}

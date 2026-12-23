@@ -1,0 +1,233 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>SOHub</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>SOHub</h1>
+<li>Site : [<a href="https://sohub.digital/](https://sohub.digital/" target="_blank" rel="noopener">https://sohub.digital/](https://sohub.digital/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : studio/agence — secteur : agence digitale</li>
+<li>Style : typographique, 3D/WebGL, minimaliste</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une agence digitale qui coupe le nom de chaque page en lettres géantes et y loge un objet mécanique en rendu 3D, avec des services en cartes sombres empilées.</p>
+<p><b>Ambiance :</b> Gris bleuté très clair et anthracite, pastilles de couleur vives en touche ; Inter en grand corps serré avec un mot clé en gris ; objets métalliques photoréalistes.</p>
+<p><b>Hero :</b> Mot « sohub » géant coupé par le bord droit, bras robotique 3D planté dans les lettres, accroche courte en bas à gauche, boutons discussion et menu en pilules en haut à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Chaque page reprend la même formule : un mot géant tronqué et un objet 3D différent</li>
+<li>Services en cartes sombres qui s&#x27;empilent au défilement</li>
+<li>Projets en grille de grandes vignettes avec titre incrusté</li>
+<li>Pastilles de compétences colorées qui tombent avec une physique</li>
+<li>Bloc de fin sombre avec objet 3D, logo et boutons de navigation en pilules</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Next.js et React, contenu Sanity</li>
+<li>GSAP, ScrollTrigger et SplitText, Lenis</li>
+<li>Matter.js pour la chute des pastilles de compétences</li>
+<li>Rendus 3D en images, pas de WebGL en direct</li>
+<h2>À réutiliser pour</h2>
+<li>agence ou studio créatif</li>
+<li>freelance qui veut une signature visuelle répétable de page en page</li>
+<li>SaaS qui veut présenter ses offres en cartes empilées</li>
+<h2>Limites</h2>
+<li>CLS très élevé (2,2) : les blocs bougent beaucoup au chargement</li>
+<li>Accroches de sections génériques, peu de preuves chiffrées</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Mot géant coupé par le bord de l&#x27;écran avec un objet 3D planté dans les lettres. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Grille 2 colonnes de vignettes projet arrondies avec le nom en blanc en bas. ([capture](captures/desktop-03.jpg))</li>
+<li><b>section épinglée</b> — Services en cartes sombres qui s&#x27;empilent les unes sur les autres, avec tags et texte court. ([capture](captures/desktop-06.jpg))</li>
+<li><b>CTA final</b> — Invitation courte en grand, deux boutons pilules et un objet 3D à droite. ([capture](captures/desktop-08.jpg))</li>
+<li><b>footer</b> — Carte sombre arrondie avec objet 3D, nom de l&#x27;agence et liens en pilules fléchées. ([capture](captures/desktop-10.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Pastilles de compétences colorées qui tombent et s&#x27;entassent dans un cadre sombre. ([capture](captures/page2-04.jpg))</li>
+<li><b>formulaire/contact</b> — Message d&#x27;accueil contextualisé (heure, ville) et trois boutons d&#x27;intention au lieu d&#x27;un formulaire. ([capture](captures/page1-02.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Sanity, GSAP, Lenis, Matter.js, Next.js, React, ScrollTrigger, SplitText/SplitType, Virtual scroll, jQuery</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#f0f6f8"></i>#f0f6f8</code> · <code><i class="dot" style="background:#0c1016"></i>#0c1016</code> · <code><i class="dot" style="background:#23272d"></i>#23272d</code> · <code><i class="dot" style="background:#3a3e44"></i>#3a3e44</code> · <code><i class="dot" style="background:#50555a"></i>#50555a</code> · <code><i class="dot" style="background:#d9e0e3"></i>#d9e0e3</code> · <code><i class="dot" style="background:#1e232c"></i>#1e232c</code> · <code><i class="dot" style="background:#4c5157"></i>#4c5157</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#f0f6f8"></i>#f0f6f8</code> · <code><i class="dot" style="background:#a5abad"></i>#a5abad</code> · <code><i class="dot" style="background:#11181c"></i>#11181c</code> · <code><i class="dot" style="background:#0c1016"></i>#0c1016</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#1e232c"></i>#1e232c</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Inter · ui-sans-serif</p>
+<h3>Fichiers de police chargés</h3>
+<li>PublicaPlay_Regular-s.p.0q-8ia62.nfmi.woff2</li>
+<li>83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Inter, &quot;Inter Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>-0.4px</td><td>none</td></tr>
+<tr><td>h2</td><td>Inter, &quot;Inter Fallback&quot;</td><td>20px</td><td>600</td><td>28px</td><td>-0.5px</td><td>none</td></tr>
+<tr><td>p</td><td>Inter, &quot;Inter Fallback&quot;</td><td>56px</td><td>600</td><td>56px</td><td>-1.4px</td><td>none</td></tr>
+<tr><td>a</td><td>ui-sans-serif, system-ui, sans-serif, &quot;Apple Color</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>Inter, &quot;Inter Fallback&quot;</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>ui-sans-serif, system-ui, sans-serif, &quot;Apple Color</td><td>16px</td><td>400</td><td>24px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>48px (56) · 16px (35) · 96px (9) · 72px (7) · 18px (6) · 24px (4) · 56px (2) · 20px (2) · 144px (2) · 30px (1) · 36px (1)</p>
+<h3>Arrondis</h3>
+<p>3.35544e+07px · 16px · 48px · 24px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.22 0.5s ×25</li>
+<li>cubic-bezier(0 0.2s ×7</li>
+<li>cubic-bezier(0.22 0.3s ×6</li>
+<h3>Points de rupture (media queries)</h3>
+<p>1024px · 640px · 768px · 1280px · 1600px · 1900px · 2000px · 1023px · 1960px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>float-more, scale-in-out, gradMove, gradMoveLight, float, float-rev, float-mask, marqueeScroll, spin, shimmer, spinner-spin, drip-expand, appearance-in, indeterminate-bar, sway, blink, fade-out</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--font-sans: ui-sans-serif,system-ui,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;;
+--font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,&quot;Liberation Mono&quot;,&quot;Courier New&quot;,monospace;
+--color-red-500: lab(55.4814% 75.0732 48.8528);
+--color-gray-200: lab(91.6229% -.159115 -2.26791);
+--color-black: #000;
+--color-white: #fff;
+--spacing: .25rem;
+--container-xs: 20rem;
+--container-sm: 24rem;
+--container-md: 28rem;
+--container-lg: 32rem;
+--container-xl: 36rem;
+--container-2xl: 42rem;
+--container-3xl: 48rem;
+--container-4xl: 56rem;
+--container-5xl: 64rem;
+--text-xs: .75rem;
+--text-xs--line-height: calc(1/.75);
+--text-sm: .875rem;
+--text-sm--line-height: calc(1.25/.875);
+--text-base: 1rem;
+--text-base--line-height: calc(1.5/1);
+--text-lg: 1.125rem;
+--text-lg--line-height: calc(1.75/1.125);
+--text-xl: 1.25rem;
+--text-xl--line-height: calc(1.75/1.25);
+--text-2xl: 1.5rem;
+--text-2xl--line-height: calc(2/1.5);
+--text-3xl: 1.875rem;
+--text-3xl--line-height: calc(2.25/1.875);
+--text-4xl: 2.25rem;
+--text-4xl--line-height: calc(2.5/2.25);
+--text-5xl: 3rem;
+--text-5xl--line-height: 1;
+--text-6xl: 3.75rem;
+--text-6xl--line-height: 1;
+--text-7xl: 4.5rem;
+--text-7xl--line-height: 1;
+--text-8xl: 6rem;
+--text-8xl--line-height: 1;
+--text-9xl: 8rem;
+--text-9xl--line-height: 1;
+--font-weight-extralight: 200;
+--font-weight-light: 300;
+--font-weight-normal: 400;
+--font-weight-medium: 500;
+--font-weight-semibold: 600;
+--tracking-tighter: -.05em;
+--tracking-tight: -.025em;
+--radius-sm: .25rem;
+--radius-md: .375rem;
+--radius-lg: .5rem;
+--radius-xl: .75rem;
+--radius-2xl: 1rem;
+--radius-3xl: 1.5rem;
+--radius-4xl: 2rem;
+--ease-in: cubic-bezier(.4,0,1,1);
+--ease-out: cubic-bezier(0,0,.2,1);
+--animate-spin: spin 1s linear infinite;
+--blur-sm: 8px;
+--blur-md: 12px;
+--blur-lg: 16px;
+--blur-xl: 24px;
+--blur-2xl: 40px;
+--aspect-video: 16/9;
+--default-transition-duration: .15s;
+--default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+--default-font-family: var(--font-sans);
+--default-mono-font-family: var(--font-mono);
+--tracking-3: -.0125em;
+--tracking-5: -.05em;
+--tracking-7: -.075em;
+--ease-spring: cubic-bezier(.22,.68,0,1.5);
+--color-sohub-white: #f0f6f8;
+--color-sohub-soft-grey: #d9e0e3;
+--color-sohub-black: #0c1016;
+--color-sohub-dark-grey: #1e232c;
+--color-sohub-grey: #a5abad;
+--lightningcss-light: initial;
+--lightningcss-dark: ;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 7851 px — 516 nœuds DOM — canvas 0, vidéos 0, images 9</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section .home-hero w-screen h-[40vh] lg:h-screen</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>2</td><td>section .mt-24 home-projects relative w-screen fl</td><td>1530</td><td>Work</td><td>6</td></tr>
+<tr><td>3</td><td>section .home-services flex flex-col px-4 md:px-8</td><td>3262</td><td>Services</td><td>0</td></tr>
+<tr><td>4</td><td>section .home-cta w-screen lg:h-screen relative f</td><td>900</td><td>Don&#x27;tbe shy</td><td>1</td></tr>
+</table>
+<p><b>Navigation :</b> Chat with SOHub · Home · Studio · Work · Contact</p>
+<p><b>Boutons / CTA :</b> Chat with SOHub · Menuclose · BOOK A MEETING · STUDIO · WORK · CONTACT · GO UP</p>
+<h2>SEO</h2>
+<li>Title : SOHub — Creative Digital Experiences</li>
+<li>Description : SOHub is an innovative agency that builds creative digital experiences &amp; identities for companies and brands.</li>
+<li>Langue : en — canonical : <a href="https://sohub.digital/" target="_blank" rel="noopener">https://sohub.digital/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 2 — images sans alt : 2/9</li>
+<h3>Plan des titres</h3>
+<li>H1 SOHub — Creative Digital Experiences</li>
+<li>H2 Work</li>
+<li>H2 1UP Nova</li>
+<li>H2 Razer</li>
+<li>H2 Themis</li>
+<li>H2 AEVA Team</li>
+<li>H2 CHR Innovations</li>
+<li>H2 Profit Saloon</li>
+<li>H2 Services</li>
+<li>H2 BrandIdentities</li>
+<li>H2 SmartDevelopment</li>
+<li>H2 MarketingCampaigns</li>
+<li>H2 3DVisualization</li>
+<li>H1 Don&#x27;tbe shy</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 158 ms · LCP 532 ms (IMG.absolute) · CLS 2.191 · load 440 ms</li>
+<li>79 requêtes · 1496 Ko transférés</li>
+<li>Par type : Document 1 req / 19 Ko, Stylesheet 2 req / 36 Ko, Script 25 req / 574 Ko, Font 2 req / 77 Ko, Image 9 req / 701 Ko, Other 1 req / 27 Ko, Fetch 39 req / 61 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>172 Ko — Image — <a href="https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F13b7647fd8f50b6595e6ff5e1bbac992c327ab94-2560x1440.png&amp;w=38" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F13b7647fd8f50b6595e6ff5e1bbac992c327ab94-2560x1440.png&amp;w=38</a></li>
+<li>116 Ko — Image — <a href="https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2Ff89e57142c6600f0ae187e80af7e8900796fcfd4-1920x1080.png&amp;w=38" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2Ff89e57142c6600f0ae187e80af7e8900796fcfd4-1920x1080.png&amp;w=38</a></li>
+<li>73 Ko — Image — <a href="https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F711beac5b365f6c7b0ca4536cbb6cd4713ba9afb-1920x1080.png&amp;w=38" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F711beac5b365f6c7b0ca4536cbb6cd4713ba9afb-1920x1080.png&amp;w=38</a></li>
+<li>71 Ko — Image — <a href="https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F74ef631a9f98fabc4e3a156333a4f64ae0066c1a-1920x1080.png&amp;w=38" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F74ef631a9f98fabc4e3a156333a4f64ae0066c1a-1920x1080.png&amp;w=38</a></li>
+<li>66 Ko — Image — <a href="https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F35f0d7bd1a3347953378c6a67eeee47c7926bfa2-2716x1527.png&amp;w=38" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F35f0d7bd1a3347953378c6a67eeee47c7926bfa2-2716x1527.png&amp;w=38</a></li>
+<li>65 Ko — Script — <a href="https://sohub.digital/_next/static/chunks/11e2_f84tjk23.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H" target="_blank" rel="noopener">https://sohub.digital/_next/static/chunks/11e2_f84tjk23.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H</a></li>
+<li>64 Ko — Script — <a href="https://sohub.digital/_next/static/chunks/05smb343j6y3a.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H" target="_blank" rel="noopener">https://sohub.digital/_next/static/chunks/05smb343j6y3a.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H</a></li>
+<li>63 Ko — Image — <a href="https://sohub.digital/_next/image?url=%2Fstatic%2Fimages%2FfooterElemCorrect.png&amp;w=3840&amp;q=75&amp;dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H" target="_blank" rel="noopener">https://sohub.digital/_next/image?url=%2Fstatic%2Fimages%2FfooterElemCorrect.png&amp;w=3840&amp;q=75&amp;dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H</a></li>
+<li>Services tiers : </li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;16px&#x27;, &#x27;lineHeight&#x27;: &#x27;24px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://sohub.digital/contact" target="_blank" rel="noopener">https://sohub.digital/contact</a></li>
+<li><a href="https://sohub.digital/studio" target="_blank" rel="noopener">https://sohub.digital/studio</a></li>
+<li><a href="https://sohub.digital/work" target="_blank" rel="noopener">https://sohub.digital/work</a></li></main></body></html>

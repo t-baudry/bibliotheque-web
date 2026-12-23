@@ -1,0 +1,878 @@
+{
+ "id": 150,
+ "name": "Son Daven",
+ "sourceUrl": "https://sondaven.com/en",
+ "capturedAt": "2026-12-22T22:10:21.098Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 33217,
+  "subpages": [
+   {
+    "url": "https://sondaven.com/ua",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://sondaven.com/en/news/prezentaciyniy-apartament-son-daven",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://sondaven.com/en",
+ "title": "Son Daven — Design Resort Hotel in Yaremche",
+ "lang": "en",
+ "generator": "Webflow",
+ "seo": {
+  "description": "Investment project by blago in the heart of the Carpathians.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "Son Daven — Design Resort Hotel in Yaremche",
+  "ogImage": "https://sondaven.com/_wf/6940a0abd735a1e3a640d042/6999d59a988f9410fbe97cdd_og_en.webp",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Hotel"
+  ],
+  "h1Count": 8,
+  "headings": [
+   "H1 investment project",
+   "H2 Up to 10%",
+   "H3 expected annual return",
+   "H2 Up to 30%",
+   "H3 capitalisation potential",
+   "H2 Resort Design Hotel in Yaremche",
+   "H3 Yaremche Ivano-Frankivsk",
+   "H3 Development by Blago",
+   "H3 Construction Period 2026 — 2029",
+   "H2 prologue",
+   "H3 “Among these mountains, where the wind becomes a voice and forests guard the wisdom of tho",
+   "H2 Son Daven",
+   "H3 About Us",
+   "H3 Concept",
+   "H2 wherethemountains Speak",
+   "H2 Waterfall Breakdown",
+   "H2 Park of legends “Gedzo”",
+   "H2 Hutsulshchyna (restaurant and architectural monument)",
+   "H2 Dovbucha Rocks",
+   "H2 Park “Carpathians in miniature”",
+   "H2 Hutsul Souvenir Market",
+   "H3 Infrastructure",
+   "H3 Location",
+   "H1 6min.",
+   "H1 5min.",
+   "H1 7min.",
+   "H1 31min.",
+   "H1 5min.",
+   "H1 15min.",
+   "H2 Uniqueness",
+   "H3 Why Son Daven captivate",
+   "H2 Constructiontimeline",
+   "H2 Apartments",
+   "H3 One- to three-bedroom units designed for solo travelers, couples, or families. Panoramic w",
+   "H3 171 900 UAH per m²",
+   "H3 171 900 UAH per m²",
+   "H3 171 900 UAH per m²",
+   "H3 171 900 UAH per m²",
+   "H3 171 900 UAH per m²",
+   "H3 171 900 UAH per m²",
+   "H2 Financial indicators",
+   "H3 Dividend payments begin",
+   "H3 Guaranteed annual return:",
+   "H3 Capitalization:",
+   "H1 (?)",
+   "H3 Installment plan",
+   "H3 Down payment",
+   "H2 Our forecast",
+   "H2 Additional benefits",
+   "H2 Summer turns this area into an exciting adventure map: hiking trails, mountain river rafti"
+  ],
+  "imgs": 78,
+  "imgNoAlt": 65,
+  "favicon": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3370_fav_32x32.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#2c2824",
+    "w": 46612739
+   },
+   {
+    "v": "#a89474",
+    "w": 10528494
+   },
+   {
+    "v": "#000000",
+    "w": 2765795
+   },
+   {
+    "v": "#ffffff",
+    "w": 3821
+   }
+  ],
+  "text": [
+   {
+    "v": "#a89474",
+    "w": 7156
+   },
+   {
+    "v": "#2c2824",
+    "w": 2750
+   },
+   {
+    "v": "#ffffff",
+    "w": 334
+   }
+  ],
+  "border": [
+   {
+    "v": "#a89474",
+    "w": 1
+   }
+  ],
+  "fonts": [
+   {
+    "v": "KTF Metro Blueline",
+    "w": 8103
+   },
+   {
+    "v": "KTF Metro Roman",
+    "w": 2137
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "10px",
+    "w": 253
+   },
+   {
+    "v": "24px",
+    "w": 68
+   },
+   {
+    "v": "16px",
+    "w": 68
+   },
+   {
+    "v": "40px",
+    "w": 32
+   },
+   {
+    "v": "14.4px",
+    "w": 29
+   },
+   {
+    "v": "96px",
+    "w": 28
+   },
+   {
+    "v": "144px",
+    "w": 18
+   },
+   {
+    "v": "20px",
+    "w": 11
+   },
+   {
+    "v": "72px",
+    "w": 11
+   },
+   {
+    "v": "56px",
+    "w": 4
+   },
+   {
+    "v": "12px",
+    "w": 2
+   },
+   {
+    "v": "32px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "40px",
+    "w": 18
+   },
+   {
+    "v": "50%",
+    "w": 14
+   },
+   {
+    "v": "20px",
+    "w": 8
+   },
+   {
+    "v": "12px",
+    "w": 7
+   },
+   {
+    "v": "2px",
+    "w": 3
+   },
+   {
+    "v": "14px",
+    "w": 2
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.25 0.6s",
+    "w": 129
+   },
+   {
+    "v": "cubic-bezier(0.25 1.2s",
+    "w": 20
+   },
+   {
+    "v": "cubic-bezier(0.76 0.6s",
+    "w": 6
+   },
+   {
+    "v": "cubic-bezier(0.25 0.4s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "20px",
+    "letterSpacing": "0.96px",
+    "transform": "uppercase",
+    "color": "#2c2824",
+    "sample": "investment project"
+   },
+   "h2": {
+    "family": "\"KTF Metro Roman\", \"Times New Roman\", sans-serif",
+    "size": "56px",
+    "weight": "400",
+    "lineHeight": "56px",
+    "letterSpacing": "-3.584px",
+    "transform": "uppercase",
+    "color": "#2c2824",
+    "sample": "Up to 10%"
+   },
+   "h3": {
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lineHeight": "16px",
+    "letterSpacing": "0.8px",
+    "transform": "uppercase",
+    "color": "#2c2824",
+    "sample": "expected annual return"
+   },
+   "h4": {
+    "family": "\"KTF Metro Roman\", \"Times New Roman\", sans-serif",
+    "size": "144px",
+    "weight": "400",
+    "lineHeight": "120px",
+    "letterSpacing": "-9.216px",
+    "transform": "uppercase",
+    "color": "#2c2824",
+    "sample": "6min."
+   },
+   "p": {
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lineHeight": "16px",
+    "letterSpacing": "0.8px",
+    "transform": "uppercase",
+    "color": "#a89474",
+    "sample": "I am a valley of peace see you in the dreams"
+   },
+   "a": {
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif",
+    "size": "14.4px",
+    "weight": "400",
+    "lineHeight": "14.4px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#2c2824",
+    "sample": "MenuMenu"
+   },
+   "body": {
+    "family": "\"KTF Metro Blueline\", Arial, sans-serif",
+    "size": "14.4px",
+    "weight": "400",
+    "lineHeight": "14.4px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#2c2824",
+    "sample": ":root { --dur-s: 0.4s; --dur-m: 0.6s; --dur-l: 1.2s; --ease-in-out: cubic-bezier"
+   }
+  },
+  "cssVars": {
+   "--_colors---base-0--100": "#a89474",
+   "--_fonts---font-body": "\"KTF Metro Blueline\", Arial, sans-serif",
+   "--_colors---base-1000--100": "#2c2824",
+   "--_fonts---font-display": "\"KTF Metro Roman\", \"Times New Roman\", sans-serif",
+   "--_fonts---h1--size": "calc(96rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h1--line-height": "83.333%",
+   "--_fonts---h1--letter-spacing": "-.064em",
+   "--_fonts---h2--size": "calc(48rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h2--line-height": "100%",
+   "--_fonts---h2--letter-spacing": "-.064em",
+   "--_fonts---h3--size": "calc(40rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h3--line-height": "88.889%",
+   "--_fonts---h3--letter-spacing": "-.064em",
+   "--_fonts---h4--size": "calc(40rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h4--line-height": "100%",
+   "--_fonts---h4--letter-spacing": "-.064em",
+   "--_fonts---h5--size": "calc(24rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h5--line-height": "100%",
+   "--_fonts---h5--letter-spacing": "-.064em",
+   "--_fonts---h6--size": "calc(24rem / var(--_special-units---scale-ratio))",
+   "--_fonts---h6--line-height": "100%",
+   "--_fonts---h6--letter-spacing": "-.064em",
+   "--_fonts---p6--size": "calc(10rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p6--line-height": "160%",
+   "--_fonts---p6--letter-spacing": ".08em",
+   "--_units---u-0": "var(--0px)",
+   "--_special-units---scale-ratio": "3.84",
+   "--_units---u-16": "var(--12px)",
+   "--_units---u-32": "var(--24px)",
+   "--_units---u-24": "var(--16px)",
+   "--_units---u-4": "var(--4px)",
+   "--_units---u-8": "var(--8px)",
+   "--_units---u-12": "var(--12px)",
+   "--_units---u-48": "var(--32px)",
+   "--_units---u-72": "var(--48px)",
+   "--_units---u-104": "var(--72px)",
+   "--_units---u-136": "var(--108px)",
+   "--_colors---base-1000--50": "#2c282480",
+   "--_colors---additional--success": "#1ba64b",
+   "--_colors---additional--alert": "#ffa800",
+   "--_colors---additional--error": "#e23d3d",
+   "--_fonts---p2--size": "calc(20rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p2--line-height": "120%",
+   "--_fonts---p2--letter-spacing": ".08em",
+   "--_units---u-40": "var(--40px)",
+   "--_colors---white--0": "#0000",
+   "--_fonts---p3--size": "calc(16rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p3--line-height": "150%",
+   "--_fonts---p3--letter-spacing": ".08em",
+   "--_special-units---1-cell": "var(--72px)",
+   "--_fonts---p5--size": "calc(12rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p5--line-height": "166.667%",
+   "--_fonts---p5--letter-spacing": ".08em",
+   "--_fonts---p4--size": "calc(12rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p4--line-height": "166.667%",
+   "--_fonts---p4--letter-spacing": ".08em",
+   "--_special-units---100vh": "100vh",
+   "--_units---u-2": "var(--2px)",
+   "--_units---u-28": "var(--28px)",
+   "--_units---u-6": "var(--6px)",
+   "--_fonts---p1--size": "calc(24rem / var(--_special-units---scale-ratio))",
+   "--_fonts---p1--line-height": "116.667%",
+   "--_fonts---p1--letter-spacing": ".08em",
+   "--_units---u-20": "var(--20px)",
+   "--_special-units---1800px": "calc(1440rem / var(--_special-units---scale-ratio))",
+   "--_special-units---1-c-cell": "var(--96px)",
+   "--_units---u-176": "var(--136px)",
+   "--_special-units---header-h": "calc((var(--_units---u-24) * 2) + var(--_units---u-28))",
+   "--_colors---base-1000--10": "#2c28241a",
+   "--_special-units---448px": "calc(448rem / var(--_special-units---scale-ratio))",
+   "--_units---u-1": "var(--1px)",
+   "--12px": "calc(12rem / var(--_special-units---scale-ratio))",
+   "--16px": "calc(16rem / var(--_special-units---scale-ratio))",
+   "--0px": "calc(0rem / var(--_special-units---scale-ratio))",
+   "--1px": "calc(1rem / var(--_special-units---scale-ratio))",
+   "--2px": "calc(2rem / var(--_special-units---scale-ratio))",
+   "--4px": "calc(4rem / var(--_special-units---scale-ratio))",
+   "--6px": "calc(6rem / var(--_special-units---scale-ratio))",
+   "--8px": "calc(8rem / var(--_special-units---scale-ratio))",
+   "--10px": "calc(10rem / var(--_special-units---scale-ratio))",
+   "--20px": "calc(20rem / var(--_special-units---scale-ratio))",
+   "--24px": "calc(24rem / var(--_special-units---scale-ratio))",
+   "--28px": "calc(28rem / var(--_special-units---scale-ratio))",
+   "--32px": "calc(32rem / var(--_special-units---scale-ratio))",
+   "--36px": "calc(36rem / var(--_special-units---scale-ratio))",
+   "--40px": "calc(40rem / var(--_special-units---scale-ratio))",
+   "--44px": "calc(44rem / var(--_special-units---scale-ratio))",
+   "--48px": "calc(48rem / var(--_special-units---scale-ratio))",
+   "--52px": "calc(52rem / var(--_special-units---scale-ratio))",
+   "--56px": "calc(56rem / var(--_special-units---scale-ratio))",
+   "--60px": "calc(60rem / var(--_special-units---scale-ratio))",
+   "--64px": "calc(64rem / var(--_special-units---scale-ratio))",
+   "--68px": "calc(68rem / var(--_special-units---scale-ratio))",
+   "--72px": "calc(72rem / var(--_special-units---scale-ratio))",
+   "--80px": "calc(80rem / var(--_special-units---scale-ratio))",
+   "--88px": "calc(88rem / var(--_special-units---scale-ratio))",
+   "--96px": "calc(96rem / var(--_special-units---scale-ratio))",
+   "--104px": "calc(104rem / var(--_special-units---scale-ratio))",
+   "--108px": "calc(108rem / var(--_special-units---scale-ratio))",
+   "--112px": "calc(112rem / var(--_special-units---scale-ratio))",
+   "--120px": "calc(120rem / var(--_special-units---scale-ratio))",
+   "--136px": "calc(136rem / var(--_special-units---scale-ratio))",
+   "--144px": "calc(144rem / var(--_special-units---scale-ratio))",
+   "--168px": "calc(168rem / var(--_special-units---scale-ratio))",
+   "--176px": "calc(176rem / var(--_special-units---scale-ratio))",
+   "--192px": "calc(192rem / var(--_special-units---scale-ratio))",
+   "--240px": "calc(240rem / var(--_special-units---scale-ratio))",
+   "--_colors---base-0--50": "#a8947480",
+   "--_colors---base-0--10": "#a894741a",
+   "--_colors---white--100": "white",
+   "--_colors---white--60": "#fff9",
+   "--_colors---white--20": "#fff3",
+   "--dur-s": "0.4s",
+   "--dur-m": "0.6s",
+   "--dur-l": "1.2s",
+   "--ease-in-out": "cubic-bezier(0.76, 0, 0.24, 1)",
+   "--ease-out": "cubic-bezier(0.25, 1, 0.5, 1)",
+   "--ease-in": "cubic-bezier(0.5, 0, 0.75, 0)",
+   "--ease": "cubic-bezier(0.25, 0.1, 0.25, 1)",
+   "--ease-write": "cubic-bezier(0.333, 0, 0.667, 1)"
+  },
+  "fontFaces": [
+   {
+    "family": "webflow-icons",
+    "weight": "normal",
+    "style": "normal",
+    "src": "url(\"data:application/x-font-ttf;charset=utf-8;base64,AAEAAAALAIAAAwAwT1MvMg8SBiUAAAC8AAAAYGNtYXDpP+a4AAABHAAAAFxnYXNwAAAAEAAAAXgAAAAIZ2x5ZmhS2XEAAAGAAAADHGhlYWQTFw3HAAAEnAAAADZoaGVhCXYFgQAABNQAAAAkaG"
+   },
+   {
+    "family": "KTF Metro Roman",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3354_KTFMetro-Roman.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "KTF Metro Blueline",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3357_KTFMetro-Blueline.otf\") format(\"opentype\")"
+   }
+  ],
+  "keyframes": [
+   "spin"
+  ],
+  "breakpoints": [
+   {
+    "v": "991px",
+    "w": 5
+   },
+   {
+    "v": "479px",
+    "w": 3
+   },
+   {
+    "v": "992px",
+    "w": 3
+   },
+   {
+    "v": "767px",
+    "w": 2
+   },
+   {
+    "v": "768px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1410,
+  "crossOriginSheets": 1
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "noise",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "preloader theme_on-dark",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "transition theme_on-dark",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "transition-container clip",
+    "h": 33217,
+    "top": 0,
+    "title": "investment project",
+    "media": 95
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "MenuMenu",
+    "href": "https://sondaven.com/en#"
+   },
+   {
+    "t": "CloseClose",
+    "href": "https://sondaven.com/en#"
+   },
+   {
+    "t": "AerotourAerotour",
+    "href": "https://virtualukraine.travel/F1F1BBy7zo/"
+   },
+   {
+    "t": "",
+    "href": "https://sondaven.com/en#hero"
+   },
+   {
+    "t": "UAUA",
+    "href": "https://sondaven.com/ua"
+   },
+   {
+    "t": "Consultation",
+    "href": "https://sondaven.com/en#"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 33217,
+  "counts": {
+   "canvas": 16,
+   "videos": 3,
+   "imgs": 78,
+   "svgs": 172,
+   "iframes": 6,
+   "domNodes": 4543
+  }
+ },
+ "tech": {
+  "gsap": true,
+  "gsapVersion": "3.13.0",
+  "scrollTrigger": true,
+  "splitText": true,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": true,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": true,
+  "webflow": true,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag",
+   "segment",
+   "fbevents"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://connect.facebook.net/signals/config/1398898838926322?v=2.9.451&r=stable&domain=sondaven.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAG___8HcAAHBF___i_______vgAWP_zJIAAIE",
+  "https://connect.facebook.net/signals/config/895931153119686?v=2.9.451&r=stable&domain=sondaven.com&hme=2bce2dea3ba0746c8e86d56d719d9d40e07a31e69680ad8741fdaa160fc9a329&ex_mb=________________________________8AAAQAAAHIAADAEAADgAAAAAAAPAAUAABBI",
+  "https://connect.facebook.net/en_US/fbevents.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-PT58PZFJXL&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtag/js?id=AW-17483087890&cx=c&gtm=4e6cg1",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-5Q9DKF9Q",
+  "https://challenges.cloudflare.com/turnstile/v0/api.js",
+  "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6b12d9aac7c5249544fc333b",
+  "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/js/webflow.a0aa6ca1.82827d700e9867ac.js",
+  "https://unpkg.com/@barba/core",
+  "https://cdn.jsdelivr.net/npm/@finsweet/cookie-consent@1/fs-cc.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+  "https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/Flip.min.js",
+  "https://cdn.jsdelivr.net/npm/lenis@1.3.15/dist/lenis.min.js",
+  "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+  "https://assets.sondaven.com/ActiveFrame.js",
+  "https://assets.slater.app/slater/18883.js?v=1.0"
+ ],
+ "internal": [
+  "https://sondaven.com/ua",
+  "https://sondaven.com/en/news/prezentaciyniy-apartament-son-daven",
+  "https://sondaven.com/en/news/yaremche-ne-bukovel-kudi-investuvati-v-karpatah-u-2026-roci",
+  "https://sondaven.com/en/news/turistichniy-ta-investiciyniy-potencial-yaremche",
+  "https://sondaven.com/en/news/forbes-pro-son-daven",
+  "https://sondaven.com/en/construction-progress/hid-budivnictva-son-daven-u-listopadi-2026",
+  "https://sondaven.com/en/construction-progress/hid-budivnictva-son-daven-u-zhovtni-2026",
+  "https://sondaven.com/en/construction-progress/hid-budivnictva-son-daven-u-veresni-2026",
+  "https://sondaven.com/en/construction-progress/hid-budivnictva-son-daven-u-serpni-2026",
+  "https://sondaven.com/en/construction-progress/hid-budivnictva-son-daven-pidsumki-lipnya",
+  "https://sondaven.com/en/construction-progress/son-daven-zvit-budivnictva-za-cherven",
+  "https://sondaven.com/en/construction-progress/budivnictvo-son-daven-u-travni",
+  "https://sondaven.com/en/construction-progress/dinamika-budivnictva-son-daven-u-kvitni",
+  "https://sondaven.com/en/construction-progress/budivnytstva-son-daven-nova-legenda-investytsiinoi-nerukhomosti-v-karpatakh"
+ ],
+ "perf": {
+  "ttfb": 144,
+  "dcl": 510,
+  "load": 1813,
+  "lcp": 664,
+  "lcpEl": "VIDEO.video",
+  "cls": 0.026
+ },
+ "libs": {
+  "detected": [
+   "jQuery",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Flip (GSAP)",
+   "Swiper",
+   "Lenis",
+   "Virtual scroll",
+   "Barba.js",
+   "Three.js",
+   "React"
+  ],
+  "where": {
+   "jQuery": [
+    "001-webflow.a0aa6ca1.82827d700e9867ac.js",
+    "010-jquery-3.5.1.min.dc5e7f18c8.js",
+    "015-vendor.module.js",
+    "017-vendor.module.js",
+    "018-vendor.module.js"
+   ],
+   "GSAP": [
+    "003-gsap.min.js",
+    "004-ScrollTrigger.min.js",
+    "005-CustomEase.min.js",
+    "006-SplitText.min.js",
+    "007-Flip.min.js",
+    "019-55210.js"
+   ],
+   "ScrollTrigger": [
+    "003-gsap.min.js",
+    "004-ScrollTrigger.min.js",
+    "019-55210.js"
+   ],
+   "SplitText/SplitType": [
+    "006-SplitText.min.js",
+    "019-55210.js"
+   ],
+   "Flip (GSAP)": [
+    "007-Flip.min.js",
+    "019-55210.js"
+   ],
+   "Swiper": [
+    "009-swiper-bundle.min.js",
+    "019-55210.js"
+   ],
+   "Lenis": [
+    "011-lenis.min.js",
+    "019-55210.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "011-lenis.min.js"
+   ],
+   "Barba.js": [
+    "012-barba.umd.js",
+    "019-55210.js"
+   ],
+   "Three.js": [
+    "014-player.fr-FR.module.js",
+    "016-player.fr-FR.module.js",
+    "021-player.fr-FR.module.js"
+   ],
+   "React": [
+    "015-vendor.module.js",
+    "017-vendor.module.js",
+    "018-vendor.module.js"
+   ]
+  },
+  "gsapVersion": "3.13.0",
+  "threeRevision": null,
+  "shaders": 2,
+  "scripts": 30
+ },
+ "network": {
+  "requests": 252,
+  "totalKb": 32295,
+  "byType": {
+   "Document": {
+    "n": 8,
+    "kb": 49
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 0
+   },
+   "Image": {
+    "n": 158,
+    "kb": 27496
+   },
+   "Script": {
+    "n": 22,
+    "kb": 1031
+   },
+   "Font": {
+    "n": 2,
+    "kb": 74
+   },
+   "Media": {
+    "n": 51,
+    "kb": 3643
+   },
+   "Fetch": {
+    "n": 7,
+    "kb": 1
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 1
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.prod.website-files.com",
+   "cdn.jsdelivr.net",
+   "d3e54v103j8qbb.cloudfront.net",
+   "assets.sondaven.com",
+   "unpkg.com",
+   "player.vimeo.com",
+   "www.googletagmanager.com",
+   "www.google.com",
+   "connect.facebook.net",
+   "assets.slater.app",
+   "ad.doubleclick.net",
+   "www.google.fr",
+   "stats.g.doubleclick.net",
+   "region1.analytics.google.com",
+   "www.facebook.com",
+   "mpc-pilot-2-s6uit34pua-ue.a.run.app",
+   "challenges.cloudflare.com"
+  ],
+  "fontFiles": [
+   "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3357_KTFMetro-Blueline.otf",
+   "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3354_KTFMetro-Roman.otf"
+  ],
+  "biggest": [
+   {
+    "url": "https://assets.sondaven.com/preloader_sheep.mp4",
+    "kb": 847,
+    "type": "Media"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3407_5f67ba47017f9fe81611b9dd3fc2824b_render-1-p-1600.webp",
+    "kb": 697,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc36b4_final%203.webp",
+    "kb": 476,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3408_%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4%20%D0%BF%D1%80%D0%BE%D0%B1",
+    "kb": 403,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc357f_benefits_06.webp",
+    "kb": 314,
+    "type": "Image"
+   },
+   {
+    "url": "https://sondaven.com/_wf/6940a0abd735a1e3a640d047/698cc3403156b65a4c773f1f_27.jpg",
+    "kb": 287,
+    "type": "Image"
+   },
+   {
+    "url": "https://assets.sondaven.com/hero-video-new/118.webp",
+    "kb": 271,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc354d_benefits_08.webp",
+    "kb": 269,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "12.1875px",
+   "lineHeight": "20.3125px"
+  },
+  "body": "3.9px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 225
+}

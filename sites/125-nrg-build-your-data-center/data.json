@@ -1,0 +1,754 @@
+{
+ "id": 125,
+ "name": "NRG Build Your Data Center",
+ "sourceUrl": "https://business.nrg.com/campaigns/build-your-data-center/",
+ "capturedAt": "2026-12-22T20:55:23.992Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "#onetrust-accept-btn-handler",
+   "txt:Accept"
+  ],
+  "enter": "Enter Site",
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg"
+  ],
+  "fullPage": 2800,
+  "subpages": [],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://business.nrg.com/campaigns/build-your-data-center/",
+ "title": "NRG | Build Your Data Center",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Build AI and cloud data center infrastructure with NRG—from site evaluation to completion—delivering scalable, reliable and future-proof solutions.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "Build Your Data Center with NRG",
+  "ogImage": "https://nrgcdn.b-cdn.net/images/og.png",
+  "twitterCard": null,
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 Data Drives Our World.",
+   "H2 Explore Our Build Process",
+   "H2 Start Building With Us",
+   "H2 SiteEvaluation",
+   "H3 Fiber Connection",
+   "H3 Water Supply",
+   "H3 Natural Gas Supply",
+   "H3 Load Ramp Plan",
+   "H3 TSP & ISO Engagement",
+   "H3 Application Materials Review",
+   "H3 Turbine Reservation",
+   "H3 Land + EnvironmentalEvaluation",
+   "H3 Lower-Carbon Options",
+   "H3 Community Alignment",
+   "H3 Air Permitting",
+   "H3 CCS Studies",
+   "H2 Privacy Preference Center",
+   "H3 Manage Consent Preferences",
+   "H3 Cookie List"
+  ],
+  "imgs": 42,
+  "imgNoAlt": 13,
+  "favicon": "https://nrgcdn.b-cdn.net/images/favicon.png",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#f6f7f3",
+    "w": 3888000
+   },
+   {
+    "v": "#888888",
+    "w": 1185050
+   },
+   {
+    "v": "#6fe45d",
+    "w": 19472
+   },
+   {
+    "v": "#ffffff",
+    "w": 9836
+   },
+   {
+    "v": "#003911",
+    "w": 784
+   },
+   {
+    "v": "#001d09",
+    "w": 20
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 228
+   },
+   {
+    "v": "#261d26",
+    "w": 186
+   },
+   {
+    "v": "#003911",
+    "w": 113
+   },
+   {
+    "v": "#f6f7f3",
+    "w": 48
+   },
+   {
+    "v": "#000000",
+    "w": 22
+   },
+   {
+    "v": "#6fe45d",
+    "w": 20
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Riegla",
+    "w": 827
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "14px",
+    "w": 20
+   },
+   {
+    "v": "0px",
+    "w": 19
+   },
+   {
+    "v": "16px",
+    "w": 19
+   },
+   {
+    "v": "22px",
+    "w": 13
+   },
+   {
+    "v": "120px",
+    "w": 11
+   },
+   {
+    "v": "46px",
+    "w": 9
+   },
+   {
+    "v": "17px",
+    "w": 8
+   },
+   {
+    "v": "13.008px",
+    "w": 8
+   },
+   {
+    "v": "30px",
+    "w": 6
+   },
+   {
+    "v": "12px",
+    "w": 6
+   },
+   {
+    "v": "14.08px",
+    "w": 5
+   },
+   {
+    "v": "11px",
+    "w": 4
+   },
+   {
+    "v": "18px",
+    "w": 3
+   },
+   {
+    "v": "19px",
+    "w": 2
+   },
+   {
+    "v": "20px",
+    "w": 1
+   },
+   {
+    "v": "14.4px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "17.5px",
+    "w": 12
+   },
+   {
+    "v": "20px",
+    "w": 12
+   },
+   {
+    "v": "22px",
+    "w": 3
+   },
+   {
+    "v": "6px",
+    "w": 3
+   },
+   {
+    "v": "28px",
+    "w": 2
+   },
+   {
+    "v": "100%",
+    "w": 1
+   },
+   {
+    "v": "17px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "linear 0.2s",
+    "w": 24
+   },
+   {
+    "v": "cubic-bezier(0.55 0.3s",
+    "w": 24
+   },
+   {
+    "v": "linear 0.3s",
+    "w": 14
+   },
+   {
+    "v": "cubic-bezier(0.55 0.2s",
+    "w": 10
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 5
+   },
+   {
+    "v": "ease-in-out 0.5s",
+    "w": 5
+   },
+   {
+    "v": "ease-in-out 0.2s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.215 0.8s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "Riegla, sans-serif",
+    "size": "120px",
+    "weight": "500",
+    "lineHeight": "96px",
+    "letterSpacing": "-1.2px",
+    "transform": "uppercase",
+    "color": "#261d26",
+    "sample": "Data Drives Our World."
+   },
+   "h2": {
+    "family": "Riegla, sans-serif",
+    "size": "18px",
+    "weight": "700",
+    "lineHeight": "21.6px",
+    "letterSpacing": "0.18px",
+    "transform": "none",
+    "color": "#f6f7f3",
+    "sample": "Explore Our Build Process"
+   },
+   "h3": {
+    "family": "Riegla, sans-serif",
+    "size": "22px",
+    "weight": "500",
+    "lineHeight": "22px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#261d26",
+    "sample": "Fiber Connection"
+   },
+   "p": {
+    "family": "Riegla, sans-serif",
+    "size": "14px",
+    "weight": "200",
+    "lineHeight": "16.1px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Bring Your Own Power (BYOP): a natural gas combined-cycle power plant developed "
+   },
+   "a": {
+    "family": "Riegla, sans-serif",
+    "size": "17px",
+    "weight": "700",
+    "lineHeight": "17px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#003911",
+    "sample": "Site Evaluation"
+   },
+   "li": {
+    "family": "Riegla, sans-serif",
+    "size": "17px",
+    "weight": "700",
+    "lineHeight": "17px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#003911",
+    "sample": "Site Evaluation"
+   },
+   "body": {
+    "family": "Riegla, sans-serif",
+    "size": "0px",
+    "weight": "200",
+    "lineHeight": "0px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Build Your Data Center What is BYOP? Bring Your Own Power (BYOP): a natural gas "
+   }
+  },
+  "cssVars": {},
+  "fontFaces": [],
+  "keyframes": [
+   "onetrust-fade-in",
+   "ot-go-spin",
+   "ot-slide-in-left",
+   "ot-slide-in-right",
+   "ot-slide-out-left",
+   "ot-slide-out-right"
+  ],
+  "breakpoints": [
+   {
+    "v": "550px",
+    "w": 3
+   },
+   {
+    "v": "896px",
+    "w": 2
+   },
+   {
+    "v": "600px",
+    "w": 2
+   },
+   {
+    "v": "500px",
+    "w": 2
+   },
+   {
+    "v": "767px",
+    "w": 2
+   },
+   {
+    "v": "768px",
+    "w": 2
+   },
+   {
+    "v": "1024px",
+    "w": 2
+   },
+   {
+    "v": "425px",
+    "w": 2
+   },
+   {
+    "v": "426px",
+    "w": 1
+   },
+   {
+    "v": "400px",
+    "w": 1
+   },
+   {
+    "v": "800px",
+    "w": 1
+   },
+   {
+    "v": "834px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 918,
+  "crossOriginSheets": 1
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": "start",
+    "cls": "startScreen tabbed-in",
+    "h": 2800,
+    "top": 0,
+    "title": "Data Drives Our World.",
+    "media": 4
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "experience_wrap",
+    "h": 900,
+    "top": 0,
+    "title": "SiteEvaluation",
+    "media": 25
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Site Evaluation",
+    "href": ""
+   },
+   {
+    "t": "Site Development",
+    "href": ""
+   },
+   {
+    "t": "Construction",
+    "href": ""
+   },
+   {
+    "t": "Power Ramp-up",
+    "href": ""
+   },
+   {
+    "t": "Fully Operational",
+    "href": ""
+   },
+   {
+    "t": "Virtual Tour",
+    "href": ""
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 2800,
+  "counts": {
+   "canvas": 1,
+   "videos": 5,
+   "imgs": 42,
+   "svgs": 10,
+   "iframes": 2,
+   "domNodes": 583
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": true,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "google-analytics",
+   "gtag",
+   "clarity.ms",
+   "segment"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://j.6sc.co/6si.min.js",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-NJ9Q3J",
+  "https://www.googletagmanager.com/gtag/js?id=DC-9932718&cx=c&gtm=4e6ch0h2",
+  "https://www.google-analytics.com/analytics.js",
+  "https://ws-assets.zoominfo.com/formcomplete.js",
+  "https://www.googletagmanager.com/gtag/js?id=UA-61512745-1&cx=c&gtm=4e6ch0h2",
+  "https://www.googletagmanager.com/gtag/js?id=DC-8338642&cx=c&gtm=4e6ch0h2",
+  "https://scripts.clarity.ms/0.8.82-beta/clarity.js",
+  "https://s.yimg.com/wi/ytc.js",
+  "https://acdn.adnxs.com/dmp/up/pixie.js",
+  "https://www.clarity.ms/tag/uet/187181354",
+  "https://snap.licdn.com/li.lms-analytics/insight.min.js",
+  "https://cdn.cookielaw.org/scripttemplates/otSDKStub.js",
+  "https://cdn.cookielaw.org/scripttemplates/202609.1.0/otBannerSdk.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/launch-eec1154df3c8.min.js",
+  "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement.min.js",
+  "https://assets.adobedtm.com/extensions/EP31dbb9c60e404ba1aa6e746d49be6f29/AppMeasurement_Module_ActivityMap.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RCf84d8930f86e4da28e0da15cd5987f48-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC6a5ce56adb58491ab2c03693f5b40da4-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC57a0218e22d64906814c07e3dc559f30-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC4e433d1c35414abe84a4507436750002-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC5a1b042decfb4ac783b1e1623a6e0825-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RCa9ab498c98384c9eb66e96271b2a9fd2-source.min.js",
+  "https://bat.bing.com/bat.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RCeffbb9e6be0a481480f0fc82cfc6ad79-source.min.js",
+  "https://t.contentsquare.net/uxa/f2f82423e4605.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC323dfe3309f44a39abcd068a13040d75-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RCc9b4bb093c39474188ee9410f88fbd24-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC97274a0f02b94c7197a3fcbdb72a24f8-source.min.js",
+  "https://bat.bing.com/p/action/187181354.js",
+  "https://www.googletagmanager.com/gtag/js?id=AW-11367653397&l=dataLayer",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RCf8ecec37a12b48f4960ae944c30294fa-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC09df14e12d704d1c9d3d4d57a4dd4e52-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC0de66e46a39f4685951effff293683f2-source.min.js",
+  "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/f25a1ab92fc5/RC1f4874e487b44c16b8a6f887f2662ade-source.min.js",
+  "https://t.contentsquare.net/releases/15.292.0/es2019/3f00004-64a74d97.js",
+  "https://j.6sc.co/j/198a9b36-0497-4d84-bf6d-e037cf731e65.js",
+  "https://www.googletagmanager.com/gtag/js?id=DC-9932718",
+  "https://unpkg.com/lenis@1.1.14/dist/lenis.min.js",
+  "https://nrgcdn.b-cdn.net/dist/scripts.min.js",
+  "https://cdn.jsdelivr.net/npm/scrolly-video@latest/dist/scrolly-video.js",
+  "https://unpkg.com/@lottiefiles/lottie-player@latest/dist/lottie-player.js",
+  "https://code.jquery.com/jquery-3.6.0.min.js",
+  "https://js.zi-scripts.com/zi-tag.js",
+  "https://zn5adyl4hnan4lh5a-nrgbusiness.siteintercept.qualtrics.com/WRSiteInterceptEngine/?Q_ZID=ZN_5AdyL4HNaN4lh5A",
+  "blob:https://business.nrg.com/d6ee1a53-b3a4-469d-8ed9-6bd1bf0990de"
+ ],
+ "internal": [],
+ "perf": {
+  "ttfb": 356,
+  "dcl": 1250,
+  "load": 5013,
+  "lcp": 4860,
+  "lcpEl": "VIDEO",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Lenis",
+   "Lottie",
+   "Swup",
+   "Virtual scroll",
+   "jQuery",
+   "Barba.js",
+   "Contentful"
+  ],
+  "where": {
+   "Lenis": [
+    "002-scripts.min.js",
+    "003-lenis.min.js"
+   ],
+   "Lottie": [
+    "002-scripts.min.js",
+    "005-lottie-player.js"
+   ],
+   "Swup": [
+    "002-scripts.min.js"
+   ],
+   "Virtual scroll": [
+    "003-lenis.min.js"
+   ],
+   "jQuery": [
+    "006-scrolly-video.js",
+    "007-launch-eec1154df3c8.min.js",
+    "010-RCf84d8930f86e4da28e0da15cd5987f48-source.min.js",
+    "012-jquery-3.6.0.min.js",
+    "032-3f00004-64a74d97.js"
+   ],
+   "Barba.js": [
+    "032-3f00004-64a74d97.js"
+   ],
+   "Contentful": [
+    "032-3f00004-64a74d97.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 39
+ },
+ "network": {
+  "requests": 170,
+  "totalKb": 6292,
+  "byType": {
+   "Document": {
+    "n": 2,
+    "kb": 6
+   },
+   "Script": {
+    "n": 47,
+    "kb": 1772
+   },
+   "XHR": {
+    "n": 29,
+    "kb": 24
+   },
+   "Image": {
+    "n": 48,
+    "kb": 1413
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 24
+   },
+   "Fetch": {
+    "n": 21,
+    "kb": 2713
+   },
+   "Preflight": {
+    "n": 6,
+    "kb": 0
+   },
+   "Font": {
+    "n": 3,
+    "kb": 288
+   },
+   "Media": {
+    "n": 11,
+    "kb": 38
+   },
+   "Other": {
+    "n": 1,
+    "kb": 14
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 0
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.cookielaw.org",
+   "geolocation.onetrust.com",
+   "nrgcdn.b-cdn.net",
+   "unpkg.com",
+   "cdn.jsdelivr.net",
+   "assets.adobedtm.com",
+   "dpm.demdex.net",
+   "code.jquery.com",
+   "reliantenergyretailservicesllc.demdex.net",
+   "js.zi-scripts.com",
+   "analytics.nrg.com",
+   "snap.licdn.com",
+   "privacyportal.onetrust.com",
+   "bat.bing.com",
+   "zn5adyl4hnan4lh5a-nrgbusiness.siteintercept.qualtrics.com",
+   "siteintercept.qualtrics.com",
+   "t.contentsquare.net",
+   "www.clarity.ms",
+   "bat.bing.net",
+   "www.googletagmanager.com",
+   "s.yimg.com",
+   "acdn.adnxs.com",
+   "px4.ads.linkedin.com",
+   "scripts.clarity.ms",
+   "www.google.com",
+   "ad.doubleclick.net",
+   "ws.zoominfo.com",
+   "ib.adnxs.com",
+   "ws-assets.zoominfo.com",
+   "c.contentsquare.net",
+   "www.google-analytics.com",
+   "px.ads.linkedin.com",
+   "sp.analytics.yahoo.com",
+   "k-aus1.contentsquare.net",
+   "q.clarity.ms",
+   "j.6sc.co",
+   "c.6sc.co",
+   "ipv6.6sc.co",
+   "b.6sc.co",
+   "epsilon.6sense.com"
+  ],
+  "fontFiles": [
+   "https://nrgcdn.b-cdn.net/fonts/Riegla-Bold.ttf",
+   "https://nrgcdn.b-cdn.net/fonts/Riegla-Medium.ttf",
+   "https://nrgcdn.b-cdn.net/fonts/Riegla-Regular.ttf"
+  ],
+  "biggest": [
+   {
+    "url": "https://nrgcdn.b-cdn.net/videos/min/phase1_start.mp4",
+    "kb": 2658,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://nrgcdn.b-cdn.net/images/boards/00_COMMUNITY.png",
+    "kb": 339,
+    "type": "Image"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=AW-11367653397&l=dataLayer",
+    "kb": 171,
+    "type": "Script"
+   },
+   {
+    "url": "https://t.contentsquare.net/releases/15.292.0/es2019/3f00004-64a74d97.js",
+    "kb": 167,
+    "type": "Script"
+   },
+   {
+    "url": "https://nrgcdn.b-cdn.net/images/boards/11_LOW_CARBON_REQUIREMENT.png",
+    "kb": 150,
+    "type": "Image"
+   },
+   {
+    "url": "https://assets.adobedtm.com/bdc402f2525d/9619d2ce10ba/launch-eec1154df3c8.min.js",
+    "kb": 149,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=DC-8338642&cx=c&gtm=4e6ch0h2",
+    "kb": 148,
+    "type": "Script"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=DC-9932718",
+    "kb": 148,
+    "type": "Script"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "93.6px",
+   "lineHeight": "74.88px"
+  },
+  "body": "0px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 69
+}

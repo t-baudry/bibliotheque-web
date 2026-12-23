@@ -1,0 +1,39 @@
+{
+ "type": "portfolio",
+ "secteur": "photographe et réalisateur mode",
+ "style": ["photographique", "ludique/expérimental", "minimaliste"],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Portfolio d'un photographe et réalisateur mode où les images flottent et pivotent sur un fond crème, pilotées par un menu en cadran d'horloge.",
+ "ambiance": "Fond crème quasi vide, photos mode et couvertures de magazines inclinées, typo fine articulat et serif Ceraph pour les titres ; rythme flottant, sans sections.",
+ "hero": "Petites vignettes disposées en arc autour du centre, logo en haut, liens sociaux à droite, et en bas un cadran où les rubriques tournent autour d'une aiguille.",
+ "points_forts": [
+  "Menu circulaire en cadran : les rubriques tournent autour d'une aiguille, l'active en noir",
+  "Galerie libre de photos inclinées qui défilent et se croisent en 3D légère",
+  "Pages projet avec titre incliné et image centrale, navigation précédent / suivant",
+  "Vidéos intégrées dans un format vertical sobre"
+ ],
+ "techniques": [
+  "Next.js avec React Three Fiber pour la galerie en canvas WebGL",
+  "GSAP, ScrollTrigger et SplitText pour les titres",
+  "Lenis et défilement virtuel, une seule hauteur d'écran"
+ ],
+ "a_reprendre_pour": [
+  "portfolio de photographe ou réalisateur",
+  "marque mode ou beauté qui veut une galerie libre",
+  "page lookbook ou campagne"
+ ],
+ "limites": [
+  "Navigation en cadran peu lisible et texte gris très pâle",
+  "Aucun contenu textuel ni appel à l'action en dehors d'un lien « Book »",
+  "LCP autour de 7,5 s à cause de la galerie"
+ ],
+ "blocs": [
+  {"categorie": "hero", "capture": "desktop-00-arrivee.jpg", "idee": "Vignettes en arc sur fond crème vide, comme une planche contact posée."},
+  {"categorie": "navigation/menu", "capture": "desktop-01.jpg", "idee": "Rubriques disposées sur un cadran qui tourne autour d'une aiguille en bas de l'écran."},
+  {"categorie": "galerie/projets", "capture": "desktop-03.jpg", "idee": "Photos et couvertures inclinées qui flottent et se chevauchent au défilement."},
+  {"categorie": "galerie/projets", "capture": "desktop-06.jpg", "idee": "Mélange de portraits noir et blanc et de couvertures couleur pour casser la monotonie."},
+  {"categorie": "fiche produit", "capture": "page1-01.jpg", "idee": "Page projet avec titre en serif incliné à gauche et image géante qui déborde à droite."},
+  {"categorie": "galerie/projets", "capture": "page2-01.jpg", "idee": "Vidéo verticale centrée avec contrôles minimes et liens précédent / suivant sur les bords."}
+ ]
+}

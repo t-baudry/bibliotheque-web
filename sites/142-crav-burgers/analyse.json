@@ -1,0 +1,79 @@
+{
+ "type": "food/boisson",
+ "secteur": "burger artisanal",
+ "style": [
+  "coloré/pop",
+  "illustratif",
+  "typographique"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 4,
+ "resume": "Site d'une enseigne de smash burgers qui mélange photos de burgers en très gros plan, mascottes en stickers et titres condensés géants, avec des transitions de couleur en vagues entre chaque section.",
+ "ambiance": "Rouge vif, jaune moutarde et crème ; titres condensés très gras en capitales rouges, petites étiquettes inclinées façon sticker ; rythme rapide, une couleur de fond par section.",
+ "hero": "Titre géant sur toute la largeur avec un burger détouré posé par-dessus, logo jaune bombé en bas, étiquettes inclinées autour et deux petits textes descriptifs aux coins inférieurs.",
+ "points_forts": [
+  "Séparations en vagues qui font glisser une couleur de fond dans la suivante",
+  "Stickers et mascottes dessinées qui donnent une voix de marque sans texte",
+  "Ingrédients détourés (salade, tomate, steak) qui débordent des titres",
+  "Carte du menu en grille de cartes avec prix et nappe à carreaux en bas",
+  "Section « voyage » en chemin pointillé reliant des photos de clients par ville"
+ ],
+ "techniques": [
+  "Next.js et React",
+  "GSAP 3 avec ScrollTrigger, SplitText et DrawSVG/MorphSVG pour les vagues et le chemin pointillé",
+  "Lenis pour le défilement doux",
+  "Polices d'affichage Mouse Memoirs et Modak"
+ ],
+ "a_reprendre_pour": [
+  "restaurant, fast-food ou food truck à forte personnalité",
+  "marque de snacking ou boisson grand public",
+  "landing de lancement produit alimentaire coloré"
+ ],
+ "limites": [
+  "LCP autour de 5 s à cause des grosses photos",
+  "La bannière cookies reste collée en bas de chaque écran pendant la capture",
+  "Titres coupés par les ingrédients parfois difficiles à lire"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Titre plein cadre avec le produit détouré posé dessus et des étiquettes inclinées en guise d'accroches."
+  },
+  {
+   "categorie": "produit/fonctionnalités",
+   "capture": "desktop-04.jpg",
+   "idee": "Fond rouge plein, titre crème centré et mascottes stickers sur les côtés pour un argument unique."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Ingrédients détourés qui chevauchent les lettres du titre pendant le défilement."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-09.jpg",
+   "idee": "Chemin pointillé avec un avion qui relie des photos de clients étiquetées par ville."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "desktop-12.jpg",
+   "idee": "Grand titre, illustration de mascotte et photo client côte à côte avec un bouton commande rouge."
+  },
+  {
+   "categorie": "footer",
+   "capture": "desktop-13.jpg",
+   "idee": "Logo bombé géant en bas de page avec des ingrédients qui flottent autour."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page1-03.jpg",
+   "idee": "Grille de cartes produit avec prix, survol révélant la fiche nutritionnelle."
+  },
+  {
+   "categorie": "formulaire/contact",
+   "capture": "page3-01.jpg",
+   "idee": "Formulaire minimal sur fond rouge plein encadré de deux stickers mascottes."
+  }
+ ]
+}

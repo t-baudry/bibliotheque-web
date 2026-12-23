@@ -1,0 +1,54 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "promotion immobilière",
+ "style": [
+  "dark tech",
+  "3D/WebGL"
+ ],
+ "note_inspiration": 3,
+ "note_transposable": 1,
+ "resume": "Site d'un promoteur immobilier indien construit comme une expérience WebGL : lignes de lumière bleues sur fond nuit et carte 3D des projets à explorer à la souris.",
+ "ambiance": "Bleu nuit presque noir, lignes lumineuses bleu-vert, texte bleu pâle ; Commit Mono pour les labels, grotesque gras en capitales pour les titres.",
+ "hero": "Non visible : l'accueil reste bloqué sur un écran de chargement en pointillés après le choix du son ; les pages internes montrent des flux lumineux et des titres capitales centrés.",
+ "points_forts": [
+  "Flux de lumière en courbes qui évoquent routes et rivières",
+  "Mode d'emploi de la carte en trois cartes (défiler, glisser, cliquer)",
+  "Titres empilés en capitales qui s'effacent dans le fond"
+ ],
+ "techniques": [
+  "Nuxt et Vue avec contenu Sanity",
+  "Three.js, Postprocessing et Theatre.js pour la scène et les séquences",
+  "GSAP, SplitText, Lenis et Barba.js pour le texte et les transitions"
+ ],
+ "a_reprendre_pour": [
+  "promoteur qui veut présenter un portefeuille de projets sur une carte",
+  "campagne de marque immobilière haut de gamme"
+ ],
+ "limites": [
+  "Capture cassée : écran d'entrée « son » puis chargeur bloquant, aucune image de l'accueil ni du mobile",
+  "Aucune balise H1, page non défilable, CLS élevé (0,48)",
+  "Navigation et contenu entièrement dépendants du WebGL"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-02.jpg",
+   "idee": "Logo en lettres pixelisées qui se construit sur fond nuit pendant le chargement."
+  },
+  {
+   "categorie": "hero",
+   "capture": "page1-04.jpg",
+   "idee": "Titre capitales centré posé sur des flux de lumière en courbe."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "page2-03.jpg",
+   "idee": "Carte 3D sombre précédée d'un mode d'emploi en trois gestes et d'un bouton d'entrée."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page3-04.jpg",
+   "idee": "Mots-clés empilés en capitales translucides au-dessus d'un fleuve de lumière, bloc vision en bas à gauche."
+  }
+ ]
+}

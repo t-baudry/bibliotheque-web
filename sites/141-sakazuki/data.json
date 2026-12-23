@@ -1,0 +1,891 @@
+{
+ "id": 141,
+ "name": "sakazuki",
+ "sourceUrl": "https://sakazuki.io/",
+ "capturedAt": "2026-12-22T21:35:03.878Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 25254,
+  "subpages": [
+   {
+    "url": "https://sakazuki.io/mypage",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://sakazuki.io/shop",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://sakazuki.io/mint/asitflows",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://sakazuki.io/",
+ "title": "SAKAZUKI - Unlocking Japan's Hidden Gems",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Share a sakazuki, share your heart. Discover Japan's hidden artisans, rare cultural experiences, and meaningful connections through this exclusive membership guided by Suntory's 120-year tradition.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "SAKAZUKI - Unlocking Japan's Hidden Gems",
+  "ogImage": "https://sakazuki.io/images/og-image.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 ",
+   "H2 THE HEARTOFSAKAZUKI",
+   "H2 Philosophy",
+   "H3 SAKAZUKI bringspeoplecloser.",
+   "H2 A-MASHIRO",
+   "H2 BENEFITS",
+   "H3 Collect Rare Creations",
+   "H3 Acquire Japan Experience Pass",
+   "H3 Exclusive Global Gatherings",
+   "H2 FOUNDER",
+   "H3 FAMILY",
+   "H3 MEMBER",
+   "H3 TABI",
+   "H3 RARE CREATIONS",
+   "H2 FAQ"
+  ],
+  "imgs": 1431,
+  "imgNoAlt": 37,
+  "favicon": "https://sakazuki.io/favicon.ico?favicon.a8602273.ico",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#000000",
+    "w": 8575215
+   },
+   {
+    "v": "#c30d23",
+    "w": 7083566
+   },
+   {
+    "v": "#e1d6ce",
+    "w": 3866464
+   },
+   {
+    "v": "#f3eae4",
+    "w": 2068748
+   },
+   {
+    "v": "#ffffff",
+    "w": 4718
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 16790
+   },
+   {
+    "v": "#e1d6ce",
+    "w": 2523
+   },
+   {
+    "v": "#ffffff",
+    "w": 678
+   }
+  ],
+  "border": [
+   {
+    "v": "#000000",
+    "w": 10
+   },
+   {
+    "v": "#ffffff",
+    "w": 3
+   }
+  ],
+  "fonts": [
+   {
+    "v": "hagrid-text",
+    "w": 18783
+   },
+   {
+    "v": "hagrid",
+    "w": 1208
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "148.235px",
+    "w": 1376
+   },
+   {
+    "v": "16.9412px",
+    "w": 85
+   },
+   {
+    "v": "31.7647px",
+    "w": 32
+   },
+   {
+    "v": "13.7647px",
+    "w": 17
+   },
+   {
+    "v": "21.1765px",
+    "w": 14
+   },
+   {
+    "v": "63.5294px",
+    "w": 14
+   },
+   {
+    "v": "15.2471px",
+    "w": 12
+   },
+   {
+    "v": "42.3529px",
+    "w": 10
+   },
+   {
+    "v": "11.0118px",
+    "w": 9
+   },
+   {
+    "v": "10.5882px",
+    "w": 9
+   },
+   {
+    "v": "30.24px",
+    "w": 6
+   },
+   {
+    "v": "127.059px",
+    "w": 4
+   },
+   {
+    "v": "316.8px",
+    "w": 4
+   },
+   {
+    "v": "216px",
+    "w": 4
+   },
+   {
+    "v": "14.8235px",
+    "w": 4
+   },
+   {
+    "v": "52.9412px",
+    "w": 3
+   }
+  ],
+  "radius": [
+   {
+    "v": "50%",
+    "w": 3
+   },
+   {
+    "v": "31.7647px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.23 0.6s",
+    "w": 44
+   },
+   {
+    "v": "cubic-bezier(0.23 1.2s",
+    "w": 8
+   },
+   {
+    "v": "ease-out 0.4s",
+    "w": 3
+   },
+   {
+    "v": "cubic-bezier(0.23 0.15s",
+    "w": 2
+   },
+   {
+    "v": "cubic-bezier(0.23 0.45s",
+    "w": 2
+   },
+   {
+    "v": "cubic-bezier(0.23 0.28s",
+    "w": 1
+   },
+   {
+    "v": "ease-in-out 0.2s",
+    "w": 1
+   },
+   {
+    "v": "cubic-bezier(0.23 0.18s",
+    "w": 1
+   }
+  ],
+  "typo": {
+   "h2": {
+    "family": "hagrid, serif",
+    "size": "127.059px",
+    "weight": "400",
+    "lineHeight": "127.059px",
+    "letterSpacing": "1.27059px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "THE HEARTOFSAKAZUKI"
+   },
+   "h3": {
+    "family": "hagrid, serif",
+    "size": "63.5294px",
+    "weight": "400",
+    "lineHeight": "63.5294px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "SAKAZUKI bringspeoplecloser."
+   },
+   "h4": {
+    "family": "hagrid, serif",
+    "size": "63.5294px",
+    "weight": "400",
+    "lineHeight": "63.5294px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "HIGHBALLCharlie"
+   },
+   "p": {
+    "family": "hagrid, serif",
+    "size": "30.24px",
+    "weight": "400",
+    "lineHeight": "30.24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "UnlockingJapan'sHidden Gems"
+   },
+   "a": {
+    "family": "hagrid-text, serif",
+    "size": "15.2471px",
+    "weight": "400",
+    "lineHeight": "21.3459px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "PHILOSOPHYPHILOSOPHY"
+   },
+   "li": {
+    "family": "hagrid-text, serif",
+    "size": "15.2471px",
+    "weight": "400",
+    "lineHeight": "21.3459px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "PHILOSOPHYPHILOSOPHY"
+   },
+   "body": {
+    "family": "hagrid-text, serif",
+    "size": "16.9412px",
+    "weight": "400",
+    "lineHeight": "23.7176px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "PHILOSOPHYPHILOSOPHYCOLLECTIVECOLLECTIVEBENEFITSBENEFITSFOUNDERFOUNDERFAQFAQ(X)("
+   }
+  },
+  "cssVars": {
+   "--primary-color": "#c30d23",
+   "--secondary-color": "#000",
+   "--third-color": "#e1d6ce",
+   "--light-color": "#f3eae4",
+   "--input-color": "#f5f1ea",
+   "--black": "#000",
+   "--white": "#fff",
+   "--error-color": "#e53e3e",
+   "--placeholder-color": "#aca8a8",
+   "--border-color": "#afafaf",
+   "--ease-quint-out": "cubic-bezier(.23,1,.32,1)",
+   "--ease-out-cubic": "var(--ease-quint-out)",
+   "--hover-duration": ".6s",
+   "--hover-translate-y": "-100%",
+   "--hover-transition": "transform var(--hover-duration)var(--ease-quint-out)",
+   "--font-hagrid": "\"hagrid\",serif",
+   "--font-hagrid-text": "\"hagrid-text\",serif",
+   "--size": "1360",
+   "--container-padding": "1.625rem",
+   "--container-padding-md": ".9375rem",
+   "--container-width": "45.5rem",
+   "--container-width-md": "59.125rem",
+   "--container-max-width": "none",
+   "--content-max-width": "67.75rem",
+   "--animatedDefaultStart": ".18s",
+   "--animatedDefaultDiff": ".14s",
+   "--animatedFirstViewStart": ".4s",
+   "--animatedFirstViewDiff": ".14s",
+   "--first-view-bg-expand-duration": "1s",
+   "--ease-in-out-cubic": "cubic-bezier(.645,.045,.355,1)",
+   "--benefit-sticky-track": "140dvh",
+   "--privy-color-background": "#FFFFFF",
+   "--privy-color-background-2": "#F1F2F9",
+   "--privy-color-background-3": "#5B4FFF",
+   "--privy-color-foreground": "#040217",
+   "--privy-color-foreground-2": "#64668B",
+   "--privy-color-foreground-3": "#9498B8",
+   "--privy-color-foreground-4": "#E2E3F0",
+   "--privy-color-foreground-accent": "hsl(0, 0%, 97%)",
+   "--privy-color-accent": "hsl(326, 46%, 35%)",
+   "--privy-color-accent-light": "hsl(326, 46%, 50%)",
+   "--privy-color-accent-hover": "hsl(326, 46%, 65%)",
+   "--privy-color-accent-dark": "hsl(326, 46%, 29%)",
+   "--privy-color-accent-darkest": "hsl(0, 0%, 0%)",
+   "--privy-color-success": "#DCFCE7",
+   "--privy-color-success-dark": "#135638",
+   "--privy-color-success-light": "#DCFCE7",
+   "--privy-color-success-bg": "#DCFCE7",
+   "--privy-color-error": "#991B1B",
+   "--privy-color-error-light": "#FEE2E2",
+   "--privy-color-error-bg": "#FEE2E2",
+   "--privy-color-error-bg-hover": "#FECACA",
+   "--privy-color-warn": "#FEF3C7",
+   "--privy-color-warn-light": "#FEF3C7",
+   "--privy-color-warn-bg": "#FEF3C7",
+   "--privy-color-warning-dark": "#906218",
+   "--privy-color-error-dark": "#991B1B",
+   "--privy-color-info-bg": "#E0E7FF",
+   "--privy-color-info-bg-hover": "#EEF2FF",
+   "--privy-color-border-default": "#E2E3F0",
+   "--privy-color-border-hover": "#E2E3F0",
+   "--privy-color-border-focus": "#949DF9",
+   "--privy-color-border-error": "#F69393",
+   "--privy-color-border-success": "#87D7B7",
+   "--privy-color-border-warning": "#FACD63",
+   "--privy-color-border-info": "#F1F2F9",
+   "--privy-color-border-interactive": "#5B4FFF",
+   "--privy-color-border-interactive-hover": "#5B4FFF",
+   "--privy-color-background-hover": "#F8F9FC",
+   "--privy-color-background-clicked": "#F1F2F9",
+   "--privy-color-background-disabled": "#FFFFFF",
+   "--privy-color-background-interactive": "#5B4FFF",
+   "--privy-color-background-interactive-hover": "#4F46E5",
+   "--privy-color-background-interactive-clicked": "#4338CA",
+   "--privy-color-background-interactive-disabled": "#F1F2F9",
+   "--privy-color-foreground-hover": "#040217",
+   "--privy-color-foreground-clicked": "#040217",
+   "--privy-color-foreground-disabled": "#CBCDE1",
+   "--privy-color-foreground-interactive": "#5B4FFF",
+   "--privy-color-foreground-interactive-hover": "#5B4FFF",
+   "--privy-link-navigation-color": "hsl(326, 46%, 35%)",
+   "--privy-link-navigation-decoration": "none",
+   "--privy-accent-has-good-contrast": "1",
+   "--privy-color-icon-default": "#110F2A",
+   "--privy-color-icon-muted": "#64668B",
+   "--privy-color-icon-subtle": "#9498B8",
+   "--privy-color-icon-inverse": "#FFFFFF",
+   "--privy-color-icon-success": "#33B287",
+   "--privy-color-icon-warning": "#F59E0B",
+   "--privy-color-icon-error": "#EF4444",
+   "--privy-color-icon-interactive": "#564FFF",
+   "--privy-color-icon-default-hover": "#1D1B35",
+   "--privy-color-icon-muted-hover": "#64668B",
+   "--privy-color-icon-subtle-hover": "#888AAE",
+   "--privy-color-icon-default-clicked": "#060C23",
+   "--privy-color-icon-muted-clicked": "#64668B",
+   "--privy-color-icon-subtle-clicked": "#788804",
+   "--privy-color-icon-default-disabled": "#CBCDE1",
+   "--privy-color-icon-muted-disabled": "#CBCDE1",
+   "--privy-color-icon-subtle-disabled": "#CBCDE1",
+   "--privy-color-icon-error-hover": "#F06060",
+   "--privy-color-icon-interactive-hover": "#4F46E5",
+   "--privy-color-icon-error-clicked": "#DC3838",
+   "--privy-color-icon-interactive-clicked": "#2BA482",
+   "--privy-color-icon-muted-disabled-alt": "#CBCDE1",
+   "--privy-color-icon-subtle-disabled-alt": "#CBCDE1",
+   "--privy-border-radius-xs": "6px",
+   "--privy-border-radius-sm": "8px",
+   "--privy-border-radius-md": "12px",
+   "--privy-border-radius-mdlg": "16px",
+   "--privy-border-radius-lg": "24px",
+   "--privy-border-radius-full": "9999px",
+   "--privy-height-modal-full": "620px",
+   "--privy-height-modal-compact": "480px"
+  },
+  "fontFaces": [],
+  "keyframes": [
+   "Header-module__30pftW__bottomMintIconMarqueeRight",
+   "Header-module__30pftW__logoSpin3d",
+   "page-module__ybLxdG__spin",
+   "MainVisual-module__wV-4Ma__flyingLogoAttachShake",
+   "MainVisual-module__wV-4Ma__flyingLogoInCompositionAttachShake",
+   "lineRevealUp",
+   "lineRevealFade",
+   "HeartsRow-module__JzUzKq__heartsScrollLeft",
+   "HeartsRow-module__JzUzKq__heartsScrollRight",
+   "MintButton-module__if3Zha__mintIconMarqueeRight",
+   "Benefit-module__1oh8-W__benefitLogoAttachShake",
+   "Founder-module__hjMVta__memberScrollLeft",
+   "Founder-module__hjMVta__memberScrollRight",
+   "Journey-module__BCU27a__viewDetailIconMarqueeRight",
+   "TabiMotion-module__5TUxcG__tabiFlowRight",
+   "SakeMotion-module__rSuFfa__sakeFlowLeft",
+   "SakeMotion-module__rSuFfa__sakeSpin",
+   "SakeMotion-module__rSuFfa__sakeSpinRotated",
+   "rotation"
+  ],
+  "breakpoints": [
+   {
+    "v": "768px",
+    "w": 43
+   },
+   {
+    "v": "1024px",
+    "w": 9
+   },
+   {
+    "v": "1280px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 1244,
+  "crossOriginSheets": 1
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "MainVisual-module__wV-4Ma__wrapper",
+    "h": 2700,
+    "top": 0,
+    "title": "",
+    "media": 5
+   },
+   {
+    "tag": "section",
+    "id": "philosophySection",
+    "cls": "Philosophy-module__4CkupG__section",
+    "h": 3302,
+    "top": 2700,
+    "title": "SAKAZUKI bringspeoplecloser.",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": "collective",
+    "cls": "Collective-module__13twRG__collective",
+    "h": 3707,
+    "top": 6307,
+    "title": "A-MASHIRO",
+    "media": 2
+   },
+   {
+    "tag": "section",
+    "id": "benefits",
+    "cls": "Benefit-module__1oh8-W__benefit",
+    "h": 5588,
+    "top": 10014,
+    "title": "BENEFITS",
+    "media": 8
+   },
+   {
+    "tag": "section",
+    "id": "founder",
+    "cls": "Founder-module__hjMVta__founder",
+    "h": 4855,
+    "top": 14342,
+    "title": "FOUNDER",
+    "media": 1381
+   },
+   {
+    "tag": "section",
+    "id": "journey",
+    "cls": "Journey-module__BCU27a__journey ",
+    "h": 2198,
+    "top": 19269,
+    "title": "TABI",
+    "media": 20
+   },
+   {
+    "tag": "section",
+    "id": "faq",
+    "cls": "FAQ-module__bhDtCW__faq",
+    "h": 2516,
+    "top": 21626,
+    "title": "FAQ",
+    "media": 9
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://sakazuki.io/mypage"
+   },
+   {
+    "t": "",
+    "href": "https://sakazuki.io/"
+   },
+   {
+    "t": "PHILOSOPHYPHILOSOPHY",
+    "href": "https://sakazuki.io/#philosophy"
+   },
+   {
+    "t": "COLLECTIVECOLLECTIVE",
+    "href": "https://sakazuki.io/#collective"
+   },
+   {
+    "t": "BENEFITSBENEFITS",
+    "href": "https://sakazuki.io/#benefits"
+   },
+   {
+    "t": "FOUNDERFOUNDER",
+    "href": "https://sakazuki.io/#founder"
+   },
+   {
+    "t": "FAQFAQ",
+    "href": "https://sakazuki.io/#faq"
+   },
+   {
+    "t": "(X)(X)",
+    "href": "https://x.com/sakazukinft"
+   },
+   {
+    "t": "(IG)(IG)",
+    "href": "https://www.instagram.com/sakazukinft/"
+   },
+   {
+    "t": "(OS)(OS)",
+    "href": "https://opensea.io/SAKAZUKI-WALLET/created"
+   },
+   {
+    "t": "SHOPSHOP",
+    "href": "https://sakazuki.io/shop"
+   },
+   {
+    "t": "",
+    "href": "https://sakazuki.io/mypage"
+   },
+   {
+    "t": "PHILOSOPHYPHILOSOPHY",
+    "href": "https://sakazuki.io/#philosophy"
+   },
+   {
+    "t": "COLLECTIVECOLLECTIVE",
+    "href": "https://sakazuki.io/#collective"
+   },
+   {
+    "t": "BENEFITSBENEFITS",
+    "href": "https://sakazuki.io/#benefits"
+   },
+   {
+    "t": "FOUNDERFOUNDER",
+    "href": "https://sakazuki.io/#founder"
+   },
+   {
+    "t": "SHOPSHOP",
+    "href": "https://sakazuki.io/shop"
+   },
+   {
+    "t": "FAQFAQ",
+    "href": "https://sakazuki.io/#faq"
+   }
+  ],
+  "ctas": [
+   "MINT",
+   "MINT",
+   "PHILOSOPHYPHILOSOPHY",
+   "COLLECTIVECOLLECTIVE",
+   "BENEFITSBENEFITS",
+   "FOUNDERFOUNDER",
+   "SHOPSHOP",
+   "Privacy PolicyPrivacy Policy",
+   "Terms of UseTerms of Use"
+  ],
+  "pageHeight": 25254,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 1431,
+   "svgs": 0,
+   "iframes": 1,
+   "domNodes": 4967
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://sakazuki.io/_next/static/chunks/88426a1eb516cd6d.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/f42f5f04977fe255.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/b4b253bdd4d4d911.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/79d1fd3fa7f24b40.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/turbopack-bda0c5adca6cdb99.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/7884d3077429b366.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/d6b656f0a4b23da6.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/3b751558fa6de840.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/da2f97ab0f8e0f95.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/7f557f13d5e8660b.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/e662a0e07f499a67.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/16761de9d417602c.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/79aa3a187e279085.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/222ef8a280c78aa8.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/810d6bee1347e07f.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/469efd00650cb98d.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/a36db084ffa3ca01.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/4fa454de1669e45f.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/fdfbf5de5e237c7f.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/45347dca212b8141.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/f3fab376f854e77b.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/968c2a10d5cb866b.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/d96012bcfc98706a.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/9e80aaa07d4729bb.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/a2448663139fef60.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/a6dad97d9634a72d.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/dc4c4dd4e31a8bdc.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/383f41ae24ae3d75.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/43ea25422026db4a.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad",
+  "https://sakazuki.io/_next/static/chunks/e22b90cf374c3818.js?dpl=dpl_CswuPhtwSbp6aME1x1GTUZ1dbVad"
+ ],
+ "internal": [
+  "https://sakazuki.io/mypage",
+  "https://sakazuki.io/shop",
+  "https://sakazuki.io/mint/asitflows",
+  "https://sakazuki.io/shop?filter=TABI",
+  "https://sakazuki.io/shop?filter=RARE_CREATIONS",
+  "https://sakazuki.io/privacy",
+  "https://sakazuki.io/terms-of-use"
+ ],
+ "perf": {
+  "ttfb": 201,
+  "dcl": 868,
+  "load": 933,
+  "lcp": 5248,
+  "lcpEl": "IMG.MainVisual-module__wV-4Ma__heroLogo",
+  "cls": 0.002
+ },
+ "libs": {
+  "detected": [
+   "Next.js",
+   "Swup",
+   "jQuery",
+   "Lenis",
+   "Virtual scroll",
+   "React"
+  ],
+  "where": {
+   "Next.js": [
+    "006-79aa3a187e279085.js",
+    "019-88426a1eb516cd6d.js",
+    "033-main-74774871a9e6cd9a.js"
+   ],
+   "Swup": [
+    "009-turbopack-bda0c5adca6cdb99.js",
+    "019-88426a1eb516cd6d.js"
+   ],
+   "jQuery": [
+    "010-222ef8a280c78aa8.js"
+   ],
+   "Lenis": [
+    "017-a2448663139fef60.js",
+    "018-968c2a10d5cb866b.js",
+    "styles.css"
+   ],
+   "Virtual scroll": [
+    "018-968c2a10d5cb866b.js"
+   ],
+   "React": [
+    "024-f42f5f04977fe255.js",
+    "031-framework-7e74bf61ca06990a.js"
+   ]
+  },
+  "gsapVersion": null,
+  "threeRevision": null,
+  "shaders": 31,
+  "scripts": 61
+ },
+ "network": {
+  "requests": 128,
+  "totalKb": 10468,
+  "byType": {
+   "Document": {
+    "n": 2,
+    "kb": 19
+   },
+   "Image": {
+    "n": 42,
+    "kb": 8923
+   },
+   "Stylesheet": {
+    "n": 9,
+    "kb": 32
+   },
+   "Script": {
+    "n": 29,
+    "kb": 1094
+   },
+   "Font": {
+    "n": 3,
+    "kb": 177
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   },
+   "Fetch": {
+    "n": 37,
+    "kb": 221
+   },
+   "Preflight": {
+    "n": 5,
+    "kb": 0
+   }
+  },
+  "thirdPartyHosts": [
+   "use.typekit.net",
+   "p.typekit.net",
+   "auth.privy.io",
+   "explorer-api.walletconnect.com",
+   "eth-mainnet.g.alchemy.com"
+  ],
+  "fontFiles": [
+   "https://use.typekit.net/af/96c143/0000000000000000775c9656/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n7&v=3",
+   "https://use.typekit.net/af/6ad235/0000000000000000775c965e/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3",
+   "https://use.typekit.net/af/01ee6b/0000000000000000775c9658/31/l?primer=7cdcb44be4a7db8877ffa5c0007b8dd865b3bbc383831fe2ea177f62257a9191&fvd=n4&v=3"
+  ],
+  "biggest": [
+   {
+    "url": "https://sakazuki.io/images/pp_05.jpg",
+    "kb": 1278,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/pp_01.jpg",
+    "kb": 1170,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/phil_02.jpg",
+    "kb": 876,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/mv_01.jpg",
+    "kb": 803,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/pp_04.jpg",
+    "kb": 789,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/pp_02.jpg",
+    "kb": 654,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/pp_03.jpg",
+    "kb": 651,
+    "type": "Image"
+   },
+   {
+    "url": "https://sakazuki.io/images/phil_03.jpg",
+    "kb": 626,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "14px",
+   "lineHeight": "14px"
+  },
+  "body": "14px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 92
+}

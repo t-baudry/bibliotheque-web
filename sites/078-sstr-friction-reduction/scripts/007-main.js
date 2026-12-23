@@ -3071,7 +3071,7 @@
     function initInteractiveGlobeMapbox() {
       const cfg = {
         mapboxToken:
-          "pk.eyJ1IjoicHJpem1hLXN0dWRpbyIsImEiOiJjbW9jZHIxeTkwMDYyMnBxMTZ1ZjU5aTg4In0.7YD2fvHNRPrZurqdP6PHSQ",
+          "pk.REDACTED",
         mapStyle: "mapbox://styles/mapbox/dark-v11",
         // swap for custom Mapbox Studio style later
         center: [0, 20],

@@ -1,0 +1,64 @@
+{
+ "type": "finance/crypto",
+ "secteur": "protocole DeFi",
+ "style": [
+  "3D/WebGL",
+  "illustratif",
+  "minimaliste"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 2,
+ "resume": "Site d'un protocole DeFi raconté comme un survol de montagnes peintes en 3D : la caméra plonge dans une vallée et suit une rivière de lumière qui porte le message.",
+ "ambiance": "Vert sapin profond, ciel bleu et verts peints à la main façon gouache, serif display très fin (Feature Display) contre une grotesque légère (Britti Sans), très peu de texte par écran.",
+ "hero": "Après un loader en losange avec pourcentage, un pic montagneux peint occupe l'écran et le nom de la marque apparaît en serif géant translucide par-dessus ; seul un bouton « Launch App » en haut à droite.",
+ "points_forts": [
+  "Loader sobre : logo dans un losange et pourcentage, cohérent avec l'univers",
+  "Paysage 3D aux textures peintes, loin des clichés néon de la crypto",
+  "Titre coupé en deux mots de part et d'autre d'un trait vertical, le sous-titre glissé au centre",
+  "Traînée lumineuse qui suit la rivière et guide le regard au fil du scroll",
+  "Pagination verticale en petits losanges à gauche"
+ ],
+ "techniques": [
+  "Astro avec un seul bundle qui embarque Three.js (r148) et Postprocessing",
+  "Une quarantaine de shaders pour le terrain, la brume et la traînée lumineuse",
+  "Scroll virtuel sur canvas plein écran : la page ne défile pas, la caméra avance",
+  "SplitText pour l'apparition des titres, contenus depuis Contentful"
+ ],
+ "a_reprendre_pour": [
+  "Fintech ou crypto qui veut se démarquer par la douceur",
+  "Lancement de marque où l'on raconte une seule idée forte",
+  "Marque outdoor ou tourisme de montagne avec moyens 3D"
+ ],
+ "limites": [
+  "Capture limitée à l'intro : page non scrollable (scroll virtuel WebGL), seules 8 vues desktop et aucune page interne",
+  "Presque aucun texte lisible ni CTA hors « Launch App » : rien pour expliquer ou convertir",
+  "Plus de 7 Mo chargés, dont 4,7 Mo d'images de texture"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo dans un losange fin et pourcentage de chargement sur aplat vert sapin."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-03.jpg",
+   "idee": "Nom de marque en serif géant semi-transparent posé sur un sommet peint."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-06.jpg",
+   "idee": "Titre en deux mots écartés, sous-titre minuscule logé dans un losange entre les deux."
+  },
+  {
+   "categorie": "curseur/micro-interaction",
+   "capture": "desktop-07.jpg",
+   "idee": "Traînée de lumière qui suit la rivière et relie les sections pendant le survol."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-05.jpg",
+   "idee": "Pagination en losanges à gauche et un seul bouton d'action en haut à droite."
+  }
+ ]
+}

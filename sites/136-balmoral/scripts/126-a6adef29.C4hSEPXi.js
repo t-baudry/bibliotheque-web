@@ -1,0 +1,1 @@
+import{Qt as e}from"./630ba094.oR3-58cj.js";import{Bu as t,bj as n}from"./6ec9a0fa.Cfjk8gKZ.js";function r(){let{checkout:r}=n(),{paymentMethods:i}=r.negotiator.current.fields;return{creditCardDisabled:e(e=>t(e,i,r.installments.isActive),[i,r.installments.isActive])}}export{r as t};

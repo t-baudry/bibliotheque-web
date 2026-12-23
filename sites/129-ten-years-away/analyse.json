@@ -1,0 +1,34 @@
+{
+ "type": "culture/média/événement",
+ "secteur": "roman graphique",
+ "style": ["typographique", "monochrome", "ludique/expérimental"],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Site-récit d'un roman graphique tiré d'une histoire vraie, organisé par années ; la capture reste bloquée sur l'écran d'entrée où les chiffres de l'année défilent comme un compteur mécanique.",
+ "ambiance": "Bleu nuit grainé, chiffres bleu glacier en grotesque large et très grasse (Valve), mentions minuscules en haut et en bas ; rythme d'attente.",
+ "hero": "Année géante au centre dont les deux derniers chiffres roulent de 2018 à 2025, puis deux boutons fins « entrer avec son » et « entrer sans son ».",
+ "points_forts": [
+  "Compteur d'années à chiffres qui roulent, idée simple et forte pour un récit chronologique",
+  "Choix explicite du son à l'entrée, avec une petite phrase d'humour en bas d'écran",
+  "Texture de grain sur le fond qui évoque le papier imprimé"
+ ],
+ "techniques": [
+  "Next.js avec WordPress en back-office",
+  "Three.js et React Three Fiber pour le récit en canvas",
+  "Howler pour la bande son, GSAP SplitText et Lenis"
+ ],
+ "a_reprendre_pour": [
+  "récit chronologique, rapport annuel ou anniversaire de marque",
+  "intro d'expérience sonore avec choix du son"
+ ],
+ "limites": [
+  "Capture cassée : l'écran d'entrée « avec ou sans son » n'a pas été franchi, aucune page du récit n'est visible",
+  "Aucun contenu indexable (zéro titre balisé) derrière l'écran d'entrée",
+  "Boutons d'entrée très fins et peu contrastés"
+ ],
+ "blocs": [
+  {"categorie": "loader/intro", "capture": "desktop-00-arrivee.jpg", "idee": "Chiffres de l'année qui roulent comme un compteur mécanique au centre de l'écran."},
+  {"categorie": "loader/intro", "capture": "desktop-01.jpg", "idee": "Année arrêtée sur 2025 avec deux boutons fins pour entrer avec ou sans son."},
+  {"categorie": "texte animé", "capture": "mobile-02.jpg", "idee": "En mobile, les chiffres glissent verticalement et se décalent pendant le défilement."}
+ ]
+}

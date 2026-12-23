@@ -1,0 +1,501 @@
+{
+ "outil": "rea analyze-javascript-application (rea-agents 6.7.0)",
+ "code": 0,
+ "durationS": 27,
+ "statistiques": {
+  "relevant_files": 6,
+  "nested_asar_containers": 0,
+  "text_bytes_read": 1125601,
+  "invalid_utf8_files": 0,
+  "parsed_javascript_files": 5,
+  "skipped_javascript_files": 0,
+  "visited_ast_nodes": 305797,
+  "findings": 187,
+  "modules": 0,
+  "parse_failures": 0
+ },
+ "types_de_noeuds": {
+  "binding": 11959,
+  "return-site": 5058,
+  "expression": 17402,
+  "call-site": 8247,
+  "function": 6267,
+  "property-slot": 740,
+  "parameter": 7009,
+  "module": 5,
+  "literal": 40,
+  "listener": 7,
+  "event": 20,
+  "task": 5,
+  "boundary": 25,
+  "timer": 9
+ },
+ "fonctions_par_fichier": {
+  "002-Bdq0PxFQ.js": 3670,
+  "005-core-it.js": 2099,
+  "001-B30MW9qH.js": 299,
+  "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js": 189,
+  "004-email-decode.min.js": 10
+ },
+ "fonctions_nommees": [
+  "updated",
+  "reset",
+  "escapeParameter",
+  "deprecateHook",
+  "isLocked",
+  "patch",
+  "value",
+  "__asyncResolved",
+  "constructor",
+  "setup",
+  "mounted",
+  "scrollBehavior",
+  "mode",
+  "next",
+  "toSpliced",
+  "$Array",
+  "splice",
+  "__vite__mapDeps",
+  "addHooks",
+  "enter",
+  "trigger",
+  "some",
+  "head",
+  "resume",
+  "dispose",
+  "serializeObjectEntries",
+  "isStopped",
+  "subscribeRegular",
+  "config",
+  "unsubscribeFromRegular",
+  "filter",
+  "forEach",
+  "install",
+  "internalStop",
+  "active",
+  "toJSON",
+  "concat",
+  "$ArrayBuffer",
+  "stop",
+  "clear",
+  "subscribeOnce",
+  "directive",
+  "$function",
+  "unshift",
+  "pluralRules",
+  "destroy",
+  "size",
+  "register",
+  "warnHtmlMessage",
+  "_poll",
+  "extendComposerInstance",
+  "onAfterLeave",
+  "revert",
+  "deferHydration",
+  "scrollTo",
+  "includes",
+  "notify",
+  "fallbackFormat",
+  "ownKeys",
+  "find",
+  "findIndex",
+  "shift",
+  "onEnterCancelled",
+  "kill",
+  "checkNestedScroll",
+  "internalStart",
+  "deleteProperty",
+  "rootElement",
+  "fallback",
+  "deprecateHooks",
+  "unmounted",
+  "unmount",
+  "beforeMount",
+  "fallbackWarn",
+  "isSmooth",
+  "_publishReplay",
+  "callHookParallel",
+  "inheritLocale",
+  "isScrolling",
+  "serialize",
+  "onUnmount",
+  "move",
+  "beforeUnmount",
+  "mount",
+  "create",
+  "pause",
+  "onBeforeEnter",
+  "start",
+  "checkOverflow",
+  "registerDep",
+  "toSorted",
+  "process",
+  "compare",
+  "unsubscribe",
+  "$object",
+  "clone",
+  "missingWarn",
+  "headEntries",
+  "onAppearCancelled",
+  "modifiers",
+  "advance",
+  "removeHooks",
+  "runWithContext",
+  "hook",
+  "join",
+  "callHook",
+  "setScroll",
+  "_abstractPublish",
+  "className",
+  "provide",
+  "reduce",
+  "[computed@9955]",
+  "track",
+  "invalidate",
+  "limit",
+  "nuxt",
+  "emit",
+  "isGlobal",
+  "leave",
+  "publishToRegularSubscribers",
+  "beforeEnter",
+  "removeHook",
+  "extendComposer",
+  "component",
+  "fallbackRoot",
+  "_abstractUnsubscribe",
+  "mixin",
+  "resolve",
+  "preventNextNativeScrollEvent",
+  "findLast",
+  "removeAllHooks",
+  "push",
+  "progress",
+  "split",
+  "scroll",
+  "unsubscribeFromOnceOnly",
+  "setScopeId",
+  "updateClassName",
+  "hookOnce",
+  "subscribe",
+  "every",
+  "dirty",
+  "availableLocales",
+  "onBeforeAppear",
+  "findLastIndex",
+  "reduceRight",
+  "$Date",
+  "callHookWith",
+  "overflow",
+  "insertStaticContent",
+  "toReversed",
+  "defineProperty",
+  "onLeaveCancelled",
+  "beforeEach",
+  "afterEach",
+  "isHorizontal",
+  "runIfDirty",
+  "fromTo",
+  "lastIndexOf",
+  "publishToOnceSubscribers",
+  "actualScroll",
+  "serializeObject",
+  "serializeBuiltInType",
+  "resolveTags",
+  "onLeave",
+  "publish",
+  "_abstractSubscribe",
+  "global",
+  "resize",
+  "values",
+  "__asyncHydrate",
+  "indexOf",
+  "[computed@14214]",
+  "$Set",
+  "entries",
+  "cleanUpClassName",
+  "$Map",
+  "callAsync",
+  "delete"
+ ],
+ "modules": [
+  {
+   "label": "005-core-it.js",
+   "file": "005-core-it.js",
+   "props": "{}"
+  },
+  {
+   "label": "002-Bdq0PxFQ.js",
+   "file": "002-Bdq0PxFQ.js",
+   "props": "{}"
+  },
+  {
+   "label": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "props": "{}"
+  },
+  {
+   "label": "004-email-decode.min.js",
+   "file": "004-email-decode.min.js",
+   "props": "{}"
+  },
+  {
+   "label": "001-B30MW9qH.js",
+   "file": "001-B30MW9qH.js",
+   "props": "{}"
+  }
+ ],
+ "requetes": [],
+ "reponses": [],
+ "timers": [
+  {
+   "label": "setTimeout",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"delay_milliseconds\":null,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 45,
+   "props": "{\"delay_milliseconds\":10,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"delay_milliseconds\":400,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setInterval",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"delay_milliseconds\":1000,\"method\":\"setInterval\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"delay_milliseconds\":4000,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"delay_milliseconds\":5,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"delay_milliseconds\":200,\"method\":\"setTimeout\"}"
+  },
+  {
+   "label": "setInterval",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"delay_milliseconds\":100,\"method\":\"setInterval\"}"
+  },
+  {
+   "label": "setTimeout",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"delay_milliseconds\":null,\"method\":\"setTimeout\"}"
+  }
+ ],
+ "taches": [
+  {
+   "label": "awaited expression",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"method\":\"await\",\"operation_kind\":\"awaited-expression\",\"ownership\":\"awaited\",\"source_resolution\":\"unresolved\"}"
+  },
+  {
+   "label": "awaited expression",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"method\":\"await\",\"operation_kind\":\"awaited-expression\",\"ownership\":\"awaited\",\"source_resolution\":\"unresolved\"}"
+  },
+  {
+   "label": "awaited expression",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"method\":\"await\",\"operation_kind\":\"awaited-expression\",\"ownership\":\"awaited\",\"source_resolution\":\"unresolved\"}"
+  },
+  {
+   "label": "awaited expression",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"method\":\"await\",\"operation_kind\":\"awaited-expression\",\"ownership\":\"awaited\",\"source_resolution\":\"unresolved\"}"
+  },
+  {
+   "label": "awaited expression",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"method\":\"await\",\"operation_kind\":\"awaited-expression\",\"ownership\":\"awaited\",\"source_resolution\":\"unresolved\"}"
+  }
+ ],
+ "frontieres": [
+  {
+   "label": "parseInt",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"parseInt\",\"method\":\"parseInt\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "Number",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"Number\",\"method\":\"Number\"}"
+  },
+  {
+   "label": "Number",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"Number\",\"method\":\"Number\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "parseFloat",
+   "file": "001-B30MW9qH.js",
+   "line": 1,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"parseFloat\",\"method\":\"parseFloat\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "parseInt",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"parseInt\",\"method\":\"parseInt\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "Number",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"Number\",\"method\":\"Number\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 45,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "parseInt",
+   "file": "004-email-decode.min.js",
+   "line": 1,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"parseInt\",\"method\":\"parseInt\"}"
+  },
+  {
+   "label": "Number",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"Number\",\"method\":\"Number\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "String",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"String\",\"method\":\"String\"}"
+  },
+  {
+   "label": "JSON.parse",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"parse\",\"field\":\"JSON.parse\",\"method\":\"JSON.parse\"}"
+  },
+  {
+   "label": "parseInt",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 40,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"parseInt\",\"method\":\"parseInt\"}"
+  },
+  {
+   "label": "Number",
+   "file": "003-2484e8e3-8d11-4b22-a541-28b103ae407d.js",
+   "line": 43,
+   "props": "{\"boundary_kind\":\"coerce\",\"field\":\"Number\",\"method\":\"Number\"}"
+  }
+ ],
+ "promesses": [],
+ "empreintes_fonctions": 6244,
+ "inconnues": 45704,
+ "limites": [
+  "CommonJS and ESM binding relationships were recovered from inert syntax and resolved only within the inventoried artifact container.",
+  "Graph coverage is incomplete; unavailable facts remain explicit and must not be read as absence.",
+  "JavaScript and HTML were parsed as inert text; bundle bootstrap code was never executed.",
+  "Static imports, entrypoints, workers, endpoints, and storage relationships do not prove runtime execution.",
+  "Static paths and relationships may remain unresolved when expressions are dynamic or obfuscated.",
+  "Webpack/Rspack factories were recovered from AST literals; REA did not invoke push handlers or bundle bootstrap code."
+ ]
+}

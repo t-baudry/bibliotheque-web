@@ -1,0 +1,51 @@
+{
+ "type": "e-commerce",
+ "secteur": "vêtements de running",
+ "style": [
+  "photographique",
+  "minimaliste",
+  "éditorial"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 3,
+ "resume": "Boutique Shopify d'une marque canadienne de vêtements de course : grilles produits sur fond gris clair et grandes photos d'ambiance hivernales ; la capture est masquée par un sélecteur de pays.",
+ "ambiance": "Gris perle, noir et blanc, bandeau rouge en biais dans l'en-tête, FT Kunst Grotesk pour l'interface et ABC Arizona Mix en serif pour les titres de pages.",
+ "hero": "Photo plein écran d'une ruelle enneigée, nom de marque en serif centré et « Winter 26 » en bas à gauche, navigation fine en haut.",
+ "points_forts": [
+  "Grilles produits sur fond gris uniforme, mannequins cadrés à l'identique",
+  "Sections par famille (T-shirts, Bottoms) avec un lien « Shop » discret",
+  "Titres de pages internes en serif sur grandes photos d'ambiance",
+  "Mobile : produits en deux colonnes avec prix et pastilles couleur"
+ ],
+ "techniques": [
+  "Shopify avec thème sur mesure",
+  "Locomotive Scroll et Swiper",
+  "Vidéos de campagne (environ 20 Mo de médias)"
+ ],
+ "a_reprendre_pour": [
+  "E-commerce textile premium",
+  "Marque sportive qui veut une image sobre plutôt que technique"
+ ],
+ "limites": [
+  "Capture cassée : la fenêtre de choix pays et langue et la bannière cookies couvrent toutes les vues",
+  "LCP autour de 8 s à cause de l'image de promotion",
+  "La troisième page interne est un écran de connexion Shop"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Photo de campagne plein écran, nom de collection en bas à gauche."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-01.jpg",
+   "idee": "Rangées de produits par famille sur fond gris, cadrage identique pour tous les mannequins."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "page2-01.jpg",
+   "idee": "Titre serif sur photo d'atelier puis texte de marque en colonne étroite."
+  }
+ ]
+}

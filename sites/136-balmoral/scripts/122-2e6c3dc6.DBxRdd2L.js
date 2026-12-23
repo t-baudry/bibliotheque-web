@@ -1,0 +1,1 @@
+import{gt as e,vt as t}from"./630ba094.oR3-58cj.js";import{ev as n}from"./6ec9a0fa.Cfjk8gKZ.js";function r({children:r}){let i=n();return e(`div`,{className:t(`H3Xuw`,i&&`ldo89`),children:r})}export{r as t};

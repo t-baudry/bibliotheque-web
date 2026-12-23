@@ -1,0 +1,925 @@
+{
+ "id": 137,
+ "name": "Indigo Laboratory",
+ "sourceUrl": "https://indigo-laboratory.it/",
+ "capturedAt": "2026-12-22T21:19:17.947Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": "Play",
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 43174,
+  "subpages": [],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://indigo-laboratory.it/",
+ "title": "5 tales of being - Indigo",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Indigo tells the value of handcraft and the poetry of living materials that change over time.",
+  "canonical": "https://indigo-laboratory.it/",
+  "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+  "ogTitle": "5 tales of being",
+  "ogImage": "https://indigo-laboratory.it/og-image.jpg",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [
+   "Organization",
+   "Product",
+   "WebSite",
+   "WebPage"
+  ],
+  "h1Count": 1,
+  "headings": [
+   "H1 THE INVISIBLE ECHO",
+   "H2 Rhythm",
+   "H2 SELENE RING",
+   "H2 [STORY]",
+   "H2 [CRAFTING]",
+   "H2 The sound within",
+   "H2 THE COLLECTION",
+   "H3 BROKEN HEART RING",
+   "H3 PHILOSOPHER RING",
+   "H3 SELENE'S ORBIT",
+   "H3 SELENE RING",
+   "H3 AURA EARRINGS",
+   "H3 CHAINS RING",
+   "H2 Pulse",
+   "H2 MORPH RING",
+   "H2 [STORY]",
+   "H2 [CRAFTING]",
+   "H2 The sound within",
+   "H2 THE COLLECTION",
+   "H3 COLUMN RING",
+   "H3 DELTA",
+   "H3 LAVA RING",
+   "H3 MORPH RING",
+   "H3 CHAINS RING",
+   "H2 Whisper",
+   "H2 AXIS RING",
+   "H2 [STORY]",
+   "H2 [CRAFTING]",
+   "H2 The sound within",
+   "H2 THE COLLECTION",
+   "H3 DANGLE EARRINGS",
+   "H3 LAYER RING",
+   "H3 LIBRA",
+   "H3 PETAL EARRINGS",
+   "H3 AXIS RING",
+   "H2 Resonance",
+   "H2 ROCK RING",
+   "H2 [STORY]",
+   "H2 [CRAFTING]",
+   "H2 The sound within",
+   "H2 THE COLLECTION",
+   "H3 AXIS RING",
+   "H3 ROCK RING",
+   "H3 RUDE",
+   "H3 CHAINS RING",
+   "H3 RAW RING",
+   "H2 Sub-noise",
+   "H2 UNDERTOW RING",
+   "H2 [STORY]",
+   "H2 [CRAFTING]"
+  ],
+  "imgs": 245,
+  "imgNoAlt": 175,
+  "favicon": "https://indigo-laboratory.it/favicon-16x16.png",
+  "themeColor": "#6a15ff"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#ffffff",
+    "w": 39784745
+   },
+   {
+    "v": "#6a15ff",
+    "w": 13088633
+   },
+   {
+    "v": "#030303",
+    "w": 9181427
+   },
+   {
+    "v": "#f4f3eb",
+    "w": 4464000
+   }
+  ],
+  "text": [
+   {
+    "v": "#030303",
+    "w": 13249
+   },
+   {
+    "v": "#ffffff",
+    "w": 711
+   },
+   {
+    "v": "#b1b3c3",
+    "w": 15
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Hanken Grotesk",
+    "w": 12562
+   },
+   {
+    "v": "IBM Plex Mono",
+    "w": 1377
+   },
+   {
+    "v": "Palette Mosaic",
+    "w": 36
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "16px",
+    "w": 245
+   },
+   {
+    "v": "18px",
+    "w": 108
+   },
+   {
+    "v": "14px",
+    "w": 97
+   },
+   {
+    "v": "30px",
+    "w": 36
+   },
+   {
+    "v": "240px",
+    "w": 36
+   },
+   {
+    "v": "50px",
+    "w": 34
+   },
+   {
+    "v": "100px",
+    "w": 21
+   },
+   {
+    "v": "22px",
+    "w": 18
+   }
+  ],
+  "radius": [],
+  "shadows": [
+   {
+    "v": "rgba(3, 3, 3, 0.3) 0px -3px 8px 0px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.16 0.4s",
+    "w": 97
+   },
+   {
+    "v": "cubic-bezier(0.55 0.75s",
+    "w": 26
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"Hanken Grotesk\", sans-serif",
+    "size": "100px",
+    "weight": "900",
+    "lineHeight": "90px",
+    "letterSpacing": "-6px",
+    "transform": "none",
+    "color": "#030303",
+    "sample": "THE INVISIBLE ECHO"
+   },
+   "h2": {
+    "family": "\"Palette Mosaic\", system-ui",
+    "size": "240px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "-52.8px",
+    "transform": "uppercase",
+    "color": "#030303",
+    "sample": "Rhythm"
+   },
+   "h3": {
+    "family": "\"IBM Plex Mono\", monospace",
+    "size": "14px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#030303",
+    "sample": "BROKEN HEART RING"
+   },
+   "p": {
+    "family": "\"Hanken Grotesk\", sans-serif",
+    "size": "30px",
+    "weight": "400",
+    "lineHeight": "36px",
+    "letterSpacing": "-1.8px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Welcome to Indigo, a contemporary jewelry house. A journey through five tales, m"
+   },
+   "a": {
+    "family": "\"Hanken Grotesk\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "19.2px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Rhythm"
+   },
+   "button": {
+    "family": "\"Hanken Grotesk\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "normal",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#030303",
+    "sample": "Enter the experience"
+   },
+   "li": {
+    "family": "\"IBM Plex Mono\", monospace",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#ffffff",
+    "sample": "5 tales of being"
+   },
+   "body": {
+    "family": "\"Hanken Grotesk\", sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "19.2px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#030303",
+    "sample": "Welcome to Indigo, a contemporary jewelry house. A journey through five tales, m"
+   }
+  },
+  "cssVars": {
+   "--grid-gutter": "clamp(16px,1.1111111111vw,19.1111111111px)",
+   "--grid-margin": "clamp(24px,1.6666666667vw,28.6666666667px)",
+   "--grid-gap": "16px",
+   "--grid-max-width": "1920px",
+   "--font-mono": "\"IBM Plex Mono\",monospace",
+   "--font-sans": "\"Hanken Grotesk\",sans-serif",
+   "--font-mosaic": "\"Palette Mosaic\",system-ui",
+   "--font-base": "var(--font-sans)",
+   "--color-white": "#fff",
+   "--color-white-30": "#ffffff4d",
+   "--color-black": "#030303",
+   "--color-black-70": "#030303b3",
+   "--color-black-50": "#03030380",
+   "--color-black-30": "#0303034d",
+   "--color-beige": "#f4f3eb",
+   "--color-indaco": "#b1b3c3",
+   "--color-purple": "#6a15ff",
+   "--color-purple-30": "#6a15ff4d",
+   "--color-primary": "var(--color-black)",
+   "--color-bg": "var(--color-beige)",
+   "--color-error": "#f7323f",
+   "--color-success": "#6ae66f",
+   "--color-warning": "#feee38",
+   "--color-placeholders": "var(--color-black-70)",
+   "--timing-fast": ".25s",
+   "--timing-default": ".4s",
+   "--timing-mid": ".5s",
+   "--timing-slow": ".75s",
+   "--timing-slowest": "1.2s",
+   "--easing-in": "cubic-bezier(.55,.06,.68,.19)",
+   "--easing-in-out": "cubic-bezier(.65,.05,.36,1)",
+   "--easing-out": "cubic-bezier(.16,1,.3,1)",
+   "--shadow-default": "0 4px 8px var(--color-black-30)",
+   "--shadow-expanded": "0 0 20px var(--color-black-30)",
+   "--shadow-top": "0 -3px 8px var(--color-black-30)",
+   "--scale-hover": "scale(1.05)",
+   "--swiper-theme-color": "#007aff",
+   "--swiper-navigation-size": "44px"
+  },
+  "fontFaces": [
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Regular Italic\"), local(\"Hanken Grotesk Italic\"), url(\"../_fonts/6TYzzGbH1P4LX1TX8F9DZs0JiSVEPU1Y3mDo-N2X2Fs-XsMXLv40TsxocSg9PhWhwl73ttfC9pyEOp42_jIevR8.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk Fallback: Arial",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Regular Italic\"), local(\"Hanken Grotesk Italic\"), url(\"../_fonts/TOzhW_Z-d32Q28U0fCoRN8sDKD4TqYT8MMN2pmiCOUg-O8I7jZlK_QNQfLUHn_SxnJUfA42UFSE8T7rop3gyg9k.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Regular Italic\"), local(\"Hanken Grotesk Italic\"), url(\"../_fonts/wc139k9U2U_1gqX9sEM12oLcrbWvJFgTov6iaIXHmBQ-lMI_PJ7An5GrP4SY_IVftSRNIkZzt9wiYQeWQWkDZeA.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Regular Italic\"), local(\"Hanken Grotesk Italic\"), url(\"../_fonts/ZdnaAqOFvXLEiWvK-fMDbgsMgyamS2o90Lxg-Yz4Eho-Qtk5GOrHJ50RFPdLgSmf8ZZPcyfO6JXxPPEL_GTDqUI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk SemiBold Italic\"), url(\"../_fonts/6TYzzGbH1P4LX1TX8F9DZs0JiSVEPU1Y3mDo-N2X2Fs-XsMXLv40TsxocSg9PhWhwl73ttfC9pyEOp42_jIevR8.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk SemiBold Italic\"), url(\"../_fonts/TOzhW_Z-d32Q28U0fCoRN8sDKD4TqYT8MMN2pmiCOUg-O8I7jZlK_QNQfLUHn_SxnJUfA42UFSE8T7rop3gyg9k.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk SemiBold Italic\"), url(\"../_fonts/wc139k9U2U_1gqX9sEM12oLcrbWvJFgTov6iaIXHmBQ-lMI_PJ7An5GrP4SY_IVftSRNIkZzt9wiYQeWQWkDZeA.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk SemiBold Italic\"), url(\"../_fonts/ZdnaAqOFvXLEiWvK-fMDbgsMgyamS2o90Lxg-Yz4Eho-Qtk5GOrHJ50RFPdLgSmf8ZZPcyfO6JXxPPEL_GTDqUI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Bold Italic\"), url(\"../_fonts/6TYzzGbH1P4LX1TX8F9DZs0JiSVEPU1Y3mDo-N2X2Fs-XsMXLv40TsxocSg9PhWhwl73ttfC9pyEOp42_jIevR8.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Bold Italic\"), url(\"../_fonts/TOzhW_Z-d32Q28U0fCoRN8sDKD4TqYT8MMN2pmiCOUg-O8I7jZlK_QNQfLUHn_SxnJUfA42UFSE8T7rop3gyg9k.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Bold Italic\"), url(\"../_fonts/wc139k9U2U_1gqX9sEM12oLcrbWvJFgTov6iaIXHmBQ-lMI_PJ7An5GrP4SY_IVftSRNIkZzt9wiYQeWQWkDZeA.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Bold Italic\"), url(\"../_fonts/ZdnaAqOFvXLEiWvK-fMDbgsMgyamS2o90Lxg-Yz4Eho-Qtk5GOrHJ50RFPdLgSmf8ZZPcyfO6JXxPPEL_GTDqUI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Regular\"), local(\"Hanken Grotesk\"), url(\"../_fonts/rNzQXxIGf8TWbGcmAAX1xcJUa32rphvk0XcLeBh_nMs-CoDscETdgHrVzpW8jiQQ2pNTfO0o4OWAlGDd6ciHSqU.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Regular\"), local(\"Hanken Grotesk\"), url(\"../_fonts/0ngHZ9gmuON7Z5IIaxDDMu7ii9TGxmiW_DNww1whqYs-zkNEXO8DgXyttxvt3wEDS3sHxtt2tNV07rzE_SzeK4s.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Regular\"), local(\"Hanken Grotesk\"), url(\"../_fonts/FP9sjd8redz6z5zOCkO-aBMeuUxZ0wOkM8uYgyYFOXk-UkWbQLRZExA5IMsNYsnl069j0HI2L9hf0Fg_bFTzbLI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Regular\"), local(\"Hanken Grotesk\"), url(\"../_fonts/egvgceROIOmWiCXj8oL5UJ3ZqMe8Z-C6Nf5n1Y0X7Wc-ufTc4bPpCvTBq9_QPDpWfndbImkhHViclgb0JY2GsME.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk SemiBold\"), url(\"../_fonts/rNzQXxIGf8TWbGcmAAX1xcJUa32rphvk0XcLeBh_nMs-CoDscETdgHrVzpW8jiQQ2pNTfO0o4OWAlGDd6ciHSqU.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk SemiBold\"), url(\"../_fonts/0ngHZ9gmuON7Z5IIaxDDMu7ii9TGxmiW_DNww1whqYs-zkNEXO8DgXyttxvt3wEDS3sHxtt2tNV07rzE_SzeK4s.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk SemiBold\"), url(\"../_fonts/FP9sjd8redz6z5zOCkO-aBMeuUxZ0wOkM8uYgyYFOXk-UkWbQLRZExA5IMsNYsnl069j0HI2L9hf0Fg_bFTzbLI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk SemiBold\"), url(\"../_fonts/egvgceROIOmWiCXj8oL5UJ3ZqMe8Z-C6Nf5n1Y0X7Wc-ufTc4bPpCvTBq9_QPDpWfndbImkhHViclgb0JY2GsME.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Bold\"), url(\"../_fonts/rNzQXxIGf8TWbGcmAAX1xcJUa32rphvk0XcLeBh_nMs-CoDscETdgHrVzpW8jiQQ2pNTfO0o4OWAlGDd6ciHSqU.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Bold\"), url(\"../_fonts/0ngHZ9gmuON7Z5IIaxDDMu7ii9TGxmiW_DNww1whqYs-zkNEXO8DgXyttxvt3wEDS3sHxtt2tNV07rzE_SzeK4s.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Bold\"), url(\"../_fonts/FP9sjd8redz6z5zOCkO-aBMeuUxZ0wOkM8uYgyYFOXk-UkWbQLRZExA5IMsNYsnl069j0HI2L9hf0Fg_bFTzbLI.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Bold\"), url(\"../_fonts/egvgceROIOmWiCXj8oL5UJ3ZqMe8Z-C6Nf5n1Y0X7Wc-ufTc4bPpCvTBq9_QPDpWfndbImkhHViclgb0JY2GsME.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Regular Italic\"), local(\"Hanken Grotesk Italic\"), url(\"../_fonts/pyqI029QC6ALaRh2OxlZc6uA9vufpkFAX3w9lcyGQfA-o_NYCXvhJmQMjBS4yGS99XuzQws05R2fxU7oiCham_4.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk SemiBold Italic\"), url(\"../_fonts/QX_Wt9Ls4ZagQBNNPpv97r5JDKNo_-88ipzBdYOj2xs-GyCduPX_49LzPrD6Bmoo-jUA61cfrjIz8Pnui6J2WWQ.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "italic",
+    "src": "local(\"Hanken Grotesk Bold Italic\"), url(\"../_fonts/7SInbAnAv96F20lzxx6XfZAw_-T2HBvChXpV1QgTjcQ-Yx7m_n-xVl7BRKZLE9yLA-EJStXfSmZXTuXKbXHwKLs.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Regular\"), local(\"Hanken Grotesk\"), url(\"../_fonts/WhblOdln29fCCx9m7O0dIv0_42YhVDfz855Bfd9UnwU-H2Z_VZcSFRfJNb6OwXdb5yPreYikZIVuwKW4Z_sOKjQ.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "600",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk SemiBold\"), url(\"../_fonts/sCAG6KndK_x8FQzMYhPhkMcFZUukFOUsnfI5cfHc-Nw-WJqYMNR1vIKE_Y7C80DZtGqF3YvY6y1V1RC0HwloWTE.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Hanken Grotesk",
+    "weight": "700",
+    "style": "normal",
+    "src": "local(\"Hanken Grotesk Bold\"), url(\"../_fonts/lDUX5n8-09eLpuk3sDqI8m8JteKPKzJV2KSbFrwOG7I-lA2D_FNj4zk69MUuDxmxqAIG-PHFz99T_IywwwRUpC4.woff\") format(\"woff\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/k5xZp8nPa0dW3MNXUgueN4zfvd_SPIfssiZIgxHBpmM-Bs9Jh5WjaaL7bkXeEgX3NV1P5L0aYNtG7jIb1zfj4ug.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic Fallback: Arial",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/zD7zldwgH_PsLm2LVtRnEKp-0N35fEkawVnWJuFzeXE-Ez1QzIFVEF7mlvKQrsCKhnJHRen3jbEg06KOe_FvPGk.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/NIRBy1t2xwwIP8KEtXqO0LMIpdtRtR22MrJzc3u5qBM-kOH0Js75uQjfC57ibT001_lHWTcQ8nBADz2dY6zmQY4.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/jcjZsO4t6EaoTjPXV-jJoCvQd4MNj9AEblWvNJ8p6JI-s6M6RdmMViMaMWu_rJ4jETpxCnJ2m1lxP0Rn5AxP65M.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/USS3E1PLluiBoA7l1niLhc1_DtJEIfAMCgztVLDwiM4-XiUcU2C_kuMM7X7eDhSBcrAVTJZ-pWDIPMTLgCOsqok.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/S_wSwy8knxeIUDTLivOsOxYe2Y5QN6B3vcg1gi7wJNo-0bBTCfjNoBu85yGYolXaMi_cMEgwhf0r-TOb79CeWh8.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/xzWjyfQdVOJ-RlKguFcVflRe8WbHy_q9uq2MUzDrMBU-IQlT5G5WeGG0opvlDk6qlD05jBbZbRQLHU6bz7RvN6k.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Palette Mosaic",
+    "weight": "400",
+    "style": "normal",
+    "src": "local(\"Palette Mosaic Regular\"), local(\"Palette Mosaic\"), url(\"../_fonts/Qd_RqCzlNMCEzG842JJojAv3KJ4hWaNrI3T6bmK7tuQ-cbOCfpiHssNvR4Lbsogp3XcLl9KwZ7K3hADOeIh0ogI.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "ring-spin-08d24dd6",
+   "pulse-56331537",
+   "scroll-indicator-d9ab5c94",
+   "loading-indicator-621ef43f",
+   "swiper-preloader-spin"
+  ],
+  "breakpoints": [
+   {
+    "v": "90em",
+    "w": 308
+   },
+   {
+    "v": "64em",
+    "w": 230
+   },
+   {
+    "v": "63.99em",
+    "w": 66
+   },
+   {
+    "v": "48em",
+    "w": 15
+   },
+   {
+    "v": "47.99em",
+    "w": 11
+   },
+   {
+    "v": "80em",
+    "w": 2
+   },
+   {
+    "v": "1023px",
+    "w": 2
+   }
+  ],
+  "rulesCount": 2147,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "hero",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "intro",
+    "h": 910,
+    "top": 900,
+    "title": "THE INVISIBLE ECHO",
+    "media": 8
+   },
+   {
+    "tag": "section",
+    "id": "rhythm",
+    "cls": "homepage__tale",
+    "h": 8005,
+    "top": 1810,
+    "title": "Rhythm",
+    "media": 41
+   },
+   {
+    "tag": "section",
+    "id": "pulse",
+    "cls": "homepage__tale",
+    "h": 8146,
+    "top": 9815,
+    "title": "Pulse",
+    "media": 38
+   },
+   {
+    "tag": "section",
+    "id": "whisper",
+    "cls": "homepage__tale",
+    "h": 8110,
+    "top": 17961,
+    "title": "Whisper",
+    "media": 38
+   },
+   {
+    "tag": "section",
+    "id": "resonance",
+    "cls": "homepage__tale",
+    "h": 8086,
+    "top": 26071,
+    "title": "Resonance",
+    "media": 38
+   },
+   {
+    "tag": "section",
+    "id": "sub-noise",
+    "cls": "homepage__tale",
+    "h": 8116,
+    "top": 34158,
+    "title": "Sub-noise",
+    "media": 38
+   }
+  ],
+  "navLinks": [],
+  "ctas": [
+   "Enter the experience",
+   "Request info",
+   "SHOP ONLINE",
+   "LET'S TALK",
+   "Request info",
+   "SHOP ONLINE",
+   "LET'S TALK",
+   "Request info",
+   "SHOP ONLINE",
+   "LET'S TALK",
+   "Request info",
+   "SHOP ONLINE",
+   "LET'S TALK",
+   "Request info",
+   "SHOP ONLINE"
+  ],
+  "pageHeight": 43174,
+  "counts": {
+   "canvas": 2,
+   "videos": 1,
+   "imgs": 245,
+   "svgs": 42,
+   "iframes": 1,
+   "domNodes": 2104
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": true,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": true,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": true,
+  "cms": [],
+  "analytics": [
+   "googletagmanager"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://indigo-laboratory.it/_nuxt/BLgmL7wi.js"
+ ],
+ "internal": [],
+ "perf": {
+  "ttfb": 202,
+  "dcl": 402,
+  "load": 470,
+  "lcp": 6804,
+  "lcpEl": "IMG",
+  "cls": 0.002
+ },
+ "libs": {
+  "detected": [
+   "Swiper",
+   "Lenis",
+   "Nuxt",
+   "Virtual scroll",
+   "GSAP",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Vue",
+   "Svelte",
+   "Curtains.js"
+  ],
+  "where": {
+   "Swiper": [
+    "001-BTSFF8EG.js",
+    "002-Dzdiwytj.js",
+    "005-DpDMbjNe.js"
+   ],
+   "Lenis": [
+    "002-Dzdiwytj.js",
+    "004-CBlNbkdS.js",
+    "007-BLgmL7wi.js",
+    "styles.css"
+   ],
+   "Nuxt": [
+    "003-D8sjnv_6.js",
+    "007-BLgmL7wi.js"
+   ],
+   "Virtual scroll": [
+    "004-CBlNbkdS.js"
+   ],
+   "GSAP": [
+    "006-h8oTVKJW.js"
+   ],
+   "ScrollTrigger": [
+    "006-h8oTVKJW.js"
+   ],
+   "SplitText/SplitType": [
+    "006-h8oTVKJW.js"
+   ],
+   "Vue": [
+    "007-BLgmL7wi.js"
+   ],
+   "Svelte": [
+    "007-BLgmL7wi.js"
+   ],
+   "Curtains.js": [
+    "009-DP21GyD1.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 10,
+  "scripts": 9
+ },
+ "network": {
+  "requests": 90,
+  "totalKb": 26454,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 32
+   },
+   "Image": {
+    "n": 57,
+    "kb": 22150
+   },
+   "Script": {
+    "n": 9,
+    "kb": 296
+   },
+   "Media": {
+    "n": 9,
+    "kb": 3717
+   },
+   "Stylesheet": {
+    "n": 4,
+    "kb": 25
+   },
+   "Other": {
+    "n": 2,
+    "kb": 30
+   },
+   "Font": {
+    "n": 5,
+    "kb": 202
+   },
+   "Fetch": {
+    "n": 2,
+    "kb": 1
+   },
+   "XHR": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [],
+  "fontFiles": [
+   "https://indigo-laboratory.it/_fonts/WhblOdln29fCCx9m7O0dIv0_42YhVDfz855Bfd9UnwU-H2Z_VZcSFRfJNb6OwXdb5yPreYikZIVuwKW4Z_sOKjQ.woff",
+   "https://indigo-laboratory.it/_fonts/ITKQRd5Aylfic18AHlW-KMvko-uduVmOjb_JMu86D7s-2RWDiJxLyFN3RzfotQTHzfYoOzqMwZGsItyjMx9I9hs.woff",
+   "https://indigo-laboratory.it/_fonts/lDUX5n8-09eLpuk3sDqI8m8JteKPKzJV2KSbFrwOG7I-lA2D_FNj4zk69MUuDxmxqAIG-PHFz99T_IywwwRUpC4.woff",
+   "https://indigo-laboratory.it/_fonts/kvHLqd_-7F2st1RThWUr8FX96d39vtYX5QKKxCTBsrk-XshldaW92dfBPQ9jvQ_cNxYj3-zpwO-E6KnoH-gY0dE.woff",
+   "https://indigo-laboratory.it/_fonts/sCAG6KndK_x8FQzMYhPhkMcFZUukFOUsnfI5cfHc-Nw-WJqYMNR1vIKE_Y7C80DZtGqF3YvY6y1V1RC0HwloWTE.woff"
+  ],
+  "biggest": [
+   {
+    "url": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/coral.jpg",
+    "kb": 998,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/05_subnoise/gallery/cage-ear-cuff.jpg",
+    "kb": 981,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/03_whisper/gallery/libra.jpg",
+    "kb": 901,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/03_whisper/gallery/petal-earrings.jpg",
+    "kb": 875,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/pages/homepage/hero/hero-bg.opus",
+    "kb": 862,
+    "type": "Media"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/selene-ring.jpg",
+    "kb": 823,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/01_rhythm/gallery/aura-earrings.jpg",
+    "kb": 817,
+    "type": "Image"
+   },
+   {
+    "url": "https://indigo-laboratory.it/chapters/04_resonance/gallery/raw-ring.jpg",
+    "kb": 816,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "50px",
+   "lineHeight": "44px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 74
+}

@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,98168,e=>{"use strict";var t=e.i(43476),i=e.i(71645),o=e.i(72414);function s({children:e}){let s=(0,o.useLenis)();return(0,i.useEffect)(()=>{s?s.scrollTo(0,{immediate:!0}):window.scrollTo(0,0)},[s]),(0,t.jsx)(t.Fragment,{children:e})}e.s(["default",()=>s])}]);

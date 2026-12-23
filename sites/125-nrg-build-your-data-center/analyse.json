@@ -1,0 +1,38 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "énergie pour data centers",
+ "style": ["vidéo plein cadre", "typographique", "corporate premium"],
+ "note_inspiration": 3,
+ "note_transposable": 3,
+ "resume": "Mini-site de campagne d'un énergéticien américain qui vend l'alimentation de data centers comme un parcours en cinq phases, raconté par-dessus une vidéo de couloir de serveurs.",
+ "ambiance": "Blanc cassé puis brun-violet très sombre, accent jaune et vert vif ; Riegla en capitales grasses très serrées ; peu de sections, plein écran.",
+ "hero": "Écran d'entrée sombre avec logo et bouton jaune « entrer », puis titre en capitales noires sur deux lignes sur fond clair, phrase d'accroche à droite et vidéo de serveurs qui monte en carte arrondie.",
+ "points_forts": [
+  "Transition du fond clair vers la vidéo plein cadre par une carte qui s'agrandit au scroll",
+  "Promesse découpée en phrases courtes, mot clé en jaune avec pictogramme",
+  "Bouton en pilule avec jauge verte qui invite à passer à la phase suivante",
+  "Menu qui liste les cinq phases du projet comme un sommaire de parcours"
+ ],
+ "techniques": [
+  "Lenis pour le scroll, Lottie pour les pictos",
+  "Swup / Barba et contenus servis par Contentful",
+  "Vidéo de fond en boucle comme élément principal (LCP sur la vidéo)",
+  "Visite virtuelle en iframe"
+ ],
+ "a_reprendre_pour": [
+  "mini-site de campagne B2B à forte valeur",
+  "offre industrielle expliquée en étapes",
+  "landing énergie, infrastructure ou construction"
+ ],
+ "limites": [
+  "Écran d'entrée bloquant avant tout contenu",
+  "La capture s'arrête à l'introduction : les cinq phases interactives n'ont pas été vues",
+  "Aucun formulaire ni contact visible dans la partie capturée"
+ ],
+ "blocs": [
+  {"categorie": "loader/intro", "capture": "desktop-00-arrivee.jpg", "idee": "Écran sombre avec logo et un seul bouton jaune pour entrer dans l'expérience."},
+  {"categorie": "hero", "capture": "desktop-01.jpg", "idee": "Titre en capitales géantes sur fond clair, accroche courte à droite et vidéo qui monte en carte arrondie."},
+  {"categorie": "texte animé", "capture": "desktop-02.jpg", "idee": "Promesse en phrases courtes sur vidéo de serveurs, mot clé en jaune précédé d'un picto."},
+  {"categorie": "CTA final", "capture": "desktop-05.jpg", "idee": "Grand titre d'appel et pilule avec jauge verte pour passer à la phase 1."}
+ ]
+}

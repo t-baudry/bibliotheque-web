@@ -1,0 +1,69 @@
+{
+ "type": "studio/agence",
+ "secteur": "événementiel et communication",
+ "style": [
+  "coloré/pop",
+  "typographique",
+  "vidéo plein cadre"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Agence espagnole d'événements et d'expériences de marque dont le site joue avec une forme polygonale qui sert de masque vidéo puis change de couleur pour chaque service.",
+ "ambiance": "Bleu marine profond, lavande, rouge corail, vert acide et rose vif ; Exat en gras pour le logo et le motif répété, Inter pour les textes ; rythme rapide et très coloré.",
+ "hero": "Sur fond marine, une forme polygonale découpe une vidéo d'événement ; les mots de la signature se placent autour du masque, avec un lien « Saltar intro » en bas.",
+ "points_forts": [
+  "Un seul motif graphique (le polygone) qui sert de masque vidéo, puis de pastille de service",
+  "Paragraphe de présentation géant qui se colore mot à mot au scroll",
+  "Chaque service change la couleur et la silhouette de la forme",
+  "Logo répété en motif plein écran pour l'intro et les transitions",
+  "Signature déclinée selon la section (« Vamos con… ») en bas à droite"
+ ],
+ "techniques": [
+  "WordPress avec thème sur mesure, Swup pour les transitions de page",
+  "GSAP 3.12, ScrollTrigger, SplitText et MorphSVG pour les formes qui se transforment",
+  "Lenis pour le scroll, Swiper pour les carrousels",
+  "15 vidéos chargées (plus de 40 Mo de médias)"
+ ],
+ "a_reprendre_pour": [
+  "Agence événementielle ou de production",
+  "Marque jeune qui veut un système graphique simple et décliné",
+  "Page services où chaque offre a sa couleur"
+ ],
+ "limites": [
+  "Bannière cookies présente sur la plupart des vues (coin bas gauche)",
+  "Aucun H1, très peu de contenu lisible par écran et plus de 50 Mo chargés",
+  "Animations longues avant d'arriver aux informations"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Forme polygonale qui masque une vidéo d'événement, mots de la signature autour."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-02.jpg",
+   "idee": "Présentation en paragraphe géant qui passe de lavande à blanc au fil du scroll."
+  },
+  {
+   "categorie": "galerie/projets",
+   "capture": "desktop-04.jpg",
+   "idee": "Showreel vidéo plein cadre avec curseur en forme de logo."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-08.jpg",
+   "idee": "Forme fixe au centre qui change de couleur et de contour à chaque service."
+  },
+  {
+   "categorie": "loader/intro",
+   "capture": "page1-01.jpg",
+   "idee": "Nom de l'agence répété en motif plein écran comme transition entre pages."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page2-01.jpg",
+   "idee": "Articles en vignettes alignées sur une ligne, titre de rubrique en lavande."
+  }
+ ]
+}

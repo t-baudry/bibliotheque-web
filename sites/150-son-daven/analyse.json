@@ -1,0 +1,74 @@
+{
+ "type": "immobilier/architecture",
+ "secteur": "hôtel en investissement",
+ "style": [
+  "luxe/raffiné",
+  "éditorial",
+  "photographique"
+ ],
+ "note_inspiration": 5,
+ "note_transposable": 3,
+ "resume": "Site de commercialisation d'un hôtel resort en construction dans les Carpates, vendu comme investissement, qui traite photos et rendus en trames de lignes verticales façon gravure.",
+ "ambiance": "Brun chaud, sable et noir ; KTF Metro en serif fine capitales et une version large très grasse pour le nom ; images tramées en lignes, rythme lent.",
+ "hero": "Mouton gravé au centre sur fond brun, nom de l'hôtel en capitales très larges sur toute la largeur en bas, puis rendu de l'hôtel au coucher du soleil avec rendements annoncés en haut.",
+ "points_forts": [
+  "Images transformées en trame de lignes verticales qui se dissout et se recompose",
+  "Promesse d'investissement (rendement, plus-value) affichée dès le haut de la page",
+  "Citation en serif centrée entre deux fleurs tramées",
+  "Distances aux lieux clés en grands chiffres avec photo",
+  "Bouton de consultation présent dans l'en-tête et dans les sections"
+ ],
+ "techniques": [
+  "Webflow avec jQuery",
+  "GSAP, ScrollTrigger, SplitText et Flip, Barba.js pour les transitions",
+  "Three.js et canvas pour les trames de lignes",
+  "Swiper pour les galeries, vidéos et visite aérienne en iframe"
+ ],
+ "a_reprendre_pour": [
+  "programme immobilier neuf ou résidence de tourisme",
+  "hôtel ou domaine haut de gamme en montagne ou nature",
+  "levée de fonds ou investissement locatif avec chiffres clés"
+ ],
+ "limites": [
+  "Écrans d'introduction lents avant les premières informations",
+  "Bannière cookies en bas à gauche sur la plupart des vues",
+  "Textes courants en petites capitales peu lisibles sur fond brun"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Animal gravé au centre et nom de marque très large en bas pendant le chargement."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-03.jpg",
+   "idee": "Rendu du bâtiment au coucher du soleil, rendements chiffrés en haut et bouton de consultation."
+  },
+  {
+   "categorie": "transition de page",
+   "capture": "desktop-05.jpg",
+   "idee": "Photo qui se décompose en lignes verticales pour passer à la section suivante."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-07.jpg",
+   "idee": "Citation en serif capitales centrée, encadrée de fleurs tramées."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-09.jpg",
+   "idee": "Deux colonnes à propos / concept en serif sur fond sable avec une vidéo en vignette."
+  },
+  {
+   "categorie": "carte/géographie",
+   "capture": "desktop-12.jpg",
+   "idee": "Carte en traits fins et carte « 5 min » à pied vers un lieu, avec photo et flèches."
+  },
+  {
+   "categorie": "blog/actualités",
+   "capture": "page2-04.jpg",
+   "idee": "Article suivant en titre serif capitales avec photo et lien, fond sable."
+  }
+ ]
+}

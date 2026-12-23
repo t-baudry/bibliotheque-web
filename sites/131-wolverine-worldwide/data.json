@@ -1,0 +1,1005 @@
+{
+ "id": 131,
+ "name": "Wolverine Worldwide",
+ "sourceUrl": "https://www.wolverineworldwide.com/",
+ "capturedAt": "2026-12-22T21:00:57.751Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [
+   "txt:Accept all"
+  ],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg"
+  ],
+  "fullPage": 7942,
+  "subpages": [
+   {
+    "url": "https://wolverineworldwide.com/about-us",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://wolverineworldwide.com/brands",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://wolverineworldwide.com/careers",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://wolverineworldwide.com/",
+ "title": "Home | Wolverine Worldwide",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "The story of a company that was founded on the simple desire to create good products for good people, whose own footprint can be found in approximately 200 countries and territories throughout the world.",
+  "canonical": "https://wolverineworldwide.com/",
+  "robots": null,
+  "ogTitle": "Home | Wolverine Worldwide",
+  "ogImage": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_1200x627_crop_center-center_none/wolverinemeta01.jpg",
+  "twitterCard": null,
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 Make. Every Day. Better.",
+   "H2 A portfolio built for every step.",
+   "H2 2025 Annual Report",
+   "H2 Many brands, one shared culture, limitless innovation.",
+   "H2 Market Snapshot",
+   "H3 Wolverine World Wide, Inc. (WWW)",
+   "H2 Latest News",
+   "H3 Wolverine Worldwide ranked #26 within the Textiles, Clothing, and Luxury Goods category. T",
+   "H3 The sold-out race gathered 12,000 runners and raised over £110,000 for charitable causes.",
+   "H3 This is the second-consecutive year the Company has received this distinction.",
+   "H3 The outlet mentions: \"The MTL SpeedARC Peak is chock-full of Merrell’s tech specs, built t",
+   "H3 This marks the Company's fourth time receiving the recognition over the past five years.",
+   "H3 96% of employees said they feel welcomed when they join the Company. 95% say they care abo",
+   "H3 Footwear News' June 2026 Milestone Issue explores Merrell's 45th anniversary and how the b",
+   "H3 Saucony's Endorphin Pro 5 wins \"Best Racing Shoe\" and Endorphin Azura wins \"Best Training ",
+   "H3 The MUSE Creative Awards is a leading international creative awards program recognizing ex",
+   "H3 The daily running Azura shoe returns to Saucony's Endorphin collection. Lighweight, intens",
+   "H3 The brand's latest trail runner that grips, flexes, and cushions so nothing breaks your fl",
+   "H3 The iconic work boot brand joins season two of Paramount+'s \"Landman\" to celebrate the gri",
+   "H3 WWW was awarded Company of the Year for its \"new, more-focused brand-building model\" at th",
+   "H2 Creating Your Future With Us",
+   "H2 Cookies - Wolverine Worldwide"
+  ],
+  "imgs": 82,
+  "imgNoAlt": 82,
+  "favicon": "https://wolverineworldwide.com/favicon/favicon.svg",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#010101",
+    "w": 4086228
+   },
+   {
+    "v": "#ffffff",
+    "w": 115163
+   },
+   {
+    "v": "#000000",
+    "w": 29439
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 2840
+   },
+   {
+    "v": "#757575",
+    "w": 736
+   },
+   {
+    "v": "#ffffff",
+    "w": 337
+   },
+   {
+    "v": "#010101",
+    "w": 137
+   },
+   {
+    "v": "#9d9d9d",
+    "w": 6
+   }
+  ],
+  "border": [
+   {
+    "v": "#cccccc",
+    "w": 3
+   }
+  ],
+  "fonts": [
+   {
+    "v": "ABCDiatype",
+    "w": 3275
+   },
+   {
+    "v": "ABCDiatype-Mono",
+    "w": 781
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "15px",
+    "w": 53
+   },
+   {
+    "v": "11px",
+    "w": 25
+   },
+   {
+    "v": "19px",
+    "w": 18
+   },
+   {
+    "v": "16px",
+    "w": 16
+   },
+   {
+    "v": "33px",
+    "w": 14
+   },
+   {
+    "v": "128px",
+    "w": 11
+   },
+   {
+    "v": "26px",
+    "w": 5
+   },
+   {
+    "v": "168px",
+    "w": 3
+   },
+   {
+    "v": "13.12px",
+    "w": 3
+   },
+   {
+    "v": "24px",
+    "w": 2
+   },
+   {
+    "v": "57px",
+    "w": 1
+   },
+   {
+    "v": "16.8px",
+    "w": 1
+   },
+   {
+    "v": "14.4px",
+    "w": 1
+   },
+   {
+    "v": "12.8px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "12px",
+    "w": 20
+   },
+   {
+    "v": "20px",
+    "w": 4
+   },
+   {
+    "v": "8px",
+    "w": 1
+   },
+   {
+    "v": "16px",
+    "w": 1
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.215 0.2s",
+    "w": 29
+   },
+   {
+    "v": "cubic-bezier(0.39 0.2s",
+    "w": 13
+   },
+   {
+    "v": "cubic-bezier(0.23 0.6s",
+    "w": 12
+   },
+   {
+    "v": "cubic-bezier(0.19 0.6s",
+    "w": 11
+   },
+   {
+    "v": "cubic-bezier(0.215 0.4s",
+    "w": 4
+   },
+   {
+    "v": "cubic-bezier(0.23 0.2s",
+    "w": 3
+   },
+   {
+    "v": "cubic-bezier(0.19 0.2s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Make. Every Day. Better."
+   },
+   "h2": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "128px",
+    "weight": "700",
+    "lineHeight": "101.12px",
+    "letterSpacing": "-6.4px",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "A portfolio built for every step."
+   },
+   "h3": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "15px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "-0.3px",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Wolverine World Wide, Inc. (WWW)"
+   },
+   "p": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "33px",
+    "weight": "700",
+    "lineHeight": "33px",
+    "letterSpacing": "-0.99px",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "We design trend-right products, build iconic brands, and shape experiences that "
+   },
+   "a": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Home"
+   },
+   "button": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "15px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "-0.3px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Responsibility"
+   },
+   "li": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "15px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "-0.3px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "About"
+   },
+   "body": {
+    "family": "ABCDiatype, sans-serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "<iframe src=\"https://www.googletagmanager.com/ns.html?id=GTM-NMPZT8PK\" height=\"0"
+   }
+  },
+  "cssVars": {
+   "--cc-font-family": "-apple-system,BlinkMacSystemFont,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\"",
+   "--cc-modal-border-radius": ".5rem",
+   "--cc-btn-border-radius": ".4rem",
+   "--cc-modal-transition-duration": ".25s",
+   "--cc-link-color": "var(--cc-btn-primary-bg)",
+   "--cc-modal-margin": "1rem",
+   "--cc-z-index": "2147483647",
+   "--cc-bg": "#fff",
+   "--cc-primary-color": "#2c2f31",
+   "--cc-secondary-color": "#5e6266",
+   "--cc-btn-primary-bg": "#30363c",
+   "--cc-btn-primary-color": "#fff",
+   "--cc-btn-primary-border-color": "var(--cc-btn-primary-bg)",
+   "--cc-btn-primary-hover-bg": "#000",
+   "--cc-btn-primary-hover-color": "#fff",
+   "--cc-btn-primary-hover-border-color": "var(--cc-btn-primary-hover-bg)",
+   "--cc-btn-secondary-bg": "#eaeff2",
+   "--cc-btn-secondary-color": "var(--cc-primary-color)",
+   "--cc-btn-secondary-border-color": "var(--cc-btn-secondary-bg)",
+   "--cc-btn-secondary-hover-bg": "#d4dae0",
+   "--cc-btn-secondary-hover-color": "#000",
+   "--cc-btn-secondary-hover-border-color": "#d4dae0",
+   "--cc-separator-border-color": "#f0f4f7",
+   "--cc-toggle-on-bg": "var(--cc-btn-primary-bg)",
+   "--cc-toggle-off-bg": "#667481",
+   "--cc-toggle-on-knob-bg": "#fff",
+   "--cc-toggle-off-knob-bg": "var(--cc-toggle-on-knob-bg)",
+   "--cc-toggle-enabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-disabled-icon-color": "var(--cc-bg)",
+   "--cc-toggle-readonly-bg": "#d5dee2",
+   "--cc-toggle-readonly-knob-bg": "#fff",
+   "--cc-toggle-readonly-knob-icon-color": "var(--cc-toggle-readonly-bg)",
+   "--cc-section-category-border": "var(--cc-cookie-category-block-bg)",
+   "--cc-cookie-category-block-bg": "#f0f4f7",
+   "--cc-cookie-category-block-border": "#f0f4f7",
+   "--cc-cookie-category-block-hover-bg": "#e9eff4",
+   "--cc-cookie-category-block-hover-border": "#e9eff4",
+   "--cc-cookie-category-expanded-block-bg": "transparent",
+   "--cc-cookie-category-expanded-block-hover-bg": "#dee4e9",
+   "--cc-overlay-bg": "rgba(0,0,0,.65)",
+   "--cc-webkit-scrollbar-bg": "var(--cc-section-category-border)",
+   "--cc-webkit-scrollbar-hover-bg": "var(--cc-btn-primary-hover-bg)",
+   "--cc-footer-bg": "var(--cc-btn-secondary-bg)",
+   "--cc-footer-color": "var(--cc-secondary-color)",
+   "--cc-footer-border-color": "#e4eaed",
+   "--cc-pm-toggle-border-radius": "4em",
+   "--font-sans": "\"ABCDiatype\",sans-serif",
+   "--font-mono": "\"ABCDiatype-Mono\",monospace",
+   "--color-black": "#010101",
+   "--color-white": "#fff",
+   "--spacing": ".25rem",
+   "--font-weight-bold": "700",
+   "--radius-xs": "6px",
+   "--radius-sm": "8px",
+   "--radius-md": "10px",
+   "--radius-lg": "12px",
+   "--radius-xl": "16px",
+   "--radius-2xl": "20px",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--text-display-xl": "clamp(6.25rem, 4.7717rem + 7.3913vw, 10.5rem)",
+   "--text-display-lg": "clamp(2.75rem, .9239rem + 9.1304vw, 8rem)",
+   "--text-display-md": "clamp(3.75rem, 2.9239rem + 4.1304vw, 6.125rem)",
+   "--text-heading-lg": "clamp(2rem, 1.0652rem + 4.6739vw, 4.6875rem)",
+   "--text-heading-md": "clamp(1.5rem, .7826rem + 3.587vw, 3.5625rem)",
+   "--text-heading-sm": "clamp(1.25rem, .7283rem + 2.6087vw, 2.75rem)",
+   "--text-heading-xs": "clamp(1.25rem, .9674rem + 1.413vw, 2.0625rem)",
+   "--text-heading-2xs": "clamp(1.5rem, 1.5rem + 0vw, 1.5rem)",
+   "--text-body-lg": "clamp(1.0625rem, .8668rem + .9783vw, 1.625rem)",
+   "--text-body-md": "clamp(.875rem, .7663rem + .5435vw, 1.1875rem)",
+   "--text-body-sm": "clamp(.875rem, .8533rem + .1087vw, .9375rem)",
+   "--text-label": "clamp(.625rem, .6033rem + .1087vw, .6875rem)",
+   "--color-gray-800": "#4d4d4d",
+   "--color-gray-600": "#757575",
+   "--color-gray-500": "#737373",
+   "--color-gray-400": "#9d9d9d",
+   "--color-gray-200": "#ccc",
+   "--spacing-unit-sm": "var(--unit-sm)",
+   "--spacing-unit-md": "var(--unit-md)",
+   "--spacing-unit-lg": "var(--unit-lg)",
+   "--spacing-gutter": "var(--grid-gutter)",
+   "--spacing-fluid-2xs": "clamp(.375rem, .3315rem + .2174vw, .5rem)",
+   "--spacing-fluid-xs": "clamp(.5rem, .4565rem + .2174vw, .625rem)",
+   "--spacing-fluid-sm": "clamp(1rem, .8261rem + .8696vw, 1.5rem)",
+   "--spacing-fluid-md": "clamp(1.5rem, 1.3261rem + .8696vw, 2rem)",
+   "--spacing-fluid-lg": "clamp(2rem, 1.8261rem + .8696vw, 2.5rem)",
+   "--spacing-fluid-xl": "clamp(2.5rem, 2.1522rem + 1.7391vw, 3.5rem)",
+   "--spacing-fluid-2xl": "clamp(3.5rem, 2.7609rem + 3.6957vw, 5.625rem)",
+   "--spacing-fluid-3xl": "clamp(5.625rem, 4.3207rem + 6.5217vw, 9.375rem)",
+   "--spacing-fluid-4xl": "clamp(9.375rem, 8.288rem + 5.4348vw, 12.5rem)",
+   "--radius-2xs": "4px",
+   "--transition-duration-fast": ".2s",
+   "--transition-duration": ".4s",
+   "--transition-duration-slow": ".6s",
+   "--transition-duration-slower": ".8s",
+   "--transition-duration-slowest": "1s",
+   "--ease-power2-out": "cubic-bezier(.215,.61,.355,1)",
+   "--ease-power3-out": "cubic-bezier(.165,.84,.44,1)",
+   "--ease-power4-out": "cubic-bezier(.23,1,.32,1)",
+   "--ease-expo-out": "cubic-bezier(.19,1,.22,1)",
+   "--ease-sine-out": "cubic-bezier(.39,.575,.565,1)",
+   "--ease": "var(--ease-power2-out)",
+   "--z-index-highest": "2147480000",
+   "--z-index-modal": "700",
+   "--z-index-menu": "200",
+   "--z-index-header": "50",
+   "--z-index-anchors-menu": "40",
+   "--z-index": "0",
+   "--z-index-above": "1",
+   "--z-index-below": "-1",
+   "--icon-width-logo": "20px",
+   "--icon-ratio-logo": "24/16",
+   "--icon-width-logotype": "252px",
+   "--icon-ratio-logotype": "252/16",
+   "--icon-width-logotype-only": "176px",
+   "--icon-ratio-logotype-only": "176/9",
+   "--icon-width-craft": "34px",
+   "--icon-ratio-craft": "1/1",
+   "--icon-width-external": "16px",
+   "--icon-ratio-external": "1/1",
+   "--icon-width-chevron": "8px",
+   "--icon-ratio-chevron": "1/1",
+   "--icon-width-cross": "8px",
+   "--icon-ratio-cross": "1/1",
+   "--icon-width-arrow-up": "10px",
+   "--icon-ratio-arrow-up": "10/12",
+   "--icon-width-close": "12px",
+   "--icon-ratio-close": "119/116",
+   "--icon-width-close-sm": "10px",
+   "--icon-ratio-close-sm": "1/1",
+   "--icon-width-instagram": "20px",
+   "--icon-ratio-instagram": "1/1",
+   "--icon-width-linkedin": "20px",
+   "--icon-ratio-linkedin": "1/1",
+   "--icon-width-copy": "16px",
+   "--icon-ratio-copy": "1/1",
+   "--icon-width-sort": "20px",
+   "--icon-ratio-sort": "1/1",
+   "--icon-width-expand": "16px",
+   "--icon-ratio-expand": "1/1",
+   "--icon-width-minus": "11px",
+   "--icon-ratio-minus": "11/2",
+   "--icon-width-plus": "11px",
+   "--icon-ratio-plus": "1/1",
+   "--header-dropdown-height": "200px",
+   "--top-offset": "calc(var(--unit-lg)*-.5)",
+   "--lateral-offset": "calc(var(--unit-lg)*.8 - 4px)",
+   "--button-text-color": "var(--color-white)",
+   "--button-border-color": "color-mix(in srgb,var(--button-text-color)20%,transparent)",
+   "--button-hocus-background": "transparent",
+   "--unit-sm": "12px",
+   "--unit-md": "20px",
+   "--unit-lg": "48px",
+   "--grid-columns": "4",
+   "--grid-margin": "var(--unit-sm)",
+   "--grid-gutter": "var(--unit-md)",
+   "--grid-width": "calc(var(--vw,100vw) - (2*var(--grid-margin)))",
+   "--grid-column-width": "calc((var(--grid-width) - ((var(--grid-columns) - 1)*var(--grid-gutter)))/var(--grid-columns))"
+  },
+  "fontFaces": [
+   {
+    "family": "ABCDiatype",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/ABCDiatype-Medium.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "ABCDiatype",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/fonts/ABCDiatype-Bold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "ABCDiatype-Mono",
+    "weight": "400 700",
+    "style": "normal",
+    "src": "url(\"/fonts/ABCDiatype-Mono.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [],
+  "breakpoints": [
+   {
+    "v": "700px",
+    "w": 80
+   },
+   {
+    "v": "1000px",
+    "w": 33
+   },
+   {
+    "v": "1200px",
+    "w": 9
+   },
+   {
+    "v": "1400px",
+    "w": 8
+   },
+   {
+    "v": "340px",
+    "w": 6
+   },
+   {
+    "v": "500px",
+    "w": 6
+   },
+   {
+    "v": "1600px",
+    "w": 6
+   },
+   {
+    "v": "1800px",
+    "w": 6
+   },
+   {
+    "v": "2000px",
+    "w": 6
+   },
+   {
+    "v": "2400px",
+    "w": 6
+   },
+   {
+    "v": "640px",
+    "w": 3
+   }
+  ],
+  "rulesCount": 1769,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "c-hero-home",
+    "id": "herohome-4",
+    "cls": "c-hero-home || block h-full w-full md:px-2 md:pt-2",
+    "h": 908,
+    "top": 0,
+    "title": "Make. Every Day. Better.",
+    "media": 2
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "c-text-two-columns container flex flex-col gap-fluid-lg my-fluid-3xl",
+    "h": 379,
+    "top": 1058,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "c-standout-image-galaxy",
+    "id": "standoutimagegalaxy-6",
+    "cls": "c-standout-image-galaxy",
+    "h": 1125,
+    "top": 1587,
+    "title": "A portfolio built for every step.",
+    "media": 62
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "c-large-card || sm:container my-fluid-2xl",
+    "h": 659,
+    "top": 2712,
+    "title": "2025 Annual Report",
+    "media": 1
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "c-text-two-columns container flex flex-col gap-fluid-lg my-fluid-3xl",
+    "h": 280,
+    "top": 3521,
+    "title": "Many brands, one shared culture, limitless innovation.",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "c-market-snapshot || my-fluid-3xl",
+    "h": 518,
+    "top": 3951,
+    "title": "Market Snapshot",
+    "media": 0
+   },
+   {
+    "tag": "c-carousel",
+    "id": "carousel-7",
+    "cls": "",
+    "h": 626,
+    "top": 4619,
+    "title": "Latest News",
+    "media": 13
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "c-push relative pt-6 sm:pt-4 pb-32 sm:pb-50 min-h-svh rounded-t-2xl overflow-hid",
+    "h": 1010,
+    "top": 5427,
+    "title": "Creating Your Future With Us",
+    "media": 1
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Home",
+    "href": "https://wolverineworldwide.com/"
+   },
+   {
+    "t": "About",
+    "href": "https://wolverineworldwide.com/about-us"
+   },
+   {
+    "t": "Brands",
+    "href": "https://wolverineworldwide.com/brands"
+   },
+   {
+    "t": "Careers",
+    "href": "https://wolverineworldwide.com/careers"
+   },
+   {
+    "t": "Investors",
+    "href": "https://investors.wolverineworldwide.com/"
+   },
+   {
+    "t": "→ View →",
+    "href": "https://wolverineworldwide.com/responsibility"
+   },
+   {
+    "t": "Purpose",
+    "href": "https://wolverineworldwide.com/responsibility#purpose"
+   },
+   {
+    "t": "Planet",
+    "href": "https://wolverineworldwide.com/responsibility#planet"
+   },
+   {
+    "t": "Product",
+    "href": "https://wolverineworldwide.com/responsibility#product"
+   },
+   {
+    "t": "",
+    "href": "https://wolverineworldwide.com/"
+   },
+   {
+    "t": "About",
+    "href": "https://wolverineworldwide.com/about-us"
+   },
+   {
+    "t": "Brands",
+    "href": "https://wolverineworldwide.com/brands"
+   },
+   {
+    "t": "Careers",
+    "href": "https://wolverineworldwide.com/careers"
+   },
+   {
+    "t": "→ View →",
+    "href": "https://wolverineworldwide.com/responsibility"
+   },
+   {
+    "t": "→ Purpose →",
+    "href": "https://wolverineworldwide.com/responsibility#purpose"
+   },
+   {
+    "t": "→ Planet →",
+    "href": "https://wolverineworldwide.com/responsibility#planet"
+   },
+   {
+    "t": "→ Product →",
+    "href": "https://wolverineworldwide.com/responsibility#product"
+   },
+   {
+    "t": "Investors",
+    "href": "https://investors.wolverineworldwide.com/"
+   },
+   {
+    "t": "Merrell",
+    "href": "http://www.merrell.com/"
+   },
+   {
+    "t": "Saucony",
+    "href": "http://www.saucony.com/"
+   },
+   {
+    "t": "Wolverine",
+    "href": "https://www.wolverine.com/US/en/home"
+   },
+   {
+    "t": "Sweaty Betty",
+    "href": "https://www.sweatybetty.com/"
+   },
+   {
+    "t": "CAT Footwear",
+    "href": "http://www.catfootwear.com/"
+   },
+   {
+    "t": "Chaco",
+    "href": "http://www.chacos.com/"
+   },
+   {
+    "t": "Hush Puppies",
+    "href": "http://www.hushpuppies.com/"
+   },
+   {
+    "t": "Stride Rite",
+    "href": "https://www.striderite.com/"
+   },
+   {
+    "t": "HYTEST",
+    "href": "https://www.hytest.com/"
+   },
+   {
+    "t": "Harley-Davidson",
+    "href": "https://www.harley-davidson.com/us/en/shop/c/mens-motorcycle-footwear"
+   },
+   {
+    "t": "Bates",
+    "href": "https://www.wolverine.com/US/en/bates-by-wolverine/"
+   },
+   {
+    "t": "About",
+    "href": "https://wolverineworldwide.com/about-us"
+   }
+  ],
+  "ctas": [
+   "Accept all",
+   "Reject all",
+   "Preferences"
+  ],
+  "pageHeight": 7942,
+  "counts": {
+   "canvas": 0,
+   "videos": 1,
+   "imgs": 82,
+   "svgs": 43,
+   "iframes": 0,
+   "domNodes": 1001
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": true,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": true,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://www.googletagmanager.com/gtm.js?id=GTM-NMPZT8PK",
+  "https://wolverineworldwide.com/dist/main-DEWcZEWU.js",
+  "https://wolverineworldwide.com/dist/InlineVideo-VxD0xbSK.js",
+  "https://wolverineworldwide.com/dist/HeroHome-CZIa6_lW.js",
+  "https://wolverineworldwide.com/dist/Particles-0BM77DBr.js",
+  "https://wolverineworldwide.com/dist/StandoutImageGalaxy-B2el79Mz.js",
+  "https://wolverineworldwide.com/dist/Carousel-BQ8YF4PF.js"
+ ],
+ "internal": [
+  "https://wolverineworldwide.com/about-us",
+  "https://wolverineworldwide.com/brands",
+  "https://wolverineworldwide.com/careers",
+  "https://wolverineworldwide.com/responsibility",
+  "https://wolverineworldwide.com/contact",
+  "https://wolverineworldwide.com/terms-and-conditions",
+  "https://wolverineworldwide.com/ca-supply",
+  "https://wolverineworldwide.com/patents",
+  "https://wolverineworldwide.com/privacy-policy"
+ ],
+ "perf": {
+  "ttfb": 962,
+  "dcl": 1820,
+  "load": 1820,
+  "lcp": 1756,
+  "lcpEl": "VIDEO.absolute",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "Lenis",
+   "Locomotive Scroll",
+   "Virtual scroll",
+   "GSAP",
+   "SplitText/SplitType",
+   "Swup",
+   "ScrollTrigger"
+  ],
+  "where": {
+   "Lenis": [
+    "001-Scroll-Oyywjts5.js",
+    "styles.css"
+   ],
+   "Locomotive Scroll": [
+    "001-Scroll-Oyywjts5.js"
+   ],
+   "Virtual scroll": [
+    "001-Scroll-Oyywjts5.js"
+   ],
+   "GSAP": [
+    "006-main-DEWcZEWU.js",
+    "008-SplitText-B_sAOQpb.js",
+    "011-index-5B9hMlRm.js"
+   ],
+   "SplitText/SplitType": [
+    "006-main-DEWcZEWU.js",
+    "008-SplitText-B_sAOQpb.js",
+    "012-HeroHome-CZIa6_lW.js",
+    "014-StandoutImageGalaxy-B2el79Mz.js"
+   ],
+   "Swup": [
+    "006-main-DEWcZEWU.js"
+   ],
+   "ScrollTrigger": [
+    "011-index-5B9hMlRm.js"
+   ]
+  },
+  "gsapVersion": "3.14.2",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 15
+ },
+ "network": {
+  "requests": 67,
+  "totalKb": 11768,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 14
+   },
+   "Image": {
+    "n": 41,
+    "kb": 11304
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 26
+   },
+   "Script": {
+    "n": 17,
+    "kb": 214
+   },
+   "Media": {
+    "n": 1,
+    "kb": 0
+   },
+   "Font": {
+    "n": 3,
+    "kb": 185
+   },
+   "Other": {
+    "n": 2,
+    "kb": 25
+   }
+  },
+  "thirdPartyHosts": [
+   "d3ql15awrosklt.cloudfront.net",
+   "www.googletagmanager.com",
+   "download-video-ak.vimeocdn.com"
+  ],
+  "fontFiles": [
+   "https://wolverineworldwide.com/fonts/ABCDiatype-Medium.woff2",
+   "https://wolverineworldwide.com/fonts/ABCDiatype-Mono.woff2",
+   "https://wolverineworldwide.com/fonts/ABCDiatype-Bold.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/Homepage-Fallback-Image.png",
+    "kb": 4544,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/push/_1920xAUTO_crop_center-center_100_none/679/push-3.webp",
+    "kb": 1380,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/footer/_1920x1080_crop_center-center_none/2685/SB_OG_Campaign_Live_Outfit1_01_FINAL_26x9_Flora-1.webp",
+    "kb": 365,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2466/SAU_SS26_Lifestyle_001.webp",
+    "kb": 227,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/responsibility/_400xAUTO_crop_center-center_100_none/2699/SB_OG_Campaign_Run_Outfit2_03_FINAL_RGB.webp",
+    "kb": 222,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2715/MRL-1H26-GetGoing-J60787-02_2026-04-07-120752_iemy.webp",
+    "kb": 202,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2700/2H26-Chaco-GBC-outside13995-RT.webp",
+    "kb": 201,
+    "type": "Image"
+   },
+   {
+    "url": "https://d3ql15awrosklt.cloudfront.net/medias/_transforms/_400xAUTO_crop_center-center_100_none/2720/Intruder-Lightning-Mesh_2H25-WOMENS-17_2026-04-07-120830_prg",
+    "kb": 194,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "16px",
+   "lineHeight": "24px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 128
+}

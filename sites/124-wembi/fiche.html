@@ -1,0 +1,179 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Wembi</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Wembi</h1>
+<li>Site : [<a href="https://www.wembi.ai/](https://www.wembi.ai/" target="_blank" rel="noopener">https://www.wembi.ai/](https://www.wembi.ai/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : SaaS/tech — secteur : jumeau numérique industriel</li>
+<li>Style : 3D/WebGL, organique/doux, typographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une solution italienne de jumeau numérique qui rend un sujet industriel abstrait doux et tactile : objets 3D en verre et céramique bleu-vert, logo géant vert acide et longs textes déroulés au scroll.</p>
+<p><b>Ambiance :</b> Bleu-gris glacé, blanc cassé et vert acide en surlignage ; Haas Unica en grand corps très serré ; rythme lent, une idée par écran.</p>
+<p><b>Hero :</b> Logo géant vert acide en lettres filaires sur toute la largeur, posé sur des disques translucides en rendu 3D, barre de navigation en pilules en bas de l&#x27;écran.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Logo filaire pleine largeur qui sert de hero et de signature finale</li>
+<li>Textes manifeste en très grand corps révélés ligne à ligne</li>
+<li>Étiquettes en surligneur vert pour nommer chaque brique de l&#x27;offre</li>
+<li>Fiches numérotées (données, appareil, application) avec visuel 3D carré et texte qui s&#x27;éclaire au scroll</li>
+<li>Navigation compacte en pilules fixée en bas d&#x27;écran</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Nuxt (Vue) avec Lenis pour le scroll lissé</li>
+<li>GSAP ScrollTrigger et SplitText pour les révélations de texte</li>
+<li>Rendus 3D précalculés en vidéo (13 vidéos), aucun canvas WebGL</li>
+<li>Très bonnes performances : LCP sous la seconde</li>
+<h2>À réutiliser pour</h2>
+<li>SaaS industriel ou IoT qui veut sortir de l&#x27;imagerie usine</li>
+<li>deep tech qui doit expliquer un concept en quelques étapes</li>
+<li>identité de marque tech à palette douce</li>
+<h2>Limites</h2>
+<li>Page très longue (21 000 px) pour peu d&#x27;informations et aucun CTA visible avant le bas</li>
+<li>Texte gris clair sur fond clair pendant les révélations, peu contrasté</li>
+<li>Pas de preuve (clients, chiffres) sur la page capturée</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Logo filaire pleine largeur au-dessus d&#x27;objets 3D translucides sur fond glacé. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>texte animé</b> — Promesse en très grand corps vert acide qui se révèle ligne à ligne sur le visuel. ([capture](captures/desktop-02.jpg))</li>
+<li><b>texte animé</b> — Paragraphe manifeste noir pleine largeur sur fond blanc cassé, lu au rythme du scroll. ([capture](captures/desktop-04.jpg))</li>
+<li><b>navigation/menu</b> — Sommaire en deux pilules empilées, l&#x27;active surlignée en vert, posé sur un objet 3D. ([capture](captures/desktop-05.jpg))</li>
+<li><b>process/étapes</b> — Étapes numérotées : visuel 3D carré à gauche, titre surligné et description qui s&#x27;éclaire à droite. ([capture](captures/desktop-09.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Chaque brique de l&#x27;offre incarnée par un objet céramique unique et un sous-titre court. ([capture](captures/desktop-11.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, Lenis, Nuxt, ScrollTrigger, SplitText/SplitType, Virtual scroll, Vue</p>
+<p>Versions : GSAP 3.11.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#c0dfe9"></i>#c0dfe9</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#ede8e8"></i>#ede8e8</code> · <code><i class="dot" style="background:#beff8b"></i>#beff8b</code> · <code><i class="dot" style="background:#d5bafb"></i>#d5bafb</code> · <code><i class="dot" style="background:#000000"></i>#000000</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#beff8b"></i>#beff8b</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>HaasUnicaSH-Regular · HaasUnicaSH-Medium · -apple-system</p>
+<h3>Fichiers de police chargés</h3>
+<li>HaasUnicaSH-Medium.woff2</li>
+<li>HaasUnicaSH-Regular.woff2</li>
+<li>ductile.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h2</td><td>HaasUnicaSH-Regular, Helvetica, sans-serif</td><td>97.5px</td><td>400</td><td>97.5px</td><td>normal</td><td>none</td></tr>
+<tr><td>h3</td><td>HaasUnicaSH-Regular, Helvetica, sans-serif</td><td>30px</td><td>400</td><td>33px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>HaasUnicaSH-Regular, Helvetica, sans-serif</td><td>30px</td><td>400</td><td>33px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>HaasUnicaSH-Medium, Helvetica, sans-serif</td><td>12px</td><td>400</td><td>12px</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>HaasUnicaSH-Medium, Helvetica, sans-serif</td><td>12px</td><td>400</td><td>13.2px</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>HaasUnicaSH-Medium, Helvetica, sans-serif</td><td>12px</td><td>400</td><td>12px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>HaasUnicaSH-Medium, Helvetica, sans-serif</td><td>12px</td><td>400</td><td>12px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>37.5px (612) · 12px (60) · 97.5px (42) · 52.5px (11) · 30px (8) · 14px (1)</p>
+<h3>Arrondis</h3>
+<p>10.5px · 100px · 7.5px · 150px · 3.75px · 9px · 22.5px · 4px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.5 0.5s ×23</li>
+<li>cubic-bezier(0.19 1s ×22</li>
+<li>ease 0.5s ×19</li>
+<li>cubic-bezier(0.19 0.75s ×7</li>
+<li>cubic-bezier(0.19 0.5s ×5</li>
+<li>cubic-bezier(0.5 0.75s ×4</li>
+<li>cubic-bezier(0.5 0.3s ×4</li>
+<h3>Points de rupture (media queries)</h3>
+<p>768px · 767.8px · 1024px · 1023.8px · 640px · 992px · 639px · 991px · 300px · 480px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>(aucune)</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--offset: calc((100vw - var(--width))/2);
+--offset-half: calc((100vw - var(--width))/4);
+--offset-double: calc(100vw - var(--width));
+--gutter-half: calc(var(--gutter)/2);
+--gutter-double: calc(var(--gutter)*2);
+--height: 100svh;
+--top-offset: 25svh;
+--col: calc((var(--width) - (var(--columns) - 1)*var(--gutter))/var(--columns));
+--size: 1920;
+--col-1: calc(var(--col)*1 + var(--gutter)*0);
+--col-2: calc(var(--col)*2 + var(--gutter)*1);
+--col-3: calc(var(--col)*3 + var(--gutter)*2);
+--col-4: calc(var(--col)*4 + var(--gutter)*3);
+--col-5: calc(var(--col)*5 + var(--gutter)*4);
+--col-6: calc(var(--col)*6 + var(--gutter)*5);
+--col-7: calc(var(--col)*7 + var(--gutter)*6);
+--col-8: calc(var(--col)*8 + var(--gutter)*7);
+--col-9: calc(var(--col)*9 + var(--gutter)*8);
+--col-10: calc(var(--col)*10 + var(--gutter)*9);
+--columns: 10;
+--gutter: 4rem;
+--width: calc(100vw - 5rem);
+--header-height: calc(var(--offset-double) + var(--offset));
+--c-bg: #ede8e8;
+--c-light: #fff;
+--c-dark: #000;
+--c-accent: #beff8b;
+--c-secondary: #d5bafb;
+--c-text: #000;
+--c-bg-brand: #9dbbc5;
+--c-placeholder: #c0dfe9;
+--radius: 1.4rem;
+--radius-s: 1rem;
+--y: 0%;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 21377 px — 1336 nœuds DOM — canvas 0, vidéos 13, images 12</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .page</td><td>21358</td><td>Digital Twin</td><td>19</td></tr>
+</table>
+<p><b>Navigation :</b> Login</p>
+<p><b>Boutons / CTA :</b> N°01 · N°02 · N°03 · N°04 · N°05 · Leggi la risposta</p>
+<h2>SEO</h2>
+<li>Title : Wembi • Instant Digital Twin</li>
+<li>Description : Wembi trasforma macchinari e asset IoT in Digital Twin intelligenti, con monitoraggio in tempo reale, controllo remoto e gestione avanzata degli impianti.</li>
+<li>Langue : None — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 0 — images sans alt : 12/12</li>
+<h3>Plan des titres</h3>
+<li>H3 Il tuo cambiamento parte da qui. Contattaci.</li>
+<li>H2 Digital Twin</li>
+<li>H2 Functioning</li>
+<li>H3 FAQ</li>
+<li>H3 Il tuo cambiamento parte da qui. Contattaci.</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 428 ms · LCP 704 ms (IMG) · CLS 0.002 · load 1671 ms</li>
+<li>56 requêtes · 12501 Ko transférés</li>
+<li>Par type : Document 1 req / 26 Ko, Stylesheet 2 req / 11 Ko, Script 5 req / 360 Ko, Image 10 req / 956 Ko, Other 2 req / 3 Ko, Font 3 req / 36 Ko, Media 30 req / 11108 Ko, Fetch 1 req / 1 Ko, XHR 2 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>3476 Ko — Media — <a href="https://www.wembi.ai/field.webm" target="_blank" rel="noopener">https://www.wembi.ai/field.webm</a></li>
+<li>2116 Ko — Media — <a href="https://www.wembi.ai/stepper/2A.webm" target="_blank" rel="noopener">https://www.wembi.ai/stepper/2A.webm</a></li>
+<li>1597 Ko — Media — <a href="https://www.wembi.ai/pipeline.webm" target="_blank" rel="noopener">https://www.wembi.ai/pipeline.webm</a></li>
+<li>1107 Ko — Media — <a href="https://www.wembi.ai/stepper/2C.webm" target="_blank" rel="noopener">https://www.wembi.ai/stepper/2C.webm</a></li>
+<li>1001 Ko — Media — <a href="https://www.wembi.ai/stepper/1A.webm" target="_blank" rel="noopener">https://www.wembi.ai/stepper/1A.webm</a></li>
+<li>648 Ko — Media — <a href="https://www.wembi.ai/stepper/1C.webm" target="_blank" rel="noopener">https://www.wembi.ai/stepper/1C.webm</a></li>
+<li>568 Ko — Media — <a href="https://www.wembi.ai/stepper/2B.webm" target="_blank" rel="noopener">https://www.wembi.ai/stepper/2B.webm</a></li>
+<li>371 Ko — Media — <a href="https://www.wembi.ai/why.webm" target="_blank" rel="noopener">https://www.wembi.ai/why.webm</a></li>
+<li>Services tiers : embeds.iubenda.com, cdn.iubenda.com, idb.iubenda.com</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.wembi.ai/en" target="_blank" rel="noopener">https://www.wembi.ai/en</a></li></main></body></html>

@@ -10447,18 +10447,2403 @@
    "#1be349"
   ],
   "fond": "clair",
-  "type": null,
-  "secteur": null,
-  "style": null,
-  "note_inspiration": null,
-  "note_transposable": null,
-  "resume": null,
-  "ambiance": null,
-  "hero": null,
-  "points_forts": null,
-  "a_reprendre_pour": null,
-  "limites": null,
-  "blocs": null
+  "type": "immobilier/architecture",
+  "secteur": "résidences étudiantes",
+  "style": [
+   "coloré/pop",
+   "ludique/expérimental",
+   "photographique"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 4,
+  "resume": "Site de résidences étudiantes à Athènes qui transforme une offre de logement en univers pop : cartes arrondies aux couleurs primaires, photos d'intérieurs très colorés et pixel art, avec la réservation toujours à un clic.",
+  "ambiance": "Fond gris clair, aplats bleu, orange, rouge, jaune, vert et violet ; grotesque Aeonik Pro et titres en Bunch très gras ; grille de cartes serrée au rythme rapide.",
+  "hero": "Grande photo d'espace commun multicolore dans une carte arrondie, titre blanc centré sur deux lignes, sous-titre et bouton noir de réservation ; à gauche, une colonne de navigation en pavés de couleur numérotés.",
+  "points_forts": [
+   "Navigation latérale en pavés colorés numérotés qui sert aussi de code couleur des rubriques",
+   "Grille de cartes mêlant photos et listes d'équipements (sécurité, support, espaces communs) très scannable",
+   "Carte Mapbox restylée en orange et jaune pour situer les résidences",
+   "Bandeaux défilants d'avantages entre les sections",
+   "Formulaire de réservation dédié, simple et ancré dans la même charte"
+  ],
+  "a_reprendre_pour": [
+   "logement étudiant, coliving ou coworking",
+   "marque jeune qui veut une identité très colorée sans perdre en lisibilité",
+   "landing avec liste d'équipements et réservation"
+  ],
+  "limites": [
+   "Chargement très lourd : LCP autour de 25 s et décalages de mise en page (CLS 0,25)",
+   "La bannière cookies reste affichée sur les pages internes capturées",
+   "Aucun H1 : la structure SEO repose sur des titres non balisés"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Photo d'intérieur coloré en carte arrondie, titre centré et bouton noir unique de réservation."
+   },
+   {
+    "categorie": "navigation/menu",
+    "capture": "desktop-01.jpg",
+    "idee": "Colonne latérale de pavés colorés numérotés, un par rubrique, avec le bouton de réservation en violet."
+   },
+   {
+    "categorie": "carte/géographie",
+    "capture": "desktop-02.jpg",
+    "idee": "Carte de la ville restylée aux couleurs de la marque, à côté d'une carte texte sur la localisation."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-05.jpg",
+    "idee": "Mosaïque de cartes photo et de cartes listes d'équipements, chacune avec sa couleur."
+   },
+   {
+    "categorie": "liste/index",
+    "capture": "desktop-08.jpg",
+    "idee": "Présentation des résidences avec icônes d'équipements et couloir en perspective colorée."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "desktop-09.jpg",
+    "idee": "Valeurs de la marque en trois cartes bleues illustrées de pixel art."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-11.jpg",
+    "idee": "Inscription newsletter en pilules colorées puis logo géant sur une grille pixel."
+   },
+   {
+    "categorie": "formulaire/contact",
+    "capture": "page2-01.jpg",
+    "idee": "Page de réservation pleine couleur avec un formulaire blanc en une colonne."
+   }
+  ]
+ },
+ {
+  "dossier": "124-wembi",
+  "nom": "Wembi",
+  "url": "https://www.wembi.ai/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Lenis",
+   "Nuxt",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Virtual scroll",
+   "Vue"
+  ],
+  "polices": [
+   "HaasUnicaSH-Regular",
+   "HaasUnicaSH-Medium",
+   "-apple-system"
+  ],
+  "palette": [
+   "#c0dfe9",
+   "#ffffff",
+   "#ede8e8",
+   "#beff8b",
+   "#d5bafb",
+   "#000000"
+  ],
+  "fond": "clair",
+  "type": "SaaS/tech",
+  "secteur": "jumeau numérique industriel",
+  "style": [
+   "3D/WebGL",
+   "organique/doux",
+   "typographique"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 3,
+  "resume": "Site d'une solution italienne de jumeau numérique qui rend un sujet industriel abstrait doux et tactile : objets 3D en verre et céramique bleu-vert, logo géant vert acide et longs textes déroulés au scroll.",
+  "ambiance": "Bleu-gris glacé, blanc cassé et vert acide en surlignage ; Haas Unica en grand corps très serré ; rythme lent, une idée par écran.",
+  "hero": "Logo géant vert acide en lettres filaires sur toute la largeur, posé sur des disques translucides en rendu 3D, barre de navigation en pilules en bas de l'écran.",
+  "points_forts": [
+   "Logo filaire pleine largeur qui sert de hero et de signature finale",
+   "Textes manifeste en très grand corps révélés ligne à ligne",
+   "Étiquettes en surligneur vert pour nommer chaque brique de l'offre",
+   "Fiches numérotées (données, appareil, application) avec visuel 3D carré et texte qui s'éclaire au scroll",
+   "Navigation compacte en pilules fixée en bas d'écran"
+  ],
+  "a_reprendre_pour": [
+   "SaaS industriel ou IoT qui veut sortir de l'imagerie usine",
+   "deep tech qui doit expliquer un concept en quelques étapes",
+   "identité de marque tech à palette douce"
+  ],
+  "limites": [
+   "Page très longue (21 000 px) pour peu d'informations et aucun CTA visible avant le bas",
+   "Texte gris clair sur fond clair pendant les révélations, peu contrasté",
+   "Pas de preuve (clients, chiffres) sur la page capturée"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Logo filaire pleine largeur au-dessus d'objets 3D translucides sur fond glacé."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-02.jpg",
+    "idee": "Promesse en très grand corps vert acide qui se révèle ligne à ligne sur le visuel."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-04.jpg",
+    "idee": "Paragraphe manifeste noir pleine largeur sur fond blanc cassé, lu au rythme du scroll."
+   },
+   {
+    "categorie": "navigation/menu",
+    "capture": "desktop-05.jpg",
+    "idee": "Sommaire en deux pilules empilées, l'active surlignée en vert, posé sur un objet 3D."
+   },
+   {
+    "categorie": "process/étapes",
+    "capture": "desktop-09.jpg",
+    "idee": "Étapes numérotées : visuel 3D carré à gauche, titre surligné et description qui s'éclaire à droite."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-11.jpg",
+    "idee": "Chaque brique de l'offre incarnée par un objet céramique unique et un sous-titre court."
+   }
+  ]
+ },
+ {
+  "dossier": "125-nrg-build-your-data-center",
+  "nom": "NRG Build Your Data Center",
+  "url": "https://business.nrg.com/campaigns/build-your-data-center/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Barba.js",
+   "CMS Contentful",
+   "Lenis",
+   "Lottie",
+   "Swup",
+   "Virtual scroll",
+   "jQuery"
+  ],
+  "polices": [
+   "Riegla"
+  ],
+  "palette": [
+   "#f6f7f3",
+   "#888888",
+   "#6fe45d",
+   "#ffffff",
+   "#003911",
+   "#261d26"
+  ],
+  "fond": "clair",
+  "type": "industrie/B2B",
+  "secteur": "énergie pour data centers",
+  "style": [
+   "vidéo plein cadre",
+   "typographique",
+   "corporate premium"
+  ],
+  "note_inspiration": 3,
+  "note_transposable": 3,
+  "resume": "Mini-site de campagne d'un énergéticien américain qui vend l'alimentation de data centers comme un parcours en cinq phases, raconté par-dessus une vidéo de couloir de serveurs.",
+  "ambiance": "Blanc cassé puis brun-violet très sombre, accent jaune et vert vif ; Riegla en capitales grasses très serrées ; peu de sections, plein écran.",
+  "hero": "Écran d'entrée sombre avec logo et bouton jaune « entrer », puis titre en capitales noires sur deux lignes sur fond clair, phrase d'accroche à droite et vidéo de serveurs qui monte en carte arrondie.",
+  "points_forts": [
+   "Transition du fond clair vers la vidéo plein cadre par une carte qui s'agrandit au scroll",
+   "Promesse découpée en phrases courtes, mot clé en jaune avec pictogramme",
+   "Bouton en pilule avec jauge verte qui invite à passer à la phase suivante",
+   "Menu qui liste les cinq phases du projet comme un sommaire de parcours"
+  ],
+  "a_reprendre_pour": [
+   "mini-site de campagne B2B à forte valeur",
+   "offre industrielle expliquée en étapes",
+   "landing énergie, infrastructure ou construction"
+  ],
+  "limites": [
+   "Écran d'entrée bloquant avant tout contenu",
+   "La capture s'arrête à l'introduction : les cinq phases interactives n'ont pas été vues",
+   "Aucun formulaire ni contact visible dans la partie capturée"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Écran sombre avec logo et un seul bouton jaune pour entrer dans l'expérience."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Titre en capitales géantes sur fond clair, accroche courte à droite et vidéo qui monte en carte arrondie."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-02.jpg",
+    "idee": "Promesse en phrases courtes sur vidéo de serveurs, mot clé en jaune précédé d'un picto."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "desktop-05.jpg",
+    "idee": "Grand titre d'appel et pilule avec jauge verte pour passer à la phase 1."
+   }
+  ]
+ },
+ {
+  "dossier": "126-meech213",
+  "nom": "Meech213",
+  "url": "https://www.meech213.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Lenis",
+   "Next.js",
+   "React",
+   "React Three Fiber",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL"
+  ],
+  "polices": [
+   "articulat-cf",
+   "Ceraph Roman"
+  ],
+  "palette": [
+   "#141212",
+   "#000000"
+  ],
+  "fond": "sombre",
+  "type": "portfolio",
+  "secteur": "photographe et réalisateur mode",
+  "style": [
+   "photographique",
+   "ludique/expérimental",
+   "minimaliste"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 2,
+  "resume": "Portfolio d'un photographe et réalisateur mode où les images flottent et pivotent sur un fond crème, pilotées par un menu en cadran d'horloge.",
+  "ambiance": "Fond crème quasi vide, photos mode et couvertures de magazines inclinées, typo fine articulat et serif Ceraph pour les titres ; rythme flottant, sans sections.",
+  "hero": "Petites vignettes disposées en arc autour du centre, logo en haut, liens sociaux à droite, et en bas un cadran où les rubriques tournent autour d'une aiguille.",
+  "points_forts": [
+   "Menu circulaire en cadran : les rubriques tournent autour d'une aiguille, l'active en noir",
+   "Galerie libre de photos inclinées qui défilent et se croisent en 3D légère",
+   "Pages projet avec titre incliné et image centrale, navigation précédent / suivant",
+   "Vidéos intégrées dans un format vertical sobre"
+  ],
+  "a_reprendre_pour": [
+   "portfolio de photographe ou réalisateur",
+   "marque mode ou beauté qui veut une galerie libre",
+   "page lookbook ou campagne"
+  ],
+  "limites": [
+   "Navigation en cadran peu lisible et texte gris très pâle",
+   "Aucun contenu textuel ni appel à l'action en dehors d'un lien « Book »",
+   "LCP autour de 7,5 s à cause de la galerie"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Vignettes en arc sur fond crème vide, comme une planche contact posée."
+   },
+   {
+    "categorie": "navigation/menu",
+    "capture": "desktop-01.jpg",
+    "idee": "Rubriques disposées sur un cadran qui tourne autour d'une aiguille en bas de l'écran."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-03.jpg",
+    "idee": "Photos et couvertures inclinées qui flottent et se chevauchent au défilement."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-06.jpg",
+    "idee": "Mélange de portraits noir et blanc et de couvertures couleur pour casser la monotonie."
+   },
+   {
+    "categorie": "fiche produit",
+    "capture": "page1-01.jpg",
+    "idee": "Page projet avec titre en serif incliné à gauche et image géante qui déborde à droite."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "page2-01.jpg",
+    "idee": "Vidéo verticale centrée avec contrôles minimes et liens précédent / suivant sur les bords."
+   }
+  ]
+ },
+ {
+  "dossier": "127-ivress-spin-a-tale",
+  "nom": "IVRESS SPIN A TALE",
+  "url": "https://brand.ivress.co.jp/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Astro",
+   "GSAP",
+   "Howler (audio)",
+   "Lenis",
+   "Lil-GUI/Tweakpane (debug)",
+   "Postprocessing",
+   "React Three Fiber",
+   "ScrollTrigger",
+   "Taxi.js",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL"
+  ],
+  "polices": [
+   "Basilia Compress D",
+   "Roboto",
+   "Josefin Sans",
+   "A-OTF Ryumin Pr6N"
+  ],
+  "palette": [
+   "#000000",
+   "#000203",
+   "#faf5f0",
+   "#ffffff",
+   "#0000ee"
+  ],
+  "fond": "sombre",
+  "type": "luxe/mode",
+  "secteur": "mode japonaise",
+  "style": [
+   "3D/WebGL",
+   "monochrome",
+   "ludique/expérimental"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 1,
+  "resume": "Site de marque d'une maison de mode japonaise pensé comme un conte interactif en 3D, mais la capture n'a enregistré que l'écran de chargement : une petite mascotte filaire et un compteur bloqué à 0 %.",
+  "ambiance": "Noir profond et blanc cassé, mascotte au trait fin, chiffres en Basilia Compress étroite ; les autres polices relevées (Ryumin, Josefin Sans) laissent deviner un mélange de serif japonaise et de capitales espacées.",
+  "hero": "Non visible : écran noir avec une mascotte ronde dessinée au trait et le pourcentage de chargement en dessous.",
+  "points_forts": [
+   "Loader soigné : mascotte au trait fin et compteur en chiffres étroits, cohérent avec l'idée de conte",
+   "Expérience sonore prévue (Howler) et scène 3D post-traitée, d'après la stack",
+   "Version anglaise prévue à côté de la version japonaise"
+  ],
+  "a_reprendre_pour": [
+   "storytelling de marque mode ou artisanat sous forme de conte",
+   "loader à personnage pour une expérience longue"
+  ],
+  "limites": [
+   "Capture cassée : la scène WebGL ne s'est jamais chargée, toutes les captures desktop, internes et mobiles montrent le loader à 0 %",
+   "Une expérience qui dépend entièrement du WebGL bloque tout visiteur dont le navigateur échoue",
+   "Aucun contenu lisible ni CTA hors de l'expérience 3D"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Mascotte au trait fin centrée sur fond noir, compteur de chargement en chiffres étroits."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "mobile-01.jpg",
+    "idee": "Même loader agrandi en mobile, le personnage occupe le centre de l'écran."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "page1-01.jpg",
+    "idee": "La version anglaise reprend le même écran d'attente, preuve que tout passe par la scène 3D."
+   }
+  ]
+ },
+ {
+  "dossier": "128-podium",
+  "nom": "Podium",
+  "url": "https://podium.global/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Datocms",
+   "Flip (GSAP)",
+   "GSAP",
+   "Lenis",
+   "Next.js",
+   "React",
+   "React Three Fiber",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL"
+  ],
+  "polices": [
+   "Futura",
+   "Univers Condensed"
+  ],
+  "palette": [
+   "#000000",
+   "#ffffff",
+   "#c4c4c4"
+  ],
+  "fond": "sombre",
+  "type": "studio/agence",
+  "secteur": "production vidéo sport",
+  "style": [
+   "vidéo plein cadre",
+   "ludique/expérimental",
+   "typographique"
+  ],
+  "note_inspiration": 5,
+  "note_transposable": 3,
+  "resume": "Studio de création et de production vidéo pour marques de sport, dont la home passe d'une tache d'encre qui laisse voir des images à un nuage de vidéos flottantes, puis à une grille de projets très dense.",
+  "ambiance": "Noir et blanc francs, photos et vidéos terreuses, capitales Futura grasses et Univers Condensed en petits labels ; grille en pointillés et pierre 3D comme mascotte.",
+  "hero": "Écran blanc où une tache noire grossit et se déforme, révélant des images à l'intérieur, avec la phrase de positionnement en petites capitales en bas à gauche.",
+  "points_forts": [
+   "Tache d'encre organique qui sert de masque vidéo et de transition vers le noir",
+   "Nuage de vidéos flottantes autour d'une pierre 3D gravée",
+   "Grille de projets en vignettes de tailles variées avec titre, client et année",
+   "Section clients et athlètes en listes compactes sur une grille en pointillés",
+   "CTA final centré sur la pierre 3D, souligné et en capitales"
+  ],
+  "a_reprendre_pour": [
+   "studio vidéo, production ou agence créative",
+   "marque sport outdoor ou running",
+   "portfolio qui veut montrer beaucoup de vidéos sans menu lourd"
+  ],
+  "limites": [
+   "Positionnement écrit en très petit dans le hero, l'animation prend toute l'attention",
+   "Corps de texte à 10 px en mobile",
+   "Aucun formulaire : le contact passe par un lien en fin de page"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Une tache noire apparaît au centre d'un écran blanc avant de grandir."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Tache d'encre déformée qui sert de masque à des images, phrase de positionnement en bas à gauche."
+   },
+   {
+    "categorie": "transition de page",
+    "capture": "desktop-02.jpg",
+    "idee": "Le noir envahit l'écran par une forme ronde pendant que les vidéos apparaissent."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-04.jpg",
+    "idee": "Vignettes de projets de tailles variées sur fond noir, titre, marque et année en petites capitales."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-06.jpg",
+    "idee": "Manifeste en capitales justifiées puis bande de photos de tournage."
+   },
+   {
+    "categorie": "preuve sociale/logos",
+    "capture": "desktop-08.jpg",
+    "idee": "Services, marques et athlètes en listes de texte dans des cartes grises sur grille pointillée."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "desktop-09.jpg",
+    "idee": "Pierre 3D gravée au centre, appel à collaborer souligné en dessous."
+   },
+   {
+    "categorie": "fiche produit",
+    "capture": "page1-01.jpg",
+    "idee": "Page projet ouverte sur une image sombre plein cadre et le titre en capitales géantes."
+   }
+  ]
+ },
+ {
+  "dossier": "129-ten-years-away",
+  "nom": "Ten Years Away",
+  "url": "https://ten.375.studio/en",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Howler (audio)",
+   "Lenis",
+   "Next.js",
+   "React",
+   "React Three Fiber",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL",
+   "WordPress"
+  ],
+  "polices": [
+   "valve"
+  ],
+  "palette": [
+   "#0d1429",
+   "#cce8eb",
+   "#000000"
+  ],
+  "fond": "sombre",
+  "type": "culture/média/événement",
+  "secteur": "roman graphique",
+  "style": [
+   "typographique",
+   "monochrome",
+   "ludique/expérimental"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 1,
+  "resume": "Site-récit d'un roman graphique tiré d'une histoire vraie, organisé par années ; la capture reste bloquée sur l'écran d'entrée où les chiffres de l'année défilent comme un compteur mécanique.",
+  "ambiance": "Bleu nuit grainé, chiffres bleu glacier en grotesque large et très grasse (Valve), mentions minuscules en haut et en bas ; rythme d'attente.",
+  "hero": "Année géante au centre dont les deux derniers chiffres roulent de 2018 à 2025, puis deux boutons fins « entrer avec son » et « entrer sans son ».",
+  "points_forts": [
+   "Compteur d'années à chiffres qui roulent, idée simple et forte pour un récit chronologique",
+   "Choix explicite du son à l'entrée, avec une petite phrase d'humour en bas d'écran",
+   "Texture de grain sur le fond qui évoque le papier imprimé"
+  ],
+  "a_reprendre_pour": [
+   "récit chronologique, rapport annuel ou anniversaire de marque",
+   "intro d'expérience sonore avec choix du son"
+  ],
+  "limites": [
+   "Capture cassée : l'écran d'entrée « avec ou sans son » n'a pas été franchi, aucune page du récit n'est visible",
+   "Aucun contenu indexable (zéro titre balisé) derrière l'écran d'entrée",
+   "Boutons d'entrée très fins et peu contrastés"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Chiffres de l'année qui roulent comme un compteur mécanique au centre de l'écran."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-01.jpg",
+    "idee": "Année arrêtée sur 2025 avec deux boutons fins pour entrer avec ou sans son."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "mobile-02.jpg",
+    "idee": "En mobile, les chiffres glissent verticalement et se décalent pendant le défilement."
+   }
+  ]
+ },
+ {
+  "dossier": "130-il-capo-production",
+  "nom": "IL CAPO PRODUCTION",
+  "url": "https://www.ilcapoproduction.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Prismic",
+   "Lenis",
+   "Next.js",
+   "React",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL"
+  ],
+  "polices": [
+   "HelveticaNeue",
+   "IvarDisplay"
+  ],
+  "palette": [
+   "#000000",
+   "#d60001"
+  ],
+  "fond": "sombre",
+  "type": "studio/agence",
+  "secteur": "production de films mode",
+  "style": [
+   "vidéo plein cadre",
+   "luxe/raffiné",
+   "typographique"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 2,
+  "resume": "Société de production de films pour maisons de luxe dont la home est un défilé de vidéos en gros plans, rythmé par un rouge vif, un griffon héraldique et un logotype géant.",
+  "ambiance": "Noir et rouge sang, gros plans de bijoux, tissus et visages ; logotype Helvetica condensé énorme et petites capitales serif Ivar pour les mentions.",
+  "hero": "Gros plan vidéo d'une bague ornée, griffon rouge en haut au centre et logotype rouge pleine largeur en bas, liens contact et menu dans les coins.",
+  "points_forts": [
+   "Logotype rouge qui occupe toute la largeur par-dessus la vidéo",
+   "Projets en vidéos successives cadrées dans des fenêtres noires ou rouges qui s'ouvrent au scroll",
+   "Nom de la maison cliente en petite capitale rouge au-dessus de chaque film",
+   "Bouton « play » rouge minuscule, cohérent avec la charte"
+  ],
+  "a_reprendre_pour": [
+   "société de production ou réalisateur",
+   "maison de luxe ou joaillier qui veut un showreel en page d'accueil",
+   "campagne vidéo de marque"
+  ],
+  "limites": [
+   "Textes rouges minuscules posés sur la vidéo, presque illisibles",
+   "LCP autour de 9,5 s et aucun texte de présentation",
+   "Contact réduit à un lien dans un coin"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Vidéo en gros plan, emblème rouge en haut et logotype rouge pleine largeur en bas."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-02.jpg",
+    "idee": "Film suivant cadré dans une fenêtre sur fond noir, marque cliente et titre en serif rouge."
+   },
+   {
+    "categorie": "transition de page",
+    "capture": "desktop-03.jpg",
+    "idee": "Un aplat rouge monte et ouvre une fenêtre sur la vidéo du projet suivant."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-05.jpg",
+    "idee": "Gros plan détourné de la marque cliente avec bouton play rouge minuscule au centre."
+   },
+   {
+    "categorie": "fiche produit",
+    "capture": "page1-01.jpg",
+    "idee": "Page projet ouverte en vidéo plein cadre avec un bouton play rouge centré."
+   }
+  ]
+ },
+ {
+  "dossier": "131-wolverine-worldwide",
+  "nom": "Wolverine Worldwide",
+  "url": "https://www.wolverineworldwide.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Lenis",
+   "Locomotive Scroll",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Swup",
+   "Virtual scroll"
+  ],
+  "polices": [
+   "ABCDiatype",
+   "ABCDiatype-Mono"
+  ],
+  "palette": [
+   "#010101",
+   "#ffffff",
+   "#000000",
+   "#757575"
+  ],
+  "fond": "sombre",
+  "type": "industrie/B2B",
+  "secteur": "groupe de chaussures",
+  "style": [
+   "corporate premium",
+   "photographique",
+   "typographique"
+  ],
+  "note_inspiration": 3,
+  "note_transposable": 5,
+  "resume": "Site corporate d'un groupe de marques de chaussures, qui rend une home institutionnelle (marques, rapport annuel, cours de bourse, carrières) vivante grâce à de la vidéo plein cadre et une galerie de vignettes flottantes.",
+  "ambiance": "Noir et blanc tranchés, photos de terrain chaudes ; ABC Diatype en très grand corps serré, Diatype Mono pour les petites étiquettes ; sections bien espacées.",
+  "hero": "Vidéo plein cadre (chaussure en gros plan), signature en trois lignes géantes en bas à gauche, carte « rapport d'impact » en bas à droite, navigation légère en haut.",
+  "points_forts": [
+   "Signature de marque en trois mots empilés, réutilisée sur les pages internes",
+   "Titre des marques entouré de vignettes produits qui flottent et apparaissent au scroll",
+   "Carte rapport annuel avec photo et lien PDF bien mise en avant",
+   "Bloc cours de bourse en grand chiffre, propre et lisible",
+   "Footer noir avec liste des marques et logotype géant sur photo"
+  ],
+  "a_reprendre_pour": [
+   "site corporate de groupe multimarque",
+   "page investisseurs ou rapport annuel",
+   "marque de sport ou lifestyle qui veut un site institutionnel vivant"
+  ],
+  "limites": [
+   "Bannière cookies qui couvre une partie des captures internes",
+   "Peu de place pour une conversion directe : le site sert l'image et le recrutement"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Vidéo plein cadre, signature géante en trois lignes et carte d'actualité en bas à droite."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-02.jpg",
+    "idee": "Paragraphe de mission en colonne étroite décalée à droite, avec un seul bouton discret."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-03.jpg",
+    "idee": "Titre central entouré de petites vignettes produits qui flottent à des profondeurs différentes."
+   },
+   {
+    "categorie": "blog/actualités",
+    "capture": "desktop-04.jpg",
+    "idee": "Carte rapport annuel : photo à gauche, titre et lien de téléchargement sur fond noir."
+   },
+   {
+    "categorie": "chiffres clés",
+    "capture": "desktop-06.jpg",
+    "idee": "Cours de bourse en très grand chiffre, détails de séance en ligne fine en dessous."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "desktop-08.jpg",
+    "idee": "Appel au recrutement en titre centré sur vidéo de coureurs, bouton blanc unique."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-10.jpg",
+    "idee": "Logotype pleine largeur posé sur une photo de rue, mentions légales en mono au-dessus."
+   },
+   {
+    "categorie": "hero",
+    "capture": "page1-01.jpg",
+    "idee": "Page à propos : signature répartie en trois mots sur une vue aérienne de côte."
+   }
+  ]
+ },
+ {
+  "dossier": "132-sui",
+  "nom": "Sui",
+  "url": "https://www.sui.io/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "DrawSVG/MorphSVG",
+   "Flip (GSAP)",
+   "GSAP",
+   "Lenis",
+   "Lottie",
+   "Rive",
+   "ScrollTrigger",
+   "Shopify",
+   "SplitText/SplitType",
+   "Swiper",
+   "Virtual scroll",
+   "Webflow",
+   "jQuery"
+  ],
+  "polices": [
+   "TWK Everett",
+   "TWK Everett Mono"
+  ],
+  "palette": [
+   "#ffffff",
+   "#000000",
+   "#f4f5f7",
+   "#131518",
+   "#298dff",
+   "#6c7584",
+   "#d4d4d4"
+  ],
+  "fond": "clair",
+  "type": "finance/crypto",
+  "secteur": "blockchain",
+  "style": [
+   "dark tech",
+   "3D/WebGL",
+   "swiss/grille"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 4,
+  "resume": "Site d'une blockchain repositionnée sur les paiements d'agents IA, qui alterne effets lumineux bleu électrique sur noir et sections blanches très typographiques, avec une pile technique expliquée brique par brique.",
+  "ambiance": "Noir profond, bleu électrique et blanc ; TWK Everett en grand corps serré, Everett Mono pour les étiquettes ; rythme alterné effet visuel / texte dense.",
+  "hero": "Tunnel de rayons bleus en mouvement autour d'un titre blanc centré, sous-titre court et deux boutons (docs, wallet) collés, bandeau d'annonce bleu au-dessus de la navigation.",
+  "points_forts": [
+   "Tunnel lumineux et rideau de barres bleues qui servent de transition entre les sections",
+   "Manifeste en très grand texte noir sur blanc juste après les logos partenaires",
+   "Liste de garanties avec icônes bleues alignées à droite, très scannable",
+   "Pile technique en cartes filaires numérotées reliées par une ligne pointillée",
+   "Pages produit avec titre centré sur scène 3D bleue et deux boutons d'action"
+  ],
+  "a_reprendre_pour": [
+   "protocole crypto ou fintech technique",
+   "plateforme développeur avec plusieurs produits à présenter",
+   "SaaS infra qui veut un effet visuel fort et des sections lisibles"
+  ],
+  "limites": [
+   "Longues séquences d'effets sans texte (rideau de barres) qui rallongent la page",
+   "Vocabulaire très technique, peu d'appui pour un public non initié",
+   "Bannière cookies sur les pages internes"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Tunnel de rayons bleus en mouvement, titre court centré et deux boutons accolés."
+   },
+   {
+    "categorie": "preuve sociale/logos",
+    "capture": "desktop-02.jpg",
+    "idee": "Bandeau de logos partenaires en gris sur blanc puis manifeste en très grand corps."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-03.jpg",
+    "idee": "Liste de garanties en lignes fines, chacune avec une icône bleue carrée à droite."
+   },
+   {
+    "categorie": "transition de page",
+    "capture": "desktop-04.jpg",
+    "idee": "Rideau de barres verticales bleues qui balaye l'écran entre deux sections."
+   },
+   {
+    "categorie": "process/étapes",
+    "capture": "desktop-07.jpg",
+    "idee": "Briques de la pile en cartes filaires numérotées, illustration isométrique et ligne pointillée qui les relie."
+   },
+   {
+    "categorie": "hero",
+    "capture": "page1-01.jpg",
+    "idee": "Page thématique ouverte sur un couloir lumineux bleu avec titre blanc centré."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "page3-01.jpg",
+    "idee": "Titre produit sur deux lignes, texte court et deux boutons bleus posés sur des plaques 3D."
+   }
+  ]
+ },
+ {
+  "dossier": "133-everswap",
+  "nom": "EverSwap",
+  "url": "https://everswap.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Astro",
+   "CMS Contentful",
+   "Lil-GUI/Tweakpane (debug)",
+   "Postprocessing",
+   "SplitText/SplitType",
+   "Three.js",
+   "WebGL"
+  ],
+  "polices": [
+   "Britti Sans",
+   "Times New Roman",
+   "Feature Display"
+  ],
+  "palette": [
+   "#fbfff4",
+   "#0000ee",
+   "#203727",
+   "#ffffff"
+  ],
+  "fond": "clair",
+  "type": "finance/crypto",
+  "secteur": "protocole DeFi",
+  "style": [
+   "3D/WebGL",
+   "illustratif",
+   "minimaliste"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 2,
+  "resume": "Site d'un protocole DeFi raconté comme un survol de montagnes peintes en 3D : la caméra plonge dans une vallée et suit une rivière de lumière qui porte le message.",
+  "ambiance": "Vert sapin profond, ciel bleu et verts peints à la main façon gouache, serif display très fin (Feature Display) contre une grotesque légère (Britti Sans), très peu de texte par écran.",
+  "hero": "Après un loader en losange avec pourcentage, un pic montagneux peint occupe l'écran et le nom de la marque apparaît en serif géant translucide par-dessus ; seul un bouton « Launch App » en haut à droite.",
+  "points_forts": [
+   "Loader sobre : logo dans un losange et pourcentage, cohérent avec l'univers",
+   "Paysage 3D aux textures peintes, loin des clichés néon de la crypto",
+   "Titre coupé en deux mots de part et d'autre d'un trait vertical, le sous-titre glissé au centre",
+   "Traînée lumineuse qui suit la rivière et guide le regard au fil du scroll",
+   "Pagination verticale en petits losanges à gauche"
+  ],
+  "a_reprendre_pour": [
+   "Fintech ou crypto qui veut se démarquer par la douceur",
+   "Lancement de marque où l'on raconte une seule idée forte",
+   "Marque outdoor ou tourisme de montagne avec moyens 3D"
+  ],
+  "limites": [
+   "Capture limitée à l'intro : page non scrollable (scroll virtuel WebGL), seules 8 vues desktop et aucune page interne",
+   "Presque aucun texte lisible ni CTA hors « Launch App » : rien pour expliquer ou convertir",
+   "Plus de 7 Mo chargés, dont 4,7 Mo d'images de texture"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Logo dans un losange fin et pourcentage de chargement sur aplat vert sapin."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-03.jpg",
+    "idee": "Nom de marque en serif géant semi-transparent posé sur un sommet peint."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-06.jpg",
+    "idee": "Titre en deux mots écartés, sous-titre minuscule logé dans un losange entre les deux."
+   },
+   {
+    "categorie": "curseur/micro-interaction",
+    "capture": "desktop-07.jpg",
+    "idee": "Traînée de lumière qui suit la rivière et relie les sections pendant le survol."
+   },
+   {
+    "categorie": "navigation/menu",
+    "capture": "desktop-05.jpg",
+    "idee": "Pagination en losanges à gauche et un seul bouton d'action en haut à droite."
+   }
+  ]
+ },
+ {
+  "dossier": "134-digitalists",
+  "nom": "digitalists",
+  "url": "https://digitalists.at/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Barba.js",
+   "GSAP",
+   "Lenis",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Vue",
+   "WebGL",
+   "WordPress",
+   "jQuery"
+  ],
+  "polices": [
+   "PP Neue Montreal",
+   "wasted",
+   "PP Fraktion Mono"
+  ],
+  "palette": [
+   "#f1e500",
+   "#000000",
+   "#ffffff",
+   "#fafafa",
+   "#e5e7eb",
+   "#e6e4c7"
+  ],
+  "fond": "clair",
+  "type": "studio/agence",
+  "secteur": "agence web WordPress",
+  "style": [
+   "typographique",
+   "dark tech",
+   "coloré/pop"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 2,
+  "resume": "Agence web autrichienne (WordPress, e-commerce, marque) au thème jaune citron et noir ; la capture est entièrement masquée par la fenêtre de consentement cookies.",
+  "ambiance": "Jaune citron #F1E500, noir et blanc, PP Neue Montreal en grand corps et PP Fraktion Mono pour les labels ; on devine une photo sombre plein cadre derrière le texte d'accroche.",
+  "hero": "Photo sombre plein écran avec la phrase de promesse en gros caractères gris en bas à gauche, navigation fine en haut ; tout est recouvert par la modale de consentement.",
+  "points_forts": [
+   "Charte réduite à un jaune vif et du noir, très reconnaissable",
+   "Accroche en phrase longue et grand corps plutôt qu'un slogan",
+   "Page Lösungen organisée en liste numérotée de besoins clients",
+   "Page « Wir sind » avec pavés de couleur pleine à côté du titre"
+  ],
+  "a_reprendre_pour": [
+   "Agence locale qui veut une charte forte en deux couleurs",
+   "Site de services organisé par problème client"
+  ],
+  "limites": [
+   "Capture cassée : la modale cookies Borlabs couvre toutes les vues desktop, mobiles et internes",
+   "Impossible de juger les animations, les transitions ni la plupart des sections"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Promesse en phrase longue, grand corps gris, posée en bas à gauche d'une photo sombre (visible derrière la modale)."
+   },
+   {
+    "categorie": "liste/index",
+    "capture": "page1-01.jpg",
+    "idee": "Solutions classées en liste numérotée par besoin client sous un grand titre."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "page3-01.jpg",
+    "idee": "Titre géant « nous sommes » avec pavés de couleur vive en guise d'illustration."
+   }
+  ]
+ },
+ {
+  "dossier": "135-rpa-comunicacion",
+  "nom": "RPA COMUNICACION",
+  "url": "https://rpacomunicacion.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "DrawSVG/MorphSVG",
+   "GSAP",
+   "Lenis",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Swiper",
+   "Swup",
+   "Virtual scroll",
+   "WordPress"
+  ],
+  "polices": [
+   "Inter",
+   "Exat-Bold"
+  ],
+  "palette": [
+   "#01065b",
+   "#ff514d",
+   "#868eff",
+   "#560900",
+   "#1a3526",
+   "#92ff73",
+   "#ff58ac"
+  ],
+  "fond": "sombre",
+  "type": "studio/agence",
+  "secteur": "événementiel et communication",
+  "style": [
+   "coloré/pop",
+   "typographique",
+   "vidéo plein cadre"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 3,
+  "resume": "Agence espagnole d'événements et d'expériences de marque dont le site joue avec une forme polygonale qui sert de masque vidéo puis change de couleur pour chaque service.",
+  "ambiance": "Bleu marine profond, lavande, rouge corail, vert acide et rose vif ; Exat en gras pour le logo et le motif répété, Inter pour les textes ; rythme rapide et très coloré.",
+  "hero": "Sur fond marine, une forme polygonale découpe une vidéo d'événement ; les mots de la signature se placent autour du masque, avec un lien « Saltar intro » en bas.",
+  "points_forts": [
+   "Un seul motif graphique (le polygone) qui sert de masque vidéo, puis de pastille de service",
+   "Paragraphe de présentation géant qui se colore mot à mot au scroll",
+   "Chaque service change la couleur et la silhouette de la forme",
+   "Logo répété en motif plein écran pour l'intro et les transitions",
+   "Signature déclinée selon la section (« Vamos con… ») en bas à droite"
+  ],
+  "a_reprendre_pour": [
+   "Agence événementielle ou de production",
+   "Marque jeune qui veut un système graphique simple et décliné",
+   "Page services où chaque offre a sa couleur"
+  ],
+  "limites": [
+   "Bannière cookies présente sur la plupart des vues (coin bas gauche)",
+   "Aucun H1, très peu de contenu lisible par écran et plus de 50 Mo chargés",
+   "Animations longues avant d'arriver aux informations"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Forme polygonale qui masque une vidéo d'événement, mots de la signature autour."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-02.jpg",
+    "idee": "Présentation en paragraphe géant qui passe de lavande à blanc au fil du scroll."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-04.jpg",
+    "idee": "Showreel vidéo plein cadre avec curseur en forme de logo."
+   },
+   {
+    "categorie": "section épinglée",
+    "capture": "desktop-08.jpg",
+    "idee": "Forme fixe au centre qui change de couleur et de contour à chaque service."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "page1-01.jpg",
+    "idee": "Nom de l'agence répété en motif plein écran comme transition entre pages."
+   },
+   {
+    "categorie": "blog/actualités",
+    "capture": "page2-01.jpg",
+    "idee": "Articles en vignettes alignées sur une ligne, titre de rubrique en lavande."
+   }
+  ]
+ },
+ {
+  "dossier": "136-balmoral",
+  "nom": "Balmoral",
+  "url": "https://www.balmoralrunning.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Contentful",
+   "Locomotive Scroll",
+   "Shopify",
+   "Swiper",
+   "jQuery"
+  ],
+  "polices": [
+   "FTKunstGrotesk",
+   "ABCArizonaMix"
+  ],
+  "palette": [
+   "#eaeaec",
+   "#000000",
+   "#ffffff",
+   "#1e1e4c",
+   "#b8e8ff",
+   "#171614"
+  ],
+  "fond": "clair",
+  "type": "e-commerce",
+  "secteur": "vêtements de running",
+  "style": [
+   "photographique",
+   "minimaliste",
+   "éditorial"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 3,
+  "resume": "Boutique Shopify d'une marque canadienne de vêtements de course : grilles produits sur fond gris clair et grandes photos d'ambiance hivernales ; la capture est masquée par un sélecteur de pays.",
+  "ambiance": "Gris perle, noir et blanc, bandeau rouge en biais dans l'en-tête, FT Kunst Grotesk pour l'interface et ABC Arizona Mix en serif pour les titres de pages.",
+  "hero": "Photo plein écran d'une ruelle enneigée, nom de marque en serif centré et « Winter 26 » en bas à gauche, navigation fine en haut.",
+  "points_forts": [
+   "Grilles produits sur fond gris uniforme, mannequins cadrés à l'identique",
+   "Sections par famille (T-shirts, Bottoms) avec un lien « Shop » discret",
+   "Titres de pages internes en serif sur grandes photos d'ambiance",
+   "Mobile : produits en deux colonnes avec prix et pastilles couleur"
+  ],
+  "a_reprendre_pour": [
+   "E-commerce textile premium",
+   "Marque sportive qui veut une image sobre plutôt que technique"
+  ],
+  "limites": [
+   "Capture cassée : la fenêtre de choix pays et langue et la bannière cookies couvrent toutes les vues",
+   "LCP autour de 8 s à cause de l'image de promotion",
+   "La troisième page interne est un écran de connexion Shop"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Photo de campagne plein écran, nom de collection en bas à gauche."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-01.jpg",
+    "idee": "Rangées de produits par famille sur fond gris, cadrage identique pour tous les mannequins."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "page2-01.jpg",
+    "idee": "Titre serif sur photo d'atelier puis texte de marque en colonne étroite."
+   }
+  ]
+ },
+ {
+  "dossier": "137-indigo-laboratory",
+  "nom": "Indigo Laboratory",
+  "url": "https://indigo-laboratory.it/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Curtains.js",
+   "GSAP",
+   "Lenis",
+   "Nuxt",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Svelte",
+   "Swiper",
+   "Virtual scroll",
+   "Vue",
+   "WebGL"
+  ],
+  "polices": [
+   "Hanken Grotesk",
+   "IBM Plex Mono",
+   "Palette Mosaic"
+  ],
+  "palette": [
+   "#ffffff",
+   "#6a15ff",
+   "#030303",
+   "#f4f3eb",
+   "#b1b3c3"
+  ],
+  "fond": "clair",
+  "type": "luxe/mode",
+  "secteur": "bijouterie artisanale",
+  "style": [
+   "photographique",
+   "minimaliste",
+   "ludique/expérimental"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 1,
+  "resume": "Expérience narrative d'une maison de bijoux italienne en cinq contes sonores ; la capture reste bloquée sur l'écran d'entrée flouté.",
+  "ambiance": "Blanc, violet électrique #6A15FF, noir et crème ; Hanken Grotesk et IBM Plex Mono, photos de bijoux et de peau sur fond bleu gris.",
+  "hero": "Écran d'entrée : arrière-plan flouté (bijoux alignés, buste), phrase d'accueil centrée, bouton « Enter the experience » surligné et lien « continuer sans son » en bas.",
+  "points_forts": [
+   "Écran d'entrée qui propose le son ou le silence, honnête sur l'expérience",
+   "Arrière-plan flou qui laisse deviner le contenu derrière la porte",
+   "Structure en cinq chapitres thématiques (Rhythm, Pulse, Whisper…)"
+  ],
+  "a_reprendre_pour": [
+   "Lancement de collection pour une marque de bijoux ou d'objets",
+   "Récit de marque en chapitres avec ambiance sonore"
+  ],
+  "limites": [
+   "Capture cassée : l'écran « Enter the experience » n'a pas été franchi, toutes les vues sont identiques",
+   "Expérience fermée derrière un clic et du son, aucune voie directe vers un achat",
+   "LCP autour de 7 s et 22 Mo d'images"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Logo flouté sur noir puis phrase d'accueil et choix avec ou sans son."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Porte d'entrée floutée qui laisse deviner la collection derrière le bouton."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "mobile-01.jpg",
+    "idee": "Sur mobile, même porte d'entrée avec bouton encadré et lien sans son en pied d'écran."
+   }
+  ]
+ },
+ {
+  "dossier": "138-gucci-mystery-unfolds",
+  "nom": "Gucci Mystery Unfolds",
+  "url": "https://lafamigliamysteryunfolds.gucci.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Howler (audio)",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Vue"
+  ],
+  "polices": [
+   "Gucci Serif",
+   "Gucci Sans Pro",
+   "ui-sans-serif"
+  ],
+  "palette": [
+   "#fef1e1",
+   "#000000"
+  ],
+  "fond": null,
+  "type": "campagne/expérience",
+  "secteur": "jeu de marque mode",
+  "style": [
+   "luxe/raffiné",
+   "illustratif",
+   "monochrome"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 1,
+  "resume": "Mini-site de jeu narratif à base d'IA pour une maison de luxe italienne ; tout le contenu est derrière une connexion, la capture s'arrête à l'écran d'accueil.",
+  "ambiance": "Nuit noire et lumières dorées d'un manoir illustré, Gucci Serif en capitales crème, bouton blanc unique.",
+  "hero": "Illustration d'un manoir éclairé derrière une grille, logo en haut, titre du jeu en serif capitales au centre bas, bouton « Connexion » et sélecteur de langue.",
+  "points_forts": [
+   "Illustration de décor très soignée qui pose l'intrigue en une image",
+   "Écran d'accueil réduit à l'essentiel : titre, accroche, un bouton",
+   "Version mobile recadrée sur la grille et l'allée du manoir"
+  ],
+  "a_reprendre_pour": [
+   "Jeu ou concours de marque avec inscription obligatoire",
+   "Page d'attente d'une campagne narrative"
+  ],
+  "limites": [
+   "Capture cassée : contenu derrière une connexion, toutes les vues montrent le même écran et la page interne est vide",
+   "Aucun contenu accessible sans compte"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Décor illustré nocturne, titre serif crème et un seul bouton de connexion."
+   },
+   {
+    "categorie": "formulaire/contact",
+    "capture": "mobile-02.jpg",
+    "idee": "Écran de connexion mobile cadré sur la grille du manoir, bouton blanc bien détaché."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Bannière cookies translucide posée sur le décor sans le casser."
+   }
+  ]
+ },
+ {
+  "dossier": "139-fauna-robotics",
+  "nom": "Fauna Robotics",
+  "url": "https://faunarobotics.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Rive",
+   "ScrollTrigger",
+   "Splide",
+   "SplitText/SplitType",
+   "Swiper",
+   "WebGL",
+   "Webflow",
+   "jQuery"
+  ],
+  "polices": [
+   "Matter"
+  ],
+  "palette": [
+   "#ece4d7",
+   "#180102",
+   "#dbb154",
+   "#63a4bc",
+   "#a7625a",
+   "#f8f0e3",
+   "#aca396",
+   "#f16b46"
+  ],
+  "fond": "clair",
+  "type": "produit/marque",
+  "secteur": "robotique humanoïde",
+  "style": [
+   "coloré/pop",
+   "illustratif",
+   "photographique",
+   "organique/doux"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 5,
+  "resume": "Site d'une start-up new-yorkaise de robots humanoïdes qui rend la robotique sympathique : fond crème, formes géométriques colorées et vidéos du robot dans des lieux du quotidien.",
+  "ambiance": "Crème chaud, bordeaux presque noir, ocre, bleu canard, vieux rose et vert d'eau, orange pour l'action ; une seule police (Matter), cartes très arrondies.",
+  "hero": "Titre centré sur deux lignes au-dessus d'une grande vidéo arrondie du robot dans un bureau, navigation en pilule et bouton orange « Request Robot » en haut à droite.",
+  "points_forts": [
+   "Bouton orange « Request Robot » unique, toujours visible",
+   "Bento de cartes arrondies mêlant icônes, rendus produit et photos",
+   "Secteurs d'usage illustrés par des formes géométriques imbriquées en couleur",
+   "Pied de page en personnages faits de formes simples, réutilisant les icônes",
+   "Galerie de vidéos en accéléré (x8) pour montrer le robot en action"
+  ],
+  "a_reprendre_pour": [
+   "Produit tech ou hardware qui doit paraître accessible",
+   "Start-up deeptech qui vise aussi le grand public",
+   "Landing B2B avec un CTA unique de demande"
+  ],
+  "limites": [
+   "Poids vidéo élevé (près de 21 Mo au total)",
+   "Peu de chiffres ou de preuves concrètes sur la page d'accueil"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Titre centré court et grande vidéo produit en carte arrondie, CTA orange dans la navigation."
+   },
+   {
+    "categorie": "preuve sociale/logos",
+    "capture": "desktop-02.jpg",
+    "idee": "Logos clients dans des pilules grises qui défilent sous la vidéo."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-05.jpg",
+    "idee": "Bento de cartes crème avec icône animée, rendu 3D d'un détail du produit et photos."
+   },
+   {
+    "categorie": "liste/index",
+    "capture": "desktop-06.jpg",
+    "idee": "Secteurs d'usage représentés par des formes géométriques colorées qui s'emboîtent."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-10.jpg",
+    "idee": "Bandeau de vidéos verticales en accéléré avec mention x8, CTA juste dessous."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-11.jpg",
+    "idee": "Personnages composés des formes de la charte au-dessus du pied de page."
+   },
+   {
+    "categorie": "blog/actualités",
+    "capture": "page3-01.jpg",
+    "idee": "Article à la une en image arrondie avec tag, date et bouton « Read more »."
+   }
+  ]
+ },
+ {
+  "dossier": "140-elva",
+  "nom": "Elva",
+  "url": "https://elva-labs.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "ScrollTrigger",
+   "Three.js",
+   "WebGL"
+  ],
+  "polices": [
+   "Neue Haas Grotesk Display Pro"
+  ],
+  "palette": [
+   "#ffffff",
+   "#9e9e9e",
+   "#000000",
+   "#b3b3b3",
+   "#0000ee"
+  ],
+  "fond": "clair",
+  "type": "SaaS/tech",
+  "secteur": "app vidéo IA",
+  "style": [
+   "dark tech",
+   "photographique",
+   "typographique"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 3,
+  "resume": "Site d'une app mobile qui monte les vidéos avec l'IA : un téléphone au centre de l'écran sert de fenêtre sur des portraits lumineux, sur fond de texte géant flouté.",
+  "ambiance": "Noir profond, portraits chauds dorés, texte blanc ; Neue Haas Grotesk Display en grand corps serré, reprises floues et dédoublées du texte en arrière-plan.",
+  "hero": "Maquette de téléphone centrée dont l'écran laisse voir un visage en gros plan ; titre blanc sur trois lignes dans le téléphone et même phrase géante floutée derrière.",
+  "points_forts": [
+   "Le cadre du téléphone sert de masque qui s'agrandit jusqu'au plein écran",
+   "Texte géant flouté en arrière-plan qui répète le message du premier plan",
+   "Passage du portrait unique à une mosaïque de bulles pour illustrer le montage",
+   "Deux CTA constants en haut à droite : menu et « Try Yourself »"
+  ],
+  "a_reprendre_pour": [
+   "Landing d'application mobile grand public",
+   "Produit IA créatif qui veut de l'émotion plutôt que des captures d'écran"
+  ],
+  "limites": [
+   "CLS de 0,65 : la mise en page saute au chargement",
+   "Texte flou superposé parfois illisible, surtout sur mobile",
+   "Pas de H1 ni de bouton de téléchargement évident"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-02.jpg",
+    "idee": "Téléphone centré comme fenêtre sur un portrait, titre dedans et texte géant flouté derrière."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-04.jpg",
+    "idee": "Message repris en arrière-plan en grand, flou et dédoublé, comme un écho."
+   },
+   {
+    "categorie": "section épinglée",
+    "capture": "desktop-06.jpg",
+    "idee": "Le masque du téléphone s'ouvre sur le plein écran pendant que le titre change."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-11.jpg",
+    "idee": "Mosaïque de bulles vidéo dans l'écran du téléphone pour montrer le tri des rushs."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "page1-01.jpg",
+    "idee": "Titre en deux lignes sur grand mot fantôme, fil d'Ariane et deux boutons."
+   }
+  ]
+ },
+ {
+  "dossier": "141-sakazuki",
+  "nom": "sakazuki",
+  "url": "https://sakazuki.io/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Lenis",
+   "Next.js",
+   "React",
+   "Swup",
+   "Virtual scroll",
+   "WebGL",
+   "jQuery"
+  ],
+  "polices": [
+   "hagrid-text",
+   "hagrid"
+  ],
+  "palette": [
+   "#000000",
+   "#c30d23",
+   "#e1d6ce",
+   "#f3eae4",
+   "#ffffff"
+  ],
+  "fond": "sombre",
+  "type": "autre",
+  "secteur": "club privé culture japonaise",
+  "style": [
+   "luxe/raffiné",
+   "photographique",
+   "éditorial"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 3,
+  "resume": "Club d'adhésion Web3 adossé à un groupe de spiritueux japonais, qui alterne photos sombres chaudes et pages beige éditoriales numérotées pour raconter artisans et expériences rares.",
+  "ambiance": "Ambre, noir, rouge laque #C30D23 et beige papier ; Hagrid en très grand corps, petits textes centrés, horloge « Japan » et liens réseaux entre parenthèses en pied d'écran.",
+  "hero": "Photo floue de whisky ambré plein écran, nom en grande grotesque au centre encadré de deux petits blocs de texte, flèche-logo en haut et bouton « Mint » fléché en bas à droite.",
+  "points_forts": [
+   "Cadre d'interface fixe : menu en haut, réseaux, heure du Japon et CTA en bas",
+   "Titre où un pictogramme remplace une lettre",
+   "Sections numérotées 01, 02 avec mot-clé entre parenthèses, photo verticale et phrase en grand",
+   "Boutique filtrée par pastilles et fiche œuvre éditoriale"
+  ],
+  "a_reprendre_pour": [
+   "Marque de spiritueux ou d'artisanat haut de gamme",
+   "Club ou programme d'adhésion premium",
+   "Récit de marque en chapitres numérotés"
+  ],
+  "limites": [
+   "LCP autour de 5 s à cause du logo image du hero",
+   "Vocabulaire Web3 (mint, wallet) qui coupe le grand public",
+   "Petits textes centrés peu lisibles sur photo"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Photo ambrée floue, nom géant centré flanqué de deux micro-textes, CTA fléché en bas."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-03.jpg",
+    "idee": "Titre sur trois lignes où un pictogramme de la marque remplace une lettre."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "desktop-05.jpg",
+    "idee": "Manifeste en paragraphe centré sur gros plan de nature dans le noir."
+   },
+   {
+    "categorie": "section épinglée",
+    "capture": "desktop-08.jpg",
+    "idee": "Chapitres numérotés en très grand, mot-clé entre parenthèses, photo verticale au centre."
+   },
+   {
+    "categorie": "navigation/menu",
+    "capture": "desktop-10.jpg",
+    "idee": "Cadre fixe : réseaux entre parenthèses, heure locale et bouton d'action en pied d'écran."
+   },
+   {
+    "categorie": "liste/index",
+    "capture": "page2-01.jpg",
+    "idee": "Boutique avec titre géant et filtres en pastilles, produits en cartes blanches."
+   },
+   {
+    "categorie": "fiche produit",
+    "capture": "page3-01.jpg",
+    "idee": "Fiche d'œuvre en carte papier : titre, tag, image et récit historique en colonne."
+   }
+  ]
+ },
+ {
+  "dossier": "142-crav-burgers",
+  "nom": "Crav Burgers",
+  "url": "https://www.cravburgers.shop/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "DrawSVG/MorphSVG",
+   "GSAP",
+   "Lenis",
+   "Next.js",
+   "React",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Virtual scroll"
+  ],
+  "polices": [
+   "Mouse Memoirs",
+   "Modak"
+  ],
+  "palette": [
+   "#ffd750",
+   "#f91814",
+   "#f5e3cd",
+   "#ffffff",
+   "#000000",
+   "#1b1b1b",
+   "#f4a804"
+  ],
+  "fond": "clair",
+  "type": "food/boisson",
+  "secteur": "burger artisanal",
+  "style": [
+   "coloré/pop",
+   "illustratif",
+   "typographique"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 4,
+  "resume": "Site d'une enseigne de smash burgers qui mélange photos de burgers en très gros plan, mascottes en stickers et titres condensés géants, avec des transitions de couleur en vagues entre chaque section.",
+  "ambiance": "Rouge vif, jaune moutarde et crème ; titres condensés très gras en capitales rouges, petites étiquettes inclinées façon sticker ; rythme rapide, une couleur de fond par section.",
+  "hero": "Titre géant sur toute la largeur avec un burger détouré posé par-dessus, logo jaune bombé en bas, étiquettes inclinées autour et deux petits textes descriptifs aux coins inférieurs.",
+  "points_forts": [
+   "Séparations en vagues qui font glisser une couleur de fond dans la suivante",
+   "Stickers et mascottes dessinées qui donnent une voix de marque sans texte",
+   "Ingrédients détourés (salade, tomate, steak) qui débordent des titres",
+   "Carte du menu en grille de cartes avec prix et nappe à carreaux en bas",
+   "Section « voyage » en chemin pointillé reliant des photos de clients par ville"
+  ],
+  "a_reprendre_pour": [
+   "restaurant, fast-food ou food truck à forte personnalité",
+   "marque de snacking ou boisson grand public",
+   "landing de lancement produit alimentaire coloré"
+  ],
+  "limites": [
+   "LCP autour de 5 s à cause des grosses photos",
+   "La bannière cookies reste collée en bas de chaque écran pendant la capture",
+   "Titres coupés par les ingrédients parfois difficiles à lire"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Titre plein cadre avec le produit détouré posé dessus et des étiquettes inclinées en guise d'accroches."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-04.jpg",
+    "idee": "Fond rouge plein, titre crème centré et mascottes stickers sur les côtés pour un argument unique."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-07.jpg",
+    "idee": "Ingrédients détourés qui chevauchent les lettres du titre pendant le défilement."
+   },
+   {
+    "categorie": "carte/géographie",
+    "capture": "desktop-09.jpg",
+    "idee": "Chemin pointillé avec un avion qui relie des photos de clients étiquetées par ville."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "desktop-12.jpg",
+    "idee": "Grand titre, illustration de mascotte et photo client côte à côte avec un bouton commande rouge."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-13.jpg",
+    "idee": "Logo bombé géant en bas de page avec des ingrédients qui flottent autour."
+   },
+   {
+    "categorie": "fiche produit",
+    "capture": "page1-03.jpg",
+    "idee": "Grille de cartes produit avec prix, survol révélant la fiche nutritionnelle."
+   },
+   {
+    "categorie": "formulaire/contact",
+    "capture": "page3-01.jpg",
+    "idee": "Formulaire minimal sur fond rouge plein encadré de deux stickers mascottes."
+   }
+  ]
+ },
+ {
+  "dossier": "143-tresmares-capital",
+  "nom": "Tresmares Capital",
+  "url": "https://www.tresmarescapital.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Barba.js",
+   "GSAP",
+   "Lenis",
+   "Lil-GUI/Tweakpane (debug)",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Taxi.js",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL",
+   "WordPress",
+   "jQuery"
+  ],
+  "polices": [
+   "PP Neue Montreal",
+   "PP Fragment Serif"
+  ],
+  "palette": [
+   "#ffffff",
+   "#2b2b2b",
+   "#d5d5d5",
+   "#000000",
+   "#f7f7f7",
+   "#aaaaaa",
+   "#e41613"
+  ],
+  "fond": "clair",
+  "type": "finance/crypto",
+  "secteur": "private equity",
+  "style": [
+   "swiss/grille",
+   "corporate premium",
+   "minimaliste"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 4,
+  "resume": "Site d'un fonds d'investissement pour PME qui sort du registre bancaire attendu : photos de plantes en noir et blanc traversées de formes géométriques rouges, une par stratégie d'investissement.",
+  "ambiance": "Blanc et gris clair, noir pour le texte, rouge vif en accent unique ; PP Neue Montreal serrée pour les titres, PP Fragment Serif rouge pour les chiffres ; beaucoup d'air.",
+  "hero": "Montagne en noir et blanc dans la brume sur fond blanc, titre noir sur trois lignes en escalier à gauche, petit texte et lien vers les solutions en bas à droite.",
+  "points_forts": [
+   "Chaque stratégie a sa forme rouge (croix, demi-cercles, maison) mêlée à une plante en niveaux de gris",
+   "Chiffres clés en serif rouge dans une grille de cellules filetées",
+   "Phrases dont la fin s'éclaircit progressivement, révélée au défilement",
+   "Frise chronologique avec une année géante en serif rouge",
+   "Équipe en portraits noir et blanc alignés sur fond gris"
+  ],
+  "a_reprendre_pour": [
+   "fonds d'investissement, cabinet de conseil ou banque d'affaires",
+   "site institutionnel B2B qui veut une identité forte avec une seule couleur",
+   "présentation de plusieurs offres avec un visuel signature par offre"
+  ],
+  "limites": [
+   "Aucun appel à l'action visible hors du portail investisseurs",
+   "Bannière cookies sombre en bas de tous les écrans de la capture",
+   "Textes très petits sur les fiches stratégies"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Paysage noir et blanc estompé, titre en escalier et sous-texte décalé en bas à droite."
+   },
+   {
+    "categorie": "chiffres clés",
+    "capture": "desktop-03.jpg",
+    "idee": "Grille de cellules filetées avec des chiffres serif rouges et une légende minuscule."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-06.jpg",
+    "idee": "Une offre par écran : nom en grand, forme rouge et plante photographiée en superposition, données clés à droite."
+   },
+   {
+    "categorie": "carte/géographie",
+    "capture": "desktop-10.jpg",
+    "idee": "Carte d'Europe grisée avec photos de villes en arc de cercle au-dessus."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "desktop-12.jpg",
+    "idee": "Portraits noir et blanc en colonnes, nom et rôle affichés au survol."
+   },
+   {
+    "categorie": "process/étapes",
+    "capture": "page1-01.jpg",
+    "idee": "Année de création en serif rouge géant coupée par une photo au centre."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "page3-01.jpg",
+    "idee": "Portefeuille en grille de logos avec filtres par stratégie, état, géographie et secteur."
+   }
+  ]
+ },
+ {
+  "dossier": "144-serve-robotics",
+  "nom": "Serve Robotics",
+  "url": "https://www.serverobotics.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Sanity",
+   "Embla",
+   "Lenis",
+   "React",
+   "Virtual scroll"
+  ],
+  "polices": [
+   "Roobert"
+  ],
+  "palette": [
+   "#0f4233",
+   "#cee8e1",
+   "#ffc942",
+   "#ffffff",
+   "#61e5c0",
+   "#083031"
+  ],
+  "fond": "sombre",
+  "type": "auto/mobilité",
+  "secteur": "robots de livraison",
+  "style": [
+   "minimaliste",
+   "photographique",
+   "organique/doux"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 4,
+  "resume": "Site d'une entreprise de robots de livraison autonomes qui fait des « yeux » du robot le fil conducteur : deux anneaux verts lumineux qui deviennent motif, transition et cadre des titres.",
+  "ambiance": "Blanc, vert forêt et vert menthe lumineux, jaune en touche ; Roobert en graisse légère ; rythme calme avec de grands blancs et le robot détouré.",
+  "hero": "Vidéo plein cadre du robot dans la rue avec son nom sur le flanc, titre blanc en bas à gauche, petite étiquette au-dessus et navigation en pilule blanche en haut.",
+  "points_forts": [
+   "Les deux yeux du robot isolés en anneaux flous servent de transition après le hero",
+   "Robot détouré qui se déplace d'une section à l'autre au défilement",
+   "Bande de logos partenaires en cellules sobres",
+   "Valeurs présentées une à une avec une photo à droite et une ligne de progression à gauche",
+   "Footer vert foncé précédé d'un bandeau jaune de feedback"
+  ],
+  "a_reprendre_pour": [
+   "startup hardware ou robotique",
+   "produit physique avec une forme ou un détail iconique à exploiter",
+   "mobilité urbaine ou logistique du dernier kilomètre"
+  ],
+  "limites": [
+   "Longs écrans presque vides entre les sections (page de près de 20 000 px)",
+   "Peu d'appels à l'action sur l'accueil, un seul bouton discret"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Vidéo plein cadre du produit en situation réelle, titre court en bas à gauche."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-04.jpg",
+    "idee": "Deux anneaux lumineux reprenant un détail du produit derrière une phrase centrée."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "desktop-08.jpg",
+    "idee": "Produit détouré à gauche, phrase d'argument et bouton menthe à droite sur fond blanc."
+   },
+   {
+    "categorie": "preuve sociale/logos",
+    "capture": "desktop-10.jpg",
+    "idee": "Logos partenaires en couleur dans une rangée de cellules filetées."
+   },
+   {
+    "categorie": "section épinglée",
+    "capture": "desktop-12.jpg",
+    "idee": "Valeurs qui défilent à gauche avec une barre de progression verticale, photo changeante à droite."
+   },
+   {
+    "categorie": "footer",
+    "capture": "page3-02.jpg",
+    "idee": "Bandeau jaune de feedback avec bouton, puis footer vert foncé en colonnes."
+   }
+  ]
+ },
+ {
+  "dossier": "145-hubtown",
+  "nom": "Hubtown",
+  "url": "https://hubtown.co.in/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Barba.js",
+   "CMS Sanity",
+   "GSAP",
+   "Lenis",
+   "Lil-GUI/Tweakpane (debug)",
+   "Nuxt",
+   "Postprocessing",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Theatre.js",
+   "Three.js",
+   "Virtual scroll",
+   "Vue",
+   "WebGL"
+  ],
+  "polices": [
+   "Commit Mono",
+   "ui-sans-serif",
+   "Grotesk Bold"
+  ],
+  "palette": [
+   "#020a18",
+   "#d5e0ff",
+   "#000000",
+   "#020a19"
+  ],
+  "fond": "sombre",
+  "type": "immobilier/architecture",
+  "secteur": "promotion immobilière",
+  "style": [
+   "dark tech",
+   "3D/WebGL"
+  ],
+  "note_inspiration": 3,
+  "note_transposable": 1,
+  "resume": "Site d'un promoteur immobilier indien construit comme une expérience WebGL : lignes de lumière bleues sur fond nuit et carte 3D des projets à explorer à la souris.",
+  "ambiance": "Bleu nuit presque noir, lignes lumineuses bleu-vert, texte bleu pâle ; Commit Mono pour les labels, grotesque gras en capitales pour les titres.",
+  "hero": "Non visible : l'accueil reste bloqué sur un écran de chargement en pointillés après le choix du son ; les pages internes montrent des flux lumineux et des titres capitales centrés.",
+  "points_forts": [
+   "Flux de lumière en courbes qui évoquent routes et rivières",
+   "Mode d'emploi de la carte en trois cartes (défiler, glisser, cliquer)",
+   "Titres empilés en capitales qui s'effacent dans le fond"
+  ],
+  "a_reprendre_pour": [
+   "promoteur qui veut présenter un portefeuille de projets sur une carte",
+   "campagne de marque immobilière haut de gamme"
+  ],
+  "limites": [
+   "Capture cassée : écran d'entrée « son » puis chargeur bloquant, aucune image de l'accueil ni du mobile",
+   "Aucune balise H1, page non défilable, CLS élevé (0,48)",
+   "Navigation et contenu entièrement dépendants du WebGL"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "page1-02.jpg",
+    "idee": "Logo en lettres pixelisées qui se construit sur fond nuit pendant le chargement."
+   },
+   {
+    "categorie": "hero",
+    "capture": "page1-04.jpg",
+    "idee": "Titre capitales centré posé sur des flux de lumière en courbe."
+   },
+   {
+    "categorie": "carte/géographie",
+    "capture": "page2-03.jpg",
+    "idee": "Carte 3D sombre précédée d'un mode d'emploi en trois gestes et d'un bouton d'entrée."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "page3-04.jpg",
+    "idee": "Mots-clés empilés en capitales translucides au-dessus d'un fleuve de lumière, bloc vision en bas à gauche."
+   }
+  ]
+ },
+ {
+  "dossier": "146-pacome-pertant-portfolio",
+  "nom": "Pacome Pertant Portfolio",
+  "url": "https://pacomepertant.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Sanity",
+   "GSAP",
+   "Howler (audio)",
+   "Lenis",
+   "Lottie",
+   "Nuxt",
+   "Postprocessing",
+   "React",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Swup",
+   "Three.js",
+   "Virtual scroll",
+   "Vue",
+   "WebGL"
+  ],
+  "polices": [
+   "Indivisible Variable"
+  ],
+  "palette": [
+   "#0a0a0a",
+   "#fafafa"
+  ],
+  "fond": "sombre",
+  "type": "portfolio",
+  "secteur": "motion et sound design",
+  "style": [
+   "minimaliste",
+   "3D/WebGL",
+   "ludique/expérimental"
+  ],
+  "note_inspiration": 2,
+  "note_transposable": 1,
+  "resume": "Portfolio d'un motion et sound designer parisien qui s'ouvre sur un écran d'entrée avec ou sans son ; la capture n'a pas franchi cet écran, seule la page à propos est visible.",
+  "ambiance": "Noir uni, texte blanc et gris, petite sphère verte 3D comme logo ; Indivisible Variable en petit corps centré.",
+  "hero": "Écran d'entrée : sphère verte, deux lignes de présentation et un bouton pilule blanc pour entrer avec le son, lien discret pour entrer sans.",
+  "points_forts": [
+   "Choix explicite son / sans son avant d'entrer",
+   "Texte de présentation qui s'allume mot à mot avec de petites icônes 3D insérées dans la phrase",
+   "Cartes de projets inclinées qui dépassent du coin de l'écran"
+  ],
+  "a_reprendre_pour": [
+   "portfolio de créatif son ou motion",
+   "page de présentation personnelle courte"
+  ],
+  "limites": [
+   "Capture cassée : toutes les vues desktop et mobile restent sur l'écran d'entrée « enter with sound »",
+   "Aucun contenu indexable (pas de titres), tout passe par le WebGL",
+   "Inutilisable comme référence de conversion"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Écran d'entrée noir avec logo 3D, deux lignes et un bouton pour activer le son."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "page1-04.jpg",
+    "idee": "Paragraphe de présentation qui s'éclaire mot par mot, avec des pictogrammes 3D glissés entre les mots."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "page1-02.jpg",
+    "idee": "Vignettes de projets inclinées qui pointent depuis le coin bas gauche."
+   }
+  ]
+ },
+ {
+  "dossier": "147-the-power-of-storytelling",
+  "nom": "The Power of Storytelling",
+  "url": "https://storytelling.noomoagency.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "GSAP",
+   "Nuxt",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Three.js",
+   "Vue",
+   "WebGL"
+  ],
+  "polices": [
+   "TTNeoris",
+   "TheSeasons"
+  ],
+  "palette": [
+   "#ffffff",
+   "#29345a",
+   "#000000",
+   "#f5f5f5"
+  ],
+  "fond": "clair",
+  "type": "studio/agence",
+  "secteur": "agence digitale",
+  "style": [
+   "3D/WebGL",
+   "ludique/expérimental"
+  ],
+  "note_inspiration": 1,
+  "note_transposable": 1,
+  "resume": "Site expérimental d'une agence sur le récit numérique ; la capture n'a montré que l'écran de chargement : une petite plume sur un dégradé lavande.",
+  "ambiance": "Dégradé lavande, pictogramme noir au centre ; polices TTNeoris et TheSeasons annoncées dans les données mais jamais affichées.",
+  "hero": "Non visible : chargeur central (plume qui change de forme) sur fond lavande, sur toutes les vues.",
+  "points_forts": [
+   "Chargeur à pictogramme qui se transforme (plume, branche, oiseau), simple et calme",
+   "Dégradé pastel doux qui pose une ambiance avant tout contenu",
+   "Même écran centré sur mobile, sans adaptation particulière à prévoir"
+  ],
+  "a_reprendre_pour": [
+   "écran de chargement d'un site narratif ou d'une campagne",
+   "aucune autre référence exploitable depuis cette capture"
+  ],
+  "limites": [
+   "Capture cassée : chargeur bloquant sur toutes les vues desktop, mobile et page contact",
+   "Contenu inaccessible sans WebGL, aucune lecture possible du site réel"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Pictogramme minuscule qui change de forme au centre d'un dégradé pastel pendant le chargement."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-04.jpg",
+    "idee": "Le pictogramme passe de la plume à l'oiseau : une métamorphose comme indicateur d'attente."
+   },
+   {
+    "categorie": "loader/intro",
+    "capture": "mobile-01.jpg",
+    "idee": "Version mobile identique, pictogramme centré sur le même dégradé."
+   }
+  ]
+ },
+ {
+  "dossier": "148-sohub",
+  "nom": "SOHub",
+  "url": "https://sohub.digital/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Sanity",
+   "GSAP",
+   "Lenis",
+   "Matter.js",
+   "Next.js",
+   "React",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Virtual scroll",
+   "jQuery"
+  ],
+  "polices": [
+   "Inter",
+   "ui-sans-serif"
+  ],
+  "palette": [
+   "#f0f6f8",
+   "#0c1016",
+   "#23272d",
+   "#3a3e44",
+   "#50555a",
+   "#ffffff",
+   "#a5abad",
+   "#11181c"
+  ],
+  "fond": "clair",
+  "type": "studio/agence",
+  "secteur": "agence digitale",
+  "style": [
+   "typographique",
+   "3D/WebGL",
+   "minimaliste"
+  ],
+  "note_inspiration": 4,
+  "note_transposable": 3,
+  "resume": "Site d'une agence digitale qui coupe le nom de chaque page en lettres géantes et y loge un objet mécanique en rendu 3D, avec des services en cartes sombres empilées.",
+  "ambiance": "Gris bleuté très clair et anthracite, pastilles de couleur vives en touche ; Inter en grand corps serré avec un mot clé en gris ; objets métalliques photoréalistes.",
+  "hero": "Mot « sohub » géant coupé par le bord droit, bras robotique 3D planté dans les lettres, accroche courte en bas à gauche, boutons discussion et menu en pilules en haut à droite.",
+  "points_forts": [
+   "Chaque page reprend la même formule : un mot géant tronqué et un objet 3D différent",
+   "Services en cartes sombres qui s'empilent au défilement",
+   "Projets en grille de grandes vignettes avec titre incrusté",
+   "Pastilles de compétences colorées qui tombent avec une physique",
+   "Bloc de fin sombre avec objet 3D, logo et boutons de navigation en pilules"
+  ],
+  "a_reprendre_pour": [
+   "agence ou studio créatif",
+   "freelance qui veut une signature visuelle répétable de page en page",
+   "SaaS qui veut présenter ses offres en cartes empilées"
+  ],
+  "limites": [
+   "CLS très élevé (2,2) : les blocs bougent beaucoup au chargement",
+   "Accroches de sections génériques, peu de preuves chiffrées"
+  ],
+  "blocs": [
+   {
+    "categorie": "hero",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Mot géant coupé par le bord de l'écran avec un objet 3D planté dans les lettres."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-03.jpg",
+    "idee": "Grille 2 colonnes de vignettes projet arrondies avec le nom en blanc en bas."
+   },
+   {
+    "categorie": "section épinglée",
+    "capture": "desktop-06.jpg",
+    "idee": "Services en cartes sombres qui s'empilent les unes sur les autres, avec tags et texte court."
+   },
+   {
+    "categorie": "CTA final",
+    "capture": "desktop-08.jpg",
+    "idee": "Invitation courte en grand, deux boutons pilules et un objet 3D à droite."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-10.jpg",
+    "idee": "Carte sombre arrondie avec objet 3D, nom de l'agence et liens en pilules fléchées."
+   },
+   {
+    "categorie": "curseur/micro-interaction",
+    "capture": "page2-04.jpg",
+    "idee": "Pastilles de compétences colorées qui tombent et s'entassent dans un cadre sombre."
+   },
+   {
+    "categorie": "formulaire/contact",
+    "capture": "page1-02.jpg",
+    "idee": "Message d'accueil contextualisé (heure, ville) et trois boutons d'intention au lieu d'un formulaire."
+   }
+  ]
+ },
+ {
+  "dossier": "149-apechain",
+  "nom": "Apechain",
+  "url": "https://apechain.com/",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "CMS Contentful",
+   "CMS Sanity",
+   "Embla",
+   "GSAP",
+   "Next.js",
+   "React",
+   "ScrollTrigger",
+   "WebGL"
+  ],
+  "polices": [
+   "DM Mono",
+   "manuka",
+   "dmSans"
+  ],
+  "palette": [
+   "#030a21",
+   "#e2f0ff",
+   "#0054fa",
+   "#ffffff",
+   "#000000"
+  ],
+  "fond": "sombre",
+  "type": "finance/crypto",
+  "secteur": "blockchain",
+  "style": [
+   "dark tech",
+   "coloré/pop",
+   "typographique"
+  ],
+  "note_inspiration": 3,
+  "note_transposable": 3,
+  "resume": "Site d'une blockchain liée à un univers NFT qui fonctionne comme un portail d'applications : écran d'entrée bleu, projet vedette, grille d'apps par catégorie et footer au nom géant.",
+  "ambiance": "Bleu électrique et bleu nuit, blanc ; titres condensés très gras en capitales, DM Mono pour les labels ; visuels de jeux et rendus 3D isométriques.",
+  "hero": "Après un écran d'entrée bleu à contours de nuage, projet vedette en grand visuel avec titre capitales, badges et bouton de lancement, vignettes d'autres projets en bas à droite.",
+  "points_forts": [
+   "Bandeau défilant de catégories avec icônes entre les mots",
+   "Grille d'applications filtrable par étiquette de catégorie",
+   "Footer bleu avec le nom de la marque sur toute la largeur",
+   "Page programme avec cartes de classement superposées en perspective"
+  ],
+  "a_reprendre_pour": [
+   "plateforme ou écosystème qui présente beaucoup d'applications",
+   "marque gaming ou web3",
+   "page de programme ou concours avec classement"
+  ],
+  "limites": [
+   "Écran d'entrée à cliquer avant de voir le contenu",
+   "LCP autour de 4 s, textes courants très petits",
+   "Jargon crypto qui limite la transposition hors du secteur"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Écran d'entrée bleu plein avec contours concentriques du logo animés."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-01.jpg",
+    "idee": "Projet vedette en grande carte inclinée, titre capitales, badges et bouton, autres projets en vignettes."
+   },
+   {
+    "categorie": "galerie/projets",
+    "capture": "desktop-03.jpg",
+    "idee": "Rangée de cartes d'applications étiquetées par catégorie avec lien « tout voir »."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-04.jpg",
+    "idee": "Bandeaux défilants de catégories en capitales avec icônes entre chaque mot."
+   },
+   {
+    "categorie": "footer",
+    "capture": "desktop-06.jpg",
+    "idee": "Nom de marque géant sur toute la largeur, colonnes de liens au-dessus."
+   },
+   {
+    "categorie": "produit/fonctionnalités",
+    "capture": "page2-02.jpg",
+    "idee": "Cartes de classement et de quêtes superposées en perspective sous un titre capitales."
+   }
+  ]
+ },
+ {
+  "dossier": "150-son-daven",
+  "nom": "Son Daven",
+  "url": "https://sondaven.com/en",
+  "source": "Awwwards SOTD",
+  "statut": "ok",
+  "stack": [
+   "Barba.js",
+   "Flip (GSAP)",
+   "GSAP",
+   "Lenis",
+   "React",
+   "ScrollTrigger",
+   "SplitText/SplitType",
+   "Swiper",
+   "Three.js",
+   "Virtual scroll",
+   "WebGL",
+   "Webflow",
+   "jQuery"
+  ],
+  "polices": [
+   "KTF Metro Blueline",
+   "KTF Metro Roman"
+  ],
+  "palette": [
+   "#2c2824",
+   "#a89474",
+   "#000000",
+   "#ffffff"
+  ],
+  "fond": "sombre",
+  "type": "immobilier/architecture",
+  "secteur": "hôtel en investissement",
+  "style": [
+   "luxe/raffiné",
+   "éditorial",
+   "photographique"
+  ],
+  "note_inspiration": 5,
+  "note_transposable": 3,
+  "resume": "Site de commercialisation d'un hôtel resort en construction dans les Carpates, vendu comme investissement, qui traite photos et rendus en trames de lignes verticales façon gravure.",
+  "ambiance": "Brun chaud, sable et noir ; KTF Metro en serif fine capitales et une version large très grasse pour le nom ; images tramées en lignes, rythme lent.",
+  "hero": "Mouton gravé au centre sur fond brun, nom de l'hôtel en capitales très larges sur toute la largeur en bas, puis rendu de l'hôtel au coucher du soleil avec rendements annoncés en haut.",
+  "points_forts": [
+   "Images transformées en trame de lignes verticales qui se dissout et se recompose",
+   "Promesse d'investissement (rendement, plus-value) affichée dès le haut de la page",
+   "Citation en serif centrée entre deux fleurs tramées",
+   "Distances aux lieux clés en grands chiffres avec photo",
+   "Bouton de consultation présent dans l'en-tête et dans les sections"
+  ],
+  "a_reprendre_pour": [
+   "programme immobilier neuf ou résidence de tourisme",
+   "hôtel ou domaine haut de gamme en montagne ou nature",
+   "levée de fonds ou investissement locatif avec chiffres clés"
+  ],
+  "limites": [
+   "Écrans d'introduction lents avant les premières informations",
+   "Bannière cookies en bas à gauche sur la plupart des vues",
+   "Textes courants en petites capitales peu lisibles sur fond brun"
+  ],
+  "blocs": [
+   {
+    "categorie": "loader/intro",
+    "capture": "desktop-00-arrivee.jpg",
+    "idee": "Animal gravé au centre et nom de marque très large en bas pendant le chargement."
+   },
+   {
+    "categorie": "hero",
+    "capture": "desktop-03.jpg",
+    "idee": "Rendu du bâtiment au coucher du soleil, rendements chiffrés en haut et bouton de consultation."
+   },
+   {
+    "categorie": "transition de page",
+    "capture": "desktop-05.jpg",
+    "idee": "Photo qui se décompose en lignes verticales pour passer à la section suivante."
+   },
+   {
+    "categorie": "texte animé",
+    "capture": "desktop-07.jpg",
+    "idee": "Citation en serif capitales centrée, encadrée de fleurs tramées."
+   },
+   {
+    "categorie": "équipe/à propos",
+    "capture": "desktop-09.jpg",
+    "idee": "Deux colonnes à propos / concept en serif sur fond sable avec une vidéo en vignette."
+   },
+   {
+    "categorie": "carte/géographie",
+    "capture": "desktop-12.jpg",
+    "idee": "Carte en traits fins et carte « 5 min » à pied vers un lieu, avec photo et flèches."
+   },
+   {
+    "categorie": "blog/actualités",
+    "capture": "page2-04.jpg",
+    "idee": "Article suivant en titre serif capitales avec photo et lien, fond sable."
+   }
+  ]
  },
  {
   "dossier": "181-obys",

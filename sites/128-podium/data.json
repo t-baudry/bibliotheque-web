@@ -1,0 +1,796 @@
+{
+ "id": 128,
+ "name": "Podium",
+ "sourceUrl": "https://podium.global/",
+ "capturedAt": "2026-12-22T20:58:06.168Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg"
+  ],
+  "fullPage": 7151,
+  "subpages": [
+   {
+    "url": "https://podium.global/projects/pathsounds",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://podium.global/",
+ "title": "Podium | Creative Studio & Video Production for Sports",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "Creative direction, film production and photography for sports brands worldwide.",
+  "canonical": null,
+  "robots": null,
+  "ogTitle": "Podium | Creative Studio & Video Production for Sports",
+  "ogImage": "https://www.datocms-assets.com/170228/1776225176-podium_socials2.png",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 0,
+  "headings": [
+   "H3 Pathsounds",
+   "H3 Deviate",
+   "H3 Rituals",
+   "H3 80 Winters",
+   "H3 Milimani",
+   "H3 Not Quite Gone",
+   "H3 Western States",
+   "H3 Life Edition (LE)",
+   "H3 Summer Nights",
+   "H3 Jay Du Temple",
+   "H3 THE FIRST SUPPER",
+   "H3 Pathsounds",
+   "H3 Deviate",
+   "H3 Rituals",
+   "H3 80 Winters",
+   "H3 Milimani",
+   "H3 Not Quite Gone",
+   "H3 Western States",
+   "H3 Life Edition (LE)",
+   "H3 Summer Nights",
+   "H3 Jay Du Temple",
+   "H3 THE FIRST SUPPER",
+   "H3 Behind the scenes",
+   "H2 We've worked with sports brands and athletes worldwide.",
+   "H3 Services",
+   "H3 Clients",
+   "H3 Athletes we’ve worked with",
+   "H2 Available worldwide"
+  ],
+  "imgs": 19,
+  "imgNoAlt": 13,
+  "favicon": "https://podium.global/favicon.ico?favicon.02nx82djzan0o.ico",
+  "themeColor": "#ffffff"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#000000",
+    "w": 1780
+   }
+  ],
+  "text": [
+   {
+    "v": "#000000",
+    "w": 884
+   },
+   {
+    "v": "#ffffff",
+    "w": 321
+   },
+   {
+    "v": "#c4c4c4",
+    "w": 44
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Futura",
+    "w": 1089
+   },
+   {
+    "v": "Univers Condensed",
+    "w": 160
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "12px",
+    "w": 75
+   },
+   {
+    "v": "24px",
+    "w": 72
+   },
+   {
+    "v": "16px",
+    "w": 30
+   },
+   {
+    "v": "10px",
+    "w": 27
+   },
+   {
+    "v": "61.984px",
+    "w": 18
+   },
+   {
+    "v": "14px",
+    "w": 16
+   },
+   {
+    "v": "20px",
+    "w": 11
+   },
+   {
+    "v": "67.5px",
+    "w": 3
+   },
+   {
+    "v": "21.15px",
+    "w": 2
+   },
+   {
+    "v": "54.416px",
+    "w": 2
+   }
+  ],
+  "radius": [],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0 0.7s",
+    "w": 11
+   },
+   {
+    "v": "cubic-bezier(0.4 0.5s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h2": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "61.984px",
+    "weight": "700",
+    "lineHeight": "55.7856px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "We've worked with sports brands and athletes worldwide."
+   },
+   "h3": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#ffffff",
+    "sample": "Pathsounds"
+   },
+   "p": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "24px",
+    "weight": "700",
+    "lineHeight": "21.6px",
+    "letterSpacing": "-0.24px",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "We offer creative direction& production for athleticism."
+   },
+   "a": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lineHeight": "15px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Podium — Home"
+   },
+   "button": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "14px",
+    "weight": "700",
+    "lineHeight": "14px",
+    "letterSpacing": "-0.42px",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "work"
+   },
+   "li": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lineHeight": "15px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "work"
+   },
+   "body": {
+    "family": "Futura, system-ui, sans-serif",
+    "size": "10px",
+    "weight": "400",
+    "lineHeight": "15px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "workaboutcontactInstagramVimeoPodium — HomeworkaboutcontactMenuWe offer creative"
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+   "--color-red-500": "lab(55.4814% 75.0732 48.8528)",
+   "--color-blue-500": "lab(54.1736% 13.3369 -74.6839)",
+   "--color-blue-600": "lab(44.0605% 29.0279 -86.0352)",
+   "--color-slate-100": "lab(96.286% -.852436 -2.46847)",
+   "--color-slate-200": "lab(91.7353% -.998765 -4.76968)",
+   "--color-gray-200": "lab(91.6229% -.159115 -2.26791)",
+   "--color-gray-400": "lab(65.9269% -.832707 -8.17473)",
+   "--color-gray-700": "lab(27.1134% -.956401 -12.3224)",
+   "--color-gray-800": "lab(16.1051% -1.18239 -11.7533)",
+   "--color-neutral-900": "lab(7.78201% -.0000149012 0)",
+   "--color-black": "#000",
+   "--color-white": "#fff",
+   "--spacing": ".25rem",
+   "--text-sm": "1.2rem",
+   "--text-sm--line-height": "calc(1.25 / .875)",
+   "--font-weight-bold": "700",
+   "--radius-md": ".375rem",
+   "--ease-out": "cubic-bezier(0, 0, .2, 1)",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4, 0, .2, 1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--font-futura": "\"Futura\", system-ui, sans-serif",
+   "--font-univers": "\"Univers Condensed\", \"Arial Narrow\", sans-serif",
+   "--grid-cols": "12",
+   "--spacing-section": "calc(100vw / 151.2 * 12.8)",
+   "--spacing-grid-margin": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-grid-gutter": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-header-logo-w": "min(calc(100vw / 151.2 * 22), 46rem)",
+   "--spacing-header-nav-gap": "calc(100vw / 151.2 * 3.2)",
+   "--spacing-header-menu-icon": "calc(100vw / 151.2 * 2.7)",
+   "--spacing-header-pad-top": "clamp(1.2rem, .78rem + 1.07vw, 2.4rem)",
+   "--spacing-footer-top": "calc(100vw / 151.2 * 12.8)",
+   "--spacing-footer-gap": "calc(100vw / 151.2 * 11.2)",
+   "--spacing-ww-carousel-top": "calc(100vw / 151.2 * 14.5)",
+   "--spacing-ww-carousel-bottom": "calc(100vw / 151.2 * 12.4)",
+   "--spacing-gap-xs": "calc(100vw / 151.2 * .4)",
+   "--spacing-gap-sm": "calc(100vw / 151.2 * .8)",
+   "--spacing-gap-md": "calc(100vw / 151.2 * 1.6)",
+   "--spacing-gap-lg": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-gap-xl": "calc(100vw / 151.2 * 4.8)",
+   "--spacing-overlay-inset": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-overlay-inset-sm": "calc(100vw / 151.2 * 1.2)",
+   "--spacing-card-icon-inset": "calc(100vw / 151.2 * 2.5)",
+   "--spacing-card-label-right": "calc(100vw / 151.2 * 1.4)",
+   "--spacing-card-label-bottom": "calc(100vw / 151.2 * 2.8)",
+   "--spacing-card-text-px": "calc(100vw / 151.2 * 1)",
+   "--spacing-icon-sm": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-perspective": "calc(100vw / 151.2 * 220)",
+   "--spacing-block-py": "calc(100vw / 151.2 * 3.2)",
+   "--spacing-block-mt": "calc(100vw / 151.2 * 1)",
+   "--spacing-list-indent": "calc(100vw / 151.2 * 2)",
+   "--spacing-hero-bottom": "calc(100vw / 151.2 * 2.5)",
+   "--spacing-hero-meta-mt": "calc(100vw / 151.2 * 1.5)",
+   "--spacing-footer-maxh-mobile": "calc(100vw / 151.2 * 33)",
+   "--spacing-footer-maxh-desktop": "calc(100vw / 151.2 * 40)",
+   "--spacing-quote-author-w": "calc(100vw / 151.2 * 14)",
+   "--spacing-controls-px": "calc(100vw / 151.2 * 2.4)",
+   "--spacing-controls-max-w": "calc(100vw / 151.2 * 154)",
+   "--spacing-icon-play": "calc(100vw / 151.2 * 1.4)",
+   "--spacing-icon-volume": "calc(100vw / 151.2 * 3.6)",
+   "--spacing-whatwedo-top": "calc(100vw / 151.2 * 12.4)",
+   "--spacing-whatwedo-box-p": "calc(100vw / 151.2 * 4.8)",
+   "--spacing-whatwedo-box-gap": "calc(100vw / 151.2 * 1.6)",
+   "--color-whatwedo-service": "#fdf7f7",
+   "--color-whatwedo-client": "#ddd",
+   "--color-whatwedo-athlete": "#cacaca",
+   "--spacing-grid-drift": "calc(100vw / 151.2 * 20)",
+   "--spacing-project-list-top": "calc(100vw / 151.2 * 11.6)",
+   "--spacing-project-list-bottom": "calc(100vw / 151.2 * 12.4)",
+   "--spacing-project-list-row": "calc(100vw / 151.2 * 6.8)",
+   "--spacing-project-list-scroll-pb": "calc(100vw / 151.2 * 8.7)",
+   "--spacing-project-list-panel-bottom-mobile": "calc(100vw / 151.2 * 4.4)",
+   "--spacing-project-list-gradient-h": "calc(100vw / 151.2 * 36)",
+   "--spacing-project-list-poster-top": "calc(100vw / 151.2 * 17.1)",
+   "--spacing-project-list-poster-inset": "calc(100vw / 151.2 * .3)",
+   "--ease-out-expo": "cubic-bezier(.16, 1, .3, 1)"
+  },
+  "fontFaces": [
+   {
+    "family": "Futura",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/futura-book.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Futura",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"/fonts/futura-medium.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Futura",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/fonts/futura-bold.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Univers Condensed",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/univers-condensed.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "Univers Condensed",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/fonts/univers-condensed-bold.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "reveal",
+   "wwFlipRotate",
+   "wwFlipReverse",
+   "wwFlipSkew",
+   "wwFlipBrightness",
+   "noise",
+   "project-hero-fixed",
+   "project-footer-reveal"
+  ],
+  "breakpoints": [
+   {
+    "v": "1512px",
+    "w": 17
+   },
+   {
+    "v": "48rem",
+    "w": 4
+   },
+   {
+    "v": "768px",
+    "w": 3
+   },
+   {
+    "v": "40rem",
+    "w": 1
+   },
+   {
+    "v": "64rem",
+    "w": 1
+   },
+   {
+    "v": "80rem",
+    "w": 1
+   },
+   {
+    "v": "96rem",
+    "w": 1
+   },
+   {
+    "v": "767px",
+    "w": 1
+   },
+   {
+    "v": "1280px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 638,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "fixed inset-0 z-10 grid-layout items-end pb-grid-margin pointer-events-none",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "h-svh",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "",
+    "h": 1800,
+    "top": 900,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed inset-0 z-[45] bg-black opacity-0 pointer-events-none",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "fixed inset-0 z-[60] pointer-events-none",
+    "h": 900,
+    "top": 0,
+    "title": "Pathsounds",
+    "media": 22
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "",
+    "h": 1446,
+    "top": 2700,
+    "title": "Pathsounds",
+    "media": 11
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "",
+    "h": 2105,
+    "top": 4146,
+    "title": "Behind the scenes",
+    "media": 12
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "h-lvh relative cursor-grab",
+    "h": 900,
+    "top": 6251,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "Podium — Home",
+    "href": "https://podium.global/"
+   },
+   {
+    "t": "PathsoundsShokz2026/001",
+    "href": "https://podium.global/projects/pathsounds"
+   },
+   {
+    "t": "DeviatePuma2025/002",
+    "href": "https://podium.global/projects/deviate"
+   },
+   {
+    "t": "RitualsNike2026/003",
+    "href": "https://podium.global/projects/nike-football"
+   },
+   {
+    "t": "80 WintersAuclair2025/004",
+    "href": "https://podium.global/projects/80-winters"
+   },
+   {
+    "t": "MilimaniSalomon2025/005",
+    "href": "https://podium.global/projects/milimani"
+   },
+   {
+    "t": "Not Quite GoneLe Braquet Cycling Club202",
+    "href": "https://podium.global/projects/not-quite-gone"
+   },
+   {
+    "t": "Western StatesSalomon2025/007",
+    "href": "https://podium.global/projects/western-states"
+   },
+   {
+    "t": "Life Edition (LE)Ciele2025/008",
+    "href": "https://podium.global/projects/life-edition"
+   },
+   {
+    "t": "Summer NightsCiele2025/009",
+    "href": "https://podium.global/projects/summer-nights"
+   },
+   {
+    "t": "Jay Du TempleJay Du Temple2026/010",
+    "href": "https://podium.global/projects/jay-du-temple"
+   },
+   {
+    "t": "THE FIRST SUPPER3 TONNES2026/011",
+    "href": "https://podium.global/projects/the-first-supper"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 7151,
+  "counts": {
+   "canvas": 1,
+   "videos": 30,
+   "imgs": 19,
+   "svgs": 5,
+   "iframes": 0,
+   "domNodes": 2135
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "183",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [
+   "datocms"
+  ],
+  "analytics": [],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://podium.global/_next/static/chunks/0soht7okchg4d.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/110q6k5sdl4es.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0hhy4_~8_qz4j.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0pqt~8bl3ukh4.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/turbopack-0a7pi-4sbr_z3.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0ae2ury3iq.lx.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/182a-_n53t98a.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0sj4kuf__6z9l.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0cqdn4bwr9z9_.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0.ck04981fmut.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0d3shmwh5_nmn.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0nxw5tm~bjx97.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0s3tdmkqdwatm.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/081f64dmupv9q.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/03b.hm98-_rna.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0kv5w.lln-i8v.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t",
+  "https://podium.global/_next/static/chunks/0n-rls06x9r5n.js?dpl=dpl_6JhMFYH5pYeLRNAw8yocJBb6Rz2t"
+ ],
+ "internal": [
+  "https://podium.global/projects/pathsounds",
+  "https://podium.global/projects/deviate",
+  "https://podium.global/projects/nike-football",
+  "https://podium.global/projects/80-winters",
+  "https://podium.global/projects/milimani",
+  "https://podium.global/projects/not-quite-gone",
+  "https://podium.global/projects/western-states",
+  "https://podium.global/projects/life-edition",
+  "https://podium.global/projects/summer-nights",
+  "https://podium.global/projects/jay-du-temple",
+  "https://podium.global/projects/the-first-supper"
+ ],
+ "perf": {
+  "ttfb": 162,
+  "dcl": 265,
+  "load": 385,
+  "lcp": 968,
+  "lcpEl": "VIDEO.project-list-hover-poster-media",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "GSAP",
+   "ScrollTrigger",
+   "React",
+   "Next.js",
+   "SplitText/SplitType",
+   "Lenis",
+   "Virtual scroll",
+   "Flip (GSAP)",
+   "Three.js",
+   "React Three Fiber"
+  ],
+  "where": {
+   "GSAP": [
+    "002-0ae2ury3iq.lx.js",
+    "003-0sj4kuf__6z9l.js",
+    "010-0.ck04981fmut.js"
+   ],
+   "ScrollTrigger": [
+    "003-0sj4kuf__6z9l.js",
+    "010-0.ck04981fmut.js",
+    "012-182a-_n53t98a.js",
+    "013-081f64dmupv9q.js",
+    "019-0kv5w.lln-i8v.js"
+   ],
+   "React": [
+    "004-0soht7okchg4d.js",
+    "014-110q6k5sdl4es.js"
+   ],
+   "Next.js": [
+    "008-0n-rls06x9r5n.js",
+    "013-081f64dmupv9q.js"
+   ],
+   "SplitText/SplitType": [
+    "010-0.ck04981fmut.js"
+   ],
+   "Lenis": [
+    "010-0.ck04981fmut.js",
+    "012-182a-_n53t98a.js",
+    "013-081f64dmupv9q.js",
+    "019-0kv5w.lln-i8v.js"
+   ],
+   "Virtual scroll": [
+    "010-0.ck04981fmut.js"
+   ],
+   "Flip (GSAP)": [
+    "012-182a-_n53t98a.js",
+    "019-0kv5w.lln-i8v.js"
+   ],
+   "Three.js": [
+    "012-182a-_n53t98a.js",
+    "015-0cqdn4bwr9z9.js"
+   ],
+   "React Three Fiber": [
+    "015-0cqdn4bwr9z9.js"
+   ]
+  },
+  "gsapVersion": "3.14.2",
+  "threeRevision": null,
+  "shaders": 13,
+  "scripts": 19
+ },
+ "network": {
+  "requests": 126,
+  "totalKb": 49384,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 35
+   },
+   "Stylesheet": {
+    "n": 1,
+    "kb": 10
+   },
+   "Image": {
+    "n": 21,
+    "kb": 2628
+   },
+   "Script": {
+    "n": 17,
+    "kb": 769
+   },
+   "Font": {
+    "n": 4,
+    "kb": 78
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   },
+   "Fetch": {
+    "n": 47,
+    "kb": 5911
+   },
+   "Media": {
+    "n": 34,
+    "kb": 39952
+   }
+  },
+  "thirdPartyHosts": [
+   "stream.mux.com",
+   "www.datocms-assets.com",
+   "cdn.jsdelivr.net"
+  ],
+  "fontFiles": [
+   "https://podium.global/fonts/futura-book.woff2",
+   "https://podium.global/fonts/futura-bold.woff2",
+   "https://podium.global/fonts/univers-condensed.woff2",
+   "https://podium.global/fonts/futura-medium.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://stream.mux.com/5j2ei8janV2CKsBPe02T01PHGWk00OR02LF6/high.mp4",
+    "kb": 14000,
+    "type": "Media"
+   },
+   {
+    "url": "https://stream.mux.com/qZLf3YAhWKnKqdhmUtNhVqKyTHbQoUiO/high.mp4",
+    "kb": 7822,
+    "type": "Media"
+   },
+   {
+    "url": "https://stream.mux.com/x23jLejukYi5nw66bfPunCWVR1pQe16l/high.mp4",
+    "kb": 4373,
+    "type": "Media"
+   },
+   {
+    "url": "https://stream.mux.com/xHKUBnc4BFEE027zZ8kfLkyHDsW1BF8wv/high.mp4",
+    "kb": 3956,
+    "type": "Media"
+   },
+   {
+    "url": "https://stream.mux.com/51qqDDy8xLQ4IA95weUENp100WuHB4jUG/high.mp4",
+    "kb": 2778,
+    "type": "Media"
+   },
+   {
+    "url": "https://stream.mux.com/YFqUSQQ9HwFk00LFfiT3D2y1JMC4mzFBD/high.mp4",
+    "kb": 2718,
+    "type": "Media"
+   },
+   {
+    "url": "https://podium.global/models/rockPodium.glb",
+    "kb": 2344,
+    "type": "Fetch"
+   },
+   {
+    "url": "https://stream.mux.com/Ezq8ZkDg1epM5100nhYtgE7Qsx02Un02Y00e/medium.mp4",
+    "kb": 2199,
+    "type": "Media"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": null,
+  "body": "10px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 172
+}

@@ -1,0 +1,50 @@
+{
+ "type": "luxe/mode",
+ "secteur": "bijouterie artisanale",
+ "style": [
+  "photographique",
+  "minimaliste",
+  "ludique/expérimental"
+ ],
+ "note_inspiration": 2,
+ "note_transposable": 1,
+ "resume": "Expérience narrative d'une maison de bijoux italienne en cinq contes sonores ; la capture reste bloquée sur l'écran d'entrée flouté.",
+ "ambiance": "Blanc, violet électrique #6A15FF, noir et crème ; Hanken Grotesk et IBM Plex Mono, photos de bijoux et de peau sur fond bleu gris.",
+ "hero": "Écran d'entrée : arrière-plan flouté (bijoux alignés, buste), phrase d'accueil centrée, bouton « Enter the experience » surligné et lien « continuer sans son » en bas.",
+ "points_forts": [
+  "Écran d'entrée qui propose le son ou le silence, honnête sur l'expérience",
+  "Arrière-plan flou qui laisse deviner le contenu derrière la porte",
+  "Structure en cinq chapitres thématiques (Rhythm, Pulse, Whisper…)"
+ ],
+ "techniques": [
+  "Nuxt (Vue) avec Lenis et Swiper",
+  "Curtains.js pour les effets WebGL sur les images",
+  "GSAP, ScrollTrigger et SplitText chargés à la demande"
+ ],
+ "a_reprendre_pour": [
+  "Lancement de collection pour une marque de bijoux ou d'objets",
+  "Récit de marque en chapitres avec ambiance sonore"
+ ],
+ "limites": [
+  "Capture cassée : l'écran « Enter the experience » n'a pas été franchi, toutes les vues sont identiques",
+  "Expérience fermée derrière un clic et du son, aucune voie directe vers un achat",
+  "LCP autour de 7 s et 22 Mo d'images"
+ ],
+ "blocs": [
+  {
+   "categorie": "loader/intro",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Logo flouté sur noir puis phrase d'accueil et choix avec ou sans son."
+  },
+  {
+   "categorie": "hero",
+   "capture": "desktop-01.jpg",
+   "idee": "Porte d'entrée floutée qui laisse deviner la collection derrière le bouton."
+  },
+  {
+   "categorie": "CTA final",
+   "capture": "mobile-01.jpg",
+   "idee": "Sur mobile, même porte d'entrée avec bouton encadré et lien sans son en pied d'écran."
+  }
+ ]
+}

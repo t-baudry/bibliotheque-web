@@ -1,0 +1,159 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Elva</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Elva</h1>
+<li>Site : [<a href="https://elva-labs.com/](https://elva-labs.com/" target="_blank" rel="noopener">https://elva-labs.com/](https://elva-labs.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : SaaS/tech — secteur : app vidéo IA</li>
+<li>Style : dark tech, photographique, typographique</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une app mobile qui monte les vidéos avec l&#x27;IA : un téléphone au centre de l&#x27;écran sert de fenêtre sur des portraits lumineux, sur fond de texte géant flouté.</p>
+<p><b>Ambiance :</b> Noir profond, portraits chauds dorés, texte blanc ; Neue Haas Grotesk Display en grand corps serré, reprises floues et dédoublées du texte en arrière-plan.</p>
+<p><b>Hero :</b> Maquette de téléphone centrée dont l&#x27;écran laisse voir un visage en gros plan ; titre blanc sur trois lignes dans le téléphone et même phrase géante floutée derrière.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Le cadre du téléphone sert de masque qui s&#x27;agrandit jusqu&#x27;au plein écran</li>
+<li>Texte géant flouté en arrière-plan qui répète le message du premier plan</li>
+<li>Passage du portrait unique à une mosaïque de bulles pour illustrer le montage</li>
+<li>Deux CTA constants en haut à droite : menu et « Try Yourself »</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Bundle Vite sur mesure avec Three.js et 26 shaders</li>
+<li>Scène « GravityBalls » pour les bulles de vidéos</li>
+<li>GSAP et ScrollTrigger pour le menu</li>
+<li>Onze vidéos chargées (environ 15 Mo)</li>
+<h2>À réutiliser pour</h2>
+<li>Landing d&#x27;application mobile grand public</li>
+<li>Produit IA créatif qui veut de l&#x27;émotion plutôt que des captures d&#x27;écran</li>
+<h2>Limites</h2>
+<li>CLS de 0,65 : la mise en page saute au chargement</li>
+<li>Texte flou superposé parfois illisible, surtout sur mobile</li>
+<li>Pas de H1 ni de bouton de téléchargement évident</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Téléphone centré comme fenêtre sur un portrait, titre dedans et texte géant flouté derrière. ([capture](captures/desktop-02.jpg))</li>
+<li><b>texte animé</b> — Message repris en arrière-plan en grand, flou et dédoublé, comme un écho. ([capture](captures/desktop-04.jpg))</li>
+<li><b>section épinglée</b> — Le masque du téléphone s&#x27;ouvre sur le plein écran pendant que le titre change. ([capture](captures/desktop-06.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Mosaïque de bulles vidéo dans l&#x27;écran du téléphone pour montrer le tri des rushs. ([capture](captures/desktop-11.jpg))</li>
+<li><b>équipe/à propos</b> — Titre en deux lignes sur grand mot fantôme, fil d&#x27;Ariane et deux boutons. ([capture](captures/page1-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>GSAP, ScrollTrigger, Three.js, WebGL</p>
+<p>Shaders GLSL personnalisés extraits : 26 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#9e9e9e"></i>#9e9e9e</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#b3b3b3"></i>#b3b3b3</code> · <code><i class="dot" style="background:#0000ee"></i>#0000ee</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Neue Haas Grotesk Display Pro</p>
+<h3>Fichiers de police chargés</h3>
+<li>NeueHaasDisplay-Roman-BFi43h7R.woff2</li>
+<li>NeueHaasDisplay-XXThin-Co6Ee8-s.ttf</li>
+<li>sans-serif.normal.400.woff</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h2</td><td>&quot;Neue Haas Grotesk Display Pro&quot;, sans-serif</td><td>36px</td><td>400</td><td>37.8px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>&quot;Neue Haas Grotesk Display Pro&quot;, sans-serif</td><td>14px</td><td>400</td><td>19.6px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;Neue Haas Grotesk Display Pro&quot;, sans-serif</td><td>16px</td><td>400</td><td>52px</td><td>normal</td><td>capitalize</td></tr>
+<tr><td>li</td><td>&quot;Neue Haas Grotesk Display Pro&quot;, sans-serif</td><td>16px</td><td>400</td><td>20.8px</td><td>normal</td><td>capitalize</td></tr>
+<tr><td>body</td><td>&quot;Neue Haas Grotesk Display Pro&quot;, sans-serif</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>16px (66) · 42px (36) · 13px (14) · 43px (10) · 24px (5) · 115.2px (5) · 14px (3) · 116px (2) · 104px (2) · 28px (2) · 36px (1) · 100.8px (1) · 121.68px (1)</p>
+<h3>Arrondis</h3>
+<p>16px · 31px · 15px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.65 0.4s ×5</li>
+<li>linear 0.3s ×3</li>
+<li>ease 0.2s ×3</li>
+<h3>Points de rupture (media queries)</h3>
+<p>480px · 824px · 1024px · 768px · 1280px · 526px · 389px · 628px · 640px · 901px · 900px · 560px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>btn-draw</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--angle: 45deg;
+--opacity: .5;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 2514 px — 434 nœuds DOM — canvas 1, vidéos 11, images 14</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .loader loaded</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>2</td><td>div .download</td><td>900</td><td>Get the Elva app</td><td>1</td></tr>
+<tr><td>3</td><td>div#container .</td><td>900</td><td>Meet Elva.A filmmaking crew in your phone.</td><td>7</td></tr>
+</table>
+<p><b>Navigation :</b> </p>
+<p><b>Boutons / CTA :</b> About us · try yourself</p>
+<h2>SEO</h2>
+<li>Title : Elva</li>
+<li>Description : Elva - Your personal AI director, turning everyday videos into emotional stories.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : non — JSON-LD : aucun</li>
+<li>H1 : 0 — images sans alt : 13/14</li>
+<h3>Plan des titres</h3>
+<li>H2 Get the Elva app</li>
+<li>H2 Elva is your personal AI director, turning everyday videos into emotional stories.</li>
+<li>H2 Your personal AI agent for video</li>
+<li>H2 Every video holds a feeling. But it gets lost in raw clips that never get seen.</li>
+<li>H2 Elva picks the clips and finds what makes the moment matter</li>
+<li>H2 You click a button and Elva creates best stories for you</li>
+<li>H2 Finally, your videos look as good as the moment felt.</li>
+<li>H2 Start with the videos you already have</li>
+<li>H2 Tell Elva what you want — the mood, the pace, the vibe</li>
+<li>H2 Elva finishes the edit with music, captions, and voiceover.</li>
+<li>H2 Pick the edit that feels right.</li>
+<li>H2 Upload your videos and photos.</li>
+<li>H2 Describe what you want — pacing, mood, transitions.</li>
+<li>H2 Elva syncs your moments to music, adds clean captions.</li>
+<li>H2 Pick a story. Share the feeling.</li>
+<li>H2 Pose Mirror</li>
+<li>H2 Real-time Guidance</li>
+<li>H2 Flow Arcs</li>
+<li>H2 Lighting Spot</li>
+<li>H2 Scene Sense</li>
+<li>H2 Meet Elva.A filmmaking crew in your phone.</li>
+<li>H2 Just shoot. Elva turns your footage into stories you’ll actually want to share.</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 342 ms · LCP 932 ms (H2) · CLS 0.651 · load 3192 ms</li>
+<li>43 requêtes · 19669 Ko transférés</li>
+<li>Par type : Document 1 req / 28 Ko, Image 14 req / 3051 Ko, Script 8 req / 955 Ko, Stylesheet 1 req / 54 Ko, Media 16 req / 15247 Ko, Font 1 req / 25 Ko, Other 1 req / 10 Ko, Fetch 1 req / 298 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>6948 Ko — Media — <a href="https://elvalabs.ai/casesprite.mp4" target="_blank" rel="noopener">https://elvalabs.ai/casesprite.mp4</a></li>
+<li>4129 Ko — Media — <a href="https://elvalabs.ai/girl.mp4" target="_blank" rel="noopener">https://elvalabs.ai/girl.mp4</a></li>
+<li>3079 Ko — Media — <a href="https://elvalabs.ai/mainflow/1_1_m.mp4" target="_blank" rel="noopener">https://elvalabs.ai/mainflow/1_1_m.mp4</a></li>
+<li>960 Ko — Media — <a href="https://elvalabs.ai/flow_fixed_m.mp4" target="_blank" rel="noopener">https://elvalabs.ai/flow_fixed_m.mp4</a></li>
+<li>645 Ko — Image — <a href="https://elvalabs.ai/features/2.png" target="_blank" rel="noopener">https://elvalabs.ai/features/2.png</a></li>
+<li>645 Ko — Image — <a href="https://elvalabs.ai/features/0.png" target="_blank" rel="noopener">https://elvalabs.ai/features/0.png</a></li>
+<li>557 Ko — Image — <a href="https://elvalabs.ai/features/1.png" target="_blank" rel="noopener">https://elvalabs.ai/features/1.png</a></li>
+<li>543 Ko — Image — <a href="https://elvalabs.ai/features/4.png" target="_blank" rel="noopener">https://elvalabs.ai/features/4.png</a></li>
+<li>Services tiers : elvalabs.ai</li>
+<h2>Mobile</h2>
+<li>H1 : None · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://elvalabs.ai/about" target="_blank" rel="noopener">https://elvalabs.ai/about</a></li>
+<li><a href="https://elvalabs.ai/terms-of-use.html" target="_blank" rel="noopener">https://elvalabs.ai/terms-of-use.html</a></li>
+<li><a href="https://elvalabs.ai/privacy-policy.html" target="_blank" rel="noopener">https://elvalabs.ai/privacy-policy.html</a></li></main></body></html>

@@ -1,0 +1,230 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Serve Robotics</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Serve Robotics</h1>
+<li>Site : [<a href="https://www.serverobotics.com/](https://www.serverobotics.com/" target="_blank" rel="noopener">https://www.serverobotics.com/](https://www.serverobotics.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : auto/mobilité — secteur : robots de livraison</li>
+<li>Style : minimaliste, photographique, organique/doux</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une entreprise de robots de livraison autonomes qui fait des « yeux » du robot le fil conducteur : deux anneaux verts lumineux qui deviennent motif, transition et cadre des titres.</p>
+<p><b>Ambiance :</b> Blanc, vert forêt et vert menthe lumineux, jaune en touche ; Roobert en graisse légère ; rythme calme avec de grands blancs et le robot détouré.</p>
+<p><b>Hero :</b> Vidéo plein cadre du robot dans la rue avec son nom sur le flanc, titre blanc en bas à gauche, petite étiquette au-dessus et navigation en pilule blanche en haut.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Les deux yeux du robot isolés en anneaux flous servent de transition après le hero</li>
+<li>Robot détouré qui se déplace d&#x27;une section à l&#x27;autre au défilement</li>
+<li>Bande de logos partenaires en cellules sobres</li>
+<li>Valeurs présentées une à une avec une photo à droite et une ligne de progression à gauche</li>
+<li>Footer vert foncé précédé d&#x27;un bandeau jaune de feedback</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>React avec contenu Sanity</li>
+<li>Lenis pour le défilement, Embla pour les carrousels</li>
+<li>Vidéos en arrière-plan et canvas pour les anneaux lumineux</li>
+<h2>À réutiliser pour</h2>
+<li>startup hardware ou robotique</li>
+<li>produit physique avec une forme ou un détail iconique à exploiter</li>
+<li>mobilité urbaine ou logistique du dernier kilomètre</li>
+<h2>Limites</h2>
+<li>Longs écrans presque vides entre les sections (page de près de 20 000 px)</li>
+<li>Peu d&#x27;appels à l&#x27;action sur l&#x27;accueil, un seul bouton discret</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Vidéo plein cadre du produit en situation réelle, titre court en bas à gauche. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>texte animé</b> — Deux anneaux lumineux reprenant un détail du produit derrière une phrase centrée. ([capture](captures/desktop-04.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Produit détouré à gauche, phrase d&#x27;argument et bouton menthe à droite sur fond blanc. ([capture](captures/desktop-08.jpg))</li>
+<li><b>preuve sociale/logos</b> — Logos partenaires en couleur dans une rangée de cellules filetées. ([capture](captures/desktop-10.jpg))</li>
+<li><b>section épinglée</b> — Valeurs qui défilent à gauche avec une barre de progression verticale, photo changeante à droite. ([capture](captures/desktop-12.jpg))</li>
+<li><b>footer</b> — Bandeau jaune de feedback avec bouton, puis footer vert foncé en colonnes. ([capture](captures/page3-02.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Sanity, Embla, Lenis, React, Virtual scroll</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#0f4233"></i>#0f4233</code> · <code><i class="dot" style="background:#cee8e1"></i>#cee8e1</code> · <code><i class="dot" style="background:#ffc942"></i>#ffc942</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#61e5c0"></i>#61e5c0</code> · <code><i class="dot" style="background:#e1edf0"></i>#e1edf0</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#083031"></i>#083031</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Roobert</p>
+<h3>Fichiers de police chargés</h3>
+<li>Roobert-Regular.woff2</li>
+<li>Roobert-Medium.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>113.731px</td><td>500</td><td>113.731px</td><td>-2.4px</td><td>none</td></tr>
+<tr><td>h2</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>59.8204px</td><td>400</td><td>59.8204px</td><td>-1.2px</td><td>none</td></tr>
+<tr><td>h3</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>38.1714px</td><td>400</td><td>49.6229px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>15.7388px</td><td>400</td><td>20.4604px</td><td>-0.16px</td><td>none</td></tr>
+<tr><td>a</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>14px</td><td>500</td><td>18.2px</td><td>-0.14px</td><td>none</td></tr>
+<tr><td>button</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>14px</td><td>500</td><td>18.2px</td><td>-0.14px</td><td>none</td></tr>
+<tr><td>li</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>17.7388px</td><td>400</td><td>21.2865px</td><td>-0.18px</td><td>none</td></tr>
+<tr><td>body</td><td>Roobert, ui-sans-serif, system-ui, sans-serif, &quot;Ap</td><td>17.7388px</td><td>400</td><td>21.2865px</td><td>-0.18px</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>59.8204px (318) · 17.7388px (47) · 38.1714px (42) · 97.7306px (12) · 15.7388px (11) · 14px (10) · 113.731px (1) · 23.2163px (1)</p>
+<h3>Arrondis</h3>
+<p>4px · 8px · 2px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.4 0.4s ×33</li>
+<li>cubic-bezier(0.4 0.2s ×9</li>
+<h3>Points de rupture (media queries)</h3>
+<p>64rem · 96rem · 40rem · 48rem · 80rem</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>view-transition-fade-out, view-transition-fade-in, radix-accordion-expand, radix-accordion-collapse, fadeIn, fadeOut, slideInFromRight, slideOutToRight, slideInFromBottom, slideOutToBottom, slideInFromTop, slideOutToTop, scroll</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--font-sans: ui-sans-serif,system-ui,sans-serif,&quot;Apple Color Emoji&quot;,&quot;Segoe UI Emoji&quot;,&quot;Segoe UI Symbol&quot;,&quot;Noto Color Emoji&quot;;
+--font-mono: ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,&quot;Liberation Mono&quot;,&quot;Courier New&quot;,monospace;
+--spacing: .0625rem;
+--font-weight-medium: 500;
+--font-weight-bold: 700;
+--ease-out: cubic-bezier(0,0,.2,1);
+--ease-in-out: cubic-bezier(.4,0,.2,1);
+--aspect-video: 16/9;
+--default-transition-duration: .15s;
+--default-transition-timing-function: cubic-bezier(.4,0,.2,1);
+--default-font-family: var(--font-sans);
+--default-mono-font-family: var(--font-mono);
+--font-roobert: &quot;Roobert&quot;,var(--font-sans);
+--fluid-min-w: var(--layout-min-w,375);
+--fluid-max-w: var(--layout-max-w,1600);
+--fluid-slope: calc((100vw - calc(var(--spacing)*var(--fluid-min-w)))/(var(--fluid-max-w) - var(--fluid-min-w)));
+--text-title-100-strong: clamp(calc(var(--spacing)*100),calc(var(--spacing)*100) + (224 - 100)*var(--fluid-slope),calc(var(--spacing)*224));
+--text-title-100-strong--font-weight: 500;
+--text-title-100-strong--line-height: 1;
+--text-title-100-strong--letter-spacing: calc(var(--spacing)*-6.72);
+--text-title-80-strong: clamp(calc(var(--spacing)*72),calc(var(--spacing)*72) + (120 - 72)*var(--fluid-slope),calc(var(--spacing)*120));
+--text-title-80-strong--font-weight: 500;
+--text-title-80-strong--line-height: 1;
+--text-title-80-strong--letter-spacing: calc(var(--spacing)*-2.4);
+--text-title-60-normal: clamp(calc(var(--spacing)*56),calc(var(--spacing)*56) + (104 - 56)*var(--fluid-slope),calc(var(--spacing)*104));
+--text-title-60-normal--font-weight: 400;
+--text-title-60-normal--line-height: 1;
+--text-title-60-normal--letter-spacing: calc(var(--spacing)*-2);
+--text-title-40-normal: clamp(calc(var(--spacing)*40),calc(var(--spacing)*40) + (80 - 40)*var(--fluid-slope),calc(var(--spacing)*80));
+--text-title-40-normal--font-weight: 400;
+--text-title-40-normal--line-height: 1;
+--text-title-40-normal--letter-spacing: calc(var(--spacing)*-1.6);
+--text-title-20-normal: clamp(calc(var(--spacing)*32),calc(var(--spacing)*32) + (64 - 32)*var(--fluid-slope),calc(var(--spacing)*64));
+--text-title-20-normal--font-weight: 400;
+--text-title-20-normal--line-height: 1;
+--text-title-20-normal--letter-spacing: calc(var(--spacing)*-1.2);
+--text-subtitle-30-strong: clamp(calc(var(--spacing)*26),calc(var(--spacing)*26) + (40 - 26)*var(--fluid-slope),calc(var(--spacing)*40));
+--text-subtitle-30-strong--font-weight: 500;
+--text-subtitle-30-strong--line-height: 1.3;
+--text-subtitle-30-strong--letter-spacing: normal;
+--text-subtitle-30-normal: clamp(calc(var(--spacing)*26),calc(var(--spacing)*26) + (40 - 26)*var(--fluid-slope),calc(var(--spacing)*40));
+--text-subtitle-30-normal--font-weight: 400;
+--text-subtitle-30-normal--line-height: 1.3;
+--text-subtitle-30-normal--letter-spacing: normal;
+--text-subtitle-20-strong: clamp(calc(var(--spacing)*24),calc(var(--spacing)*24) + (40 - 24)*var(--fluid-slope),calc(var(--spacing)*40));
+--text-subtitle-20-strong--font-weight: 500;
+--text-subtitle-20-strong--line-height: 1.1;
+--text-subtitle-20-strong--letter-spacing: calc(var(--spacing)*-.4);
+--text-subtitle-20-normal: clamp(calc(var(--spacing)*24),calc(var(--spacing)*24) + (32 - 24)*var(--fluid-slope),calc(var(--spacing)*32));
+--text-subtitle-20-normal--font-weight: 400;
+--text-subtitle-20-normal--line-height: 1.3;
+--text-subtitle-20-normal--letter-spacing: calc(var(--spacing)*-.4);
+--text-body-30-strong: clamp(calc(var(--spacing)*18),calc(var(--spacing)*18) + (24 - 18)*var(--fluid-slope),calc(var(--spacing)*24));
+--text-body-30-strong--font-weight: 500;
+--text-body-30-strong--line-height: 1.2;
+--text-body-30-strong--letter-spacing: calc(var(--spacing)*-.24);
+--text-body-30-normal: clamp(calc(var(--spacing)*18),calc(var(--spacing)*18) + (24 - 18)*var(--fluid-slope),calc(var(--spacing)*24));
+--text-body-30-normal--font-weight: 400;
+--text-body-30-normal--line-height: 1.2;
+--text-body-30-normal--letter-spacing: calc(var(--spacing)*-.24);
+--text-body-20-strong: clamp(calc(var(--spacing)*16),calc(var(--spacing)*16) + (18 - 16)*var(--fluid-slope),calc(var(--spacing)*18));
+--text-body-20-strong--font-weight: 500;
+--text-body-20-strong--line-height: 1.1;
+--text-body-20-strong--letter-spacing: calc(var(--spacing)*-.18);
+--text-body-20-normal: clamp(calc(var(--spacing)*16),calc(var(--spacing)*16) + (18 - 16)*var(--fluid-slope),calc(var(--spacing)*18));
+--text-body-20-normal--font-weight: 400;
+--text-body-20-normal--line-height: 1.2;
+--text-body-20-normal--letter-spacing: calc(var(--spacing)*-.18);
+--text-caption-30-strong: clamp(calc(var(--spacing)*14),calc(var(--spacing)*14) + (16 - 14)*var(--fluid-slope),calc(var(--spacing)*16));
+--text-caption-30-strong--font-weight: 500;
+--text-caption-30-strong--line-height: 1.3;
+--text-caption-30-strong--letter-spacing: calc(var(--spacing)*-.16);
+--text-caption-30-normal: clamp(calc(var(--spacing)*14),calc(var(--spacing)*14) + (16 - 14)*var(--fluid-slope),calc(var(--spacing)*16));
+--text-caption-30-normal--font-weight: 400;
+--text-caption-30-normal--line-height: 1.3;
+--text-caption-30-normal--letter-spacing: calc(var(--spacing)*-.16);
+--text-caption-20-strong: calc(var(--spacing)*14);
+--text-caption-20-strong--font-weight: 500;
+--text-caption-20-strong--line-height: 1.3;
+--text-caption-20-strong--letter-spacing: calc(var(--spacing)*-.14);
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 19628 px — 1222 nœuds DOM — canvas 2, vidéos 5, images 21</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .h-svh px-8 py-8 lg:p-16</td><td>900</td><td>The future is here</td><td>0</td></tr>
+<tr><td>2</td><td>div .flex flex-col gap-104 py-80 empty:hidden</td><td>17595</td><td>A low-emissions solution to the last mile problem.A low-emissions solution to th</td><td>47</td></tr>
+</table>
+<p><b>Navigation :</b> Home · Our Robot · Careers · Developers · Investors · Let&#x27;s talk · Home</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Serve Robotics</li>
+<li>Description : Why move a 2-pound burrito in a 2-ton car? Meet Serve, the future of sustainable, self-driving delivery.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : WebSite, WebPage</li>
+<li>H1 : 1 — images sans alt : 20/21</li>
+<h3>Plan des titres</h3>
+<li>H1 The future is here</li>
+<li>H2 A low-emissions solution to the last mile problem.A low-emissions solution to the last mil</li>
+<li>H2 We build tech to help humans.We build tech to help humans.</li>
+<li>H2 Reliable delivery, delivered.Reliable delivery, delivered.</li>
+<li>H2 A low-emissions solution to the last-mile problem.A low-emissions solution to the last-mil</li>
+<li>H2 We build tech to help humans.We build tech to help humans.</li>
+<li>H2 Reliable delivery, delivered.Reliable delivery, delivered.</li>
+<li>H2 Dependably, we roll along.</li>
+<li>H2 Partners</li>
+<li>H2 Small team, big visionSmall team, big vision</li>
+<li>H2 Small team, big visionSmall team, big vision</li>
+<li>H3 Safe</li>
+<li>H2 Serve Robotics is already a pop culture icon!Serve Robotics is already a pop culture icon!</li>
+<li>H2 Delivery robots could reduce global emissions by ~2% annually.Delivery robots could reduce</li>
+<li>H2 Serving people in the real worldServing people in the real world</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 310 ms · LCP 2832 ms (None) · CLS 0 · load 905 ms</li>
+<li>130 requêtes · 54048 Ko transférés</li>
+<li>Par type : Document 1 req / 337 Ko, Other 15 req / 22443 Ko, Script 21 req / 2258 Ko, Image 28 req / 519 Ko, Stylesheet 2 req / 92 Ko, Font 2 req / 198 Ko, XHR 51 req / 28191 Ko, TextTrack 5 req / 10 Ko, Media 5 req / 0 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>14375 Ko — Other — <a href="https://cdn.sanity.io/files/dh33lj7y/production/b56d1972d10c20d4e95490a8e833a10c224125d1.tar" target="_blank" rel="noopener">https://cdn.sanity.io/files/dh33lj7y/production/b56d1972d10c20d4e95490a8e833a10c224125d1.tar</a></li>
+<li>7177 Ko — Other — <a href="https://cdn.sanity.io/files/dh33lj7y/production/6354b7519636c0cf1d3f464af9c3a8d7a5ec243d.tar" target="_blank" rel="noopener">https://cdn.sanity.io/files/dh33lj7y/production/6354b7519636c0cf1d3f464af9c3a8d7a5ec243d.tar</a></li>
+<li>3029 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/9LQ1c7KybHeMlcXskSnKOpi8eepTYjp1TlzaUEBeUpTWSriHdDgw7a1500wxn018ekxm8sK4YQVTvKvsNarqpbjIeDn7DwGIJI/2" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/9LQ1c7KybHeMlcXskSnKOpi8eepTYjp1TlzaUEBeUpTWSriHdDgw7a1500wxn018ekxm8sK4YQVTvKvsNarqpbjIeDn7DwGIJI/2</a></li>
+<li>2829 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/2NRq5Ey4tDBDbHBTAqCC00h7Xa00164iz5inCfOjMWZdDWSaQtLblzKeAAWuXYi02pIS9qqxJ02AAhGY2kGJmTOTfgkQ61gRf7M0" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/2NRq5Ey4tDBDbHBTAqCC00h7Xa00164iz5inCfOjMWZdDWSaQtLblzKeAAWuXYi02pIS9qqxJ02AAhGY2kGJmTOTfgkQ61gRf7M0</a></li>
+<li>2580 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/V9z3scvM00C1TK5z3YIR5xpvwOOmFQQ4G8HOolstcNMLTfYdX78fQrQFvrU6kuuKnuT3VvB9X5mzNvkQ028as1lWcy8DXQ2JuO/3" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/V9z3scvM00C1TK5z3YIR5xpvwOOmFQQ4G8HOolstcNMLTfYdX78fQrQFvrU6kuuKnuT3VvB9X5mzNvkQ028as1lWcy8DXQ2JuO/3</a></li>
+<li>2578 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/e01YB02Nr1Avwv59yUB01cC53Dbbm4Sj19NAk00zyyHHRXpLulDI7GYH6wUcfaUtiPgIPZ00Z4qjT44mdLp4hEw801d7M9QRdtDM" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/e01YB02Nr1Avwv59yUB01cC53Dbbm4Sj19NAk00zyyHHRXpLulDI7GYH6wUcfaUtiPgIPZ00Z4qjT44mdLp4hEw801d7M9QRdtDM</a></li>
+<li>2489 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/EqCSEJxL4s6vTiUx00mSwlN6kKy2FLm02d4OBqD9fw34hFgNoli6JXvXBpAhWpyo7lta4ikcJuZLmsg5pf400TonUUyG1FjXebS/" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/EqCSEJxL4s6vTiUx00mSwlN6kKy2FLm02d4OBqD9fw34hFgNoli6JXvXBpAhWpyo7lta4ikcJuZLmsg5pf400TonUUyG1FjXebS/</a></li>
+<li>2465 Ko — XHR — <a href="https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/1CLo00jHUnDeqFaONGyZPsH836uuZ8KfWjyrJjbgE14xKQ4iqT9UGHl8xRnftKGtTVBWx700hqLolXdjaa9LvPxw01AlmQUpCdY/" target="_blank" rel="noopener">https://chunk-oci-us-ashburn-1-vop1.edgemv.mux.com/v1/chunk/1CLo00jHUnDeqFaONGyZPsH836uuZ8KfWjyrJjbgE14xKQ4iqT9UGHl8xRnftKGtTVBWx700hqLolXdjaa9LvPxw01AlmQUpCdY/</a></li>
+<li>Services tiers : cdn.sanity.io, curator-assets.b-cdn.net, image.mux.com, www.gstatic.com, stream.mux.com, manifest-oci-us-ashburn-1-vop1.edgemv.mux.com, chunk-oci-us-ashburn-1-vop1.edgemv.mux.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;72.5878px&#x27;, &#x27;lineHeight&#x27;: &#x27;72.5878px&#x27;} · corps : 16.0245px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.serverobotics.com/robot" target="_blank" rel="noopener">https://www.serverobotics.com/robot</a></li>
+<li><a href="https://www.serverobotics.com/careers" target="_blank" rel="noopener">https://www.serverobotics.com/careers</a></li>
+<li><a href="https://www.serverobotics.com/contact" target="_blank" rel="noopener">https://www.serverobotics.com/contact</a></li></main></body></html>

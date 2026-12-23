@@ -1,0 +1,252 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Son Daven</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Son Daven</h1>
+<li>Site : [<a href="https://sondaven.com/en](https://sondaven.com/en" target="_blank" rel="noopener">https://sondaven.com/en](https://sondaven.com/en</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : immobilier/architecture — secteur : hôtel en investissement</li>
+<li>Style : luxe/raffiné, éditorial, photographique</li>
+<li>Note d&#x27;inspiration : 5/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Site de commercialisation d&#x27;un hôtel resort en construction dans les Carpates, vendu comme investissement, qui traite photos et rendus en trames de lignes verticales façon gravure.</p>
+<p><b>Ambiance :</b> Brun chaud, sable et noir ; KTF Metro en serif fine capitales et une version large très grasse pour le nom ; images tramées en lignes, rythme lent.</p>
+<p><b>Hero :</b> Mouton gravé au centre sur fond brun, nom de l&#x27;hôtel en capitales très larges sur toute la largeur en bas, puis rendu de l&#x27;hôtel au coucher du soleil avec rendements annoncés en haut.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Images transformées en trame de lignes verticales qui se dissout et se recompose</li>
+<li>Promesse d&#x27;investissement (rendement, plus-value) affichée dès le haut de la page</li>
+<li>Citation en serif centrée entre deux fleurs tramées</li>
+<li>Distances aux lieux clés en grands chiffres avec photo</li>
+<li>Bouton de consultation présent dans l&#x27;en-tête et dans les sections</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Webflow avec jQuery</li>
+<li>GSAP, ScrollTrigger, SplitText et Flip, Barba.js pour les transitions</li>
+<li>Three.js et canvas pour les trames de lignes</li>
+<li>Swiper pour les galeries, vidéos et visite aérienne en iframe</li>
+<h2>À réutiliser pour</h2>
+<li>programme immobilier neuf ou résidence de tourisme</li>
+<li>hôtel ou domaine haut de gamme en montagne ou nature</li>
+<li>levée de fonds ou investissement locatif avec chiffres clés</li>
+<h2>Limites</h2>
+<li>Écrans d&#x27;introduction lents avant les premières informations</li>
+<li>Bannière cookies en bas à gauche sur la plupart des vues</li>
+<li>Textes courants en petites capitales peu lisibles sur fond brun</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Animal gravé au centre et nom de marque très large en bas pendant le chargement. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Rendu du bâtiment au coucher du soleil, rendements chiffrés en haut et bouton de consultation. ([capture](captures/desktop-03.jpg))</li>
+<li><b>transition de page</b> — Photo qui se décompose en lignes verticales pour passer à la section suivante. ([capture](captures/desktop-05.jpg))</li>
+<li><b>texte animé</b> — Citation en serif capitales centrée, encadrée de fleurs tramées. ([capture](captures/desktop-07.jpg))</li>
+<li><b>équipe/à propos</b> — Deux colonnes à propos / concept en serif sur fond sable avec une vidéo en vignette. ([capture](captures/desktop-09.jpg))</li>
+<li><b>carte/géographie</b> — Carte en traits fins et carte « 5 min » à pied vers un lieu, avec photo et flèches. ([capture](captures/desktop-12.jpg))</li>
+<li><b>blog/actualités</b> — Article suivant en titre serif capitales avec photo et lien, fond sable. ([capture](captures/page2-04.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Barba.js, Flip (GSAP), GSAP, Lenis, React, ScrollTrigger, SplitText/SplitType, Swiper, Three.js, Virtual scroll, WebGL, Webflow, jQuery</p>
+<p>Versions : GSAP 3.13.0 · Three.js r?</p>
+<p>Shaders GLSL personnalisés extraits : 2 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#2c2824"></i>#2c2824</code> · <code><i class="dot" style="background:#a89474"></i>#a89474</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#a89474"></i>#a89474</code> · <code><i class="dot" style="background:#2c2824"></i>#2c2824</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>KTF Metro Blueline · KTF Metro Roman</p>
+<h3>Fichiers de police chargés</h3>
+<li>6b12d9aac7c5249544fc3357_KTFMetro-Blueline.otf</li>
+<li>6b12d9aac7c5249544fc3354_KTFMetro-Roman.otf</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>&quot;KTF Metro Blueline&quot;, Arial, sans-serif</td><td>12px</td><td>400</td><td>20px</td><td>0.96px</td><td>uppercase</td></tr>
+<tr><td>h2</td><td>&quot;KTF Metro Roman&quot;, &quot;Times New Roman&quot;, sans-serif</td><td>56px</td><td>400</td><td>56px</td><td>-3.584px</td><td>uppercase</td></tr>
+<tr><td>h3</td><td>&quot;KTF Metro Blueline&quot;, Arial, sans-serif</td><td>10px</td><td>400</td><td>16px</td><td>0.8px</td><td>uppercase</td></tr>
+<tr><td>h4</td><td>&quot;KTF Metro Roman&quot;, &quot;Times New Roman&quot;, sans-serif</td><td>144px</td><td>400</td><td>120px</td><td>-9.216px</td><td>uppercase</td></tr>
+<tr><td>p</td><td>&quot;KTF Metro Blueline&quot;, Arial, sans-serif</td><td>10px</td><td>400</td><td>16px</td><td>0.8px</td><td>uppercase</td></tr>
+<tr><td>a</td><td>&quot;KTF Metro Blueline&quot;, Arial, sans-serif</td><td>14.4px</td><td>400</td><td>14.4px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;KTF Metro Blueline&quot;, Arial, sans-serif</td><td>14.4px</td><td>400</td><td>14.4px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>10px (253) · 24px (68) · 16px (68) · 40px (32) · 14.4px (29) · 96px (28) · 144px (18) · 20px (11) · 72px (11) · 56px (4) · 12px (2) · 32px (1)</p>
+<h3>Arrondis</h3>
+<p>40px · 50% · 20px · 12px · 2px · 14px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>cubic-bezier(0.25 0.6s ×129</li>
+<li>cubic-bezier(0.25 1.2s ×20</li>
+<li>cubic-bezier(0.76 0.6s ×6</li>
+<li>cubic-bezier(0.25 0.4s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>991px · 479px · 992px · 767px · 768px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--_colors---base-0--100: #a89474;
+--_fonts---font-body: &quot;KTF Metro Blueline&quot;, Arial, sans-serif;
+--_colors---base-1000--100: #2c2824;
+--_fonts---font-display: &quot;KTF Metro Roman&quot;, &quot;Times New Roman&quot;, sans-serif;
+--_fonts---h1--size: calc(96rem / var(--_special-units---scale-ratio));
+--_fonts---h1--line-height: 83.333%;
+--_fonts---h1--letter-spacing: -.064em;
+--_fonts---h2--size: calc(48rem / var(--_special-units---scale-ratio));
+--_fonts---h2--line-height: 100%;
+--_fonts---h2--letter-spacing: -.064em;
+--_fonts---h3--size: calc(40rem / var(--_special-units---scale-ratio));
+--_fonts---h3--line-height: 88.889%;
+--_fonts---h3--letter-spacing: -.064em;
+--_fonts---h4--size: calc(40rem / var(--_special-units---scale-ratio));
+--_fonts---h4--line-height: 100%;
+--_fonts---h4--letter-spacing: -.064em;
+--_fonts---h5--size: calc(24rem / var(--_special-units---scale-ratio));
+--_fonts---h5--line-height: 100%;
+--_fonts---h5--letter-spacing: -.064em;
+--_fonts---h6--size: calc(24rem / var(--_special-units---scale-ratio));
+--_fonts---h6--line-height: 100%;
+--_fonts---h6--letter-spacing: -.064em;
+--_fonts---p6--size: calc(10rem / var(--_special-units---scale-ratio));
+--_fonts---p6--line-height: 160%;
+--_fonts---p6--letter-spacing: .08em;
+--_units---u-0: var(--0px);
+--_special-units---scale-ratio: 3.84;
+--_units---u-16: var(--12px);
+--_units---u-32: var(--24px);
+--_units---u-24: var(--16px);
+--_units---u-4: var(--4px);
+--_units---u-8: var(--8px);
+--_units---u-12: var(--12px);
+--_units---u-48: var(--32px);
+--_units---u-72: var(--48px);
+--_units---u-104: var(--72px);
+--_units---u-136: var(--108px);
+--_colors---base-1000--50: #2c282480;
+--_colors---additional--success: #1ba64b;
+--_colors---additional--alert: #ffa800;
+--_colors---additional--error: #e23d3d;
+--_fonts---p2--size: calc(20rem / var(--_special-units---scale-ratio));
+--_fonts---p2--line-height: 120%;
+--_fonts---p2--letter-spacing: .08em;
+--_units---u-40: var(--40px);
+--_colors---white--0: #0000;
+--_fonts---p3--size: calc(16rem / var(--_special-units---scale-ratio));
+--_fonts---p3--line-height: 150%;
+--_fonts---p3--letter-spacing: .08em;
+--_special-units---1-cell: var(--72px);
+--_fonts---p5--size: calc(12rem / var(--_special-units---scale-ratio));
+--_fonts---p5--line-height: 166.667%;
+--_fonts---p5--letter-spacing: .08em;
+--_fonts---p4--size: calc(12rem / var(--_special-units---scale-ratio));
+--_fonts---p4--line-height: 166.667%;
+--_fonts---p4--letter-spacing: .08em;
+--_special-units---100vh: 100vh;
+--_units---u-2: var(--2px);
+--_units---u-28: var(--28px);
+--_units---u-6: var(--6px);
+--_fonts---p1--size: calc(24rem / var(--_special-units---scale-ratio));
+--_fonts---p1--line-height: 116.667%;
+--_fonts---p1--letter-spacing: .08em;
+--_units---u-20: var(--20px);
+--_special-units---1800px: calc(1440rem / var(--_special-units---scale-ratio));
+--_special-units---1-c-cell: var(--96px);
+--_units---u-176: var(--136px);
+--_special-units---header-h: calc((var(--_units---u-24) * 2) + var(--_units---u-28));
+--_colors---base-1000--10: #2c28241a;
+--_special-units---448px: calc(448rem / var(--_special-units---scale-ratio));
+--_units---u-1: var(--1px);
+--12px: calc(12rem / var(--_special-units---scale-ratio));
+--16px: calc(16rem / var(--_special-units---scale-ratio));
+--0px: calc(0rem / var(--_special-units---scale-ratio));
+--1px: calc(1rem / var(--_special-units---scale-ratio));
+--2px: calc(2rem / var(--_special-units---scale-ratio));
+--4px: calc(4rem / var(--_special-units---scale-ratio));
+--6px: calc(6rem / var(--_special-units---scale-ratio));
+--8px: calc(8rem / var(--_special-units---scale-ratio));
+--10px: calc(10rem / var(--_special-units---scale-ratio));
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 33217 px — 4543 nœuds DOM — canvas 16, vidéos 3, images 78</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .noise</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>2</td><td>div .preloader theme_on-dark</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>3</td><td>div .transition theme_on-dark</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>4</td><td>div .transition-container clip</td><td>33217</td><td>investment project</td><td>95</td></tr>
+</table>
+<p><b>Navigation :</b> MenuMenu · CloseClose · AerotourAerotour · UAUA · Consultation</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Son Daven — Design Resort Hotel in Yaremche</li>
+<li>Description : Investment project by blago in the heart of the Carpathians.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : Hotel</li>
+<li>H1 : 8 — images sans alt : 65/78</li>
+<h3>Plan des titres</h3>
+<li>H1 investment project</li>
+<li>H2 Up to 10%</li>
+<li>H3 expected annual return</li>
+<li>H2 Up to 30%</li>
+<li>H3 capitalisation potential</li>
+<li>H2 Resort Design Hotel in Yaremche</li>
+<li>H3 Yaremche Ivano-Frankivsk</li>
+<li>H3 Development by Blago</li>
+<li>H3 Construction Period 2026 — 2029</li>
+<li>H2 prologue</li>
+<li>H3 “Among these mountains, where the wind becomes a voice and forests guard the wisdom of tho</li>
+<li>H2 Son Daven</li>
+<li>H3 About Us</li>
+<li>H3 Concept</li>
+<li>H2 wherethemountains Speak</li>
+<li>H2 Waterfall Breakdown</li>
+<li>H2 Park of legends “Gedzo”</li>
+<li>H2 Hutsulshchyna (restaurant and architectural monument)</li>
+<li>H2 Dovbucha Rocks</li>
+<li>H2 Park “Carpathians in miniature”</li>
+<li>H2 Hutsul Souvenir Market</li>
+<li>H3 Infrastructure</li>
+<li>H3 Location</li>
+<li>H1 6min.</li>
+<li>H1 5min.</li>
+<li>H1 7min.</li>
+<li>H1 31min.</li>
+<li>H1 5min.</li>
+<li>H1 15min.</li>
+<li>H2 Uniqueness</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 144 ms · LCP 664 ms (VIDEO.video) · CLS 0.026 · load 1813 ms</li>
+<li>252 requêtes · 32295 Ko transférés</li>
+<li>Par type : Document 8 req / 49 Ko, Stylesheet 2 req / 0 Ko, Image 158 req / 27496 Ko, Script 22 req / 1031 Ko, Font 2 req / 74 Ko, Media 51 req / 3643 Ko, Fetch 7 req / 1 Ko, Ping 1 req / 1 Ko, Other 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>847 Ko — Media — <a href="https://assets.sondaven.com/preloader_sheep.mp4" target="_blank" rel="noopener">https://assets.sondaven.com/preloader_sheep.mp4</a></li>
+<li>697 Ko — Image — <a href="https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3407_5f67ba47017f9fe81611b9dd3fc2824b_render-1-p-1600.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3407_5f67ba47017f9fe81611b9dd3fc2824b_render-1-p-1600.webp</a></li>
+<li>476 Ko — Image — <a href="https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc36b4_final%203.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc36b4_final%203.webp</a></li>
+<li>403 Ko — Image — <a href="https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3408_%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4%20%D0%BF%D1%80%D0%BE%D0%B1" target="_blank" rel="noopener">https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/6b12d9aac7c5249544fc3408_%D0%B2%D0%BE%D0%B4%D0%BE%D1%81%D0%BF%D0%B0%D0%B4%20%D0%BF%D1%80%D0%BE%D0%B1</a></li>
+<li>314 Ko — Image — <a href="https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc357f_benefits_06.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc357f_benefits_06.webp</a></li>
+<li>287 Ko — Image — <a href="https://sondaven.com/_wf/6940a0abd735a1e3a640d047/698cc3403156b65a4c773f1f_27.jpg" target="_blank" rel="noopener">https://sondaven.com/_wf/6940a0abd735a1e3a640d047/698cc3403156b65a4c773f1f_27.jpg</a></li>
+<li>271 Ko — Image — <a href="https://assets.sondaven.com/hero-video-new/118.webp" target="_blank" rel="noopener">https://assets.sondaven.com/hero-video-new/118.webp</a></li>
+<li>269 Ko — Image — <a href="https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc354d_benefits_08.webp" target="_blank" rel="noopener">https://cdn.prod.website-files.com/6b12d9aac7c5249544fc3335/6b12d9aac7c5249544fc354d_benefits_08.webp</a></li>
+<li>Services tiers : cdn.prod.website-files.com, cdn.jsdelivr.net, d3e54v103j8qbb.cloudfront.net, assets.sondaven.com, unpkg.com, player.vimeo.com, www.googletagmanager.com, www.google.com, connect.facebook.net, assets.slater.app, ad.doubleclick.net, www.google.fr, stats.g.doubleclick.net, region1.analytics.google.com, www.facebook.com, mpc-pilot-2-s6uit34pua-ue.a.run.app, challenges.cloudflare.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;12.1875px&#x27;, &#x27;lineHeight&#x27;: &#x27;20.3125px&#x27;} · corps : 3.9px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://sondaven.com/ua" target="_blank" rel="noopener">https://sondaven.com/ua</a></li>
+<li><a href="https://sondaven.com/en/news/prezentaciyniy-apartament-son-daven" target="_blank" rel="noopener">https://sondaven.com/en/news/prezentaciyniy-apartament-son-daven</a></li></main></body></html>

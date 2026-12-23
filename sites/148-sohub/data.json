@@ -1,0 +1,990 @@
+{
+ "id": 148,
+ "name": "SOHub",
+ "sourceUrl": "https://sohub.digital/",
+ "capturedAt": "2026-12-22T22:05:42.433Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg"
+  ],
+  "fullPage": 7877,
+  "subpages": [
+   {
+    "url": "https://sohub.digital/contact",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   },
+   {
+    "url": "https://sohub.digital/studio",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://sohub.digital/work",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://sohub.digital/",
+ "title": "SOHub — Creative Digital Experiences",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "SOHub is an innovative agency that builds creative digital experiences & identities for companies and brands.",
+  "canonical": "https://sohub.digital/",
+  "robots": "index, follow",
+  "ogTitle": "SOHub — Creative Digital Experiences",
+  "ogImage": "https://sohub.digital/og-images/home.png",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 2,
+  "headings": [
+   "H1 SOHub — Creative Digital Experiences",
+   "H2 Work",
+   "H2 1UP Nova",
+   "H2 Razer",
+   "H2 Themis",
+   "H2 AEVA Team",
+   "H2 CHR Innovations",
+   "H2 Profit Saloon",
+   "H2 Services",
+   "H2 BrandIdentities",
+   "H2 SmartDevelopment",
+   "H2 MarketingCampaigns",
+   "H2 3DVisualization",
+   "H1 Don'tbe shy"
+  ],
+  "imgs": 9,
+  "imgNoAlt": 2,
+  "favicon": "https://sohub.digital/favicon.ico?favicon.0z225oivl.8px.ico",
+  "themeColor": "#27b7a5"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#f0f6f8",
+    "w": 5705208
+   },
+   {
+    "v": "#0c1016",
+    "w": 1540191
+   },
+   {
+    "v": "#23272d",
+    "w": 757760
+   },
+   {
+    "v": "#3a3e44",
+    "w": 757760
+   },
+   {
+    "v": "#50555a",
+    "w": 757760
+   },
+   {
+    "v": "#d9e0e3",
+    "w": 344059
+   },
+   {
+    "v": "#1e232c",
+    "w": 187659
+   },
+   {
+    "v": "#4c5157",
+    "w": 25970
+   },
+   {
+    "v": "#363a40",
+    "w": 25932
+   },
+   {
+    "v": "#20242a",
+    "w": 25839
+   },
+   {
+    "v": "#10141c",
+    "w": 24793
+   },
+   {
+    "v": "#1e242c",
+    "w": 6912
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 831
+   },
+   {
+    "v": "#f0f6f8",
+    "w": 329
+   },
+   {
+    "v": "#a5abad",
+    "w": 77
+   },
+   {
+    "v": "#11181c",
+    "w": 51
+   },
+   {
+    "v": "#0c1016",
+    "w": 43
+   },
+   {
+    "v": "#000000",
+    "w": 32
+   },
+   {
+    "v": "#1e232c",
+    "w": 21
+   }
+  ],
+  "border": [],
+  "fonts": [
+   {
+    "v": "Inter",
+    "w": 1384
+   },
+   {
+    "v": "ui-sans-serif",
+    "w": 15
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "48px",
+    "w": 56
+   },
+   {
+    "v": "16px",
+    "w": 35
+   },
+   {
+    "v": "96px",
+    "w": 9
+   },
+   {
+    "v": "72px",
+    "w": 7
+   },
+   {
+    "v": "18px",
+    "w": 6
+   },
+   {
+    "v": "24px",
+    "w": 4
+   },
+   {
+    "v": "56px",
+    "w": 2
+   },
+   {
+    "v": "20px",
+    "w": 2
+   },
+   {
+    "v": "144px",
+    "w": 2
+   },
+   {
+    "v": "30px",
+    "w": 1
+   },
+   {
+    "v": "36px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "3.35544e+07px",
+    "w": 40
+   },
+   {
+    "v": "16px",
+    "w": 16
+   },
+   {
+    "v": "48px",
+    "w": 4
+   },
+   {
+    "v": "24px",
+    "w": 2
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.22 0.5s",
+    "w": 25
+   },
+   {
+    "v": "cubic-bezier(0 0.2s",
+    "w": 7
+   },
+   {
+    "v": "cubic-bezier(0.22 0.3s",
+    "w": 6
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "Inter, \"Inter Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "-0.4px",
+    "transform": "none",
+    "color": "#11181c",
+    "sample": "SOHub — Creative Digital Experiences"
+   },
+   "h2": {
+    "family": "Inter, \"Inter Fallback\"",
+    "size": "20px",
+    "weight": "600",
+    "lineHeight": "28px",
+    "letterSpacing": "-0.5px",
+    "transform": "none",
+    "color": "#a5abad",
+    "sample": "Work"
+   },
+   "p": {
+    "family": "Inter, \"Inter Fallback\"",
+    "size": "56px",
+    "weight": "600",
+    "lineHeight": "56px",
+    "letterSpacing": "-1.4px",
+    "transform": "none",
+    "color": "#0c1016",
+    "sample": "Your story builds our history."
+   },
+   "a": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#11181c",
+    "sample": "Skip to content"
+   },
+   "button": {
+    "family": "Inter, \"Inter Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#11181c",
+    "sample": "Menuclose"
+   },
+   "body": {
+    "family": "ui-sans-serif, system-ui, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#11181c",
+    "sample": "Skip to contentChat with SOHubMenucloseHomeStudioWorkContactSOHub — Creative Dig"
+   }
+  },
+  "cssVars": {
+   "--font-sans": "ui-sans-serif,system-ui,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\",\"Segoe UI Symbol\",\"Noto Color Emoji\"",
+   "--font-mono": "ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,\"Liberation Mono\",\"Courier New\",monospace",
+   "--color-red-500": "lab(55.4814% 75.0732 48.8528)",
+   "--color-gray-200": "lab(91.6229% -.159115 -2.26791)",
+   "--color-black": "#000",
+   "--color-white": "#fff",
+   "--spacing": ".25rem",
+   "--container-xs": "20rem",
+   "--container-sm": "24rem",
+   "--container-md": "28rem",
+   "--container-lg": "32rem",
+   "--container-xl": "36rem",
+   "--container-2xl": "42rem",
+   "--container-3xl": "48rem",
+   "--container-4xl": "56rem",
+   "--container-5xl": "64rem",
+   "--text-xs": ".75rem",
+   "--text-xs--line-height": "calc(1/.75)",
+   "--text-sm": ".875rem",
+   "--text-sm--line-height": "calc(1.25/.875)",
+   "--text-base": "1rem",
+   "--text-base--line-height": "calc(1.5/1)",
+   "--text-lg": "1.125rem",
+   "--text-lg--line-height": "calc(1.75/1.125)",
+   "--text-xl": "1.25rem",
+   "--text-xl--line-height": "calc(1.75/1.25)",
+   "--text-2xl": "1.5rem",
+   "--text-2xl--line-height": "calc(2/1.5)",
+   "--text-3xl": "1.875rem",
+   "--text-3xl--line-height": "calc(2.25/1.875)",
+   "--text-4xl": "2.25rem",
+   "--text-4xl--line-height": "calc(2.5/2.25)",
+   "--text-5xl": "3rem",
+   "--text-5xl--line-height": "1",
+   "--text-6xl": "3.75rem",
+   "--text-6xl--line-height": "1",
+   "--text-7xl": "4.5rem",
+   "--text-7xl--line-height": "1",
+   "--text-8xl": "6rem",
+   "--text-8xl--line-height": "1",
+   "--text-9xl": "8rem",
+   "--text-9xl--line-height": "1",
+   "--font-weight-extralight": "200",
+   "--font-weight-light": "300",
+   "--font-weight-normal": "400",
+   "--font-weight-medium": "500",
+   "--font-weight-semibold": "600",
+   "--tracking-tighter": "-.05em",
+   "--tracking-tight": "-.025em",
+   "--radius-sm": ".25rem",
+   "--radius-md": ".375rem",
+   "--radius-lg": ".5rem",
+   "--radius-xl": ".75rem",
+   "--radius-2xl": "1rem",
+   "--radius-3xl": "1.5rem",
+   "--radius-4xl": "2rem",
+   "--ease-in": "cubic-bezier(.4,0,1,1)",
+   "--ease-out": "cubic-bezier(0,0,.2,1)",
+   "--animate-spin": "spin 1s linear infinite",
+   "--blur-sm": "8px",
+   "--blur-md": "12px",
+   "--blur-lg": "16px",
+   "--blur-xl": "24px",
+   "--blur-2xl": "40px",
+   "--aspect-video": "16/9",
+   "--default-transition-duration": ".15s",
+   "--default-transition-timing-function": "cubic-bezier(.4,0,.2,1)",
+   "--default-font-family": "var(--font-sans)",
+   "--default-mono-font-family": "var(--font-mono)",
+   "--tracking-3": "-.0125em",
+   "--tracking-5": "-.05em",
+   "--tracking-7": "-.075em",
+   "--ease-spring": "cubic-bezier(.22,.68,0,1.5)",
+   "--color-sohub-white": "#f0f6f8",
+   "--color-sohub-soft-grey": "#d9e0e3",
+   "--color-sohub-black": "#0c1016",
+   "--color-sohub-dark-grey": "#1e232c",
+   "--color-sohub-grey": "#a5abad",
+   "--lightningcss-light": "initial",
+   "--lightningcss-dark": "",
+   "--heroui-background": "0 0% 100%",
+   "--heroui-foreground-50": "0 0% 98.04%",
+   "--heroui-foreground-100": "240 4.76% 95.88%",
+   "--heroui-foreground-200": "240 5.88% 90%",
+   "--heroui-foreground-300": "240 4.88% 83.92%",
+   "--heroui-foreground-400": "240 5.03% 64.9%",
+   "--heroui-foreground-500": "240 3.83% 46.08%",
+   "--heroui-foreground-600": "240 5.2% 33.92%",
+   "--heroui-foreground-700": "240 5.26% 26.08%",
+   "--heroui-foreground-800": "240 3.7% 15.88%",
+   "--heroui-foreground-900": "240 5.88% 10%",
+   "--heroui-foreground": "201.82 24.44% 8.82%",
+   "--heroui-divider": "0 0% 6.67%",
+   "--heroui-focus": "212.02 100% 46.67%",
+   "--heroui-overlay": "0 0% 0%",
+   "--heroui-content1": "0 0% 100%",
+   "--heroui-content1-foreground": "201.82 24.44% 8.82%",
+   "--heroui-content2": "240 4.76% 95.88%",
+   "--heroui-content2-foreground": "240 3.7% 15.88%",
+   "--heroui-content3": "240 5.88% 90%",
+   "--heroui-content3-foreground": "240 5.26% 26.08%",
+   "--heroui-content4": "240 4.88% 83.92%",
+   "--heroui-content4-foreground": "240 5.2% 33.92%",
+   "--heroui-default-50": "0 0% 98.04%",
+   "--heroui-default-100": "240 4.76% 95.88%",
+   "--heroui-default-200": "240 5.88% 90%",
+   "--heroui-default-300": "240 4.88% 83.92%",
+   "--heroui-default-400": "240 5.03% 64.9%",
+   "--heroui-default-500": "240 3.83% 46.08%",
+   "--heroui-default-600": "240 5.2% 33.92%",
+   "--heroui-default-700": "240 5.26% 26.08%",
+   "--heroui-default-800": "240 3.7% 15.88%",
+   "--heroui-default-900": "240 5.88% 10%",
+   "--heroui-default-foreground": "0 0% 0%",
+   "--heroui-default": "240 4.88% 83.92%",
+   "--heroui-primary-50": "212.5 92.31% 94.9%",
+   "--heroui-primary-100": "211.84 92.45% 89.61%",
+   "--heroui-primary-200": "211.84 92.45% 79.22%",
+   "--heroui-primary-300": "212.24 92.45% 68.82%",
+   "--heroui-primary-400": "212.14 92.45% 58.43%",
+   "--heroui-primary-500": "212.02 100% 46.67%",
+   "--heroui-primary-600": "212.14 100% 38.43%",
+   "--heroui-primary-700": "212.24 100% 28.82%",
+   "--heroui-primary-800": "211.84 100% 19.22%",
+   "--heroui-primary-900": "211.84 100% 9.61%",
+   "--heroui-primary-foreground": "0 0% 100%",
+   "--heroui-primary": "212.02 100% 46.67%",
+   "--heroui-secondary-50": "270 61.54% 94.9%",
+   "--heroui-secondary-100": "270 59.26% 89.41%",
+   "--heroui-secondary-200": "270 59.26% 78.82%",
+   "--heroui-secondary-300": "270 59.26% 68.24%",
+   "--heroui-secondary-400": "270 59.26% 57.65%",
+   "--heroui-secondary-500": "270 66.67% 47.06%",
+   "--heroui-secondary-600": "270 66.67% 37.65%",
+   "--heroui-secondary-700": "270 66.67% 28.24%",
+   "--heroui-secondary-800": "270 66.67% 18.82%",
+   "--heroui-secondary-900": "270 66.67% 9.41%",
+   "--heroui-secondary-foreground": "0 0% 100%",
+   "--heroui-secondary": "270 66.67% 47.06%",
+   "--heroui-success-50": "146.67 64.29% 94.51%",
+   "--heroui-success-100": "145.71 61.4% 88.82%",
+   "--heroui-success-200": "146.2 61.74% 77.45%",
+   "--heroui-success-300": "145.79 62.57% 66.47%",
+   "--heroui-success-400": "146.01 62.45% 55.1%",
+   "--heroui-success-500": "145.96 79.46% 43.92%",
+   "--heroui-success-600": "146.01 79.89% 35.1%",
+   "--heroui-success-700": "145.79 79.26% 26.47%",
+   "--heroui-success-800": "146.2 79.78% 17.45%",
+   "--heroui-success-900": "145.71 77.78% 8.82%",
+   "--heroui-success-foreground": "0 0% 0%",
+   "--heroui-success": "145.96 79.46% 43.92%",
+   "--heroui-warning-50": "54.55 91.67% 95.29%",
+   "--heroui-warning-100": "37.14 91.3% 90.98%",
+   "--heroui-warning-200": "37.14 91.3% 81.96%",
+   "--heroui-warning-300": "36.96 91.24% 73.14%",
+   "--heroui-warning-400": "37.01 91.26% 64.12%",
+   "--heroui-warning-500": "37.03 91.27% 55.1%",
+   "--heroui-warning-600": "37.01 74.22% 44.12%",
+   "--heroui-warning-700": "36.96 73.96% 33.14%",
+   "--heroui-warning-800": "37.14 75% 21.96%",
+   "--heroui-warning-900": "37.14 75% 10.98%",
+   "--heroui-warning-foreground": "0 0% 0%",
+   "--heroui-warning": "37.03 91.27% 55.1%",
+   "--heroui-danger-50": "339.13 92% 95.1%",
+   "--heroui-danger-100": "340 91.84% 90.39%",
+   "--heroui-danger-200": "339.33 90% 80.39%",
+   "--heroui-danger-300": "339.11 90.6% 70.78%",
+   "--heroui-danger-400": "339 90% 60.78%",
+   "--heroui-danger-500": "339.2 90.36% 51.18%",
+   "--heroui-danger-600": "339 86.54% 40.78%",
+   "--heroui-danger-700": "339.11 85.99% 30.78%",
+   "--heroui-danger-800": "339.33 86.54% 20.39%",
+   "--heroui-danger-900": "340 84.91% 10.39%",
+   "--heroui-danger-foreground": "0 0% 100%",
+   "--heroui-danger": "339.2 90.36% 51.18%",
+   "--heroui-divider-weight": "1px",
+   "--heroui-disabled-opacity": ".5",
+   "--heroui-font-size-tiny": ".75rem",
+   "--heroui-font-size-small": ".875rem",
+   "--heroui-font-size-medium": "1rem",
+   "--heroui-font-size-large": "1.125rem",
+   "--heroui-line-height-tiny": "1rem",
+   "--heroui-line-height-small": "1.25rem",
+   "--heroui-line-height-medium": "1.5rem",
+   "--heroui-line-height-large": "1.75rem",
+   "--heroui-radius-small": "8px",
+   "--heroui-radius-medium": "12px",
+   "--heroui-radius-large": "14px",
+   "--heroui-border-width-small": "1px",
+   "--heroui-border-width-medium": "2px",
+   "--heroui-border-width-large": "3px",
+   "--heroui-box-shadow-small": "0px 0px 5px 0px #00000005,0px 2px 10px 0px #0000000f,0px 0px 1px 0px #0000004d",
+   "--heroui-box-shadow-medium": "0px 0px 15px 0px #00000008,0px 2px 30px 0px #00000014,0px 0px 1px 0px #0000004d",
+   "--heroui-box-shadow-large": "0px 0px 30px 0px #0000000a,0px 30px 60px 0px #0000001f,0px 0px 1px 0px #0000004d",
+   "--heroui-hover-opacity": ".8"
+  },
+  "fontFaces": [
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/2c55a0e60120577a-s.0bjc5tiuqdqro.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/9c72aa0f40e4eef8-s.0m6w47a4e5dy9.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/ad66f9afd8947f86-s.11u06r12fd6v_.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/5476f68d60460930-s.0wxq9webf.ew4.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/2bbe8d2671613f1f-s.067x_6k0k23tk.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/1bffadaabf893a1e-s.16ipb6fqu393i.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter",
+    "weight": "100 900",
+    "style": "normal",
+    "src": "url(\"../media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "Inter Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "publicaPlay",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"../media/PublicaPlay_Regular-s.p.0q-8ia62.nfmi.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H\") format(\"woff2\")"
+   },
+   {
+    "family": "publicaPlay Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   }
+  ],
+  "keyframes": [
+   "float-more",
+   "scale-in-out",
+   "gradMove",
+   "gradMoveLight",
+   "float",
+   "float-rev",
+   "float-mask",
+   "marqueeScroll",
+   "spin",
+   "shimmer",
+   "spinner-spin",
+   "drip-expand",
+   "appearance-in",
+   "indeterminate-bar",
+   "sway",
+   "blink",
+   "fade-out"
+  ],
+  "breakpoints": [
+   {
+    "v": "1024px",
+    "w": 4
+   },
+   {
+    "v": "640px",
+    "w": 2
+   },
+   {
+    "v": "768px",
+    "w": 2
+   },
+   {
+    "v": "1280px",
+    "w": 2
+   },
+   {
+    "v": "1600px",
+    "w": 2
+   },
+   {
+    "v": "1900px",
+    "w": 2
+   },
+   {
+    "v": "2000px",
+    "w": 2
+   },
+   {
+    "v": "1023px",
+    "w": 1
+   },
+   {
+    "v": "1960px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 2813,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "home-hero w-screen h-[40vh] lg:h-screen relative",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 1
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "mt-24 home-projects relative w-screen flex flex-col px-4 md:px-8 lg:px-12 xl:px-",
+    "h": 1530,
+    "top": 996,
+    "title": "Work",
+    "media": 6
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "home-services flex flex-col px-4 md:px-8 lg:px-12 xl:px-20",
+    "h": 3262,
+    "top": 2526,
+    "title": "Services",
+    "media": 0
+   },
+   {
+    "tag": "section",
+    "id": null,
+    "cls": "home-cta w-screen lg:h-screen relative flex flex-col justify-center py-16 lg:pt-",
+    "h": 900,
+    "top": 5788,
+    "title": "Don'tbe shy",
+    "media": 1
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://sohub.digital/"
+   },
+   {
+    "t": "Chat with SOHub",
+    "href": "https://sohub.digital/contact"
+   },
+   {
+    "t": "Home",
+    "href": "https://sohub.digital/"
+   },
+   {
+    "t": "Studio",
+    "href": "https://sohub.digital/studio"
+   },
+   {
+    "t": "Work",
+    "href": "https://sohub.digital/work"
+   },
+   {
+    "t": "Contact",
+    "href": "https://sohub.digital/contact"
+   }
+  ],
+  "ctas": [
+   "Chat with SOHub",
+   "Menuclose",
+   "Chat with SOHub",
+   "BOOK A MEETING",
+   "STUDIO",
+   "WORK",
+   "CONTACT",
+   "GO UP"
+  ],
+  "pageHeight": 7851,
+  "counts": {
+   "canvas": 0,
+   "videos": 0,
+   "imgs": 9,
+   "svgs": 40,
+   "iframes": 0,
+   "domNodes": 516
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [
+   "sanity"
+  ],
+  "analytics": [],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://sohub.digital/_next/static/chunks/03mifz-vo9tlp.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/11e2_f84tjk23.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0un.9f.i0qgve.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0jjj9lrpismyw.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/turbopack-0lryw.~tl-vvb.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/04puhbikgd_~y.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0wmxkx3dge4yb.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0_zg3vwid9cqt.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/03zgop6uzcze_.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0pqqkepm_d3nn.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0b2ax6thm710x.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0vi0w5f-~2r2v.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0ik9dj9btz85e.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0qk_9va17kmxz.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0xtmm0v6q3thd.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/03~yq9q893hmn.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0bvjx7wf_exqu.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/05smb343j6y3a.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/09vssv1eoimql.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/13-3cxcm2r.o8.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0zsjfup_ttxux.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/08mpjaicqmct6.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0hsylz9gy-bkn.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+  "https://sohub.digital/_next/static/chunks/0qp-jqbd3qd4x.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H"
+ ],
+ "internal": [
+  "https://sohub.digital/contact",
+  "https://sohub.digital/studio",
+  "https://sohub.digital/work",
+  "https://sohub.digital/work/1up-nova",
+  "https://sohub.digital/work/razer",
+  "https://sohub.digital/work/themis",
+  "https://sohub.digital/work/aeva-team",
+  "https://sohub.digital/work/chr-innovations",
+  "https://sohub.digital/work/profit-saloon"
+ ],
+ "perf": {
+  "ttfb": 158,
+  "dcl": 230,
+  "load": 440,
+  "lcp": 532,
+  "lcpEl": "IMG.absolute",
+  "cls": 2.191
+ },
+ "libs": {
+  "detected": [
+   "Lenis",
+   "GSAP",
+   "ScrollTrigger",
+   "jQuery",
+   "React",
+   "Next.js",
+   "Virtual scroll",
+   "Sanity",
+   "SplitText/SplitType",
+   "Matter.js"
+  ],
+  "where": {
+   "Lenis": [
+    "001-0ik9dj9btz85e.js",
+    "010-0wmxkx3dge4yb.js",
+    "011-0_zg3vwid9cqt.js",
+    "025-0..ggj3q2qc3d.js",
+    "styles.css"
+   ],
+   "GSAP": [
+    "002-0pqqkepm_d3nn.js",
+    "010-0wmxkx3dge4yb.js",
+    "014-0vi0w5f-_2r2v.js",
+    "025-0..ggj3q2qc3d.js"
+   ],
+   "ScrollTrigger": [
+    "002-0pqqkepm_d3nn.js",
+    "011-0_zg3vwid9cqt.js",
+    "013-0qk_9va17kmxz.js",
+    "014-0vi0w5f-_2r2v.js",
+    "025-0..ggj3q2qc3d.js"
+   ],
+   "jQuery": [
+    "002-0pqqkepm_d3nn.js"
+   ],
+   "React": [
+    "003-03mifz-vo9tlp.js",
+    "004-0qp-jqbd3qd4x.js",
+    "006-04puhbikgd__y.js",
+    "009-11e2_f84tjk23.js",
+    "016-0xtmm0v6q3thd.js"
+   ],
+   "Next.js": [
+    "004-0qp-jqbd3qd4x.js",
+    "016-0xtmm0v6q3thd.js"
+   ],
+   "Virtual scroll": [
+    "010-0wmxkx3dge4yb.js"
+   ],
+   "Sanity": [
+    "011-0_zg3vwid9cqt.js",
+    "013-0qk_9va17kmxz.js",
+    "016-0xtmm0v6q3thd.js",
+    "020-13-3cxcm2r.o8.js",
+    "024-08xriogiwgg0r.js"
+   ],
+   "SplitText/SplitType": [
+    "013-0qk_9va17kmxz.js",
+    "017-0bvjx7wf_exqu.js",
+    "019-05smb343j6y3a.js",
+    "020-13-3cxcm2r.o8.js",
+    "021-0zsjfup_ttxux.js",
+    "024-08xriogiwgg0r.js",
+    "025-0..ggj3q2qc3d.js"
+   ],
+   "Matter.js": [
+    "023-08mpjaicqmct6.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 0,
+  "scripts": 25
+ },
+ "network": {
+  "requests": 79,
+  "totalKb": 1496,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 19
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 36
+   },
+   "Script": {
+    "n": 25,
+    "kb": 574
+   },
+   "Font": {
+    "n": 2,
+    "kb": 77
+   },
+   "Image": {
+    "n": 9,
+    "kb": 701
+   },
+   "Other": {
+    "n": 1,
+    "kb": 27
+   },
+   "Fetch": {
+    "n": 39,
+    "kb": 61
+   }
+  },
+  "thirdPartyHosts": [],
+  "fontFiles": [
+   "https://sohub.digital/_next/static/media/PublicaPlay_Regular-s.p.0q-8ia62.nfmi.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+   "https://sohub.digital/_next/static/media/83afe278b6a6bb3c-s.p.0q-301v4kxxnr.woff2?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H"
+  ],
+  "biggest": [
+   {
+    "url": "https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F13b7647fd8f50b6595e6ff5e1bbac992c327ab94-2560x1440.png&w=38",
+    "kb": 172,
+    "type": "Image"
+   },
+   {
+    "url": "https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2Ff89e57142c6600f0ae187e80af7e8900796fcfd4-1920x1080.png&w=38",
+    "kb": 116,
+    "type": "Image"
+   },
+   {
+    "url": "https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F711beac5b365f6c7b0ca4536cbb6cd4713ba9afb-1920x1080.png&w=38",
+    "kb": 73,
+    "type": "Image"
+   },
+   {
+    "url": "https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F74ef631a9f98fabc4e3a156333a4f64ae0066c1a-1920x1080.png&w=38",
+    "kb": 71,
+    "type": "Image"
+   },
+   {
+    "url": "https://sohub.digital/_next/image?url=https%3A%2F%2Fcdn.sanity.io%2Fimages%2F9xh2olrq%2Fproduction%2F35f0d7bd1a3347953378c6a67eeee47c7926bfa2-2716x1527.png&w=38",
+    "kb": 66,
+    "type": "Image"
+   },
+   {
+    "url": "https://sohub.digital/_next/static/chunks/11e2_f84tjk23.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+    "kb": 65,
+    "type": "Script"
+   },
+   {
+    "url": "https://sohub.digital/_next/static/chunks/05smb343j6y3a.js?dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+    "kb": 64,
+    "type": "Script"
+   },
+   {
+    "url": "https://sohub.digital/_next/image?url=%2Fstatic%2Fimages%2FfooterElemCorrect.png&w=3840&q=75&dpl=dpl_HmbTwF1fXVFwXQ4EVgb36zQRae7H",
+    "kb": 63,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "16px",
+   "lineHeight": "24px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 78
+}

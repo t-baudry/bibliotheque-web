@@ -1,0 +1,152 @@
+[
+ {
+  "file": "001-webflow.a0aa6ca1.82827d700e9867ac.js",
+  "url": "https://cdn.prod.website-files.com/6b12d9aac7c5249544fc333b/js/webflow.a0aa6ca1.82827d700e9867ac.js",
+  "kb": 56
+ },
+ {
+  "file": "002-email-decode.min.js",
+  "url": "https://sondaven.com/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js",
+  "kb": 1
+ },
+ {
+  "file": "003-gsap.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js",
+  "kb": 71
+ },
+ {
+  "file": "004-ScrollTrigger.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js",
+  "kb": 43
+ },
+ {
+  "file": "005-CustomEase.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/CustomEase.min.js",
+  "kb": 7
+ },
+ {
+  "file": "006-SplitText.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js",
+  "kb": 7
+ },
+ {
+  "file": "007-Flip.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/Flip.min.js",
+  "kb": 25
+ },
+ {
+  "file": "008-fs-cc.js",
+  "url": "https://cdn.jsdelivr.net/npm/@finsweet/cookie-consent@1/fs-cc.js",
+  "kb": 29
+ },
+ {
+  "file": "009-swiper-bundle.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js",
+  "kb": 151
+ },
+ {
+  "file": "010-jquery-3.5.1.min.dc5e7f18c8.js",
+  "url": "https://d3e54v103j8qbb.cloudfront.net/js/jquery-3.5.1.min.dc5e7f18c8.js?site=6b12d9aac7c5249544fc333b",
+  "kb": 87
+ },
+ {
+  "file": "011-lenis.min.js",
+  "url": "https://cdn.jsdelivr.net/npm/lenis@1.3.15/dist/lenis.min.js",
+  "kb": 16
+ },
+ {
+  "file": "012-barba.umd.js",
+  "url": "https://unpkg.com/@barba/core@2.10.3/dist/barba.umd.js",
+  "kb": 31
+ },
+ {
+  "file": "013-ActiveFrame.js",
+  "url": "https://assets.sondaven.com/ActiveFrame.js",
+  "kb": 7
+ },
+ {
+  "file": "014-player.fr-FR.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js",
+  "kb": 943
+ },
+ {
+  "file": "015-vendor.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js",
+  "kb": 316
+ },
+ {
+  "file": "016-player.fr-FR.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js",
+  "kb": 943
+ },
+ {
+  "file": "017-vendor.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js",
+  "kb": 316
+ },
+ {
+  "file": "018-vendor.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/vendor.module.js",
+  "kb": 316
+ },
+ {
+  "file": "019-55210.js",
+  "url": "https://assets.slater.app/slater/18883/55210.js?v=278981",
+  "kb": 79
+ },
+ {
+  "file": "020-main.js",
+  "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6e274c2efb3d149",
+  "kb": 66
+ },
+ {
+  "file": "021-player.fr-FR.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/player.fr-FR.module.js",
+  "kb": 943
+ },
+ {
+  "file": "022-main.js",
+  "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6e274c2efb1d149",
+  "kb": 69
+ },
+ {
+  "file": "023-main.js",
+  "url": "https://player.vimeo.com/cdn-cgi/challenge-platform/h/g/scripts/precursor/17ee31ac63b7/main.js?ray=a6e274c2ffc6d149",
+  "kb": 67
+ },
+ {
+  "file": "024-vuid.min.js",
+  "url": "https://f.vimeocdn.com/js_opt/modules/utils/vuid.min.js",
+  "kb": 2
+ },
+ {
+  "file": "025-vuid.min.js",
+  "url": "https://f.vimeocdn.com/js_opt/modules/utils/vuid.min.js",
+  "kb": 2
+ },
+ {
+  "file": "026-hls-js.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/hls-js.module.js",
+  "kb": 601
+ },
+ {
+  "file": "027-hls-js.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/hls-js.module.js",
+  "kb": 601
+ },
+ {
+  "file": "028-vuid.min.js",
+  "url": "https://f.vimeocdn.com/js_opt/modules/utils/vuid.min.js",
+  "kb": 2
+ },
+ {
+  "file": "029-hls-js.module.js",
+  "url": "https://f.vimeocdn.com/p/4.46.168/js/hls-js.module.js",
+  "kb": 601
+ },
+ {
+  "file": "030-api.js",
+  "url": "https://challenges.cloudflare.com/turnstile/v0/g/17ee31ac63b7/api.js",
+  "kb": 89
+ }
+]

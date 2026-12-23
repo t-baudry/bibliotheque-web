@@ -1,0 +1,42 @@
+{
+ "type": "industrie/B2B",
+ "secteur": "groupe de chaussures",
+ "style": ["corporate premium", "photographique", "typographique"],
+ "note_inspiration": 3,
+ "note_transposable": 5,
+ "resume": "Site corporate d'un groupe de marques de chaussures, qui rend une home institutionnelle (marques, rapport annuel, cours de bourse, carrières) vivante grâce à de la vidéo plein cadre et une galerie de vignettes flottantes.",
+ "ambiance": "Noir et blanc tranchés, photos de terrain chaudes ; ABC Diatype en très grand corps serré, Diatype Mono pour les petites étiquettes ; sections bien espacées.",
+ "hero": "Vidéo plein cadre (chaussure en gros plan), signature en trois lignes géantes en bas à gauche, carte « rapport d'impact » en bas à droite, navigation légère en haut.",
+ "points_forts": [
+  "Signature de marque en trois mots empilés, réutilisée sur les pages internes",
+  "Titre des marques entouré de vignettes produits qui flottent et apparaissent au scroll",
+  "Carte rapport annuel avec photo et lien PDF bien mise en avant",
+  "Bloc cours de bourse en grand chiffre, propre et lisible",
+  "Footer noir avec liste des marques et logotype géant sur photo"
+ ],
+ "techniques": [
+  "Swup pour les transitions de page, Lenis pour le scroll",
+  "GSAP ScrollTrigger et SplitText pour les titres",
+  "Composants web personnalisés (hero, galaxie d'images, carrousel)",
+  "Curseur personnalisé, LCP sous 2 s sur la vidéo"
+ ],
+ "a_reprendre_pour": [
+  "site corporate de groupe multimarque",
+  "page investisseurs ou rapport annuel",
+  "marque de sport ou lifestyle qui veut un site institutionnel vivant"
+ ],
+ "limites": [
+  "Bannière cookies qui couvre une partie des captures internes",
+  "Peu de place pour une conversion directe : le site sert l'image et le recrutement"
+ ],
+ "blocs": [
+  {"categorie": "hero", "capture": "desktop-01.jpg", "idee": "Vidéo plein cadre, signature géante en trois lignes et carte d'actualité en bas à droite."},
+  {"categorie": "texte animé", "capture": "desktop-02.jpg", "idee": "Paragraphe de mission en colonne étroite décalée à droite, avec un seul bouton discret."},
+  {"categorie": "galerie/projets", "capture": "desktop-03.jpg", "idee": "Titre central entouré de petites vignettes produits qui flottent à des profondeurs différentes."},
+  {"categorie": "blog/actualités", "capture": "desktop-04.jpg", "idee": "Carte rapport annuel : photo à gauche, titre et lien de téléchargement sur fond noir."},
+  {"categorie": "chiffres clés", "capture": "desktop-06.jpg", "idee": "Cours de bourse en très grand chiffre, détails de séance en ligne fine en dessous."},
+  {"categorie": "CTA final", "capture": "desktop-08.jpg", "idee": "Appel au recrutement en titre centré sur vidéo de coureurs, bouton blanc unique."},
+  {"categorie": "footer", "capture": "desktop-10.jpg", "idee": "Logotype pleine largeur posé sur une photo de rue, mentions légales en mono au-dessus."},
+  {"categorie": "hero", "capture": "page1-01.jpg", "idee": "Page à propos : signature répartie en trois mots sur une vue aérienne de côte."}
+ ]
+}

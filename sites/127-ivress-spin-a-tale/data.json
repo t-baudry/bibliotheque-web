@@ -1,0 +1,609 @@
+{
+ "id": 127,
+ "name": "IVRESS SPIN A TALE",
+ "sourceUrl": "https://brand.ivress.co.jp/",
+ "capturedAt": "2026-12-22T20:57:06.684Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": null,
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg",
+   "desktop-07.jpg",
+   "desktop-08.jpg",
+   "desktop-09.jpg",
+   "desktop-10.jpg",
+   "desktop-11.jpg",
+   "desktop-12.jpg",
+   "desktop-13.jpg",
+   "desktop-14.jpg"
+  ],
+  "fullPage": 20700,
+  "subpages": [
+   {
+    "url": "https://brand.ivress.co.jp/en",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg",
+     "page1-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://brand.ivress.co.jp/",
+ "title": "SPIN A TALE ー 紡ぐ物語 ー｜株式会社イヴレス ブランドサイト",
+ "lang": "ja",
+ "generator": null,
+ "seo": {
+  "description": "人と人を結び、未来を紡ぐ物語。株式会社イヴレスの哲学を描くブランドストーリー",
+  "canonical": "https://brand.ivress.co.jp/ja",
+  "robots": null,
+  "ogTitle": "SPIN A TALE ー 紡ぐ物語 ー｜株式会社イヴレス ブランドサイト",
+  "ogImage": "https://brand.ivress.co.jp/share/ogp.png",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H1 A B R A N D S I T E B Y I V R E S S"
+  ],
+  "imgs": 11,
+  "imgNoAlt": 1,
+  "favicon": "https://brand.ivress.co.jp/favicon.svg",
+  "themeColor": "#000"
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#000000",
+    "w": 1296000
+   },
+   {
+    "v": "#000203",
+    "w": 1296000
+   },
+   {
+    "v": "#faf5f0",
+    "w": 36
+   }
+  ],
+  "text": [
+   {
+    "v": "#faf5f0",
+    "w": 267
+   },
+   {
+    "v": "#ffffff",
+    "w": 47
+   },
+   {
+    "v": "#000203",
+    "w": 12
+   },
+   {
+    "v": "#0000ee",
+    "w": 3
+   },
+   {
+    "v": "#000000",
+    "w": 1
+   }
+  ],
+  "border": [
+   {
+    "v": "#ffffff",
+    "w": 4
+   }
+  ],
+  "fonts": [
+   {
+    "v": "Basilia Compress D",
+    "w": 146
+   },
+   {
+    "v": "Roboto",
+    "w": 126
+   },
+   {
+    "v": "Josefin Sans",
+    "w": 46
+   },
+   {
+    "v": "A-OTF Ryumin Pr6N",
+    "w": 12
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "24px",
+    "w": 379
+   },
+   {
+    "v": "64px",
+    "w": 68
+   },
+   {
+    "v": "160px",
+    "w": 18
+   },
+   {
+    "v": "12px",
+    "w": 13
+   },
+   {
+    "v": "322px",
+    "w": 6
+   },
+   {
+    "v": "38px",
+    "w": 4
+   },
+   {
+    "v": "14px",
+    "w": 3
+   },
+   {
+    "v": "56px",
+    "w": 3
+   },
+   {
+    "v": "48px",
+    "w": 1
+   },
+   {
+    "v": "10.8px",
+    "w": 1
+   },
+   {
+    "v": "16px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "48px",
+    "w": 3
+   },
+   {
+    "v": "50%",
+    "w": 2
+   }
+  ],
+  "shadows": [],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.25 1.5s",
+    "w": 56
+   },
+   {
+    "v": "cubic-bezier(0.25 1s",
+    "w": 19
+   },
+   {
+    "v": "cubic-bezier(0.25 1.7s",
+    "w": 12
+   },
+   {
+    "v": "ease 0.3s",
+    "w": 6
+   },
+   {
+    "v": "cubic-bezier(0.25 2.2s",
+    "w": 6
+   },
+   {
+    "v": "ease 0.35s",
+    "w": 5
+   },
+   {
+    "v": "ease 0.2s",
+    "w": 4
+   },
+   {
+    "v": "ease 0.6s",
+    "w": 3
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "\"Basilia Compress D\", serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "16px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#faf5f0",
+    "sample": "A B R A N D S I T E B Y I V R E S S"
+   },
+   "p": {
+    "family": "\"A-OTF Ryumin Pr6N\", a-otf-ryumin-pr6n, ryumin-pr6n, ryo-gothic-plusn, \"Hiragino Sans\", Meiryo, \"Hiragino Kaku Gothic Pr",
+    "size": "24px",
+    "weight": "400",
+    "lineHeight": "43.2px",
+    "letterSpacing": "1.2px",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "ここは、光を拒む世界"
+   },
+   "a": {
+    "family": "\"Josefin Sans\", sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#faf5f0",
+    "sample": "EN"
+   },
+   "button": {
+    "family": "\"Josefin Sans\", sans-serif",
+    "size": "12px",
+    "weight": "400",
+    "lineHeight": "18px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#faf5f0",
+    "sample": "SOUND"
+   },
+   "li": {
+    "family": "\"Basilia Compress D\", serif",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#faf5f0",
+    "sample": "P r o l o g u e"
+   },
+   "body": {
+    "family": "Roboto, \"Open Sans\", Lato, -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Oxygen, Ubuntu, Cantarell, \"Helvetica ",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#faf5f0",
+    "sample": "SOUND EN 00% ここは、光を拒む世界 A B R A N D S I T E B Y I V R E S S 紡 ぐ 物 語 CLICK TO STA"
+   }
+  },
+  "cssVars": {
+   "--app-height": "100vh",
+   "--default-color": "#FAF5F0",
+   "--hl-color": "#f9b639",
+   "--main-ease": "cubic-bezier(.25, 1, .5, 1)",
+   "--color-black": "#000203",
+   "--color-white": "#FAF5F0",
+   "--story-font": "\"A-OTF Ryumin Pr6N\", \"a-otf-ryumin-pr6n\", \"ryumin-pr6n\", \"ryo-gothic-plusn\", \"Hiragino Sans\",\"Meiryo\",\"Hiragino Kaku Gothic ProN\", sans-seri",
+   "--main-font": "\"Basilia Compress D\", serif",
+   "--secondary-font": "\"Josefin Sans\", sans-serif"
+  },
+  "fontFaces": [
+   {
+    "family": "Basilia Compress D",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/fonts/basilia_compress_d.woff2\") format(\"woff2\")"
+   }
+  ],
+  "keyframes": [
+   "eq",
+   "blink-fade",
+   "arrow-cascade",
+   "shake",
+   "shake2",
+   "shake3",
+   "shake4",
+   "shake5",
+   "shake6",
+   "animInteraction",
+   "ripple"
+  ],
+  "breakpoints": [
+   {
+    "v": "767px",
+    "w": 5
+   },
+   {
+    "v": "980px",
+    "w": 2
+   },
+   {
+    "v": "768px",
+    "w": 1
+   },
+   {
+    "v": "374px",
+    "w": 1
+   },
+   {
+    "v": "1024px",
+    "w": 1
+   },
+   {
+    "v": "420px",
+    "w": 1
+   },
+   {
+    "v": "375px",
+    "w": 1
+   },
+   {
+    "v": "380px",
+    "w": 1
+   },
+   {
+    "v": "579px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 561,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": "app",
+    "cls": "",
+    "h": 20700,
+    "top": 0,
+    "title": "",
+    "media": 0
+   },
+   {
+    "tag": "button",
+    "id": null,
+    "cls": "htibtn-close fixed z1",
+    "h": 900,
+    "top": 0,
+    "title": "",
+    "media": 0
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "EN",
+    "href": "https://brand.ivress.co.jp/en"
+   }
+  ],
+  "ctas": [],
+  "pageHeight": 20700,
+  "counts": {
+   "canvas": 1,
+   "videos": 0,
+   "imgs": 11,
+   "svgs": 3,
+   "iframes": 0,
+   "domNodes": 721
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": true,
+  "locomotive": false,
+  "three": true,
+  "threeRevision": "182",
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": true,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": false,
+  "nuxt": false,
+  "astro": true,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [],
+  "analytics": [
+   "googletagmanager",
+   "gtag"
+  ],
+  "customCursor": false,
+  "audio": false,
+  "webglCanvas": false
+ },
+ "scripts": [
+  "https://use.typekit.net/wzh6tsr.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-EGD5PTCBQR",
+  "https://brand.ivress.co.jp/_astro/CommonScripts.astro_astro_type_script_index_0_lang.lnE5Pcs2.js"
+ ],
+ "internal": [
+  "https://brand.ivress.co.jp/en"
+ ],
+ "perf": {
+  "ttfb": 1052,
+  "dcl": 1465,
+  "load": 1714,
+  "lcp": 1428,
+  "lcpEl": "IMG",
+  "cls": 0.005
+ },
+ "libs": {
+  "detected": [
+   "Lenis",
+   "Howler (audio)",
+   "GSAP",
+   "ScrollTrigger",
+   "Three.js",
+   "Lil-GUI/Tweakpane (debug)",
+   "Virtual scroll",
+   "Postprocessing",
+   "React Three Fiber"
+  ],
+  "where": {
+   "Lenis": [
+    "001-CommonScripts.astro_astro_type_script_index_0_lang.lnE5Pcs2.js",
+    "002-vendor.Cx1SL1k6.js",
+    "styles.css"
+   ],
+   "Howler (audio)": [
+    "001-CommonScripts.astro_astro_type_script_index_0_lang.lnE5Pcs2.js",
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "GSAP": [
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "ScrollTrigger": [
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "Three.js": [
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "Lil-GUI/Tweakpane (debug)": [
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "Virtual scroll": [
+    "002-vendor.Cx1SL1k6.js"
+   ],
+   "Postprocessing": [
+    "004-renderer.Dk_eIqLY.js"
+   ],
+   "React Three Fiber": [
+    "005-wzh6tsr.js"
+   ]
+  },
+  "gsapVersion": "3.13.0",
+  "threeRevision": null,
+  "shaders": 3,
+  "scripts": 6
+ },
+ "network": {
+  "requests": 35,
+  "totalKb": 6014,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 16
+   },
+   "Image": {
+    "n": 6,
+    "kb": 39
+   },
+   "Stylesheet": {
+    "n": 2,
+    "kb": 10
+   },
+   "Script": {
+    "n": 7,
+    "kb": 1023
+   },
+   "Font": {
+    "n": 2,
+    "kb": 22
+   },
+   "Other": {
+    "n": 3,
+    "kb": 979
+   },
+   "Fetch": {
+    "n": 3,
+    "kb": 99
+   },
+   "XHR": {
+    "n": 11,
+    "kb": 3826
+   }
+  },
+  "thirdPartyHosts": [
+   "fonts.googleapis.com",
+   "www.googletagmanager.com",
+   "fonts.gstatic.com",
+   "use.typekit.net",
+   "region1.google-analytics.com",
+   "p.typekit.net"
+  ],
+  "fontFiles": [
+   "https://brand.ivress.co.jp/fonts/basilia_compress_d.woff2",
+   "https://fonts.gstatic.com/s/josefinsans/v34/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_DjQbMZhLw.woff2",
+   "https://use.typekit.net/af/c4ab5e/00000000000000007735a667/31/m?features=ALL&v=4&chunks=15.77.144.271.274.284.293.299.302.305.307.309.324.326.344.348.351.360.365.367.371&order=0",
+   "https://use.typekit.net/af/5502da/000000000000000077586a5d/31/m?features=ALL&v=4&chunks=15.177.234.272.280.295.308.310.315.329.335.340.344.347.351.353.374.378.414.415.422.427.447.457.461&order=0"
+  ],
+  "biggest": [
+   {
+    "url": "https://use.typekit.net/af/5502da/000000000000000077586a5d/31/m?features=ALL&v=4&chunks=15.177.234.272.280.295.308.310.315.329.335.340.344.347.351.353.374.378.4",
+    "kb": 2290,
+    "type": "XHR"
+   },
+   {
+    "url": "https://use.typekit.net/af/c4ab5e/00000000000000007735a667/31/m?features=ALL&v=4&chunks=15.77.144.271.274.284.293.299.302.305.307.309.324.326.344.348.351.360.36",
+    "kb": 734,
+    "type": "XHR"
+   },
+   {
+    "url": "https://brand.ivress.co.jp/_astro/vendor.Cx1SL1k6.js",
+    "kb": 702,
+    "type": "Script"
+   },
+   {
+    "url": "data:application/octet-stream;base64,AGFzbQEAAAABqwVRYAF/AX9gAX8AYAJ/fwBgAn9/AX9gA39/fwF/YAN/f38AYAAAYAR/f39/AGAFf39/f38Bf2AGf39/f39/AX9gBH9/f38Bf2AFf39/f38AYAZ",
+    "kb": 691,
+    "type": "Other"
+   },
+   {
+    "url": "https://brand.ivress.co.jp/audio/music/opus/part_01.opus",
+    "kb": 508,
+    "type": "XHR"
+   },
+   {
+    "url": "https://brand.ivress.co.jp/favicon.svg",
+    "kb": 286,
+    "type": "Other"
+   },
+   {
+    "url": "https://www.googletagmanager.com/gtag/js?id=G-EGD5PTCBQR",
+    "kb": 181,
+    "type": "Script"
+   },
+   {
+    "url": "https://brand.ivress.co.jp/audio/sfx/mp3/impulse_response.mp3",
+    "kb": 98,
+    "type": "Fetch"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "16px",
+   "lineHeight": "16px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": false
+ },
+ "durationS": 59
+}

@@ -1,0 +1,188 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Balmoral</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Balmoral</h1>
+<li>Site : [<a href="https://www.balmoralrunning.com/](https://www.balmoralrunning.com/" target="_blank" rel="noopener">https://www.balmoralrunning.com/](https://www.balmoralrunning.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : e-commerce — secteur : vêtements de running</li>
+<li>Style : photographique, minimaliste, éditorial</li>
+<li>Note d&#x27;inspiration : 2/5 — transposable sur un site client : 3/5</li>
+<h2>En bref</h2>
+<p>Boutique Shopify d&#x27;une marque canadienne de vêtements de course : grilles produits sur fond gris clair et grandes photos d&#x27;ambiance hivernales ; la capture est masquée par un sélecteur de pays.</p>
+<p><b>Ambiance :</b> Gris perle, noir et blanc, bandeau rouge en biais dans l&#x27;en-tête, FT Kunst Grotesk pour l&#x27;interface et ABC Arizona Mix en serif pour les titres de pages.</p>
+<p><b>Hero :</b> Photo plein écran d&#x27;une ruelle enneigée, nom de marque en serif centré et « Winter 26 » en bas à gauche, navigation fine en haut.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Grilles produits sur fond gris uniforme, mannequins cadrés à l&#x27;identique</li>
+<li>Sections par famille (T-shirts, Bottoms) avec un lien « Shop » discret</li>
+<li>Titres de pages internes en serif sur grandes photos d&#x27;ambiance</li>
+<li>Mobile : produits en deux colonnes avec prix et pastilles couleur</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Shopify avec thème sur mesure</li>
+<li>Locomotive Scroll et Swiper</li>
+<li>Vidéos de campagne (environ 20 Mo de médias)</li>
+<h2>À réutiliser pour</h2>
+<li>E-commerce textile premium</li>
+<li>Marque sportive qui veut une image sobre plutôt que technique</li>
+<h2>Limites</h2>
+<li>Capture cassée : la fenêtre de choix pays et langue et la bannière cookies couvrent toutes les vues</li>
+<li>LCP autour de 8 s à cause de l&#x27;image de promotion</li>
+<li>La troisième page interne est un écran de connexion Shop</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Photo de campagne plein écran, nom de collection en bas à gauche. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>galerie/projets</b> — Rangées de produits par famille sur fond gris, cadrage identique pour tous les mannequins. ([capture](captures/desktop-01.jpg))</li>
+<li><b>équipe/à propos</b> — Titre serif sur photo d&#x27;atelier puis texte de marque en colonne étroite. ([capture](captures/page2-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>CMS Contentful, Locomotive Scroll, Shopify, Swiper, jQuery</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#eaeaec"></i>#eaeaec</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#1e1e4c"></i>#1e1e4c</code> · <code><i class="dot" style="background:#b8e8ff"></i>#b8e8ff</code> · <code><i class="dot" style="background:#780d0d"></i>#780d0d</code> · <code><i class="dot" style="background:#e0d8c8"></i>#e0d8c8</code> · <code><i class="dot" style="background:#b7b7b7"></i>#b7b7b7</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#171614"></i>#171614</code> · <code><i class="dot" style="background:#000000"></i>#000000</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>FTKunstGrotesk · ABCArizonaMix</p>
+<h3>Fichiers de police chargés</h3>
+<li>FTKunstGrotesk-Medium.woff2</li>
+<li>ABCArizonaMix-Regular.woff2</li>
+<li>FTKunstGrotesk-Regular.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>ABCArizonaMix, serif</td><td>40px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>h2</td><td>ABCArizonaMix, serif</td><td>40px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>h3</td><td>FTKunstGrotesk, sans-serif</td><td>16px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>h4</td><td>FTKunstGrotesk, sans-serif</td><td>11px</td><td>500</td><td>15px</td><td>normal</td><td>uppercase</td></tr>
+<tr><td>p</td><td>FTKunstGrotesk, sans-serif</td><td>14px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>FTKunstGrotesk, sans-serif</td><td>14px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>button</td><td>FTKunstGrotesk, sans-serif</td><td>14px</td><td>400</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>li</td><td>FTKunstGrotesk, sans-serif</td><td>14px</td><td>500</td><td>normal</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>FTKunstGrotesk, sans-serif</td><td>18px</td><td>400</td><td>21.6px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>14px (544) · 16px (36) · 18px (7) · 15px (6) · 11px (5) · 40px (3) · 12px (3) · 16.8px (1)</p>
+<h3>Arrondis</h3>
+<p>aucun (angles droits)</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>linear 0.15s ×17</li>
+<li>cubic-bezier(0.25 0.25s ×17</li>
+<li>cubic-bezier(0.645 0.9s ×4</li>
+<li>cubic-bezier(0.19 0.3s ×2</li>
+<li>linear 0.12s ×2</li>
+<li>linear 0.2s ×1</li>
+<li>cubic-bezier(0.075 0.3s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>768px · 1200px · 767.98px · 1199.98px · 1024px · 1023.98px · 750px · 1441px · 1800px · 1300px · 900px · 480px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>shopify-rotator, shopify-dash, acceleratedCheckoutLoadingSkeleton, swiper-preloader-spin, btnLinkOver, AccordionArrowDownEnter, AccordionArrowDownLeave, AccordionArrowUpEnter, AccordionArrowUpLeave, AccordionContentOpen, color, fadeIn, fadeOut, translate, scale, clipPath, linkRedraw</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--swiper-theme-color: #007aff;
+--color-transparent: transparent;
+--color-current: currentColor;
+--color-black: #171614;
+--color-white: #ffffff;
+--gray-200: #eaeaec;
+--gray-400: #e8e9eb;
+--gray-600: #828282;
+--ff-heading: ABCArizonaMix, serif;
+--ff-body: FTKunstGrotesk, sans-serif;
+--ff-mono: SFMono-Regular, monospace;
+--container-fluid-margin: 10px;
+--container-fluid-sm-margin: 10px;
+--scrollbar-width: 0px;
+--site-header-height: 60px;
+--site-header-spacer-height: 88px;
+--default-column-width: calc(( 100vw - var(--scrollbar-width) - ( var(--container-fluid-margin) * 2 ) - ( ( var(--default-column-count) - 1 ) * var(--default-column;
+--default-column-count: 12;
+--default-column-gap: 10px;
+--body-text-color: var(--color-black);
+--body-bg-color: colors.color(gray-200);
+--menu-items-not-hover-opacity: .3;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 5438 px — 1291 nœuds DOM — canvas 0, vidéos 2, images 19</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>section#shopify-section-template--20402494439539__pb_row_hero_wKBMb8 .shopify-section section--pb-row-hero</td><td>900</td><td>Winter 26</td><td>1</td></tr>
+<tr><td>2</td><td>section#shopify-section-template--20402494439539__pb_row_promo_products_7xgw4A .shopify-section section--pb-row-promo-pr</td><td>885</td><td>Winter 26</td><td>3</td></tr>
+<tr><td>3</td><td>section#shopify-section-template--20402494439539__pb_row_promo_products_9wLete .shopify-section section--pb-row-promo-pr</td><td>885</td><td>Race Day</td><td>3</td></tr>
+<tr><td>4</td><td>section#shopify-section-template--20402494439539__pb_row_featured_products_AB69Ay .shopify-section section--pb-row-featured</td><td>457</td><td>Cotton T-shirts</td><td>4</td></tr>
+<tr><td>5</td><td>section#shopify-section-template--20402494439539__pb_row_featured_products_Ng43Yc .shopify-section section--pb-row-featured</td><td>457</td><td>Bottoms</td><td>4</td></tr>
+<tr><td>6</td><td>section#shopify-section-template--20402494439539__pb_row_text_media_bnHimV .shopify-section section--pb-row-text-med</td><td>897</td><td>About Us</td><td>2</td></tr>
+<tr><td>7</td><td>section#shopify-section-template--20402494439539__pb_row_text_columns_pGc8yR .shopify-section section--pb-row-text-col</td><td>486</td><td>Shipping &amp; returns</td><td>4</td></tr>
+</table>
+<p><b>Navigation :</b> Collection · Winter 26 · Fall 26 · Performance · Lifestyle · Shop All · Tops · T-Shirts &amp; Longsleeves · Tank Tops · Pullovers · Jackets · Bottoms · Tights · Pants · Accessories · Headwear · Socks · Other · The brand · About us · Press · Stockists · Login · Collection · Winter 26 · Fall 26 · Performance · Lifestyle · Shop All</p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : Balmoral - Premium Running Gear – Balmoral Running</li>
+<li>Description : Balmoral was founded in Canada to create timeless garments shaped by the country’s distinct climate and way of life. Drawing from its Canadian heritage, the brand takes inspiration from landscapes where long winters demand protection, resilience, and warmth, and short summers invite lightness and movement.</li>
+<li>Langue : en — canonical : <a href="https://www.balmoralrunning.com/" target="_blank" rel="noopener">https://www.balmoralrunning.com/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 7/19</li>
+<h3>Plan des titres</h3>
+<li>H2 We value your privacy</li>
+<li>H1 Winter 26</li>
+<li>H2 Winter 26</li>
+<li>H3 Winston Facemask</li>
+<li>H3 Finchsley Insulated Mittens</li>
+<li>H2 Race Day</li>
+<li>H3 Oakwood Tank Top</li>
+<li>H3 St-Ambroise Half Tights</li>
+<li>H2 Cotton T-shirts</li>
+<li>H3 Big-O T-Shirt</li>
+<li>H3 Bloom T-Shirt</li>
+<li>H3 Vendôme T-Shirt</li>
+<li>H3 Inn T-Shirt</li>
+<li>H2 Bottoms</li>
+<li>H3 Melrose Joggers</li>
+<li>H3 St-Ambroise Half Tights</li>
+<li>H3 St-Ambroise Winter Tights</li>
+<li>H3 Miller Running Pants</li>
+<li>H2 About Us</li>
+<li>H2 Shipping &amp; returns</li>
+<li>H2 Contact</li>
+<li>H2 Lookbook</li>
+<li>H2 Press</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 106 ms · LCP 7924 ms (IMG.pb-row-promo-products__promoImg) · CLS 0.001 · load 870 ms</li>
+<li>277 requêtes · 23140 Ko transférés</li>
+<li>Par type : Document 2 req / 40 Ko, Other 187 req / 1154 Ko, Script 35 req / 476 Ko, Stylesheet 2 req / 27 Ko, Image 19 req / 615 Ko, Preflight 2 req / 0 Ko, Font 3 req / 191 Ko, Ping 3 req / 3 Ko, Fetch 21 req / 17 Ko, Media 3 req / 20617 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>20617 Ko — Media — <a href="https://www.balmoralrunning.com/cdn/shop/videos/c/vp/c96a1942b1894cf18a35d6da49aee5a7/c96a1942b1894cf18a35d6da49aee5a7.HD-1080p-7.2Mbps-81646476.mp4?v=0" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/shop/videos/c/vp/c96a1942b1894cf18a35d6da49aee5a7/c96a1942b1894cf18a35d6da49aee5a7.HD-1080p-7.2Mbps-81646476.mp4?v=0</a></li>
+<li>388 Ko — Other — <a href="https://www.balmoralrunning.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.Cfjk8gKZ.js" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/shopifycloud/checkout-web/assets/c1/6ec9a0fa.Cfjk8gKZ.js</a></li>
+<li>132 Ko — Image — <a href="https://www.balmoralrunning.com/cdn/shop/files/grahambaird_photo-03865_3330685d-1a70-47b0-8727-857219349089_768x.jpg?v=1788967279" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/shop/files/grahambaird_photo-03865_3330685d-1a70-47b0-8727-857219349089_768x.jpg?v=1788967279</a></li>
+<li>128 Ko — Script — <a href="https://cdn.506.io/eg/script.js?shop=balmoral-cloth.myshopify.com&amp;v=12" target="_blank" rel="noopener">https://cdn.506.io/eg/script.js?shop=balmoral-cloth.myshopify.com&amp;v=12</a></li>
+<li>90 Ko — Script — <a href="https://www.balmoralrunning.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/wpm/b0f83e33cw857f2f89p7f0f4c4am13274a4dm.js</a></li>
+<li>75 Ko — Other — <a href="https://cdn.shopify.com/s/files/1/2994/9948/files/BALMORAL_LOGO_NOIR_RVB_x320.png?v=1788188788" target="_blank" rel="noopener">https://cdn.shopify.com/s/files/1/2994/9948/files/BALMORAL_LOGO_NOIR_RVB_x320.png?v=1788188788</a></li>
+<li>69 Ko — Font — <a href="https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Medium.woff2" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Medium.woff2</a></li>
+<li>61 Ko — Font — <a href="https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Regular.woff2" target="_blank" rel="noopener">https://www.balmoralrunning.com/cdn/shop/t/26/assets/FTKunstGrotesk-Regular.woff2</a></li>
+<li>Services tiers : cdn.shopify.com, otlp-http-production.shopifysvc.com, cdn.506.io, shop.app, cdn.nfcube.com, aca.506.io</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;20px&#x27;, &#x27;lineHeight&#x27;: &#x27;normal&#x27;} · corps : 18px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.balmoralrunning.com/collections/shopall" target="_blank" rel="noopener">https://www.balmoralrunning.com/collections/shopall</a></li>
+<li><a href="https://www.balmoralrunning.com/pages/about-us" target="_blank" rel="noopener">https://www.balmoralrunning.com/pages/about-us</a></li>
+<li><a href="https://www.balmoralrunning.com/account" target="_blank" rel="noopener">https://www.balmoralrunning.com/account</a></li></main></body></html>

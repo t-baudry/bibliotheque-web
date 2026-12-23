@@ -1,0 +1,73 @@
+{
+ "type": "autre",
+ "secteur": "club privé culture japonaise",
+ "style": [
+  "luxe/raffiné",
+  "photographique",
+  "éditorial"
+ ],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Club d'adhésion Web3 adossé à un groupe de spiritueux japonais, qui alterne photos sombres chaudes et pages beige éditoriales numérotées pour raconter artisans et expériences rares.",
+ "ambiance": "Ambre, noir, rouge laque #C30D23 et beige papier ; Hagrid en très grand corps, petits textes centrés, horloge « Japan » et liens réseaux entre parenthèses en pied d'écran.",
+ "hero": "Photo floue de whisky ambré plein écran, nom en grande grotesque au centre encadré de deux petits blocs de texte, flèche-logo en haut et bouton « Mint » fléché en bas à droite.",
+ "points_forts": [
+  "Cadre d'interface fixe : menu en haut, réseaux, heure du Japon et CTA en bas",
+  "Titre où un pictogramme remplace une lettre",
+  "Sections numérotées 01, 02 avec mot-clé entre parenthèses, photo verticale et phrase en grand",
+  "Boutique filtrée par pastilles et fiche œuvre éditoriale"
+ ],
+ "techniques": [
+  "Next.js (Turbopack) avec Lenis",
+  "31 shaders pour les déformations d'images (visibles sur mobile)",
+  "Privy et WalletConnect pour la connexion du portefeuille",
+  "Polices Typekit"
+ ],
+ "a_reprendre_pour": [
+  "Marque de spiritueux ou d'artisanat haut de gamme",
+  "Club ou programme d'adhésion premium",
+  "Récit de marque en chapitres numérotés"
+ ],
+ "limites": [
+  "LCP autour de 5 s à cause du logo image du hero",
+  "Vocabulaire Web3 (mint, wallet) qui coupe le grand public",
+  "Petits textes centrés peu lisibles sur photo"
+ ],
+ "blocs": [
+  {
+   "categorie": "hero",
+   "capture": "desktop-00-arrivee.jpg",
+   "idee": "Photo ambrée floue, nom géant centré flanqué de deux micro-textes, CTA fléché en bas."
+  },
+  {
+   "categorie": "texte animé",
+   "capture": "desktop-03.jpg",
+   "idee": "Titre sur trois lignes où un pictogramme de la marque remplace une lettre."
+  },
+  {
+   "categorie": "équipe/à propos",
+   "capture": "desktop-05.jpg",
+   "idee": "Manifeste en paragraphe centré sur gros plan de nature dans le noir."
+  },
+  {
+   "categorie": "section épinglée",
+   "capture": "desktop-08.jpg",
+   "idee": "Chapitres numérotés en très grand, mot-clé entre parenthèses, photo verticale au centre."
+  },
+  {
+   "categorie": "navigation/menu",
+   "capture": "desktop-10.jpg",
+   "idee": "Cadre fixe : réseaux entre parenthèses, heure locale et bouton d'action en pied d'écran."
+  },
+  {
+   "categorie": "liste/index",
+   "capture": "page2-01.jpg",
+   "idee": "Boutique avec titre géant et filtres en pastilles, produits en cartes blanches."
+  },
+  {
+   "categorie": "fiche produit",
+   "capture": "page3-01.jpg",
+   "idee": "Fiche d'œuvre en carte papier : titre, tag, image et récit historique en colonne."
+  }
+ ]
+}

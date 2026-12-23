@@ -1,0 +1,200 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>EverSwap</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>EverSwap</h1>
+<li>Site : [<a href="https://everswap.com/](https://everswap.com/" target="_blank" rel="noopener">https://everswap.com/](https://everswap.com/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : finance/crypto — secteur : protocole DeFi</li>
+<li>Style : 3D/WebGL, illustratif, minimaliste</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 2/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;un protocole DeFi raconté comme un survol de montagnes peintes en 3D : la caméra plonge dans une vallée et suit une rivière de lumière qui porte le message.</p>
+<p><b>Ambiance :</b> Vert sapin profond, ciel bleu et verts peints à la main façon gouache, serif display très fin (Feature Display) contre une grotesque légère (Britti Sans), très peu de texte par écran.</p>
+<p><b>Hero :</b> Après un loader en losange avec pourcentage, un pic montagneux peint occupe l&#x27;écran et le nom de la marque apparaît en serif géant translucide par-dessus ; seul un bouton « Launch App » en haut à droite.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Loader sobre : logo dans un losange et pourcentage, cohérent avec l&#x27;univers</li>
+<li>Paysage 3D aux textures peintes, loin des clichés néon de la crypto</li>
+<li>Titre coupé en deux mots de part et d&#x27;autre d&#x27;un trait vertical, le sous-titre glissé au centre</li>
+<li>Traînée lumineuse qui suit la rivière et guide le regard au fil du scroll</li>
+<li>Pagination verticale en petits losanges à gauche</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Astro avec un seul bundle qui embarque Three.js (r148) et Postprocessing</li>
+<li>Une quarantaine de shaders pour le terrain, la brume et la traînée lumineuse</li>
+<li>Scroll virtuel sur canvas plein écran : la page ne défile pas, la caméra avance</li>
+<li>SplitText pour l&#x27;apparition des titres, contenus depuis Contentful</li>
+<h2>À réutiliser pour</h2>
+<li>Fintech ou crypto qui veut se démarquer par la douceur</li>
+<li>Lancement de marque où l&#x27;on raconte une seule idée forte</li>
+<li>Marque outdoor ou tourisme de montagne avec moyens 3D</li>
+<h2>Limites</h2>
+<li>Capture limitée à l&#x27;intro : page non scrollable (scroll virtuel WebGL), seules 8 vues desktop et aucune page interne</li>
+<li>Presque aucun texte lisible ni CTA hors « Launch App » : rien pour expliquer ou convertir</li>
+<li>Plus de 7 Mo chargés, dont 4,7 Mo d&#x27;images de texture</li>
+<h2>Blocs remarquables</h2>
+<li><b>loader/intro</b> — Logo dans un losange fin et pourcentage de chargement sur aplat vert sapin. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>hero</b> — Nom de marque en serif géant semi-transparent posé sur un sommet peint. ([capture](captures/desktop-03.jpg))</li>
+<li><b>texte animé</b> — Titre en deux mots écartés, sous-titre minuscule logé dans un losange entre les deux. ([capture](captures/desktop-06.jpg))</li>
+<li><b>curseur/micro-interaction</b> — Traînée de lumière qui suit la rivière et relie les sections pendant le survol. ([capture](captures/desktop-07.jpg))</li>
+<li><b>navigation/menu</b> — Pagination en losanges à gauche et un seul bouton d&#x27;action en haut à droite. ([capture](captures/desktop-05.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>Astro, CMS Contentful, Lil-GUI/Tweakpane (debug), Postprocessing, SplitText/SplitType, Three.js, WebGL</p>
+<p>Versions : GSAP ? · Three.js r148</p>
+<p>Shaders GLSL personnalisés extraits : 40 (voir <code>shaders.glsl</code>)</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#fbfff4"></i>#fbfff4</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#fbfff4"></i>#fbfff4</code> · <code><i class="dot" style="background:#0000ee"></i>#0000ee</code> · <code><i class="dot" style="background:#203727"></i>#203727</code> · <code><i class="dot" style="background:#ffffff"></i>#ffffff</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>Britti Sans · Times New Roman · Feature Display</p>
+<h3>Fichiers de police chargés</h3>
+<li>BrittiSans-Regular.woff2</li>
+<li>FeatureDisplay-Extralight.woff2</li>
+<li>BrittiSans-Light.woff2</li>
+<li>FeatureDisplay-Regular.woff2</li>
+<li>BrittiSans-Semibold.woff2</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>&quot;Feature Display&quot;</td><td>188.889px</td><td>200</td><td>188.889px</td><td>normal</td><td>none</td></tr>
+<tr><td>h2</td><td>&quot;Feature Display&quot;</td><td>103.889px</td><td>200</td><td>83.1111px</td><td>normal</td><td>none</td></tr>
+<tr><td>h3</td><td>&quot;Feature Display&quot;</td><td>75.5556px</td><td>200</td><td>75.5556px</td><td>normal</td><td>none</td></tr>
+<tr><td>p</td><td>&quot;Britti Sans&quot;</td><td>18.8889px</td><td>300</td><td>26.4444px</td><td>normal</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;Britti Sans&quot;</td><td>16px</td><td>600</td><td>22.4px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;Times New Roman&quot;</td><td>16px</td><td>400</td><td>22.4px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>75.5556px (7) · 16px (6) · 18px (6) · 103.889px (5) · 15.1111px (5) · 20.7778px (2) · 18.8889px (2) · 17px (2) · 188.889px (1) · 42.5px (1)</p>
+<h3>Arrondis</h3>
+<p>24px · 34px · 3px</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>ease-in-out 0.25s ×12</li>
+<li>ease-out 0.25s ×2</li>
+<li>ease 0.18s ×2</li>
+<li>ease-in-out 0.5s ×1</li>
+<h3>Points de rupture (media queries)</h3>
+<p>991.98px · 767.98px · 992px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>logo-list-animA, logo-list-animB</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--vh: 1vh;
+--default-font: &quot;Britti Sans&quot;;
+--header-font: &quot;Feature Display&quot;;
+--is-mobile: 0;
+--ref-screen-width: 768;
+--site-padding-x: min(60px, calc(40 * 100vw / var(--ref-screen-width)));
+--site-padding-y: var(--site-padding-x);
+--grid-columns: 8;
+--grid-rows: 1;
+--grid-gap-scale: .15;
+--grid-gap-width: calc((100vw - var(--site-padding-x) * 2) / ((var(--grid-columns) / var(--grid-gap-scale)) + var(--grid-columns) - 1));
+--grid-column-width: calc(var(--grid-gap-width) / var(--grid-gap-scale));
+--grid-span-width: calc(var(--grid-gap-width) + var(--grid-column-width));
+--grid-span-1: calc(var(--grid-span-width) * 1 + var(--grid-column-width));
+--grid-span-2: calc(var(--grid-span-width) * 2 + var(--grid-column-width));
+--grid-span-3: calc(var(--grid-span-width) * 3 + var(--grid-column-width));
+--grid-span-4: calc(var(--grid-span-width) * 4 + var(--grid-column-width));
+--grid-span-5: calc(var(--grid-span-width) * 5 + var(--grid-column-width));
+--grid-span-6: calc(var(--grid-span-width) * 6 + var(--grid-column-width));
+--grid-span-7: calc(var(--grid-span-width) * 7 + var(--grid-column-width));
+--grid-span-8: calc(var(--grid-span-width) * 8 + var(--grid-column-width));
+--grid-span-9: calc(var(--grid-span-width) * 9 + var(--grid-column-width));
+--grid-span-10: calc(var(--grid-span-width) * 10 + var(--grid-column-width));
+--grid-span-11: calc(var(--grid-span-width) * 11 + var(--grid-column-width));
+--grid-span-12: calc(var(--grid-span-width) * 12 + var(--grid-column-width));
+--grid-span-13: calc(var(--grid-span-width) * 13 + var(--grid-column-width));
+--grid-span-14: calc(var(--grid-span-width) * 14 + var(--grid-column-width));
+--grid-span-15: calc(var(--grid-span-width) * 15 + var(--grid-column-width));
+--grid-span-16: calc(var(--grid-span-width) * 16 + var(--grid-column-width));
+--color-white: #fbfff4;
+--color-black: #333338;
+--color-pure-white: #fff;
+--color-pure-black: #000;
+--color-dark-link: #516e5a;
+--color-dark-link-2: #62866d;
+--color-dark-green: #203727;
+--color-light-green: #e0ffab;
+--color-light-green2: #bccca2;
+--content-width: calc(100vw - var(--site-padding-x) * 2);
+--content-unit: calc(var(--content-width) / var(--ref-screen-width));
+--h1: max(80px, calc(var(--content-unit) * 200));
+--h2: max(65px, calc(var(--content-unit) * 110));
+--h3: max(55px, calc(var(--content-unit) * 80));
+--sub1: max(16px, calc(var(--content-unit) * 22));
+--sub2: max(18px, calc(var(--content-unit) * 18));
+--body1: max(16px, calc(var(--content-unit) * 20));
+--body2: max(14px, calc(var(--content-unit) * 16));
+--btn1: max(16px, calc(var(--content-unit) * 16));
+--btn2: max(16px, calc(var(--content-unit) * 18));
+--preloader: max(30px, calc(var(--content-unit) * 45));
+--link-footer: max(14px, calc(var(--content-unit) * 16));
+--default: calc(var(--content-unit) * 16);
+--site-header: 24px;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 900 px — 373 nœuds DOM — canvas 6, vidéos 0, images 0</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>canvas#canvas .</td><td>900</td><td></td><td>0</td></tr>
+<tr><td>2</td><td>div#transition-container .</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>3</td><td>div#ui .</td><td>18675</td><td>EverSwap</td><td>4</td></tr>
+</table>
+<p><b>Navigation :</b> </p>
+<p><b>Boutons / CTA :</b> </p>
+<h2>SEO</h2>
+<li>Title : EverSwap - Trade, Lend, Borrow.</li>
+<li>Description : EverSwap is the unified DeFi protocol for decentralised trading, permissionless lending, and zero-interest borrowing on single-sided liquidity pools, powered by relayers for more efficient yield and liquidity.</li>
+<li>Langue : en — canonical : None</li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 1 — images sans alt : 0/0</li>
+<h3>Plan des titres</h3>
+<li>H1 EverSwap</li>
+<li>H2 One Pool</li>
+<li>H2 Flows</li>
+<li>H3 LPs</li>
+<li>H3 Borrowers</li>
+<li>H3 Traders</li>
+<li>H3 ReDeFined</li>
+<li>H2 One Pool Every Function</li>
+<li>H3 Climb with EverSwap</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 243 ms · LCP 1868 ms (DIV.preloader) · CLS 0 · load 2025 ms</li>
+<li>60 requêtes · 7288 Ko transférés</li>
+<li>Par type : Document 1 req / 11 Ko, Stylesheet 1 req / 5 Ko, Script 2 req / 198 Ko, Font 5 req / 50 Ko, XHR 24 req / 2288 Ko, Image 26 req / 4733 Ko, Other 1 req / 4 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>901 Ko — Image — <a href="https://everswap.com/textures/scene1/SC_01_BACKGROUND_MOUNTAINS_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene1/SC_01_BACKGROUND_MOUNTAINS_TEXTURE.webp</a></li>
+<li>435 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P3_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P3_TEXTURE.webp</a></li>
+<li>430 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P5_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P5_TEXTURE.webp</a></li>
+<li>421 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P4_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P4_TEXTURE.webp</a></li>
+<li>417 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P6_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P6_TEXTURE.webp</a></li>
+<li>385 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P2_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P2_TEXTURE.webp</a></li>
+<li>381 Ko — Image — <a href="https://everswap.com/textures/scene2/SC_02_P1_TEXTURE.webp" target="_blank" rel="noopener">https://everswap.com/textures/scene2/SC_02_P1_TEXTURE.webp</a></li>
+<li>255 Ko — XHR — <a href="https://everswap.com/models/scene2/SC_02_PIECE_6.buf" target="_blank" rel="noopener">https://everswap.com/models/scene2/SC_02_PIECE_6.buf</a></li>
+<li>Services tiers : static.cloudflareinsights.com</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;90.9831px&#x27;, &#x27;lineHeight&#x27;: &#x27;90.9831px&#x27;} · corps : 16px · débordement horizontal : False · menu burger : False</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li></main></body></html>

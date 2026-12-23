@@ -1,0 +1,237 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Sui</title><style>
+:root{--bg:#f6f5f2;--fg:#151515;--mut:#6b6b6b;--card:#fff;--line:#e4e2dc;--acc:#2a5bd7}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f0f10;--fg:#ececec;--mut:#9a9a9a;--card:#18181a;--line:#2a2a2d;--acc:#7aa2ff}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--acc)}header{padding:28px 24px 8px;max-width:1500px;margin:auto}h1{font-size:28px;margin:0 0 4px;letter-spacing:-.02em}
+.mut{color:var(--mut)}.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 24px}
+.bar .in{max-width:1500px;margin:auto;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search]{flex:1 1 260px;padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+select{padding:8px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit;max-width:200px}
+.grid{max-width:1500px;margin:20px auto;padding:0 24px;display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column;text-decoration:none;color:inherit}
+.card:hover{border-color:var(--acc)}.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#222;display:block}
+.card .b{padding:12px 14px;display:flex;flex-direction:column;gap:6px}.card h3{margin:0;font-size:16px}
+.sw{display:flex;gap:3px}.sw i{width:18px;height:18px;border-radius:4px;border:1px solid var(--line)}
+.tags{display:flex;flex-wrap:wrap;gap:4px}.tags span{font-size:11.5px;padding:2px 7px;border-radius:20px;background:var(--bg);border:1px solid var(--line);color:var(--mut)}
+.tags span.s{color:var(--fg)}.stars{color:#d9a400;font-size:13px}.count{margin-left:auto}
+@media (max-width:600px){header,.bar,.grid{padding-left:16px;padding-right:16px}}
+
+main{max-width:1100px;margin:auto;padding:24px}h2{margin-top:32px;border-top:1px solid var(--line);padding-top:18px;font-size:20px}h3{font-size:15px;margin:18px 0 6px}
+table{border-collapse:collapse;width:100%;font-size:13px;display:block;overflow-x:auto}td,th{border:1px solid var(--line);padding:5px 8px;text-align:left;vertical-align:top}
+pre{background:var(--card);border:1px solid var(--line);padding:12px;border-radius:8px;overflow:auto;font-size:12px;max-height:420px}code{font-size:12.5px;background:var(--card);padding:1px 5px;border-radius:4px;border:1px solid var(--line)}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:4px;vertical-align:-1px;border:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px;margin:14px 0}.gal a img{width:100%;border-radius:6px;border:1px solid var(--line);display:block}
+.gal.m{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}video{width:100%;border-radius:8px;border:1px solid var(--line)}li{margin:3px 0}
+</style></head><body><main><p><a href="../../index.html">← Bibliothèque</a></p><h1>Sui</h1>
+<li>Site : [<a href="https://www.sui.io/](https://www.sui.io/" target="_blank" rel="noopener">https://www.sui.io/](https://www.sui.io/</a>) — [aperçu statique local](apercu.html)</li>
+<li>Source : Awwwards SOTD — capturé le : 2026-12-22 — statut : ok</li>
+<li>Type : finance/crypto — secteur : blockchain</li>
+<li>Style : dark tech, 3D/WebGL, swiss/grille</li>
+<li>Note d&#x27;inspiration : 4/5 — transposable sur un site client : 4/5</li>
+<h2>En bref</h2>
+<p>Site d&#x27;une blockchain repositionnée sur les paiements d&#x27;agents IA, qui alterne effets lumineux bleu électrique sur noir et sections blanches très typographiques, avec une pile technique expliquée brique par brique.</p>
+<p><b>Ambiance :</b> Noir profond, bleu électrique et blanc ; TWK Everett en grand corps serré, Everett Mono pour les étiquettes ; rythme alterné effet visuel / texte dense.</p>
+<p><b>Hero :</b> Tunnel de rayons bleus en mouvement autour d&#x27;un titre blanc centré, sous-titre court et deux boutons (docs, wallet) collés, bandeau d&#x27;annonce bleu au-dessus de la navigation.</p>
+<h2>Ce qui vaut la peine d&#x27;être repris</h2>
+<li>Tunnel lumineux et rideau de barres bleues qui servent de transition entre les sections</li>
+<li>Manifeste en très grand texte noir sur blanc juste après les logos partenaires</li>
+<li>Liste de garanties avec icônes bleues alignées à droite, très scannable</li>
+<li>Pile technique en cartes filaires numérotées reliées par une ligne pointillée</li>
+<li>Pages produit avec titre centré sur scène 3D bleue et deux boutons d&#x27;action</li>
+<h2>Comment c&#x27;est fait</h2>
+<li>Webflow avec GSAP (ScrollTrigger, SplitText, DrawSVG, Flip)</li>
+<li>Rive et Lottie pour les illustrations animées, 14 canvas sur la page</li>
+<li>Lenis pour le scroll, Swiper pour les carrousels</li>
+<li>LCP sous la seconde sur le titre malgré les effets</li>
+<h2>À réutiliser pour</h2>
+<li>protocole crypto ou fintech technique</li>
+<li>plateforme développeur avec plusieurs produits à présenter</li>
+<li>SaaS infra qui veut un effet visuel fort et des sections lisibles</li>
+<h2>Limites</h2>
+<li>Longues séquences d&#x27;effets sans texte (rideau de barres) qui rallongent la page</li>
+<li>Vocabulaire très technique, peu d&#x27;appui pour un public non initié</li>
+<li>Bannière cookies sur les pages internes</li>
+<h2>Blocs remarquables</h2>
+<li><b>hero</b> — Tunnel de rayons bleus en mouvement, titre court centré et deux boutons accolés. ([capture](captures/desktop-00-arrivee.jpg))</li>
+<li><b>preuve sociale/logos</b> — Bandeau de logos partenaires en gris sur blanc puis manifeste en très grand corps. ([capture](captures/desktop-02.jpg))</li>
+<li><b>produit/fonctionnalités</b> — Liste de garanties en lignes fines, chacune avec une icône bleue carrée à droite. ([capture](captures/desktop-03.jpg))</li>
+<li><b>transition de page</b> — Rideau de barres verticales bleues qui balaye l&#x27;écran entre deux sections. ([capture](captures/desktop-04.jpg))</li>
+<li><b>process/étapes</b> — Briques de la pile en cartes filaires numérotées, illustration isométrique et ligne pointillée qui les relie. ([capture](captures/desktop-07.jpg))</li>
+<li><b>hero</b> — Page thématique ouverte sur un couloir lumineux bleu avec titre blanc centré. ([capture](captures/page1-01.jpg))</li>
+<li><b>CTA final</b> — Titre produit sur deux lignes, texte court et deux boutons bleus posés sur des plaques 3D. ([capture](captures/page3-01.jpg))</li>
+<h2>Captures desktop</h2><video controls muted preload="none" src="captures/desktop-scroll.webm"></video><div class="gal "><a href="captures/desktop-00-arrivee.jpg" target="_blank"><img loading="lazy" src="captures/desktop-00-arrivee.jpg" alt="desktop-00-arrivee.jpg"></a><a href="captures/desktop-01.jpg" target="_blank"><img loading="lazy" src="captures/desktop-01.jpg" alt="desktop-01.jpg"></a><a href="captures/desktop-02.jpg" target="_blank"><img loading="lazy" src="captures/desktop-02.jpg" alt="desktop-02.jpg"></a><a href="captures/desktop-03.jpg" target="_blank"><img loading="lazy" src="captures/desktop-03.jpg" alt="desktop-03.jpg"></a><a href="captures/desktop-04.jpg" target="_blank"><img loading="lazy" src="captures/desktop-04.jpg" alt="desktop-04.jpg"></a><a href="captures/desktop-05.jpg" target="_blank"><img loading="lazy" src="captures/desktop-05.jpg" alt="desktop-05.jpg"></a><a href="captures/desktop-06.jpg" target="_blank"><img loading="lazy" src="captures/desktop-06.jpg" alt="desktop-06.jpg"></a><a href="captures/desktop-07.jpg" target="_blank"><img loading="lazy" src="captures/desktop-07.jpg" alt="desktop-07.jpg"></a><a href="captures/desktop-08.jpg" target="_blank"><img loading="lazy" src="captures/desktop-08.jpg" alt="desktop-08.jpg"></a><a href="captures/desktop-09.jpg" target="_blank"><img loading="lazy" src="captures/desktop-09.jpg" alt="desktop-09.jpg"></a><a href="captures/desktop-10.jpg" target="_blank"><img loading="lazy" src="captures/desktop-10.jpg" alt="desktop-10.jpg"></a><a href="captures/desktop-11.jpg" target="_blank"><img loading="lazy" src="captures/desktop-11.jpg" alt="desktop-11.jpg"></a><a href="captures/desktop-12.jpg" target="_blank"><img loading="lazy" src="captures/desktop-12.jpg" alt="desktop-12.jpg"></a><a href="captures/desktop-13.jpg" target="_blank"><img loading="lazy" src="captures/desktop-13.jpg" alt="desktop-13.jpg"></a><a href="captures/desktop-14.jpg" target="_blank"><img loading="lazy" src="captures/desktop-14.jpg" alt="desktop-14.jpg"></a><a href="captures/desktop-pleine-page.jpg" target="_blank"><img loading="lazy" src="captures/desktop-pleine-page.jpg" alt="desktop-pleine-page.jpg"></a></div><h2>Pages internes</h2><div class="gal "><a href="captures/page1-01.jpg" target="_blank"><img loading="lazy" src="captures/page1-01.jpg" alt="page1-01.jpg"></a><a href="captures/page1-02.jpg" target="_blank"><img loading="lazy" src="captures/page1-02.jpg" alt="page1-02.jpg"></a><a href="captures/page1-03.jpg" target="_blank"><img loading="lazy" src="captures/page1-03.jpg" alt="page1-03.jpg"></a><a href="captures/page1-04.jpg" target="_blank"><img loading="lazy" src="captures/page1-04.jpg" alt="page1-04.jpg"></a><a href="captures/page2-01.jpg" target="_blank"><img loading="lazy" src="captures/page2-01.jpg" alt="page2-01.jpg"></a><a href="captures/page2-02.jpg" target="_blank"><img loading="lazy" src="captures/page2-02.jpg" alt="page2-02.jpg"></a><a href="captures/page2-03.jpg" target="_blank"><img loading="lazy" src="captures/page2-03.jpg" alt="page2-03.jpg"></a><a href="captures/page2-04.jpg" target="_blank"><img loading="lazy" src="captures/page2-04.jpg" alt="page2-04.jpg"></a><a href="captures/page3-01.jpg" target="_blank"><img loading="lazy" src="captures/page3-01.jpg" alt="page3-01.jpg"></a><a href="captures/page3-02.jpg" target="_blank"><img loading="lazy" src="captures/page3-02.jpg" alt="page3-02.jpg"></a><a href="captures/page3-03.jpg" target="_blank"><img loading="lazy" src="captures/page3-03.jpg" alt="page3-03.jpg"></a><a href="captures/page3-04.jpg" target="_blank"><img loading="lazy" src="captures/page3-04.jpg" alt="page3-04.jpg"></a></div><h2>Mobile</h2><div class="gal m"><a href="captures/mobile-01.jpg" target="_blank"><img loading="lazy" src="captures/mobile-01.jpg" alt="mobile-01.jpg"></a><a href="captures/mobile-02.jpg" target="_blank"><img loading="lazy" src="captures/mobile-02.jpg" alt="mobile-02.jpg"></a><a href="captures/mobile-03.jpg" target="_blank"><img loading="lazy" src="captures/mobile-03.jpg" alt="mobile-03.jpg"></a><a href="captures/mobile-04.jpg" target="_blank"><img loading="lazy" src="captures/mobile-04.jpg" alt="mobile-04.jpg"></a><a href="captures/mobile-05.jpg" target="_blank"><img loading="lazy" src="captures/mobile-05.jpg" alt="mobile-05.jpg"></a><a href="captures/mobile-06.jpg" target="_blank"><img loading="lazy" src="captures/mobile-06.jpg" alt="mobile-06.jpg"></a></div><h2>Stack détectée</h2>
+<p>DrawSVG/MorphSVG, Flip (GSAP), GSAP, Lenis, Lottie, Rive, ScrollTrigger, Shopify, SplitText/SplitType, Swiper, Virtual scroll, Webflow, jQuery</p>
+<p>Versions : GSAP 3.15.0 · Three.js r?</p>
+<h2>Design tokens</h2>
+<h3>Couleurs (fonds, pondérées par surface)</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#f4f5f7"></i>#f4f5f7</code> · <code><i class="dot" style="background:#131518"></i>#131518</code> · <code><i class="dot" style="background:#298dff"></i>#298dff</code> · <code><i class="dot" style="background:#e0e2e6"></i>#e0e2e6</code> · <code><i class="dot" style="background:#222529"></i>#222529</code> · <code><i class="dot" style="background:#6c7584"></i>#6c7584</code></p>
+<h3>Couleurs de texte</h3>
+<p><code><i class="dot" style="background:#ffffff"></i>#ffffff</code> · <code><i class="dot" style="background:#6c7584"></i>#6c7584</code> · <code><i class="dot" style="background:#000000"></i>#000000</code> · <code><i class="dot" style="background:#d4d4d4"></i>#d4d4d4</code> · <code><i class="dot" style="background:#f3f0f0"></i>#f3f0f0</code></p>
+<h3>Polices utilisées (par volume de texte)</h3>
+<p>TWK Everett · TWK Everett Mono</p>
+<h3>Fichiers de police chargés</h3>
+<li>68e8f746fc7953b5624e358d_TWKEverettMono-Regular.woff2</li>
+<li>68e8f7385d19f5fafd1cd6b5_TWKEverettMono-Medium.woff2</li>
+<li>68e8f0a2ace66a14bd436ad6_TWKEverett-Regular.otf</li>
+<li>UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7.woff2</li>
+<li>68e8f07a223cd923bf51bf9c_TWKEverett-Extrabold.otf</li>
+<h3>Typographie</h3>
+<table>
+<tr><th>Élément</th><th>Police</th><th>Taille</th><th>Graisse</th><th>Interligne</th><th>Interlettrage</th><th>Casse</th></tr>
+<tr><td>h1</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>90px</td><td>400</td><td>90px</td><td>-5.85px</td><td>none</td></tr>
+<tr><td>h2</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>90px</td><td>400</td><td>90px</td><td>-5.4px</td><td>none</td></tr>
+<tr><td>h3</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>44px</td><td>400</td><td>48.4px</td><td>-1.76px</td><td>none</td></tr>
+<tr><td>p</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>18px</td><td>400</td><td>25.2px</td><td>-1%</td><td>none</td></tr>
+<tr><td>a</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>12px</td><td>400</td><td>16.8px</td><td>-0.06px</td><td>none</td></tr>
+<tr><td>li</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>16px</td><td>400</td><td>20px</td><td>normal</td><td>none</td></tr>
+<tr><td>body</td><td>&quot;TWK Everett&quot;, Arial, sans-serif</td><td>16px</td><td>400</td><td>20px</td><td>normal</td><td>none</td></tr>
+</table>
+<h3>Échelle des tailles de texte</h3>
+<p>14px (218) · 13px (60) · 15px (57) · 16px (53) · 12px (46) · 18px (41) · 90px (21) · 10px (17) · 27.008px (7) · 44px (7) · 60px (4) · 20px (3) · 21.008px (3) · 12.8px (2) · 176px (1) · 78px (1)</p>
+<h3>Arrondis</h3>
+<p>100px · 50%</p>
+<h3>Transitions CSS fréquentes</h3>
+<li>ease 0.3s ×105</li>
+<li>ease-in-out 0.2s ×32</li>
+<li>cubic-bezier(0.51 0.375s ×27</li>
+<li>ease 0.2s ×6</li>
+<li>cubic-bezier(0.645 0.2s ×4</li>
+<li>ease-in-out 0.3s ×3</li>
+<li>cubic-bezier(0.455 0.1s ×2</li>
+<h3>Points de rupture (media queries)</h3>
+<p>480px · 800px · 479px · 991px · 767px · 1280px · 768px · 1200px · 1920px · 769px · 540px · 640px</p>
+<h3>Animations CSS (@keyframes)</h3>
+<p>spin, slideBottom, slideTop, slideBottomCenter, slideTopCenter, slideBottomCenterFloating, slideTopCenterFloating, slideCenter, slideLeft, slideRight, fadeIn, popCenter, popBottom, popTop, popBottomCenter, popTopCenter, popBottomCenterFloating, popTopCenterFloating, hsDots</p>
+<h3>Variables CSS (:root)</h3>
+<pre>
+--color--grey-500: #6c7584;
+--global--padding-global: 1em;
+--global--padding-global-mob: .75em;
+--global--no-padd: 0em;
+--color--grey-700: #343940;
+--gaps--gap-112: 7em;
+--gaps--gap-24: 1.5em;
+--gaps--gap-16: 1em;
+--gaps--gap-32: 2em;
+--gaps--gap-12: .75em;
+--gaps--gap-8: .375em;
+--gaps--gap-2: .125em;
+--color--black: black;
+--color--primary-blue: #298dff;
+--color--white: white;
+--gaps--gap-20: 1.25em;
+--gaps--gap-10: .625em;
+--gaps--gap-6: .375em;
+--gaps--gap-48: 3em;
+--blocks--size-block-16: 1em;
+--blocks--size-block-18: 1.125em;
+--blocks--size-block-4: .125em;
+--color--grey-300: #a1a7b2;
+--gaps--gap-64: 4em;
+--blocks--size-block-14: .875em;
+--grey-400: #89919f;
+--color--grey-600: #4b515b;
+--color--grey-900: #131518;
+--gaps--gap-4: .25em;
+--color--cultured: #f7f7f7;
+--gaps--gap-96: 6em;
+--gaps--gap-80: 5em;
+--gaps--gap-18: 1.125em;
+--color--grey-200: #c2c6cd;
+--color--grey-50: #f4f5f7;
+--color--grey-800: #222529;
+--blocks--size-block-12: .75em;
+--color--grey-100: #e0e2e6;
+--orange: #ff6c3d;
+--_dropdown---dd-bg: var(--color--grey-900);
+--_dropdown---dd-plus_vertical: white;
+--_dropdown---dd-plus_bg: var(--color--grey-700);
+--_dropdown---divider: #6c758400;
+--_dropdown---dd-border: var(--color--grey-900);
+--gaps--gap-40: 2.5em;
+--gaps--gap-128: 8em;
+--blocks--size-block-2: .125em;
+--blocks--size-block-6: .375em;
+--blocks--size-block-8: .5em;
+--blocks--size-block-20: 1.25em;
+--ez-body-lock-z-index: 2400;
+--size-unit: 16;
+--size-container-ideal: 375;
+--size-container-min: 320px;
+--size-container-max: 479px;
+--size-container: clamp(var(--size-container-min), 100vw, var(--size-container-max));
+--size-font: calc(var(--size-container) / (var(--size-container-ideal) / var(--size-unit)));
+--cubic-default: cubic-bezier(0.51, 0, 0.08, 1);
+--duration-default: 0.525s;
+--duration-fast: 0.375s;
+</pre>
+<h2>Structure de la home</h2>
+<p>Hauteur : 13675 px — 3910 nœuds DOM — canvas 14, vidéos 4, images 53</p>
+<table>
+<tr><th>#</th><th>Bloc</th><th>Hauteur</th><th>Titre</th><th>Médias</th></tr>
+<tr><td>1</td><td>div .seqtrigger</td><td>3132</td><td>Where AI transacts</td><td>35</td></tr>
+<tr><td>2</td><td>div#canvasPin .canvas-wrapper</td><td>900</td><td></td><td>1</td></tr>
+<tr><td>3</td><td>div .</td><td>4509</td><td>The stack autonomous systems run on</td><td>14</td></tr>
+<tr><td>4</td><td>div .sticky_overlap home-page</td><td>720</td><td></td><td>6</td></tr>
+<tr><td>5</td><td>div .</td><td>4112</td><td>For businesses</td><td>5</td></tr>
+</table>
+<p><b>Navigation :</b> Intro to Sui StackModular decentralized  · DeepBookProgrammable liquidity layer · HashiNative Bitcoin collateralization · SealEncryption with access control · NautilusVerifiable offchain compute · WalrusTrusted data layer · SuiNSOnchain naming &amp; identity · Payments · Capital Markets · DeFi · AI and Agents · Privacy · Release Schedule · Validators · Security · Status · Sui Post-Quantum · SUI Circulation · SUI Deflation · SUI Buybacks · AI Coding Assistant · Agent Skills · Agent Payments · Developer Hub · Docs · Move · Starter Template · Tools · Project Ideas · Launch Playbook</p>
+<p><b>Boutons / CTA :</b> Get started · Go to docs · Get a wallet · Read launch playbook · Join the community · Discord · X</p>
+<h2>SEO</h2>
+<li>Title : Sui | The Infrastructure for Trusted Autonomous Execution</li>
+<li>Description : Sui is where AI transacts. The rules travel with the money and work at machine speed, for people and agents alike.</li>
+<li>Langue : en — canonical : <a href="https://www.sui.io/" target="_blank" rel="noopener">https://www.sui.io/</a></li>
+<li>Open Graph : oui — JSON-LD : aucun</li>
+<li>H1 : 2 — images sans alt : 18/53</li>
+<h3>Plan des titres</h3>
+<li>H1 Where AI transacts</li>
+<li>H1 Where AI transacts</li>
+<li>H3 Policy-enforced assets</li>
+<li>H3 All-or-nothing settlement</li>
+<li>H3 Controlled visibility</li>
+<li>H3 Always-on security</li>
+<li>H3 Performance without compromise</li>
+<li>H2 The stack autonomous systems run on</li>
+<li>H2 For businesses</li>
+<li>H2 For autonomous systems</li>
+<li>H2 IndustrytransformationpoweredbySui</li>
+<li>H3 AI and agents</li>
+<li>H3 Capital Markets</li>
+<li>H3 Decentralized Finance (DeFi)</li>
+<li>H2 Get started</li>
+<li>H3 Start building</li>
+<li>H3 Start coding</li>
+<li>H3 Start earning</li>
+<li>H3 Start connecting</li>
+<li>H3 Sui explainer video: The full stack, built on Sui</li>
+<li>H3 Unlock Sui with the Right Wallet</li>
+<li>H3 Reimagining Bitcoin’s Role in Sui DeFi</li>
+<li>H3 Stack/</li>
+<li>H3 Solutions/</li>
+<li>H3 Network/</li>
+<li>H3 Build/</li>
+<li>H3 Learn/</li>
+<li>H3 About/</li>
+<h2>Performance (mesure locale, Chrome headless, connexion non bridée)</h2>
+<li>TTFB 110 ms · LCP 716 ms (H1.hero_heading) · CLS 0.002 · load 4115 ms</li>
+<li>230 requêtes · 6085 Ko transférés</li>
+<li>Par type : Document 1 req / 87 Ko, Font 5 req / 336 Ko, Stylesheet 3 req / 6 Ko, Image 124 req / 1646 Ko, Script 36 req / 1489 Ko, Media 6 req / 1230 Ko, Fetch 27 req / 1264 Ko, XHR 26 req / 26 Ko, Other 1 req / 1 Ko, Ping 1 req / 1 Ko</li>
+<li>Plus gros fichiers :</li>
+<li>1017 Ko — Fetch — <a href="https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm" target="_blank" rel="noopener">https://unpkg.com/@rive-app/webgl2@2.51.0/rive.wasm</a></li>
+<li>650 Ko — Media — <a href="https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20afef8254c4bc7cb6c5_sui-homepage-visual_mp4.mp4" target="_blank" rel="noopener">https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20afef8254c4bc7cb6c5_sui-homepage-visual_mp4.mp4</a></li>
+<li>552 Ko — Media — <a href="https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20d54307122bde7ad6fa_sui-homepage-visual-mobile_mp4.mp4" target="_blank" rel="noopener">https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0%2F6abd20d54307122bde7ad6fa_sui-homepage-visual-mobile_mp4.mp4</a></li>
+<li>353 Ko — Image — <a href="https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6abcecf7d0c37880848a97c5_sui-droplet-anim-frame-1.svg" target="_blank" rel="noopener">https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6abcecf7d0c37880848a97c5_sui-droplet-anim-frame-1.svg</a></li>
+<li>197 Ko — Script — <a href="https://www.googletagmanager.com/gtag/js?id=G-RDW50T5ML7&amp;cx=c&amp;gtm=4e6cg1" target="_blank" rel="noopener">https://www.googletagmanager.com/gtag/js?id=G-RDW50T5ML7&amp;cx=c&amp;gtm=4e6cg1</a></li>
+<li>173 Ko — Script — <a href="https://www.googletagmanager.com/gtm.js?id=GTM-5C9KVWT" target="_blank" rel="noopener">https://www.googletagmanager.com/gtm.js?id=GTM-5C9KVWT</a></li>
+<li>167 Ko — Script — <a href="https://www.googletagmanager.com/gtag/js?id=AW-17262956206&amp;cx=c&amp;gtm=4e6cg1" target="_blank" rel="noopener">https://www.googletagmanager.com/gtag/js?id=AW-17262956206&amp;cx=c&amp;gtm=4e6cg1</a></li>
+<li>160 Ko — Image — <a href="https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a79b2e0a54030974acf9c20_grayscale-logo.svg" target="_blank" rel="noopener">https://cdn.prod.website-files.com/68e8e0120513ba12c5cd12e0/6a79b2e0a54030974acf9c20_grayscale-logo.svg</a></li>
+<li>Services tiers : cdn.prod.website-files.com, ajax.googleapis.com, fonts.googleapis.com, unpkg.com, d3e54v103j8qbb.cloudfront.net, fonts.gstatic.com, hubspotonwebflow.com, www.googletagmanager.com, assets.slater.app, static.ads-twitter.com, snap.licdn.com, connect.facebook.net, app.enzuzo.com, analytics.twitter.com, t.co, px.ads.linkedin.com, px4.ads.linkedin.com, cdnjs.cloudflare.com, pagead2.googlesyndication.com, region1.google-analytics.com, www.facebook.com, mpc-pilot-2-s6uit34pua-ue.a.run.app, cdn.weglot.com, res.cloudinary.com, www.google.fr, region1.analytics.google.com, www.google.com, stats.g.doubleclick.net, ad.doubleclick.net, googleads.g.doubleclick.net</li>
+<h2>Mobile</h2>
+<li>H1 : {&#x27;size&#x27;: &#x27;93.6px&#x27;, &#x27;lineHeight&#x27;: &#x27;93.6px&#x27;} · corps : 16.64px · débordement horizontal : False · menu burger : True</li>
+<h2>Fichiers</h2>
+<li><code>captures/</code> : arrivée, scroll desktop (1440×900), pleine page, pages internes, mobile (390×844 @2x) ; vidéo de scroll dans la release GitHub « videos » (lien en haut de fiche)</li>
+<li><code>page.html</code> : DOM rendu · <code>styles.css</code> : CSS chargé · <code>scripts/</code> : JS chargé (index dans <code>_index.json</code>) · <code>shaders.glsl</code> : shaders extraits · <code>rea-bundle.json</code> : analyse REA du bundle (chunks, routes, endpoints)</li>
+<h2>Pages internes capturées</h2>
+<li><a href="https://www.sui.io/post-quantum" target="_blank" rel="noopener">https://www.sui.io/post-quantum</a></li>
+<li><a href="https://www.sui.io/intro-to-sui" target="_blank" rel="noopener">https://www.sui.io/intro-to-sui</a></li>
+<li><a href="https://www.sui.io/hashi" target="_blank" rel="noopener">https://www.sui.io/hashi</a></li></main></body></html>

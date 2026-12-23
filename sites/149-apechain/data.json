@@ -1,0 +1,787 @@
+{
+ "id": 149,
+ "name": "Apechain",
+ "sourceUrl": "https://apechain.com/",
+ "capturedAt": "2026-12-22T22:08:00.386Z",
+ "status": "ok",
+ "errors": [],
+ "steps": {
+  "cookies": [],
+  "enter": "Explore",
+  "rea": "passe hors ligne (rea-pass.mjs)",
+  "desktopFrames": [
+   "desktop-01.jpg",
+   "desktop-02.jpg",
+   "desktop-03.jpg",
+   "desktop-04.jpg",
+   "desktop-05.jpg",
+   "desktop-06.jpg"
+  ],
+  "fullPage": 4493,
+  "subpages": [
+   {
+    "url": "https://apechain.com/apps/apechurch",
+    "frames": [
+     "page1-01.jpg",
+     "page1-02.jpg",
+     "page1-03.jpg"
+    ]
+   },
+   {
+    "url": "https://apechain.com/spotlight",
+    "frames": [
+     "page2-01.jpg",
+     "page2-02.jpg",
+     "page2-03.jpg",
+     "page2-04.jpg"
+    ]
+   },
+   {
+    "url": "https://apechain.com/the-blueprint",
+    "frames": [
+     "page3-01.jpg",
+     "page3-02.jpg",
+     "page3-03.jpg",
+     "page3-04.jpg"
+    ]
+   }
+  ],
+  "video": "desktop-scroll.webm",
+  "mobileFrames": [
+   "mobile-01.jpg",
+   "mobile-02.jpg",
+   "mobile-03.jpg",
+   "mobile-04.jpg",
+   "mobile-05.jpg",
+   "mobile-06.jpg"
+  ]
+ },
+ "httpStatus": 200,
+ "url": "https://apechain.com/",
+ "title": "APECHAIN",
+ "lang": "en",
+ "generator": null,
+ "seo": {
+  "description": "The Place to Ape",
+  "canonical": null,
+  "robots": "index, follow",
+  "ogTitle": "APECHAIN",
+  "ogImage": "https://apechain.com/opengraph-image.jpg?4814316bd217a8e1",
+  "twitterCard": "summary_large_image",
+  "jsonLd": [],
+  "h1Count": 1,
+  "headings": [
+   "H2 Explore",
+   "H2 Build",
+   "H2 Bridge",
+   "H2 Tools",
+   "H1 HOT",
+   "H2 ApeChurch",
+   "H2 Where DApps Shine & You Win",
+   "H2 Clutch Markets",
+   "H2 ApeChain Apps"
+  ],
+  "imgs": 45,
+  "imgNoAlt": 21,
+  "favicon": "https://apechain.com/favicon.ico",
+  "themeColor": null
+ },
+ "design": {
+  "bg": [
+   {
+    "v": "#030a21",
+    "w": 3847500
+   },
+   {
+    "v": "#e2f0ff",
+    "w": 3847500
+   },
+   {
+    "v": "#0054fa",
+    "w": 177426
+   },
+   {
+    "v": "#ffffff",
+    "w": 37460
+   },
+   {
+    "v": "#000000",
+    "w": 12427
+   }
+  ],
+  "text": [
+   {
+    "v": "#ffffff",
+    "w": 1131
+   },
+   {
+    "v": "#000000",
+    "w": 917
+   },
+   {
+    "v": "#0054fa",
+    "w": 236
+   }
+  ],
+  "border": [
+   {
+    "v": "#ffffff",
+    "w": 4
+   },
+   {
+    "v": "#000000",
+    "w": 4
+   }
+  ],
+  "fonts": [
+   {
+    "v": "DM Mono",
+    "w": 924
+   },
+   {
+    "v": "manuka",
+    "w": 720
+   },
+   {
+    "v": "dmSans",
+    "w": 640
+   }
+  ],
+  "fontSizes": [
+   {
+    "v": "12px",
+    "w": 72
+   },
+   {
+    "v": "16px",
+    "w": 49
+   },
+   {
+    "v": "120px",
+    "w": 42
+   },
+   {
+    "v": "48px",
+    "w": 15
+   },
+   {
+    "v": "26px",
+    "w": 7
+   },
+   {
+    "v": "32px",
+    "w": 2
+   },
+   {
+    "v": "20px",
+    "w": 1
+   }
+  ],
+  "radius": [
+   {
+    "v": "8px",
+    "w": 36
+   },
+   {
+    "v": "16px",
+    "w": 30
+   },
+   {
+    "v": "2px",
+    "w": 6
+   },
+   {
+    "v": "3.75%",
+    "w": 2
+   }
+  ],
+  "shadows": [
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.7) 0px 0px 0px 0px",
+    "w": 4
+   },
+   {
+    "v": "rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(0, 0, 0, 0) 0px 0px 0px 0px, rgba(255, 255, 255, 0.7) 0px 0px 24px 0px",
+    "w": 1
+   }
+  ],
+  "transitions": [
+   {
+    "v": "cubic-bezier(0.4 0.3s",
+    "w": 11
+   },
+   {
+    "v": "ease 0.3s",
+    "w": 4
+   },
+   {
+    "v": "ease-in-out 0.3s",
+    "w": 2
+   }
+  ],
+  "typo": {
+   "h1": {
+    "family": "manuka, \"manuka Fallback\"",
+    "size": "32px",
+    "weight": "400",
+    "lineHeight": "35.84px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#ffffff",
+    "sample": "HOT"
+   },
+   "h2": {
+    "family": "manuka, \"manuka Fallback\"",
+    "size": "26px",
+    "weight": "500",
+    "lineHeight": "20.41px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#ffffff",
+    "sample": "Explore"
+   },
+   "h4": {
+    "family": "manuka, \"manuka Fallback\"",
+    "size": "26px",
+    "weight": "400",
+    "lineHeight": "26px",
+    "letterSpacing": "normal",
+    "transform": "uppercase",
+    "color": "#ffffff",
+    "sample": "Build on ApeChain"
+   },
+   "p": {
+    "family": "dmSans, \"dmSans Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Fully decentralized, non-custodial gaming hub built on ApeChain"
+   },
+   "a": {
+    "family": "\"DM Mono\", \"DM Mono Fallback\"",
+    "size": "12px",
+    "weight": "500",
+    "lineHeight": "12px",
+    "letterSpacing": "1.2px",
+    "transform": "uppercase",
+    "color": "#000000",
+    "sample": "LaunchLaunch"
+   },
+   "button": {
+    "family": "dmSans, \"dmSans Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#ffffff",
+    "sample": "Explore"
+   },
+   "li": {
+    "family": "dmSans, \"dmSans Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "Explore"
+   },
+   "body": {
+    "family": "dmSans, \"dmSans Fallback\"",
+    "size": "16px",
+    "weight": "400",
+    "lineHeight": "24px",
+    "letterSpacing": "normal",
+    "transform": "none",
+    "color": "#000000",
+    "sample": "CloseExploreBuildBridgeToolsTHE PLACE TO APEHOTGamesApeChurchFully decentralized"
+   }
+  },
+  "cssVars": {
+   "--cursor": "url(/cursor/default.svg) 16 16",
+   "--cursor-move": "url(/cursor/move.svg) 16 16",
+   "--cursor-pointer": "url(/cursor/pointer.svg) 16 16",
+   "--container-max-width": "87.6923076923077vw",
+   "--container-margin": "6.153846153846154vw",
+   "--container-gutter-width": "0.5rem",
+   "--container-column-width": "calc(((100 * var(--vw, 1vw)) - (2 * var(--container-margin)) - (var(--container-gutter-width) * (var(--container-nb-columns) - 1))) / var(--",
+   "--container-column-max-width": "3.1458333333333335rem",
+   "--container-nb-columns": "6"
+  },
+  "fontFaces": [
+   {
+    "family": "manuka",
+    "weight": "",
+    "style": "",
+    "src": "url(\"/_next/static/media/b0bf9c622fc40eb6-s.p.otf\") format(\"opentype\")"
+   },
+   {
+    "family": "manuka Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/_next/static/media/63b81c16194dc4aa-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "700",
+    "style": "italic",
+    "src": "url(\"/_next/static/media/6d4f8066f82cc4d4-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "700",
+    "style": "normal",
+    "src": "url(\"/_next/static/media/b4dc66fac348b866-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "400",
+    "style": "italic",
+    "src": "url(\"/_next/static/media/87b89ddbed5cf601-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "500",
+    "style": "normal",
+    "src": "url(\"/_next/static/media/542ad9bb02f65135-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans",
+    "weight": "500",
+    "style": "italic",
+    "src": "url(\"/_next/static/media/9e84e6bd34cdca97-s.p.ttf\") format(\"truetype\")"
+   },
+   {
+    "family": "dmSans Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   },
+   {
+    "family": "DM Mono",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/_next/static/media/64418ffc17e50301-s.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "DM Mono",
+    "weight": "400",
+    "style": "normal",
+    "src": "url(\"/_next/static/media/0e96d314a90a6138-s.woff2\") format(\"woff2\")"
+   },
+   {
+    "family": "DM Mono Fallback",
+    "weight": "",
+    "style": "",
+    "src": "local(\"Arial\")"
+   }
+  ],
+  "keyframes": [
+   "discover-apps_marquee__JQmXO",
+   "blur-out"
+  ],
+  "breakpoints": [
+   {
+    "v": "768px",
+    "w": 27
+   },
+   {
+    "v": "1024px",
+    "w": 19
+   },
+   {
+    "v": "640px",
+    "w": 4
+   },
+   {
+    "v": "1280px",
+    "w": 4
+   },
+   {
+    "v": "1536px",
+    "w": 4
+   },
+   {
+    "v": "480px",
+    "w": 1
+   }
+  ],
+  "rulesCount": 4021,
+  "crossOriginSheets": 0
+ },
+ "structure": {
+  "sections": [
+   {
+    "tag": "div",
+    "id": null,
+    "cls": "landing-page bg-ape-grey text-black",
+    "h": 3734,
+    "top": 0,
+    "title": "HOT",
+    "media": 46
+   },
+   {
+    "tag": "footer",
+    "id": null,
+    "cls": "MainFooter relative text-white",
+    "h": 759,
+    "top": 3734,
+    "title": "",
+    "media": 4
+   }
+  ],
+  "navLinks": [
+   {
+    "t": "",
+    "href": "https://apechain.com/"
+   },
+   {
+    "t": "",
+    "href": "https://apechain.com/"
+   },
+   {
+    "t": "DocsDocs",
+    "href": "https://docs.apechain.com/"
+   },
+   {
+    "t": "Mainnet HubMainnet Hub",
+    "href": "https://apechain.hub.caldera.xyz/"
+   },
+   {
+    "t": "Testnet HubTestnet Hub",
+    "href": "https://curtis.hub.caldera.xyz/"
+   },
+   {
+    "t": "Block ExplorerBlock Explorer",
+    "href": "https://apescan.io/"
+   },
+   {
+    "t": "DiscordDiscord",
+    "href": "https://discord.gg/apecoindao"
+   },
+   {
+    "t": "Twitter / XTwitter / X",
+    "href": "https://x.com/apecoin"
+   },
+   {
+    "t": "Otherside CalendarOtherside Calendar",
+    "href": "https://othersidecalendar.apechain.com/"
+   },
+   {
+    "t": "BridgeBridge",
+    "href": "https://apechain.com/portal#bridge"
+   },
+   {
+    "t": "The BlueprintThe Blueprint",
+    "href": "https://apechain.com/the-blueprint"
+   },
+   {
+    "t": "TelegramTelegram",
+    "href": "https://t.me/apechainofficial"
+   },
+   {
+    "t": "Twitter / XTwitter / X",
+    "href": "https://x.com/ApeChainHUB"
+   },
+   {
+    "t": "Brand KitBrand Kit",
+    "href": "https://live.standards.site/apechain/"
+   },
+   {
+    "t": "Terms of ServiceTerms of Service",
+    "href": "https://apechain.com/terms-of-service"
+   },
+   {
+    "t": "Privacy NoticePrivacy Notice",
+    "href": "https://apechain.com/privacy-notice"
+   }
+  ],
+  "ctas": [
+   "Get StartedGet Started",
+   "Go SpotlightGo Spotlight"
+  ],
+  "pageHeight": 4493,
+  "counts": {
+   "canvas": 5,
+   "videos": 0,
+   "imgs": 45,
+   "svgs": 36,
+   "iframes": 0,
+   "domNodes": 1213
+  }
+ },
+ "tech": {
+  "gsap": false,
+  "scrollTrigger": false,
+  "splitText": false,
+  "lenis": false,
+  "locomotive": false,
+  "three": false,
+  "threeRevision": null,
+  "ogl": false,
+  "pixi": false,
+  "babylon": false,
+  "spline": false,
+  "rive": false,
+  "lottie": false,
+  "unicornStudio": false,
+  "barba": false,
+  "swup": false,
+  "highway": false,
+  "taxi": false,
+  "swiper": false,
+  "webflow": false,
+  "framer": false,
+  "wordpress": false,
+  "shopify": false,
+  "squarespace": false,
+  "wix": false,
+  "next": true,
+  "nuxt": false,
+  "astro": false,
+  "sveltekit": false,
+  "gatsby": false,
+  "remix": false,
+  "react": false,
+  "vue": false,
+  "cms": [
+   "sanity"
+  ],
+  "analytics": [
+   "googletagmanager",
+   "gtag",
+   "plausible"
+  ],
+  "customCursor": true,
+  "audio": false,
+  "webglCanvas": true
+ },
+ "scripts": [
+  "https://www.redditstatic.com/ads/pixel.js",
+  "https://www.googletagmanager.com/gtag/js?id=G-5T27EEK7ZV&cx=c&gtm=4e6cg1",
+  "https://chimpstatic.com/mcjs-connected/js/users/37a7c09d50853301f85e8ee39/8c0dcd8cb77afaf9fa89340da.js",
+  "https://apechain.com/_next/static/chunks/ebab9d21-67a79c8aaeb80c9a.js",
+  "https://apechain.com/_next/static/chunks/136-46e7bed8e74799ad.js",
+  "https://apechain.com/_next/static/chunks/main-app-61d6ee84b8a63604.js",
+  "https://apechain.com/_next/static/chunks/b5e947a6-9b57196af8dd9fc1.js",
+  "https://apechain.com/_next/static/chunks/8598-42d24f0903423e51.js",
+  "https://apechain.com/_next/static/chunks/5384-71eed4963bfa3ba7.js",
+  "https://apechain.com/_next/static/chunks/5807-8ff6b50c04cc5897.js",
+  "https://apechain.com/_next/static/chunks/3284-da949e118c246e50.js",
+  "https://apechain.com/_next/static/chunks/3168-13f0b719c82279c5.js",
+  "https://apechain.com/_next/static/chunks/app/layout-29982dbc9fac4e54.js",
+  "https://apechain.com/_next/static/chunks/7e0b69db-445ccd2a51127c42.js",
+  "https://apechain.com/_next/static/chunks/8336-559269330dfb36c4.js",
+  "https://apechain.com/_next/static/chunks/946-8b63b12917812263.js",
+  "https://apechain.com/_next/static/chunks/3969-8d0fe00e9bb590de.js",
+  "https://apechain.com/_next/static/chunks/9965-e48bd744a4419a7c.js",
+  "https://apechain.com/_next/static/chunks/2431-403fa48c1c96fa31.js",
+  "https://apechain.com/_next/static/chunks/2853-d56044a39456f23a.js",
+  "https://apechain.com/_next/static/chunks/app/page-5227d6537c86b6f2.js",
+  "https://apechain.com/_next/static/chunks/polyfills-42372ed130431b0a.js",
+  "https://apechain.com/_next/static/chunks/webpack-5eea72d34d97ad5d.js",
+  "https://plausible.io/js/script.js",
+  "https://www.googletagmanager.com/gtm.js?id=GTM-W4ZBMQ7P"
+ ],
+ "internal": [
+  "https://apechain.com/apps/apechurch",
+  "https://apechain.com/apps",
+  "https://apechain.com/spotlight",
+  "https://apechain.com/apps/clutch-market",
+  "https://apechain.com/apps/otherside",
+  "https://apechain.com/apps/made-by-apes",
+  "https://apechain.com/apps/camelot",
+  "https://apechain.com/apps/ape-portal",
+  "https://apechain.com/apps/blever",
+  "https://apechain.com/apps/ape-express",
+  "https://apechain.com/apps/apescan-io",
+  "https://apechain.com/apps/gtrade",
+  "https://apechain.com/apps/openocean",
+  "https://apechain.com/apps/cyan",
+  "https://apechain.com/apps/apechain-news",
+  "https://apechain.com/apps/mintpad",
+  "https://apechain.com/apps/ormi",
+  "https://apechain.com/apps?f=intellectual-property",
+  "https://apechain.com/apps?f=collectibles",
+  "https://apechain.com/apps?f=finance",
+  "https://apechain.com/apps?f=games",
+  "https://apechain.com/apps?f=infrastructure",
+  "https://apechain.com/the-blueprint",
+  "https://apechain.com/terms-of-service",
+  "https://apechain.com/privacy-notice"
+ ],
+ "perf": {
+  "ttfb": 96,
+  "dcl": 511,
+  "load": 537,
+  "lcp": 4180,
+  "lcpEl": "DIV.Pattern",
+  "cls": 0
+ },
+ "libs": {
+  "detected": [
+   "GSAP",
+   "Contentful",
+   "ScrollTrigger",
+   "Embla",
+   "Sanity",
+   "React"
+  ],
+  "where": {
+   "GSAP": [
+    "006-946-8b63b12917812263.js",
+    "011-b5e947a6-9b57196af8dd9fc1.js",
+    "016-3284-da949e118c246e50.js"
+   ],
+   "Contentful": [
+    "006-946-8b63b12917812263.js"
+   ],
+   "ScrollTrigger": [
+    "011-b5e947a6-9b57196af8dd9fc1.js",
+    "016-3284-da949e118c246e50.js"
+   ],
+   "Embla": [
+    "015-page-5227d6537c86b6f2.js"
+   ],
+   "Sanity": [
+    "015-page-5227d6537c86b6f2.js"
+   ],
+   "React": [
+    "017-136-46e7bed8e74799ad.js",
+    "020-ebab9d21-67a79c8aaeb80c9a.js"
+   ]
+  },
+  "gsapVersion": "3.11.0",
+  "threeRevision": null,
+  "shaders": 17,
+  "scripts": 22
+ },
+ "network": {
+  "requests": 102,
+  "totalKb": 13995,
+  "byType": {
+   "Document": {
+    "n": 1,
+    "kb": 37
+   },
+   "Script": {
+    "n": 24,
+    "kb": 768
+   },
+   "Image": {
+    "n": 36,
+    "kb": 12643
+   },
+   "Stylesheet": {
+    "n": 7,
+    "kb": 49
+   },
+   "Font": {
+    "n": 8,
+    "kb": 291
+   },
+   "Fetch": {
+    "n": 23,
+    "kb": 206
+   },
+   "Other": {
+    "n": 1,
+    "kb": 1
+   },
+   "XHR": {
+    "n": 1,
+    "kb": 0
+   },
+   "Ping": {
+    "n": 1,
+    "kb": 1
+   }
+  },
+  "thirdPartyHosts": [
+   "cdn.sanity.io",
+   "plausible.io",
+   "www.googletagmanager.com",
+   "chimpstatic.com",
+   "ad.doubleclick.net",
+   "www.redditstatic.com",
+   "www.google.com",
+   "pixel-config.reddit.com",
+   "www.google.fr",
+   "region1.analytics.google.com",
+   "alb.reddit.com",
+   "stats.g.doubleclick.net"
+  ],
+  "fontFiles": [
+   "https://apechain.com/_next/static/media/63b81c16194dc4aa-s.p.ttf",
+   "https://apechain.com/_next/static/media/87b89ddbed5cf601-s.p.ttf",
+   "https://apechain.com/_next/static/media/b4dc66fac348b866-s.p.ttf",
+   "https://apechain.com/_next/static/media/6d4f8066f82cc4d4-s.p.ttf",
+   "https://apechain.com/_next/static/media/542ad9bb02f65135-s.p.ttf",
+   "https://apechain.com/_next/static/media/b0bf9c622fc40eb6-s.p.otf",
+   "https://apechain.com/_next/static/media/9e84e6bd34cdca97-s.p.ttf",
+   "https://apechain.com/_next/static/media/0e96d314a90a6138-s.woff2"
+  ],
+  "biggest": [
+   {
+    "url": "https://apechain.com/sanity-cdn/images/qo4qejkc/production/a44c87480678b5c63f27be7ca95d26e9faf80d5a-1800x1080.png",
+    "kb": 3304,
+    "type": "Image"
+   },
+   {
+    "url": "https://apechain.com/sanity-cdn/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png",
+    "kb": 2020,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/qo4qejkc/production/b88b59fae6ea87c71334cac31dfc1d435ef59899-1800x1080.png",
+    "kb": 2020,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/qo4qejkc/production/7c5d588e5756fb9b089f409ac27df9fea4b89e02-1778x1216.png",
+    "kb": 1046,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/qo4qejkc/production/f272aa2d67ffe8457f6ae658ad29e512f9ffab1e-2880x1920.png",
+    "kb": 884,
+    "type": "Image"
+   },
+   {
+    "url": "https://apechain.com/sanity-cdn/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png",
+    "kb": 785,
+    "type": "Image"
+   },
+   {
+    "url": "https://cdn.sanity.io/images/qo4qejkc/production/d0eb6cffa0df571d01f708a31d90d7b451af6a85-1216x672.png",
+    "kb": 785,
+    "type": "Image"
+   },
+   {
+    "url": "https://apechain.com/ape-chain-desktop-bg.png",
+    "kb": 541,
+    "type": "Image"
+   }
+  ]
+ },
+ "mobile": {
+  "h1": {
+   "size": "32px",
+   "lineHeight": "35.84px"
+  },
+  "body": "16px",
+  "overflowX": false,
+  "burger": true
+ },
+ "durationS": 81
+}

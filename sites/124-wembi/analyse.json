@@ -1,0 +1,41 @@
+{
+ "type": "SaaS/tech",
+ "secteur": "jumeau numérique industriel",
+ "style": ["3D/WebGL", "organique/doux", "typographique"],
+ "note_inspiration": 4,
+ "note_transposable": 3,
+ "resume": "Site d'une solution italienne de jumeau numérique qui rend un sujet industriel abstrait doux et tactile : objets 3D en verre et céramique bleu-vert, logo géant vert acide et longs textes déroulés au scroll.",
+ "ambiance": "Bleu-gris glacé, blanc cassé et vert acide en surlignage ; Haas Unica en grand corps très serré ; rythme lent, une idée par écran.",
+ "hero": "Logo géant vert acide en lettres filaires sur toute la largeur, posé sur des disques translucides en rendu 3D, barre de navigation en pilules en bas de l'écran.",
+ "points_forts": [
+  "Logo filaire pleine largeur qui sert de hero et de signature finale",
+  "Textes manifeste en très grand corps révélés ligne à ligne",
+  "Étiquettes en surligneur vert pour nommer chaque brique de l'offre",
+  "Fiches numérotées (données, appareil, application) avec visuel 3D carré et texte qui s'éclaire au scroll",
+  "Navigation compacte en pilules fixée en bas d'écran"
+ ],
+ "techniques": [
+  "Nuxt (Vue) avec Lenis pour le scroll lissé",
+  "GSAP ScrollTrigger et SplitText pour les révélations de texte",
+  "Rendus 3D précalculés en vidéo (13 vidéos), aucun canvas WebGL",
+  "Très bonnes performances : LCP sous la seconde"
+ ],
+ "a_reprendre_pour": [
+  "SaaS industriel ou IoT qui veut sortir de l'imagerie usine",
+  "deep tech qui doit expliquer un concept en quelques étapes",
+  "identité de marque tech à palette douce"
+ ],
+ "limites": [
+  "Page très longue (21 000 px) pour peu d'informations et aucun CTA visible avant le bas",
+  "Texte gris clair sur fond clair pendant les révélations, peu contrasté",
+  "Pas de preuve (clients, chiffres) sur la page capturée"
+ ],
+ "blocs": [
+  {"categorie": "hero", "capture": "desktop-00-arrivee.jpg", "idee": "Logo filaire pleine largeur au-dessus d'objets 3D translucides sur fond glacé."},
+  {"categorie": "texte animé", "capture": "desktop-02.jpg", "idee": "Promesse en très grand corps vert acide qui se révèle ligne à ligne sur le visuel."},
+  {"categorie": "texte animé", "capture": "desktop-04.jpg", "idee": "Paragraphe manifeste noir pleine largeur sur fond blanc cassé, lu au rythme du scroll."},
+  {"categorie": "navigation/menu", "capture": "desktop-05.jpg", "idee": "Sommaire en deux pilules empilées, l'active surlignée en vert, posé sur un objet 3D."},
+  {"categorie": "process/étapes", "capture": "desktop-09.jpg", "idee": "Étapes numérotées : visuel 3D carré à gauche, titre surligné et description qui s'éclaire à droite."},
+  {"categorie": "produit/fonctionnalités", "capture": "desktop-11.jpg", "idee": "Chaque brique de l'offre incarnée par un objet céramique unique et un sous-titre court."}
+ ]
+}
